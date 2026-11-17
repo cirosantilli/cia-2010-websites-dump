@@ -1,0 +1,271 @@
+html, body, h1, h2, h3, h4 {
+	font-family: Verdana, Geneva, sans-serif;
+	margin: 0;
+	padding: 0;
+}
+h1 img {
+	display: block;
+}
+img {
+	border: 0;
+}
+a {
+	color: #006633;
+	font-weight: bold;
+	text-decoration: none;
+}
+a:hover {
+	color: #FFA405;
+	text-decoration: underline;
+}
+.left {
+	float: left;
+}
+.right {
+	float: right;
+}
+.more {
+	text-align: right;
+}
+.clear {
+	clear: both;
+}
+.links {
+	font-size:12px;
+	padding-top:10px;
+}
+.links a{
+	color:#030;
+	text-decoration: none;
+}
+.links a:hover{
+	color:#F90;
+}
+body {
+    background: #000;
+	text-align: center;
+	font: 11px arial, sans-serif;
+	color: #312F1A;
+}
+
+/** layout **/
+#wrapper {
+	text-align: left;
+	margin: 20px auto;
+	width: 714px;
+    position: relative;
+}
+
+#header {
+ /* background: top center url(images/logo.jpg) no-repeat;*/
+  padding-top: 51px;
+  width: 252px;
+  position: relative;
+}
+
+#header a {
+	color:#FFF;
+	text-decoration: none;
+	font-weight: bolder;
+	font-family: Verdana, Geneva, sans-serif;
+}
+#header a:hover {
+	color:#A3E25F;
+}
+
+/** Header **/
+h1 {
+	color: #FFF;
+	border: 2px solid #C4B888;
+	padding: 8px;
+	text-align: center;
+	font: 25px "Times new roman", sans-serif;
+	font-style: italic;
+	font-weight: normal;
+	margin: 0 0 2px 21px;
+	background-color: #006633;
+}
+
+#search {
+  width: 148px;
+  height:18px;
+  background: #E8E7DA url(images/search_top.jpg) no-repeat;
+  text-align: center;
+  position: absolute;
+  bottom: -1px;
+  left: 558px;
+  padding: 6px 0;
+}
+#search .text {
+  width: 63px;
+}
+
+/** Body **/
+#body {
+  position: relative;
+  width: 100%;
+}
+
+#nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 252px;
+  padding-top: 292px;
+  background: url(images/pic_1.jpg) no-repeat;
+}
+#nav ul {
+	margin: 0 7px 0 28px;
+	padding: 5px 20px 15px 20px;
+	background-color: #006633;
+	background-image: url(images/nav_bot.jpg);
+	background-repeat: no-repeat;
+	background-position: right bottom;
+}
+#nav li {
+  list-style: none;
+  background: bottom left url(images/dots.jpg) repeat-x;
+}
+#nav a {
+	color: #FFF;
+	font: 12px "times new roman", serif;
+	font-style: italic;
+	padding-right: 8px;
+	background-color: #006633;
+}
+
+/** content **/
+
+#content {
+  background: #E8E7DA bottom right url(images/body_bottom.jpg) no-repeat;
+  width: 462px;
+  margin-left: 254px;
+  min-height: 278px;
+}
+
+#content .main, 
+#content .main2 {
+  float: right;
+  width: 250px;
+  margin-top: 14px;
+  padding-right: 28px;
+}
+
+#content .main {
+  padding-bottom: 1em;
+  border-bottom: 1px solid #D6D3BA;
+}
+
+#content .main p, 
+#content .main2 p,
+#content .main3 p{
+  margin: 0em 1em 0 0;
+}
+#content .main2 .right {
+  margin-left: 18px;
+}
+#content .main .clear, 
+#content .main2 .clear,
+#content .main3 .clear {
+  height: 20px;
+  margin-bottom: -10px;
+}
+#content .main3 {
+  float: right;
+  width: 420px;
+  margin-top: 14px;
+  padding-right: 28px;
+}
+
+#football {
+  float: right;
+  width: 134px;
+  border-left: 1px solid #D6D3BA;
+  padding: 12px;
+ /* background: top right url(images/body_top.jpg) no-repeat;*/
+}
+#football span {
+  float: left;
+  width: 12px;
+  font-size: 9px;
+  clear: both;
+  margin-top: 3px;
+}
+#football p {
+  float: left;
+  width: 110px;
+  margin: 0 0 0.6em 0;
+  padding: 0 0 0 1em;
+  line-height: 1.3;
+}
+#football .clear {
+  height: 10px;
+}
+
+h2 {
+	font: italic 22px "Times new roman", serif;
+	color: #006633;
+	margin: 0 0 0.5em 0;
+}
+
+/** Footer **/
+
+#footer {
+  color: #E8E7DA;
+  margin: 2px 0 0 275px;
+}
+
+#tips {
+  position: absolute;
+  right: 8px;
+  width: 148px;
+  padding: 14px 0;
+  text-align: center;
+  background: #99cc33 bottom left url(images/footer_tab.jpg) no-repeat;
+}
+#tips a {
+  color: #000;
+  font-weight: normal;
+}
+
+/*News Feed*/
+#newsfeed {
+	background:url(images/midbody.gif) repeat;
+	padding-left:40px;
+	padding-right:40px;
+}
+#newsfeed h2 {
+	color:#063;
+	font-size:24px;
+	margin-bottom:20px;
+	padding-top:20px;
+}
+#newsfeed a:link, 
+#newsfeed a:visited {
+	margin: 0;
+	text-decoration: none;
+	color: #063;
+	line-height: 18px;
+	font-weight: normal;
+}
+
+#newsfeed a:hover, 
+#newsfeed a:active {
+	margin: 0;
+	font-weight: normal;
+	text-decoration: underline;
+}
+
+#newsfeed ul {
+	margin-top: 10px;
+	margin-left: 0px;
+	padding-left: 0px;
+	list-style-position: inside;
+	color: #063;
+	font-size: 12px;
+}
+#newsfeed li {
+	margin-top: 10px;
+	margin-left: 0px;
+	padding-left: 0px;
+}

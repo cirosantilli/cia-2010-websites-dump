@@ -1,0 +1,477 @@
+body {
+	margin: 0;
+	padding: 0;
+	background: #F1EDFF url(images/img1.jpg) repeat-x;
+	font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+	font-size: small;
+	color: #666666;
+}
+
+h1 {
+}
+
+h2, h3 {
+	margin-top: 0px;
+}
+
+h4, h5, h6 {
+}
+
+p, ol, ul, dl, blockquote {
+}
+
+a {
+	color: #003399;
+}
+
+a:hover {
+	text-decoration: none;
+}
+
+/* Header */
+
+#header {
+	height: 160px;
+	margin: 0 20px;
+}
+
+#header * {
+	text-decoration: none;
+	color: #003399;
+}
+
+#header h1 {
+	position:absolute;
+	z-index: 2;
+	top:12px;
+	left: 164px;
+	font-size: 33px;
+}
+
+#header h2 {
+	position:absolute;
+	top:72px;
+	left: 164px;
+	z-index: 3;
+	font-size: 11px;
+	font-weight: normal;
+	letter-spacing: 0.02em;
+}
+
+#header h3 {
+	position:absolute;
+	top:140px;
+	left: 33px;
+	z-index: 4;
+	font-size: 11px;
+	font-weight: normal;
+	letter-spacing: 0.02em;
+}
+
+#headerPic {
+	position:absolute;
+	top: 0px;
+	background-image: url(images/banner.jpg);
+	width:350px;
+	height:125px;
+	left: 0px;
+	z-index: 0;
+}
+
+/* Logo */
+
+#logo {
+	float: left;
+	padding-top: 60px;
+}
+
+#logo #mainPage h1 {
+	float: left;
+	margin: 0;
+	padding: 0;
+	letter-spacing: -2px;
+	font-size: 3em;
+	color: #990000;
+}
+
+#logo h2 {
+	float: left;
+	margin: 0;
+	padding: 0 0 0 .5em;
+	font-size: 1em;
+}
+
+/* Menu */
+
+#menu {
+	float: right;
+}
+
+#menu ul {
+	margin: 0;
+	padding: 125px 0 0 0;
+	list-style: none;
+}
+
+#menu li {
+	display: inline;
+}
+
+#menu a {
+	display: block;
+	float: left;
+	padding: 0 1em;
+	border-left-width: 1px;
+	border-left-style: solid;
+	border-left-color: #FFFFFF;
+}
+
+#menu a:hover {
+	color: #FFFFFF;
+	text-decoration: underline;
+}
+#menu .first  a {
+	border: none;
+}
+
+#menu .pointer a {
+	color: #FFFFFF;
+}
+
+
+/* Content */
+
+#content {
+	padding: 20px;
+	background: #FFFFFF url(images/img5.gif) repeat-x;
+}
+
+#colOne {
+	float: left;
+	width: 23%;
+}
+
+#colTwo {
+	float: left;
+	width: 48%;
+	padding: 0 0 0 2em;
+}
+
+#colTwoPage {
+	float: left;
+	width: 92%;
+	padding: 0 0 0 2em;
+}
+
+#colTwo h3{
+	font-size:16px;
+	color:#666666;
+	text-transform: capitalize;
+}
+
+#colTwo2 {
+}
+
+.colTwoLeft {
+	width: 49%;
+	margin-bottom: 0.3em;
+	float: left;
+	border: thin solid #9BADC8;
+	background-color: #D8DFE9;
+	font-size: 11px;
+}
+
+.colTwoRight {
+	width: 49%;
+	margin-bottom: 0.1em;
+	float: right;
+	border: thin solid #9BADC8;
+	background-color: #D8DFE9;
+	font-size: 11px;
+}
+
+#colThree {
+	float: right;
+	width: 23%;
+	margin-bottom: 10px;
+}
+
+#colFour {
+	float: right;
+	width: 23%;
+	margin-bottom: 10px;
+}
+
+#colFive {
+	float: left;
+	width: 48%;
+	padding: 0 0 0 2em;
+}
+
+/* Footer */
+
+#footer {
+	padding: 20px 0;
+	background: url(images/img4.gif) repeat-x;
+}
+
+#footer p {
+	margin: 0;
+	text-align: center;
+}
+
+/* Login Box */
+#signin {
+	margin: 10px;
+	float: right;
+	height: 100px;
+	width: 200px;
+	border: thin solid #869DBC;
+	background-color: #D2DAE6;
+	padding-left: 10px;
+	padding-top: 10px;
+}
+
+/* Boxed */
+.boxed {
+	margin: 0;
+	background-image: url(images/img_topbg.gif);
+	background-repeat: repeat;
+}
+/* corners of boxes */
+.boxed img.floatTopRight { 
+    float: right; 
+    margin: 0px; 
+}
+
+.boxed  img.floatTopLeft { 
+    float: left; 
+    margin: 0px; 
+}
+
+.boxed img.floatBotRight { 
+    float: right; 
+    margin: 0px; 
+}
+
+.boxed  img.floatBotLeft { 
+    float: left; 
+    margin: 0px; 
+}
+
+.boxed h2 {
+	margin: 0;
+	padding: 10px 0 3px 10px;
+	font-size: 1.3em;
+	color: #FFFFFF;
+}
+
+.boxed h3 {
+	font-size: 1em;
+	color: #7797CC;
+	font-weight: bold;
+	background-color: #D2DAE6;
+	background-position: center center;
+	text-align: left;
+	text-indent: 10px;
+	border: thin solid #FFFFFF;
+}
+
+.boxed p {
+	margin-top: 0;
+}
+
+.boxed a:link, .boxed a:visited {
+	margin: 0;
+	text-decoration: none;
+	color: #FFFFFF;
+	line-height: 18px;
+	font-weight: normal;
+}
+
+.boxed a:hover, .boxed a:active {
+	margin: 0;
+	font-weight: bold;
+	text-decoration: underline;
+}
+
+.boxed ul {
+	margin-top: 0;
+	margin-left: 0;
+	padding-left: 0;
+	list-style-position: inside;
+	color: #BFCBDB;
+	font-size: 12px;
+}
+
+.boxed-content {
+	padding: 10px;
+	background-color: #9BADC8;
+	border-top-width: 1px;
+	border-right-width: 1px;
+	border-bottom-width: 1px;
+	border-left-width: 1px;
+	border-top-style: solid;
+	border-right-style: solid;
+	border-bottom-style: solid;
+	border-left-style: solid;
+	border-right-color: #98BCCA;
+	border-bottom-color: #98BCCA;
+	border-left-color: #999999;
+	border-top-color: #98BCCA;
+	color: #666666;
+}
+
+.boxed-content2 {
+	padding: 10px;
+	background-color: #999999;
+	border-top-width: 1px;
+	border-right-width: 1px;
+	border-bottom-width: 1px;
+	border-left-width: 1px;
+	border-top-style: solid;
+	border-right-style: solid;
+	border-bottom-style: solid;
+	border-left-style: solid;
+	border-right-color: #98BCCA;
+	border-bottom-color: #98BCCA;
+	border-left-color: #999999;
+	border-top-color: #98BCCA;
+	color: #666666;
+}
+
+/* Rss Feed Formatting */
+
+.boxed-content3 {
+	padding: 10px;
+	background-color: #C0CBDD;
+	border-top-width: 1px;
+	border-right-width: 1px;
+	border-bottom-width: 1px;
+	border-left-width: 1px;
+	border-top-style: solid;
+	border-right-style: solid;
+	border-bottom-style: solid;
+	border-left-style: solid;
+	border-right-color: #98BCCA;
+	border-bottom-color: #98BCCA;
+	border-left-color: #999999;
+	border-top-color: #98BCCA;
+	color: #000000;
+}
+
+.boxed-content3 h1, 
+.boxed-content3 h2, 
+.boxed-content3 h3 {
+	font:Arial, Helvetica, sans-serif;
+	color:#666666;
+	font-size:14px;
+}
+
+.boxed-content3 ul, 
+.boxed-content3 li, 
+.boxed-content3 p {
+	margin:0 0 0 10px;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	color: #003399;
+}
+
+.boxed-content3 a:link, 
+.boxed-content3 a:visited {
+	margin: 0;
+	text-decoration: none;
+	color: #333333;
+	line-height: 18px;
+	font-weight: normal;
+}
+
+.boxed-content3 a:hover, 
+.boxed-content3 a:active {
+	margin: 0;
+	font-weight: normal;
+	text-decoration: underline;
+	color: #FFFFFF;
+}
+
+.bottom {
+	margin: 0;
+	height:20px;
+	color: #FFFFFF;
+	background-image: url(images/img_bottombg.gif);
+	background-repeat: repeat;
+}
+
+.txt {
+	font-family:Arial, Helvetica, sans-serif;
+	color:#333333;
+	font-size: 10px;
+}
+
+.txt2 {
+	font-family:Arial, Helvetica, sans-serif;
+	color:#666666;
+	line-height: 16px;
+	margin: 0 0 0 10px;
+}
+
+.fltrt { /* this class can be used to float an element right in your page. The floated element must precede the element it should be next to on the page. */
+	float: right;
+	margin-left: 8px;
+}
+
+.fltlft { /* this class can be used to float an element left in your page */
+	float: left;
+	margin: 8px;
+}
+
+.ads {
+	margin: 0;
+	text-align: center;
+	border: thin solid #CCCCCC;
+}
+
+.ads img {
+	margin: 5px 15px 5px 15px;
+	border-top-width: 0px;
+	border-right-width: 0px;
+	border-bottom-width: 0px;
+	border-left-width: 0px;
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+}
+
+.spacer {
+	padding:0;
+	margin:0;
+	line-height:0;
+	clear:both;
+	font-size:0;
+}
+
+.titleFont{
+	font-style: italic;
+	color: #666666;
+	font-weight: bold;
+}
+
+.rtadd1 {
+	background:url(images/rt-add-bg1.gif) repeat-x 0 0;
+	position:relative;
+	height:59px;
+	width:204px;
+	padding:0;
+	margin:0;
+}
+img {
+	border-top-width: 0px;
+	border-right-width: 0px;
+	border-bottom-width: 0px;
+	border-left-width: 0px;
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+}
