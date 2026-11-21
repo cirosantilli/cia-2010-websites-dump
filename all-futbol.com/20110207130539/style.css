@@ -1,0 +1,101 @@
+@charset "utf-8";
+body  {
+	font: 100% Verdana, Arial, Helvetica, sans-serif;
+	background: #666666;
+	margin: 0; /* it's good practice to zero the margin and padding of the body element to account for differing browser defaults */
+	padding: 0;
+	text-align: center; /* this centers the container in IE 5* browsers. The text is then set to the left aligned default in the #container selector */
+	color: #000000;
+}
+ #container { 
+	width: 800px;  /* using 20px less than a full 800px width allows for browser chrome and avoids a horizontal scroll bar */
+	background: #FFFFFF;
+	margin: 0 auto; /* the auto margins (in conjunction with a width) center the page */
+	border: 0px solid #000000;
+	text-align: left; /* this overrides the text-align: center on the body element. */
+} 
+ #header { 
+	background: #DDDDDD; 
+	background-image:url(images/heading.jpg);
+	float:left;
+	width:568px;
+	height: 108px;
+} 
+
+#header_only { 
+	background: #DDDDDD; 
+	background-image:url(images/heading_only.jpg);
+	float:left;
+	width:800px;
+	height: 108px;
+} 
+
+#title {
+background-image:url(images/title.jpg);
+float:right;
+width:232px;
+height:108px;
+}
+
+ #left_sidebar {
+	float: left; /* since this element is floated, a width must be given */
+	background: #EBEBEB; /* the background color will be displayed for the length of the content in the column, but no further */
+	background-image:url(images/left_sidebar.jpg);
+	width:43px;
+	height:456px;
+}
+
+#right_sidebar {
+	float: right; /* since this element is floated, a width must be given */
+	background: #EBEBEB; /* the background color will be displayed for the length of the content in the column, but no further */
+	background-image:url(images/right_sidebar.jpg);
+	width:232px;
+	height:456px;
+	}
+	
+ #mainContent { 
+	margin: 0 px 0 0; /* the right margin on this div element creates the column down the right side of the page - no matter how much content the sidebar1 div contains, the column space will remain. You can remove this margin if you want the #mainContent div's text to fill the #sidebar1 space when the content in #sidebar1 ends. */
+	padding: 0 0px; /* remember that padding is the space inside the div box and margin is the space outside the div box */
+	float:left;
+	width:525px;
+	height:456px;
+	background-image:url(images/feeds.jpg);
+} 
+
+	
+ #body { 
+	
+	float:left;
+	width:800px;
+	height:492px;
+	background-image:url(images/body.jpg);
+}
+
+#footer { 
+	padding: 0 0px 0 0px; /* this padding matches the left alignment of the elements in the divs that appear above it. */
+	background-image:url(images/footer.jpg);
+	float:left;
+	width: 800px;
+	height: 36px;
+} 
+
+.scroll {
+	scrollbar-face-color:#9E8A43;
+	scrollbar-shadow-color:#9E8A43;
+	scrollbar-highlight-color:#9E8A43;
+	scrollbar-3dlight-color:#9E8A43;
+	scrollbar-darkshadow-color:#9E8A43;
+	scrollbar-track-color:#9E8A43;
+	scrollbar-arrow-color:#ffffff;
+	color: #000000;
+}
+
+.format{
+	width:525px; 
+	height:456px; 
+	margin:0px 0px 0px 0px; 
+	padding:0px; 
+	float:left; 
+	overflow:auto; 
+
+}

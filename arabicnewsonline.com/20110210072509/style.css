@@ -1,0 +1,51 @@
+@charset "utf-8";
+/* CSS Document */
+
+.scroll {
+	filter:Chroma(Color=#123456);
+	scrollbar-face-color:#123456;
+	scrollbar-shadow-color:#123456;
+	scrollbar-highlight-color:#123456;
+	scrollbar-3dlight-color:#123456;
+	scrollbar-darkshadow-color:#123456;
+	scrollbar-track-color:#123456;
+	scrollbar-arrow-color:#142f44;}
+
+ul {margin:0; padding:0; display:block;border:0;}
+li {margin:0; padding:0; list-style: none; border:0;}
+
+body {font-family: Times New Roman, Times, serif; font-size: 12px; color: #000; background-color:#f1f2f2;}
+a {font-family: Times New Roman, Times, serif; font-size: 12px; color: #036;}
+a:visited {color: #039;}
+a:hover {color: #C90;}
+a:active {color: #039;}
+
+h5 {width:120px; height:15px; float:left; margin:10px 0 5px 10px; padding:0 10px 0 10px; background-color:#000; color:#FFF; font-size:13px;}
+#wrap {width:930px; height:950px; background-color:#f1f2f2;}
+#banner_wrap {width:930px; height:160px; float:left; margin:0; padding:0; display:inline;}
+#banner_1 {width:230px; height:160px; float:left; margin:0; padding:0;}
+#rotate_wrap {width:85px; height:160px; float:left; margin:0; padding:0; display:block;}
+#rotate {width:85px; height:30px; float:left; margin:0; padding:0; background-image:url(images/rotate_1/index_11.jpg); background-repeat:no-repeat;}
+#img_1 {width:85px; height:78px; float:left; margin:0; padding:0;} 
+#img_2 {width:85px; height:52px; float:left; margin:0; padding:0;}
+#banner_2 {width:615px; height:160px; float:left; margin:0; padding:0; display:inline;}
+
+#menu {width:930px; float:left; height:64px;}
+#waxnav{float:left; height:64px;;  background-image:url(images/index_13.jpg); background-repeat:no-repeat;}
+#waxnav ul{margin:0 0 0 175px; padding:0 0 4px 0; list-style-type:none; float:left; width:755px;}
+#waxnav ul li{display: inline; float:left;  padding:0; margin:0 5px 0 5px; border:#000 dotted 1px;}
+#waxnav ul li a{display: inline; float:left; color:#000; text-decoration:none; padding:10px 5px 0 5px; height:21px; font-size:13px; font-weight:bold; font-family:"Trebuchet MS",Arial,Verdana,Helvitica,sans-serif}
+#waxnav ul li a:hover{color:#cccc66;}
+
+#content {width:930px; height:995px; float:left; margin:0; padding:0;}
+#column1 {width:490px; height:955px; float:left; margin:0; padding:0;}
+#news_wrap {width:490px; height:740px; float:left; margin:0; padding:0;}
+#news {width:465px; height:740px; float:left; margin:0; padding:5px; overflow:auto; visibility:visible; border:#FFF solid 2px;}
+#rss {width:485px; height:185px; float:right; margin:40px 0 0 0; padding:0;}
+#rotate2 {width:20px; height:20px; float:left; margin:0; padding:0; background-image:url(images/rotate_2/rss_1.jpg); background-repeat:no-repeat;}
+#feeds {width:150px; height:150px; float:left; margin:0 15px 0 15px; padding:0;}
+
+#column2 {width:420px; height:955px; float:left; margin:0; padding:0;}
+#ads {width:930px; height:auto; float:left; margin:5px 0 0 0; padding:0;}	  
+
+/*.copyright {font-size:10px; color: #990000; margin-top:0px;} */

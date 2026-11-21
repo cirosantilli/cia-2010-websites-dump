@@ -1,0 +1,266 @@
+/* 
+   Page
+------------------------------------------------------------------- */
+
+html, body, div, span, iframe, h1, p, a, img, ul, li, table, tbody, tr, td {margin: 0; padding: 0; border: 0; font-weight: inherit; font-style: inherit; font-size: 100%; font-family: inherit; vertical-align: baseline;}
+table {border-collapse: collapse; border-spacing: 0;}
+caption, td {text-align: left; font-weight: normal;}
+table, td {vertical-align: middle;}
+
+
+/* 
+   General 
+------------------------------------------------------------------- */
+
+html {
+	height: 100%;
+	padding-bottom: 1px; /* force scrollbars */
+}
+
+body {
+	background: #FFF;
+	color: #000000;
+	font: normal 75% sans-serif;
+	line-height: 1.5;
+}
+
+
+h1 {
+	color: #79a35b;
+	font-weight: normal;
+	line-height: 1;
+	margin-bottom: 0.3em;
+}
+
+h1 {font-size: 2.6em;}
+
+
+/* Links */
+
+a:focus,a:hover {
+	color: #79a35b;
+}
+a {
+	color: #1e3e8b;
+	text-decoration: none;
+}
+
+
+p {margin-bottom: 1em;}
+
+
+/* Lists */
+
+ul{margin: 0 0 1.5em 1.5em;}
+
+ul {list-style-type: disc;}
+
+
+ul.plain-list li, ul.nice-list li, ul.tabbed li {list-style: none;}
+
+ul.tabbed {
+	display: inline;
+	margin: 0;
+}
+ul.tabbed li {float: left;}
+
+ul.nice-list {margin-left: 0;}
+ul.nice-list li {
+	list-style: none;
+	border-top: 1px solid #EEE;
+	padding: 4px 0;
+}
+ul.nice-list li:first-child {border-top: none;}
+
+table {margin-bottom: 1.4em; width: 100%;}
+th,td,caption {padding: 4px 10px 4px 5px;}
+
+.quiet {color: #999;}
+
+
+.text-separator {padding: 0 5px;}
+
+
+textarea:focus, select:focus {background: #FFFFF5;}
+
+/* More links */
+a.more {
+	color: #1e3e8b;
+	font-weight: bold;
+}
+a.more:hover {
+	color: #79a35b;
+}
+
+
+/* General */
+
+.center,.aligncenter {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+
+
+content-separator, .archive-separator {
+	background: #D5D5D5;
+	clear: both;
+	color: #FFE;
+	display: block;
+	font-size: 0;
+	line-height: 0;
+	height: 1px;	
+}
+.content-separator {margin: 20px 0;}
+.archive-separator {margin: 10px 0;}
+
+
+/* Floats */   
+
+.left,.alignleft {
+	float: left;
+}
+.right,.alignright {float: right;}
+
+.clear,.clearer {clear: both;}
+.clearer {
+	display: block;
+	font-size: 0;
+	line-height: 0;
+	height: 0;
+}
+
+
+/* General */
+.center-wrapper {
+	margin: 0 auto;
+	width: 980px;
+}
+
+#network {
+	background-color: #79a35b;
+}
+#network .left {
+	color: #333;
+	padding: 6px 0;
+}
+#network .tabbed a {
+	display: block;
+	padding: 6px 10px 7px;
+	text-decoration: none;
+	color: #666;
+}
+#network li a:hover {
+	background: #F6F6F6;
+	color: #000;
+}
+
+#network .text-separator, #network span {color: #999;}
+
+#toolbar {
+	padding: 12px 0 8px;
+	font-size: 1.1em;
+	color: #999;
+}
+
+#header {margin-bottom: 24px;}
+
+img.bordered,img.alignleft,img.alignright,img.aligncenter {
+	background-color: #FFF;
+	border: 1px solid #79a35b;
+	padding: 3px;
+}
+img.alignleft, img.left {margin: 0 1.5em 1em 0;}
+img.alignright, img.right {margin: 0 0 1em 1.5em;}
+
+#site-title {
+	font: normal 1.6em serif;
+	border-bottom: 1px solid #CCC;
+	padding-bottom: 24px;
+}
+#site-title span {
+	color: #1e3e8b;
+}
+#site-title a {
+	color: #000;
+	text-decoration: none;
+}
+
+
+/* Navigation */
+
+#navigation {margin-bottom: 24px;}
+#navigation a {
+	display: block;
+	text-decoration: none;
+}
+
+
+#main-nav li.current-tab a, #main-nav a:hover {color: #002;}
+
+
+#sub-nav {background: #1e3e8b; padding: 0 5px;}
+#sub-nav a {
+	color: #ffffff;
+	font: bold 1.2em sans-serif;
+	padding: 10px;
+}
+#sub-nav a:hover {color: #000000;}
+
+.main {margin-bottom: 18px;}
+
+.main#main-two-columns {background: url('img/main-two-columns.gif') repeat-y right top;}
+.main#main-two-columns .sidebar {width: 260px;}
+.main#main-two-columns #main-left {width: 671px;}
+
+.sidebar a {text-decoration: none;}
+.sidebar a:hover {text-decoration: none;}
+
+
+#sidebar {}
+
+
+.section {margin-bottom: 16px;}
+.section-title {
+	background-color: #79a35b;
+	border-top: 2px solid #000000;
+	font: bold 1.1em sans-serif;
+	margin-bottom: 5px;
+	min-height: 0;
+	padding: 5px 8px 6px;
+}
+
+#applet { margin: 10px; padding: 0; }
+
+
+#dashboard {
+	background: #79a35b url() repeat-y left top;
+	border: 1px solid #E7E7E7;
+}
+
+#dashboard .column {width: 244px;}
+#dashboard #column-4 {border-right: none;}
+
+#dashboard .column-content {
+	padding: 14px 16px;
+}
+#dashboard .column-title {
+	color: #000;
+	font-size: 1.4em;
+	font-weight: bold;
+	padding-bottom: 5px;
+}
+#dashboard a {
+	color: #1e3e8b;
+}
+#dashboard a:hover {color: #000;}
+
+
+/* Footer */
+
+#footer {padding: 10px 0;}
+
+
+/* Single line IE fix */
+* html #sub-nav, * html .section-title, * html .main {height: 0.01%; min-height: 0.01%;}
