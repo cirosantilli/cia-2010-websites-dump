@@ -2,17 +2,14 @@
 
 A dump of the CIA 2010 covert communication websites from the Wayback Machine https://ourbigbook.com/cirosantilli/cia-2010-covert-communication-websites
 
-Downloaded with: https://github.com/cirosantilli/cirosantilli.github.io/blob/dev/cia-2010-covert-communication-websites/download-websites.sh
+Downloaded with [download.sh](download.sh) as:
 
 ```
-../cirosantilli.github.io/bin/wayback-machine-download \
-  --download-external-assets ../cia-2010-websites-dump-external \
-  --from 2003 \
-  --skip-file skip.json \
-  --to 2013 \
-  --tor 100 \
-  ../media/cia-2010-covert-communication-websites/hits.json \
-;
+cd ..
+git clone https://github.com/cirosantilli/cirosantilli.github.io
+git clone https://github.com/cirosantilli/media
+cd cia-2010-websites-dump
+./download.sh
 ```
 
 `--tor 100` is optional and makes the downloads through 100 Tor exit nodes, which greatly speeds up the
