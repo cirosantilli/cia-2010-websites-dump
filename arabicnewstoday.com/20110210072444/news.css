@@ -1,0 +1,205 @@
+/* Arabic News*/
+
+body {
+	background-image:;
+	background-repeat:;
+	background-color:#ffffff;
+	margin:20px;
+	padding:0;
+	text-align:right;
+}
+
+h1 {
+	font-size:24px;
+	color:#FFF;
+	font-weight:700;
+	margin:0;
+}
+
+h2 {
+	font-size:10px;
+	color:#000000;
+	margin:0;
+	font-weight:700;
+}
+
+h3 {
+	font-size:20px;
+	color:#c3c3cd;
+	font-weight:700;
+	margin:0;
+	padding-bottom:5px;
+	height: 20px;
+}
+
+p {
+	margin-top:5px;
+	padding-bottom:5px;
+	font-size:11px;
+	line-height:1.5em;
+}
+
+.foo { border:thin; color:#17bfee;
+}
+
+
+#container {
+	font-family: Arial Unicode MS, Verdana, Arial, Helvetica, sans-serif;
+	font-size:11px;
+	margin:0 auto;
+	width:700px;
+	padding:10px;
+	height:auto;
+	background-color:#0066ca;
+	text-align:right;
+	border: thin solid #FFFFFF;
+}
+
+#banner {
+	width:700px;
+	height:163px;
+	margin-bottom:10px;
+}
+
+#bannerLeft {
+	width:150px;
+	height:100px;
+	margin-right:10px;
+	background-image:url(images/0.jpg);
+	float:left;
+}
+
+#bannerRight {
+	width:529px;
+	height:49px;
+	float:left;
+	border:1px solid #CCC;
+	border-width:1px 0 0 1px;
+	padding:50px 0 0 10px;
+	background-image: url(images/headback.jpg);
+	background-repeat: repeat-x;
+	background-color: #FFFFFF;
+}
+
+#content {
+	background:url(images/) repeat-y;
+	height:1%;
+	}
+
+#leftColumn {
+	float:right;
+}
+
+#bottomlinks {
+
+}
+#nav {
+	margin:0;
+	padding:0;
+	list-style:none;
+}
+
+#nav a {
+	display:block;
+	font-size:11px;
+	color:#ffffff;
+	text-decoration:none;
+	padding:10px;
+	width:130px;
+	height:10px;
+	border-bottom:1px dotted #333;
+	
+}
+
+.rss-items	{list-style-type: square;}
+#nav a:hover {
+	background-color:#333;
+}
+
+#leftColumnBottom {
+	width:130px;
+	color:#FFF;
+	padding-top: 75px;
+	padding-right: 10px;
+	padding-bottom: 10px;
+	padding-left: 10px;
+	background-color: #0066ca;
+}
+
+#rightColumn {
+	float:left;
+	width:550px;
+
+
+
+
+	height:993px
+	padding-left: 3px;
+	color:#666;
+	text-align:right;
+	margin-top:3px;
+	list-style-type: circle;
+	height: 1138px;
+}
+
+#clear {
+	clear:both;
+}
+
+.date {
+	font-size:10px;
+	color:#999;
+	font-weight:normal;
+}
+
+#copyright {
+	padding-top:10px;
+	font:10px Arial Unicode MS, Verdana, Arial, Helvetica, sans-serif;
+	color:#000000;
+}
+
+#copyright a {
+	text-decoration:none;
+	color:#000000;
+} 
+
+#copyright a:hover {
+	color:#000000;
+}
+#links {
+	width:500px;
+	color:#666;
+	text-align: left;
+}
+#iframe#pages {
+	width:550px;
+	color:#666;
+	text-align: left;
+	height:1138px;
+	
+}
+
+.headlines {
+	border:0px;
+	background-color: #0066ca;
+	height: auto;
+	width: 130px;
+}
+
+#rotating_image {
+	width:80px;
+	height:45px;
+	float:right;
+	margin:0;
+	padding:0;
+	background-image:url(images/alw1.jpg);
+	background-repeat:no-repeat;
+	border-top-width: medium;
+	border-right-width: medium;
+	border-bottom-width: medium;
+	border-left-width: medium;
+	border-top-color: #000000;
+	border-right-color: #000000;
+	border-bottom-color: #000000;
+	border-left-color: #000000;
+}

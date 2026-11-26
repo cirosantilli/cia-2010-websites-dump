@@ -1,0 +1,175 @@
+/* reset */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, 
+a, del, em, font, img, ins, strong, var,
+dl, dd, ol, ul, li, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	outline: 0;
+	font-weight: inherit;
+	font-style: inherit;
+	font-size: 100%;
+	font-family: inherit;
+	vertical-align: baseline;
+}
+
+
+ol, ul {
+	list-style: none;
+}
+
+p{
+	font:Georgia, "Times New Roman", Times, serif;
+	font-size:10px;
+	width:400px;
+	margin:0 0 0 .8em;
+
+}
+	
+.politics{
+	width:430px;
+	height:225px;
+	float:left;
+	overflow:auto;
+	font: .8em, Georgia, Times, "Times New Roman", serif;
+	left:-5em;
+	padding: .5em .2em .5em .8em;
+	color: #000000;
+	line-height: 1.2em;
+	}
+
+.politics2{
+	width:355px;
+	height:350px;
+	float:left;
+	overflow:auto;
+	font: .8em, Georgia, Times, "Times New Roman", serif;
+	left:-5em;
+	padding: .5em .2em .5em .8em;
+	color: #000000;
+	line-height: 1.2em;
+	}
+	
+#politics li a {
+	background-color: #929285;
+	display: inline;
+	font-size: 1.0em;
+	color: #a3c6e1;
+	line-height: 1.2em;
+	}
+	
+body#politics {
+	font: 84% Georgia, Times, "Times New Roman", serif;
+	position: relative;
+	margin-top: 15px;
+}
+
+:link, :visited { font-weight: bold; text-decoration: none; color: #1e0c00; }
+a:active { color: #f00; }
+a:hover { color: #000; font-weight: bold; text-decoration: underline; }
+a img { border: 0; }
+
+#container {
+	width: 800px;
+	padding: 0 30px 0 180px;
+	float: left;
+	background-color:#929285;
+}
+
+	h1 {
+		position:absolute;
+		top:0px;
+		left:0em;
+		width: 1000px;
+		height: 1000px;
+		display: block;
+		background: url("images/background.jpg") top left no-repeat;
+		}
+	
+	h2 {
+	position:relative;
+	left:0em;
+	text-align: right;
+	height: 30px;
+	background-repeat: no-repeat;
+	}
+	
+	#para1 h2 {background-image: url("images/section_01.jpg");	}
+	#resources h2 { background-image: url("images/section_04.jpg"); }
+
+	#links {
+	position: absolute;
+	width: 355px;
+	background-color: #929285;
+	top: 15em;
+	left: 450px;
+	padding: 2em 10px 5em 0em;
+	}
+
+	
+	#links a {
+	color: #a3c6e1;
+	}
+
+	#links h2 {
+	display: block;
+	margin: 0 0 1.2em;
+	}
+	
+	#links ul {
+	margin: 0 0 0 2.4em;
+	text-align: right;
+	line-height: 1.2em;
+	}
+	
+	#links li {
+	margin: .0 0.2 0.0 .4em;
+	font-size: 1.25em;
+	}
+
+	#links li a {
+	background-color:  #929285;
+	display: block;
+	padding: .2em .0em;
+	font-size: 1.2em;
+	color: #a3c6e1;
+	}
+
+	#Text {
+	background-color:  #929285;
+	position: relative;
+	left:-13em;
+	top: 14.0em;
+	padding: .5em .2em .5em .2em;
+	line-height: 1.2em;
+	}
+
+	#Text li a {
+	background-color:  #929285;
+	display: inline;
+	font-size: 1.0em;
+	color: #a3c6e1;
+	}
+
+	#footer {
+		width:800px;
+	padding: .5em 0em .2em .0em;
+	position: absolute;
+	top:80em;
+	text-align: right;
+	}
+		
+	.scroll {
+	scrollbar-face-color: #929285;
+	scrollbar-shadow-color: #929285;
+	scrollbar-highlight-color: #929285;
+	scrollbar-3dlight-color: #929285;
+	scrollbar-darkshadow-color: #929285;
+	scrollbar-track-color: #929285;
+	scrollbar-arrow-color:#a3c6e1;
+	overflow-x:hidden;
+
+	}
+

@@ -1,0 +1,60 @@
+	@charset "utf-8";
+/* CSS Document */
+
+body { background-color: #97c952; margin: 0; padding: 0; font-family: "Helvetica","Lucida Grande", "Trebuchet MS"; }
+
+body.dyn_body { background-color: #FFF; margin: 0; padding: 0; }
+
+
+
+#main_border { margin: auto; height: 100%; width: 1300px; padding: 0; position: relative; background-color: #FFF; }
+
+#header { float: left; width: 1300px; margin: 0; padding: 0; }
+
+#left_col { float: left; width: 359px; height: 100px; background-image: url(images/main_des_21.jpg); background-repeat: no-repeat; } 
+
+#left_col img { margin: 5px 0 5px 45px; padding: 0; border: 0; }
+
+#left_col img.first { margin: 80px 0 5px 45px; padding: 0; }
+
+#dyn_content { float: left; width: 941px; height: 100%; margin: 0; padding: 0; }
+
+#dyn_wrapper { width: 1300px; margin: 0; padding: 0; position: relative; }
+
+#dyn_links { float:left; width: 288px; margin: 0; padding: 0; height: 100%; background-image: url(images/main_des_22.jpg); background-repeat: no-repeat; }
+
+#dyn_links h3 { font-size: 15px; margin: 15px 5px 5px 5px; padding: 0; text-align: right; }
+
+#dyn_links ul { margin: 20px 2px 5px 5px; padding: 0; text-align: right; border-right: 1px dotted; }
+
+#dyn_links li { margin: 5px 8px 5px 5px; padding: 0; list-style: none; font-size: 13px; }
+
+#dyn_links a:link, #dyn_links a:visited { text-decoration: none; font-weight: bold; color: #00682d; }
+
+#dyn_links a:hover { color: #00471f; }
+
+#dyn_feed { float:left; width: 653px; margin: 0; padding: 0; height: 100%; background-image: url(images/main_des_23.jpg); background-repeat: no-repeat; }
+
+#dyn_feed1 h3, #dyn_feed2 h3 { font-size: 15px; margin: 5px; padding: 0; }
+
+#dyn_feed1 ul, #dyn_feed2 ul { margin: 0; padding: 0; }
+
+#dyn_feed1 li, #dyn_feed2 li { list-style: none; margin: 5px; padding: 0; display: block; font-size: 13px;  }
+
+#dyn_feed1 a:link, #dyn_feed1 a:visited, #dyn_feed2 a:link, #dyn_feed2 a:visited { font-weight: bold; color: #00682d; text-decoration: none; font-size: 14px; border-bottom: 1px solid;  }
+
+#dyn_feed1 a:hover, #dyn_feed2 a:hover { color: #00471f; }
+
+#clear { clear: both; }
+
+#footer { width: 1300px; height: 30px; background-color: #00471f; text-align: center; color: #FFF; }
+
+#footer ul { padding: 5px; margin: 0; }
+
+#footer li { list-style: none; display: inline; margin: 5px; padding: 0; }
+
+#footer a:link, #footer a:visited { color: #FFF; font-weight: bold; text-decoration: none; }
+
+#footer a:hover { color: #97c952; }
+
+#footer2 { margin: 0; padding: 0; text-align: center; height: 100%; width: 1300px; background-color: #97c952;  }

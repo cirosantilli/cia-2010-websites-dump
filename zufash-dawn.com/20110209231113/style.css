@@ -1,0 +1,56 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {margin: 0px; padding: 0px; font-size: 15px;}
+#wrap {position: relative; width: 846px; height: 100% auto; padding: 0px; margin-right: -423px; right: 50%; }
+
+#banner {width: 846px; height: 167px; margin: 0px; padding: 0px;}
+
+#nav {width:846px; height:20px; margin:0; padding: 0; }
+#nav ul {list-style: none; margin: 0px; padding:0px;}
+#nav li {display: inline;}
+#nav a {margin: 0; padding: 0;}
+
+#searchbox {width:846px; height: 100% auto;margin:0; padding: 0; float: left; }
+
+img {border: none;}
+p {margin: 15px; 0}
+
+
+#text {padding: 15px; width: 580px; height: 100% auto; overflow: auto; float: left;  }
+
+#bottom {margin: 0; padding: 0; float: left;}
+#leftc {width: 640px; height: 100% auto; float: left;}
+#rightc{width: 206px; height: 100% auto; margin: 0px; padding: 0px; float: right;}
+#footer {clear: both; width: 846px; height: 81px; margin: 0px; padding: 0px; float: left;}
+
+
+.scroll { scrollbar-face-color: #fff; 
+	scrollbar-highlight-color: #fff; scrollbar-shadow-color: #1a90fe; scrollbar-3dhighlight-color: #fff; 
+	scrollbar-arrow-color: #1a90fe; scrollbar-track-color: #fff; scrollbar-darkshadow-color: #fff;}
+
+
+
+.rss-title, rss_title a {
+                font-size: 15px;
+	margin: 0px 0;
+	padding: 0;
+        margin-bottom: 1em;
+}
+
+.rss-items {
+       list-style:none;
+       margin:0;
+       padding:0;
+}
+
+.rss-item  {
+  font-size: 14px;
+  margin-bottom: 1em;
+}
+
+.rss-item a:link, .rss-item a:visited, .rss-item a:active {	}
+
+.rss-item a:hover { }
+	
+.rss-date {font-size: xx-small;}

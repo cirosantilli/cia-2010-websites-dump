@@ -1,0 +1,80 @@
+/***********************************************/
+/* mainnav.css                             */
+/***********************************************/
+body{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #000000;
+	margin: 0px;
+	padding: 0px;
+	background-image:url(images/index_22.jpg);
+	scrollbar-face-color: #F8D55D;
+	scrollbar-shadow-color: #F8D55D;
+	scrollbar-highlight-color: #F8D55D;
+	scrollbar-3dlight-color: #F8D55D;
+	scrollbar-darkshadow-color:#F8D55D;
+	scrollbar-track-color: #F8D55D;
+	scrollbar-arrow-color: #A0201D;
+	background-color: #F8D55D;
+				}
+/* 1C4885 is blue*/
+a:link, a:visited, a:active{
+	color: #1C4885;
+	text-decoration: none;
+	font-weight:bold;
+}
+
+a:hover {
+	text-decoration: underline;
+	}
+	
+/*********************************************/
+/* element to float to the left - rss feed   */
+/*********************************************/
+.content{
+	position:absolute;
+	float:left;
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:11px;
+	margin:8px;
+	padding:0px 4px 4px 4px;
+	width:560px;
+	color:#000000;
+	}
+/*********************************************/
+/* element to float to the right              */
+/*********************************************/
+.links{
+	position:relative;
+	font-weight:normal;
+	font-family:Verdana, Arial, sans-serif;
+	font-size:11px;
+	width:230px;
+	float:right;
+	padding: 8px 7px 4px 8px;
+	left: 10;
+	top: 0;
+	background-color:#FBE28E;
+	}	
+	.subtitle{
+	font-weight:bold;
+	font-family:Verdana, Arial, sans-serif;
+	font-size:10px;
+	color:#1C4885;
+	text-decoration:underline;
+	}
+
+	#leftlinks {
+	font-weight:normal;
+	font-family:Verdana, Arial, sans-serif;
+	font-size:11px;
+		}
+	#leftlinks a:link, #leftlinks a:visited, #leftlinks a:active{
+	font-size:11px;
+	color: #6F1E0D;
+	font-weight:regular;
+	}
+	#leftlinks a:hover {
+	text-decoration: underline;
+		}
+

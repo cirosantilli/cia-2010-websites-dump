@@ -1,0 +1,73 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {margin:0; padding:0; }
+p, td {font: 11px Verdana, Arial, Helvetica, sans-serif; color:#000000;}
+ol, dt, dl {font: 11px Verdana, Arial, Helvetica, sans-serif; color:#000000;}
+b {font: bold 11px Verdana, Arial, Helvetica, sans-serif; color:#383838; padding: 0;}
+a{ text-decoration: none; color: #d36e15; font: 11px Verdana, Arial, Helvetica, sans-serif; }
+a:hover{ text-decoration: none; color: #c0c0c0; }
+ul {font: 11px Verdana, Arial, Helvetica, sans-serif; list-style: none; padding: 0; margin: 10px; }
+hr { color: #e9e9e9; }
+h4 {font: bold 13px Verdana, Arial, Helvetica, sans-serif; color:#000; line-height:33px; margin: 0; padding: 0; height:auto; width:auto; /*background-color:#3b433a;border-bottom: double 3px #2f422d;*/ }
+h2 {font: bold 12px Verdana, Arial, Helvetica, sans-serif; color:#000; margin: 0; padding: 0; height:auto; width:auto; /*background-color:#3b433a;border-bottom: double 3px #2f422d;*/ }
+h3 {font: bold 13px Verdana, Arial, Helvetica, sans-serif; color:#000; line-height:33px; margin: 0; padding: 0; height:auto; width:auto; /*background-color:#3b433a;border-bottom: double 3px #2f422d;*/ }
+h1 {font: bold 14px Verdana, Arial, Helvetica, sans-serif; color:#000; line-height:33px; margin: 0; padding: 0; height:auto; width:auto; /*background-color:#3b433a;border-bottom: double 3px #2f422d;*/ }
+
+span.fp_red {color: #8c182d; font-weight: bold;}
+strong.fp_red {color: #8c182d;}
+.smallgray {font-family: Arial, Helvetica, sans-serif; font-size: 7pt; font-weight: normal; color: #666666; }
+
+#wrap {float:left; width:975px; height:auto; }
+#header {float:left; width:975px; height:auto; }
+#navbox {float:left; width:365px; height:118px; background:url(images/cei-img_01.jpg) no-repeat; }
+#nav {float:left; width:170px; height:90px; margin: 0 0 0 10px; }
+*html #nav {float:left; width:170px; height:90px; margin: 0 0 0 5px; }
+#topimg {float:left; width:610px; height:118px; }
+#btmimg {float:left; width:975px; height:118px; }
+
+#box {float:left; width:975px; height:900px; background:url(images/cei-img-login_08.jpg) no-repeat; }
+#loginbox {float:left; width:800px; height:800px; margin: 35px 0 0 75px; padding:25px; }
+
+#col-01 {float:left; width:315px; height:auto; background:url(images/cei-img_08.jpg) no-repeat;  }
+#content {float:left; width:290px; height:auto; margin:0 0 10px 10px; }
+#col-02 {float:left; width:306px; height:auto; }
+#col-02-top {float:left; width:306px; height:auto; }
+#col-02-nav {float:left; width:306px; height:342px; background:url(images/cei-img_14.jpg) no-repeat; }
+#col-02-img {float:left; width:306px; height:123px; }
+#col-02-btm {float:left; width:306px; height:2500px; background:url(images/cei-img_17.jpg) no-repeat;  }
+#btm {width:290px; height:2000px;margin: 5px 0 0 5px; }
+/*#btm ul {list-style: none;padding: 0;}*/
+#col-03 {float:left; width:354px; height:auto; background:url(images/cei-img_11.jpg) no-repeat;  }
+
+#infofeed {float:left; width:337px; height:8000px; overflow: auto; visibility: visible; /*border: solid 1px #d9d9d9;*/ margin: 0 0 0 5px;}
+*html #infofeed {width:339px; height:8000px;}
+#infofeed ul {list-style: none;margin: 5px 5px 0 5px;padding: 0;}
+h5 {font: bold 13px Verdana, Arial, Helvetica, sans-serif; color:#000; line-height:33px; margin: 0; padding: 35px 5px 5px 5px; height:auto; width:auto; /*background-color:#3b433a;border-bottom: double 3px #2f422d;*/ }
+
+/* =-=-=-=-=-=-=-[Menu Eight]-=-=-=-=-=-=-=- */
+	
+#menu8 {width: 270px;margin: 20px 0 0 20px;}
+#menu8 li a {text-decoration: none;height: 32px;voice-family: "\"}\""; voice-family: inherit;height: 24px; font: bold 13px Verdana;}
+*html #menu8 li a {text-decoration: none;height: 32px;voice-family: "\"}\""; voice-family: inherit;}
+#menu8 li a:link, #menu8 li a:visited {color: #777;display: block;background: url(images/menu8.gif);padding: 8px 0 0 20px;}
+#menu8 li a:hover {color: #257EB7;background: url(images/menu8.gif) 0 -32px;padding: 8px 0 0 25px;}
+#menu8 li a:active {color: #257EB7;background: url(images/menu8.gif) 0 -64px;padding: 8px 0 0 25px;}
+
+.wireframemenu{ border: 1px solid #C0C0C0; background-color: white; border-bottom-width: 0; width: 170px; }
+* html .wireframemenu{ /*IE only rule. Original menu width minus all left/right paddings */ width: 164px;}
+.wireframemenu ul{ padding: 0; margin: 0; list-style-type: none; }
+.wireframemenu a{ font: bold 12px Verdana; padding: 4px 3px; display: block; width: 100%; /*Define width for IE6's sake*/ color: #595959; text-decoration: none; border-bottom: 1px solid #C0C0C0; }
+.wireframemenu a:visited{ color: #595959; }
+html>body .wireframemenu a{ /*Non IE rule*/ width: auto; }
+.wireframemenu a:hover{ background-color: #d36e15; color: black; }
+
+.scroll {
+filter: Chroma(Color=#123456);
+scrollbar-face-color:#123456;
+scrollbar-shadow-color:#123456;
+scrollbar-highlight-color:#123456;
+scrollbar-3dlight-color: #123456;
+scrollbar-darkshadow-color:#123456;
+scrollbar-track-color: #123456;
+scrollbar-arrow-color: #000000; }

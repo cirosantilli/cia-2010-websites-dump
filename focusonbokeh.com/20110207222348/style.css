@@ -1,0 +1,245 @@
+/* CSS Document */
+
+*{
+margin:0px;
+padding:0px;
+}
+
+img{
+border:0px;
+}
+h1, h2, h3, h4, h5{line-height:normal;}
+.floatl{
+float:left;
+}
+
+.floatr{
+float:right;
+}
+
+.clear{
+clear:both;
+}
+
+body{
+background:#fff url(images/body_bg.jpg) top left repeat-x;
+font-family:Georgia, "Times New Roman", Times, serif;
+font-size:13px;
+color:#2f2d29;
+}
+
+#container{
+width:860px;
+margin:auto;
+}
+
+.header{
+background:url(images/header.jpg) right 0px no-repeat;
+}
+
+.top-links{
+padding-top:87px;
+width:240px;
+}
+
+.top-links ul{
+list-style:none;
+}
+
+.top-links li{
+line-height:36px;
+color:#fff;
+background:url(images/li-dotted-bg.gif) bottom left repeat-x;
+padding-left:5px;
+}
+
+.top-links li a{
+text-decoration:none;
+background:url(images/li-bullets.gif) left 4px no-repeat;
+font-weight:bold;
+padding-left:15px;
+color:#fff;
+}
+
+.top-links li a:hover{
+color:#00aeff;
+}
+
+.top-links li a.active{
+color:#00aeff;
+text-decoration:none;
+}
+
+.info{
+text-align:center;
+font-size:13px;
+color:#2f2d29;
+line-height:25px;
+padding-top:65px;
+padding-bottom:60px;
+}
+
+.info h1{
+font-size:25px;
+color:#01395d;
+font-weight:normal;
+padding-bottom:15px;
+}
+
+.content-box{
+background:url(images/right-col-bg.gif) top right repeat-y;
+padding-bottom:20px;
+}
+
+.left-col{
+width:617px;
+}
+
+.left-col a{
+color:#01395d;
+}
+
+.main-content h3{
+font-size:22px;
+color:#01395d;
+font-weight:normal;
+padding-bottom:15px;
+}
+
+.main-content  {
+  line-height:23px;
+}
+
+.main-content span  {
+  color:#656565;
+  font-weight:bold;
+}
+
+.main-content p  {
+  color:#2f2d29;
+  line-height:25px;
+  padding:15px 0;
+}
+
+.right-col{
+width:217px;
+}
+
+.white-part{
+background:#fff url(images/white-strip.gif) top left repeat-y;
+width:221px;
+}
+
+.right-content h2{
+font-size:25px;
+color:#01395d;
+padding-bottom:10px;
+font-weight:normal;
+}
+
+.right-content{
+padding:15px 15px 0 15px;
+}
+
+.right-content ul{
+list-style:none;
+padding-top:10px;
+}
+
+.right-content li{
+color:#120b01;
+font-size:12px;
+background:url(images/right-col-dotted-bg.gif) bottom left repeat-x;
+line-height:35px;
+}
+
+.right-content li a{
+text-decoration:none;
+color:#120b01;
+background:url(images/right-col-bullets.gif) left 5px no-repeat;
+padding-left:15px;
+}
+
+.gallery-section{
+padding-top:30px;
+}
+
+.gallery-section h3{
+font-size:22px;
+color:#01395d;
+font-weight:normal;
+padding-bottom:15px;
+}
+
+.gallery-content{
+background:#e5e5e5;
+border:1px solid #d0cfcf;
+padding:10px;
+height:93px;
+}
+
+.gallery-content ul{
+list-style:none;
+margin-top:10px;
+}
+
+.gallery-content li{
+float:left;
+padding-right:8px;
+}
+
+#footer{
+background:#e5e5e5;
+}
+
+.footer-links{
+width:860px;
+margin:auto;
+}
+
+.footer-links ul{
+list-style:none;
+padding:20px 0;
+}
+
+.footer-links li{
+float:left;
+font-size:12px;
+color:#000;
+margin-right:10px;
+padding-bottom:5px;
+}
+
+.footer-links li a{
+text-decoration:none;
+color:#000;
+overflow:hidden;
+}
+
+.footer-links p{
+color:#000;
+font-size:11px;
+padding-bottom:20px;
+}
+
+/* inner pages css start */
+/*h1{font:35px "Times New Roman", Times, serif ;margin:0px; color:#ffc850; font-weight:bold; padding:0px 0px 0 0px;}
+h1 span{color:#fff}*/
+.aboutus-img{float:right; border:4px solid #fff;	margin:0 0px 10px 20px;}
+h5{font:15px Tahoma, Arial, Helvetica, sans-serif; color:#01395d; font-weight:bold; padding:0px 0px 5px 0px; border-bottom:1px dotted #fff;	margin:0px 0px 10px 0px;}
+h6{font:15px Tahoma, Arial, Helvetica, sans-serif; color:#01395d; font-weight:bold; padding:0px 0px 5px 0px; margin:0px 0px 10px 0px;}
+.aboutcolumnzone{padding:20px 0px 16px 0px;}
+.aboutcolumn1{width:48%; float:left; margin:0px 0px 10px 0px;}
+.aboutcolumn2{width:48%; float:right; margin:0px 0px 10px 0px;}
+.abouticon{float:left; margin:0px 20px 0px 0px;}
+.insidereadmore{padding:10px 0px 10px 0px;}
+input.button{color:#000; background:#ffc850; font:bold 11px Arial, Helvetica, sans-serif; text-decoration:none; padding:10px 10px; margin:0px 5px 5px 0;	border:1px solid #5b7a92;}
+input.button:hover{cursor:pointer; color:#fff; background:#663300; border:1px solid #ffc850;}
+.project-img{float:right; margin-left:20px;	border: 6px solid #fff;}
+.whiteheading{font:30px Myriad Pro, Arial; color:#CBD76B; font-weight:100;	padding:0px; margin:25px 0px 20px 0px;}
+.ourprojectrow{margin-bottom:20px; border-bottom:1px dotted #fff; padding-bottom:10px; padding-right:20px}
+.servicecolumnzone{padding:20px 0px 16px 0px;}
+.servicecolumn1{width:48%; float:left; margin:0px 0px 10px 0px;}
+.servicecolumn2{width:48%; float:right;	margin:0px 0px 10px 0px;}
+.blog-posted-row{padding:3px;}
+/* inner pages css ends */

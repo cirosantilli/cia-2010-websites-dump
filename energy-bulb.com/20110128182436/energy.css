@@ -1,0 +1,88 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {margin:0; padding:0; font-family:Geneva, Arial, Helvetica, sans-serif; font-size:11px;}
+
+ul	{list-style: none; margin: 0; padding: 0; } /*whole list info*/
+li	{display: block;  padding: 0px; margin: 0px; font-size:11px; color:#2e6678;} /*row & description of link*/
+li a {text-decoration: none; color: #FFF; font-weight: normal; font-size:13px; margin:0; padding:0; } /*link*/
+li a:hover {color:#FFF;  text-decoration: underline;}
+.scroll {
+	filter:Chroma(Color=#123456);
+	scrollbar-face-color:#123456;
+	scrollbar-shadow-color:#123456;
+	scrollbar-highlight-color:#123456;
+	scrollbar-3dlight-color:#123456;
+	scrollbar-darkshadow-color:#123456;
+	scrollbar-track-color:#123456;
+	scrollbar-arrow-color:#000000;}
+
+#wrap {position:relative; margin-left:-425px; left:50%; width:850px; height:1000px;}
+
+#header {float:left; width:850px; height:273px;}
+
+#col-1-whole {float:left; width:201px; height:609px;}
+#col-1-top {float:left; width:201px; height:346px; background:url(images/energy_37.gif) no-repeat;}
+#col-1-bottom {float:left; width:201px; height:226px;}
+#col-1-rotate {float:left; width:201px; height:37px; background:url(images/energy_50.gif) no-repeat;}
+
+#col-2-whole {float:left; width:199px; height:609px;}
+#col-2-top {float:left; width:199px; height:428px; background:url(images/energy_37.gif) no-repeat;}
+#col-2-top-text {float:left; width:179px; height:408px; overflow:auto; visibility:visible; margin:15px 0 0 15px; display:inline;}
+#col-2-bottom {float:left; width:199px; height:181px; background:url(images/energy_48.gif) no-repeat;}
+
+#col-2-whole ul	{list-style: none; margin: 0; padding: 0; } /*whole list info*/
+#col-2-whole li	{display: block;  padding: 0px; margin: 0px; font-size:11px; color:#b6c5cd;} /*row & description of link*/
+#col-2-whole li a {text-decoration: none; color: #FFF; font-weight: normal; font-size:13px; margin:0; padding:0; } /*link*/
+#col-2-whole li a:hover {color:#FFF;  text-decoration: underline;}
+
+#col-3-whole {float:left; width:220px; height:609px;}
+#col-3-top {float:left; width:220px; height:161px;}
+#col-3-bottom {float:left; width:220px; height:448px;}
+
+#feed-body {width: 220px; height:448px; background:url(images/energy_43.gif) no-repeat fixed;}
+.box-right {float:left; width:200px; height:438px; margin:5px 0 0 15px; padding:0; overflow:auto; visibility:visible; }
+
+#col-4-whole {float:left; width:230px; height:609px;}
+#col-4-top {float:left; width:230px; height:538px; background:url(images/energy_39.gif) no-repeat;}
+#col-4-bottom {float:left; width:230px; height:71px;}
+#col-4-text {float:left; width:185px; height:429px; overflow:auto; visibility:visible; margin:100px 0 0 20px; display:inline;}
+
+#col-4-whole ul	{list-style: none; margin: 0; padding: 0; } /*whole list info*/
+#col-4-whole li	{display: block;  padding: 0px; margin: 0px; font-size:11px; color:#003550;} /*row & description of link*/
+#col-4-whole li a {text-decoration: none; color: #70b71f; font-weight: normal; font-size:13px; margin:0; padding:0; } /*link*/
+#col-4-whole li a:hover {color:#70b71f;  text-decoration: underline;}
+
+#footer {float:left; width:850px; height:118px;}
+.icon {margin:0 5px 0 0;}
+
+#bottom-login {float:left; width:850px; height:727px; background:url(images/login_1.gif) no-repeat;}
+
+#menu8 {
+	width: 199px;
+	padding: 5px 0 0 15px;
+	}
+	
+#menu8 li a {
+	text-decoration: none;
+	height: 32px;
+  	voice-family: "\"}\""; 
+  	voice-family: inherit;
+  	height: 24px;
+	}
+	
+#menu8 li a:link, #menu8 li a:visited {
+	color: #DDD;
+	display: block;
+	background: url(images/menu8.gif);
+	}
+	
+#menu8 li a:hover {
+	color: #FFF;
+	text-decoration:underline;
+	}
+	
+#menu8 li a:active {
+	color: #FFF;
+	text-decoration:underline;
+	}

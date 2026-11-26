@@ -1,0 +1,513 @@
+*{
+	margin:0px;padding:0px;
+}
+img{
+	border:0px;
+}
+
+body{
+	width:700px;
+	margin:auto;
+	margin:0 auto;
+}
+#header{
+	width:700px;
+	height:205px;
+	padding:0;
+	float:left;
+	background:url(images/banner1630.jpg);
+}
+#loginbutton {
+	width:76px;
+	height:25px;
+	float:right;
+	width:100px;
+	background:url(images/lo_off.gif)no-repeat center center;
+	padding:20px;
+}
+#loginbutton a {
+	background:url(images/lo_off.gif)font-family:Tahoma, Geneva, sans-serif;
+	font-size:11px;
+}
+#loginbutton a:hover {
+	background:url(images/lo_on.gif);
+}
+h1 {
+	font-family:Tahoma;
+	font-size:14px;
+	font-weight:bold;
+	color:#5486b7;
+	border-bottom:1px solid #CCC;
+	margin:0 0 8px 0;
+	padding:0 0 2px 0;
+}
+.cleaner {
+	clear: both;
+	height: 0;
+	font-size: 0;
+	visibility: hidden;
+}
+#container {
+	margin:0 auto;
+	width:700px;
+	margin:0 auto;
+}
+#menu{
+	float:left;
+	width:700px;
+}
+.solidblockmenu {
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:.9em;
+	background-color:#9C9;
+}
+.solidblockmenu ul{
+	list-style:none;
+	margin:0;
+	padding:0;
+	padding-top:4px;
+}
+.solidblockmenu li{
+	display:inline;
+}
+.solidblockmenu a:link, .solidblockmenu  a:visited {
+	margin-right:2px;
+	padding:3px 10px 2px 10px;
+	color:#333;
+	background-color:#F90;
+	text-decoration:none;
+	border-top:1px solid #FFF;
+	border-left:1px solid #FFF;
+	border-bottom:1px solid #717171;
+	border-right:1px solid #717171;
+}
+
+.solidblockmenu a:hover, .solidblockmenu  a:active {
+	background-color:#F90;
+	border-top:1px solid #717171;
+	border-left:1px solid #717171;
+	border-bottom:1px solid #FFF;
+	border-right:1px solid #FFF;
+}
+
+/*- Menu Tabs I */
+
+#tabsI {
+	float:left;
+	width:100%;
+	font-size:93%;
+	line-height:normal;
+	background-color: #090;
+	border-top-width: 1px;
+	border-bottom-width: 1px;
+	border-top-style: solid;
+	border-bottom-style: solid;
+	border-top-color: #000;
+	border-bottom-color: #DD740B;
+}
+#tabsI ul {
+  margin:0;
+  padding:2px 10px 0 35px;
+  list-style:none;
+}
+#tabsI li {
+  display:inline;
+  margin:0;
+  padding:0;
+}
+#tabsI a {
+  float:left;
+  background:url(images/tableftI.gif) no-repeat left top;
+  margin:0;
+  padding:0 0 0 5px;
+  text-decoration:none;
+}
+#tabsI a span {
+  float:left;
+  display:block;
+  background:url(images/tabrightI.gif) no-repeat right top;
+  padding:5px 15px 4px 6px;
+  color:#FFF;
+}
+/* Commented Backslash Hack hides rule from IE5-Mac \*/
+#tabsI a span {
+	float:none;
+}
+/* End IE5-Mac hack */
+#tabsI a:hover span {
+  color:#FFF;
+}
+#tabsI a:hover {
+  background-position:0% -42px;
+}
+#tabsI a:hover span {
+  background-position:100% -42px;
+}
+
+
+#bar {
+	float:left;
+	width:700px;
+	height:13px;
+	background-image:url(images/stripebar.gif);
+}
+
+#content{
+	width:685px;
+	padding:20px 0 15px 15px;
+	float:left;
+	/*border-left:1px solid #CCC;
+	border-right:1px solid #CCC;
+	*/background:#FFF;
+}
+#left_column{
+	float:left;
+	width:220px;
+	display:inline;
+	margin:0 20px 0 0;
+	border-right:1px solid #CCC;
+}
+#right_column{
+	width:430px;
+	float:left;
+	border:1px solid #000;
+}
+#services{
+	float:left;
+	width:213px;
+	padding-top:5px;
+}
+.sidebar {
+	font-family:Tahoma;
+	font-size:11px;
+	color:#1C1D21;
+	width:190px;
+	padding:9px 0 9px 7px;
+	border-bottom:1px solid #CCC;
+}
+.sidebar strong{
+	color:#2A3A4E
+}
+.sidebar span{
+	color:#1C1D21;
+	font-weight:bold;
+}
+.sidebar p{
+	padding:0 0 8px 0;
+}
+.sidebar a{
+	display:block;
+	padding:0;
+	font-family:Tahoma;
+	font-size:11px;
+	color:#5486b7;
+	text-decoration:underline;
+}
+.sidebar a:hover {
+	color:#F1A10D;
+	text-decoration:underline;
+}
+.sidebar1 img{
+	font-family:Tahoma;
+	font-size:11px;
+	color:#1C1D21;
+	width:190px;
+	padding:9px 0 9px 7px;
+}
+.big{
+	width:430px;
+	padding:0 0 2px 0;
+	float:left;
+	font-family:Tahoma;
+	font-size:11px;
+	color:#3A3D42;
+}
+.big span{
+	color:#F1A10D;
+	font-weight:bold;
+	margin:0 0 8px 0;
+}
+.big p{
+		padding:0 0 19px 0;
+		font-family: Verdana, Geneva, sans-serif;
+		font-size: 16px;
+		font-style: normal;
+		line-height: 16px;
+}
+.big01{
+/*	width:430px;*/
+	width:142px;
+	height:260px;
+	padding:0 0 2px 0;
+	float:left;
+	font-family:Tahoma;
+	font-size:11px;
+	color:#3A3D42;
+	background-color: #000;
+}
+.big01 span{
+	color:#F1A10D;
+	font-weight:bold;
+	margin:0 0 8px 0;
+}
+.big01 p{
+	color:#FFF;
+	padding:5px;
+}
+.big01 img{
+	padding:7px 5px 8px 7px;
+}
+.big02 {
+}
+.big02 p{
+	color:#666;
+	padding:18px 5px 5px 5px;
+	font-size: 16px;
+}
+.big02 img{
+	float:left;
+	padding:7px 5px 8px 7px;
+}
+
+.testimonial {
+	float:left;
+	width:210px;
+	font-family:Tahoma;
+	font-size:11px;
+	color:#3A3D42;
+	margin:0 0 12px 0;
+}
+.testimonial img{
+	float:left;
+	margin:0 8px 5px 0;
+}
+.testimonial  p{
+	width:110px;
+	float:left;
+}
+.testimonial strong{
+	display:block;
+	float:left;
+	color:#F1A10D;
+}
+
+.points{
+	background-color:#FFE;
+	float:left;
+	width:215px;
+	font-family:Tahoma;
+	font-size:.8em;
+	color:#3A3D42;
+	padding-top:5px;
+	margin-top:5px;
+}
+.points strong{
+	color:#F1A10D;
+}
+.points p{
+	float:left;
+	padding:0 15px 0 12px;
+	font-size:1.4em;
+}
+.points a:link, 
+.points a:visited {
+	margin: 0;
+	text-decoration: none;
+	line-height: 14px;
+	font-weight: normal;
+	font-family: Verdana, Geneva, sans-serif;
+	font-size:1.4em;
+	color: #2B81B5;
+}
+
+.points a:hover, 
+.points a:active {
+	margin: 0;
+	font-weight: normal;
+	text-decoration: underline;
+	color: #006;
+}
+.points ul{
+	float:left;
+	padding:10px 0 0 12px;
+}
+.points li{
+	list-style-type:none;
+	float:left;
+	width:184px;
+	padding:0 0 10px 8px;
+	background-image:url(images/points.gif);
+	background-repeat:no-repeat;
+	background-position:0 5px;
+}
+.points h2 {
+	font-family:Tahoma;
+	font-size:14px;
+	font-weight:bold;
+	color:#5486b7;
+	border-bottom:1px solid #CCC;
+	margin:0 0 8px 12px;
+	padding:0 0 2px 0;
+}
+#footer{
+	width:700px;
+	float:left;
+	padding:0;
+}
+.leftside{
+	background-color:#5084b4;
+	width:170px;height:65px;
+	font-family:Verdana;
+	font-size:11px;color:#FFFFFF;
+	padding:30px 15px 0 15px;
+	margin:0 2px 0 0;
+	float:left;
+	text-align:center;
+}
+.rightside{
+	width:700px;
+	height:75px;
+	float:left;
+	background-color:#ff7005;
+	margin:0 2px 0 0;
+	padding:20px 0 0 0;
+	text-align:center;font-family:Verdana;
+	font-size:11px;
+	color:#1C1D21;
+}
+.rightside a{
+	color:#1C1D21;
+	text-decoration:none;
+}
+.rightside p{
+	padding:10px 0 0 0;
+}
+#footer .rightside span a, #footer .rightside span{
+	color:#000;
+}
+#footer .rightside span a{
+text-decoration:underline;
+}
+
+#bottomcolor {
+	float:left;
+	width:700px;
+	height:75px;
+	background:url(images/backgroundcolor.gif) repeat-x;
+	border-top:1px solid #FFF;
+}
+
+form {
+	width:420px;
+	float:left;
+}
+legend {
+	font-weight:bold;
+}
+fieldset {
+	font-family:Tahoma, Geneva, sans-serif;
+	font-size:11px;
+	padding:10px;
+}
+input, textarea {
+	margin:-3px;
+}
+input.txt {
+	width:350px;
+	border:1px solid #000;
+	font-family:Tahoma, Geneva, sans-serif;
+	font-size:11px;
+	color:#FFF;
+	margin:2px 0 10px 0;
+	padding:5px;
+	background:#5486b7;
+}
+input:focus,input:hover,textarea:focus,textarea:hover {
+	border:1px solid #666;
+}
+label {
+	margin:2px;
+}
+input {
+}
+.button {
+	margin:0 0 15px 10px;
+	color:#000;
+	font-weight:bold;
+	width:75px;
+	background:#ccc;
+	border:1px solid #000;
+}
+
+#links {
+	float:left;
+	width:133px;
+	padding:5px;
+}
+.spacing {
+	padding:4px 0 4px 0;
+}
+
+#loginscreen {
+	margin:50px auto;
+	 width:450px;
+	height:270px;
+	padding: 60px 25px 130px 25px;
+	background-image:url(images/LoginScreen_3.gif);
+	border:1px solid #d3e4ff;
+}
+.back {
+	background:#d3e4ff url(images/loginback.gif);
+	background-repeat:repeat-x;
+}
+
+/* RSS FEED FORMAT */
+
+.rssNewsFeed a:link, 
+.rssNewsFeed a:visited {
+	margin: 0;
+	text-decoration: underline;
+	line-height: 14px;
+	font-weight: normal;
+	font-family: Verdana, Geneva, sans-serif;
+	font-size:0.9em;
+	color: #2B81B5;
+}
+
+.rssNewsFeed a:hover, 
+.rssNewsFeed a:active {
+	margin: 0;
+	font-weight: normal;
+	text-decoration: underline;
+	color: #006;
+}
+
+.rssNewsFeed ul {
+	margin-top: 16px;
+	margin-left: 5px;
+}
+
+.rssNewsFeed li {
+	margin-top: 12px;
+	list-style-position: inside;
+	list-style-type: circle;
+}
+
+/* ADVERTISEMENTS */
+.ads {
+	background-color:#eee;
+	/*margin: 0 0 5px 140px;*/
+}
+
+.ads img {
+	float:left;
+	width:auto;
+	border: thin solid #CCC;
+	display:block;
+	margin: 0 auto;  /*to center image*/
+	text-align:center;
+	margin-top:5px;
+	margin-bottom:5px;
+	padding:1px;;
+}
+

@@ -1,0 +1,142 @@
+body {
+	margin: 0;
+	padding: 0;
+	background-color: #1c210f;
+	font-family: Verdana, Geneva, sans-serif;
+	color: #505a51;
+	font-size: 11px;
+}
+#y_superior {
+	background: url(../images/bg.jpg) no-repeat #0b0d06;	
+}
+.y_yardas {
+	width: 960px;
+	margin-left: auto;
+	margin-right: auto;
+	overflow: auto;
+	background: url(../images/lines.gif) repeat-y;
+	background-position: 13px 0;
+}
+#y_nav {
+	background: url(../images/jugador1.png) no-repeat;	
+	background-position: 5px 40px;
+	_background: none;
+	height: 346px;
+	font-size: 20px;
+}
+#y_nav h1 {
+	margin-top: 135px;
+	margin-left: 15px;
+	margin-bottom: 0;
+	background: url(../images/logo.gif) no-repeat;
+	padding-left: 35px;
+	padding-top: 8px;
+	height: 31px;
+	font-weight: bold;
+	font-size: 20px;
+	color: white;
+}
+#y_nav ul {
+	list-style: none;	
+	margin: 0 0 0 15px;
+	padding: 0;
+}
+#y_nav li {
+	padding: 1px 0;	
+}
+#y_nav li.y_indent {
+	padding-left: 20px;	
+}
+#y_nav a {
+	color: white;
+	text-decoration: none;
+	text-transform: uppercase;
+}
+#y_nav a:hover {
+	color: #aa0706;		
+}
+#y_nav li.y_selected a {
+	color: #aa0706;	
+}
+#y_imagen img{
+	border: 1px solid #465529;
+}
+#y_footer {
+	border-bottom: 1px solid white;
+	border-top: 1px solid white;
+}
+#y_footer div {
+	width: 960px;
+	margin-left: auto;
+	margin-right: auto;
+	background: url(../images/zonafinal.jpg) no-repeat;
+	min-height: 119px;
+	_height: 119px;
+	position: relative;
+	left: -50px;
+}
+div#y_columns div.y_column {
+  padding-bottom: 10px;
+}
+div#y_columns p{
+  padding-right: 10px;
+  margin: 10px 0;
+}
+div#y_columns a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #505a51;
+}
+div#y_columns a:hover {
+  text-decoration: underline;
+}
+div#y_columns h2, div#y_columns h3 {
+  margin: 13px 0;
+  padding: 0;
+  font-size: 13px;
+  color: white;
+  text-transform: uppercase;
+}
+div#y_columns h3 {
+  margin: 5px 0;
+  padding: 0;
+  font-size: 11px;
+  color: white;
+  text-transform: uppercase;
+}
+div#y_columns ul {
+  padding-right: 13px;
+  margin-left: 0px;
+  padding-left: 0px;
+  margin-bottom: 10px;
+  list-style: none;
+}
+div#sp {
+  _overflow: hidden;
+}
+div#sp li{
+  margin: 5px 0;
+}
+div#y_columns img {
+  border: 0;
+  margin-top: 10px;
+}
+div#y_miembros {
+  background-color: white;
+  width: 60%;
+  margin: 20px auto;
+  padding: 10px;
+  min-height: 400px;
+  _height: 400px;
+}
+div#y_miembros h1 {
+  margin: 10px 0;
+  padding: 0;
+  font-size: 20px;
+}
+
+.hidden {
+  position: absolute;
+  left: -9999px;
+  top: -9999px;
+}

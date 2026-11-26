@@ -1,0 +1,99 @@
+@charset "utf-8";
+/* CSS Document */
+
+* {margin:0; padding:0;}
+
+body { background-color: #000; margin: 0; padding: 0; font-family: Verdana, Geneva, sans-serif;}
+
+p { margin: 0; padding: 0; }
+
+#case { position: relative; width: 900px; height: 100%; margin: auto; padding: 0; background-color: white; }
+
+#header { float: left; margin: 0; padding: 0; }
+
+h3 { font-size: 14px; margin: 3px; padding: 0; color: #1b2961; font-weight:bolder; }
+
+ul{margin: 0px; padding: 0px;}
+li{margin: 0px; padding: 5px 0px;}
+
+#navigation_bar { float: left; width: 900px; margin: 0; padding: 0; background-color: white; }
+
+#navigation_bar ul { margin: 0; padding: 3px 10px; border-bottom: 1px black solid;}
+
+#navigation_bar li { display: inline; font-size: 11px; font-weight: bold;}
+
+#navigation_bar li a:link, #navigation_bar li a:visited { text-decoration: none; color: #1b2961;}
+
+#navigation_bar li a:hover { color: #646e94; }
+
+#links h3 { font-size: 14px; margin: 3px; padding: 0; color: #FFF; font-weight:bolder; }
+
+#links img, #links2 img { margin: 5px 0 0 34px; border: none;} 
+
+#links ul { margin: 0; padding: 0; color: #FFF; font-size: 11px;}
+
+#links2 ul { float: left;  margin: 0; padding: 0; color: #646e94; font-size: 11px;}
+
+#links li, #links2 li { margin: 5px 4px 8px 4px; padding: 0px; }
+
+#links li a { text-decoration: none; color: #FFF; font-weight: bold; margin: 0px; padding: 0px;}
+
+#links2 li a { text-decoration: none; color: #646e94; font-weight: bold; } 
+
+#footer { float: left; height: 50px; width: 100%; background-color: white; text-align: center; font-size: 11px; font-weight: bold;}
+
+#footer ul { margin: 3px; }
+
+#footer li { display: inline; font-size: 11px; }
+
+#footer li a {text-decoration: none; color: #1b2961; font-weight: bold;}
+
+#footer li a:hover { color: #646e94; }
+
+#bottom-ads img {padding: 3px; margin: 5px 0 3px 25px; border: none;}
+
+.iframeclass1 {float: left; width: 500px; padding: 3px; margin: 3px;}
+
+.iframeclass2 {float: left; width: 200px; padding: 0px; margin: 0px;}
+
+.iframeclass3 {float: left; width: 185px; padding: 0px; margin: 0px;}
+
+.clear { clear:both; height:0; font-size: 1px; line-height: 0px;}
+
+.iframe_body { 
+background-color: #FFF;
+padding: 0px;
+scrollbar-face-color:white;  
+scrollbar-highlight-color:white; 
+scrollbar-3dlight-color:white; 
+scrollbar-darkshadow-color:white; 
+scrollbar-shadow-color:white; 
+scrollbar-arrow-color:#e89d27; 
+scrollbar-track-color:white; }
+
+.iframe_body ul { margin: 0 2px 2px 2px; padding: 2px 2px 5px 2px; list-style: none; font-size: 11px;}
+
+.iframe_body li a { color: #646e94; text-decoration: none; font-weight: bold; }
+
+.iframe_body2 { 
+background-color: #646e94;
+padding: 0px;
+scrollbar-face-color:white;  
+scrollbar-highlight-color:white; 
+scrollbar-3dlight-color:white; 
+scrollbar-darkshadow-color:white; 
+scrollbar-shadow-color:white; 
+scrollbar-arrow-color:#e89d27; 
+scrollbar-track-color:white; }
+
+.iframe_body3 { 
+background-color: #FFF;
+padding: 0px;
+scrollbar-face-color:white;  
+scrollbar-highlight-color:white; 
+scrollbar-3dlight-color:white; 
+scrollbar-darkshadow-color:white; 
+scrollbar-shadow-color:white; 
+scrollbar-arrow-color:#e89d27; 
+scrollbar-track-color:white; }
+

@@ -1,0 +1,233 @@
+@charset "utf-8";
+
+
+#wrap {
+	background-color: #FFF;
+	height: 900px;
+	width: 1020px;
+	margin-right: auto;
+	margin-left: auto;
+	margin-top: 0px;
+}
+#head_area {
+	height: 121px;
+	width: 1020px;
+	background-color: #039;
+	background-image: url(images/index_01.jpg);
+}
+#nav_area {
+	background-image: url(images/index_04.jpg);
+	background-repeat: no-repeat;
+	background-position: center;
+	height: 30px;
+	width: 1020px;
+}
+
+#left_area {
+	background-color: #FFF;
+	height: 700px;
+	width: 195px;
+	float: left;
+	margin-right: 5px;
+	background-image: url(images/rt_bg2.jpg);
+	background-repeat: no-repeat;
+}
+
+
+#right_area {
+	background-color: #FFF;
+	height: 700px;
+	width: 191px;
+	float: right;
+	margin-left: 5px;
+	text-align: center;
+	background-image: url(images/rt_bg2.jpg);
+	background-repeat: no-repeat;
+}
+#main {
+	height: 700px;
+	width: 620px;
+	border-right-width: thin;
+	border-bottom-width: thin;
+	border-left-width: thin;
+	border-right-style: solid;
+	border-bottom-style: solid;
+	border-left-style: solid;
+	border-right-color: #09F;
+	border-bottom-color: #09F;
+	border-left-color: #09F;
+	float: left;
+}
+#bttm {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 9px;
+	font-weight: normal;
+	color: #09F;
+	text-align: left;
+	margin-top: 5px;
+	height: 40px;
+	width: 1020px;
+	float: left;
+	text-indent: 200px;
+}
+
+
+.sub_areas {
+	background-image: url(images/side_head.jpg);
+	height: 22px;
+	width: 180px;
+	background-repeat: no-repeat;
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 14px;
+	font-weight: normal;
+	color: #FFF;
+	text-indent: 10px;
+	vertical-align: middle;
+	padding-top: 5px;
+	margin-top: 10px;
+}
+
+.sub_area_box {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 10px;
+	color: #666;
+	height: auto;
+	width: 189px;
+	padding-left: 0px;
+	padding-right: 2px;
+	text-align: left;
+	vertical-align: top;
+	visibility: visible;
+	margin-bottom: 10px;
+	background-color: #FFF;
+	border-top-width: thick;
+	border-bottom-width: thick;
+	border-top-style: solid;
+	border-bottom-style: solid;
+	border-top-color: #09F;
+	border-bottom-color: #09F;
+	padding-bottom: 5px;
+	margin-top: 0px;
+	padding-top: 0px;
+	clear: left;
+	overflow: hidden;
+	visibility: inherit;
+	list-style-type: lower-roman;
+	list-style-position: inside;
+}
+.sub_area_box a:link, .sub_area_box a:visited {
+	color: #09F;
+	text-decoration: none;
+	padding-right: 0px;
+	padding-bottom: 0px;
+	padding-left: 0px;
+	padding-top: 0px;
+}
+.sub_area_box a:hover {
+	color: #006;
+}
+#navigation {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	text-align: center;
+	font-weight: bold;
+}
+#navigation ul {
+	list-style: none;
+	margin: 0;
+	padding-top: 7px;
+	padding-right: 0;
+	padding-bottom: 0;
+	padding-left: 0;
+}
+#navigation li {
+	display: inline;
+}
+#navigation a{
+	color:#FFF;
+	text-decoration: none;
+	padding-right: 10px;
+	padding-bottom: 2px;
+	padding-left: 10px;
+	padding-top: 10px;
+}
+
+#navigation a:hover , #navigation a.active{
+	color: #006;
+}
+#sub_titles {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #FFF;
+	height: auto;
+	width: 190px;
+	background-color: #09F;
+	margin-top: 0px;
+	clear: left;
+	padding-top: 0px;
+	padding-right: 0px;
+	padding-bottom: 5px;
+	padding-left: 5px;
+	margin-left: 0px;
+}
+.news_rss {
+	width:230px;
+	height:100%;
+	margin:0;
+	line-height:17px;
+	padding-top: 5px;
+	padding-right: 0;
+	padding-bottom: 0;
+	padding-left: 0px;
+}
+#main_area {
+	color: #666;
+	height: 700px;
+	width: 580px;
+	padding-top: 0px;
+	padding-right: 5px;
+	padding-bottom: 0px;
+	padding-left: 0px;
+
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 11px;
+	text-decoration: none;
+}
+#main_area a:link , .main_area a:visited{
+	color: #09F;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+#main_area a:hover {
+	color: #203464;
+	font-weight: bold;
+}
+#main_area ul {
+	margin: 0;
+	padding: 0;
+	padding-top: 4px;
+	list-style-image: none;
+	list-style-type: none;
+}
+#main_area li {
+	display: block;
+}
+#page_titles {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	color: #FFF;
+	height: auto;
+	width: auto;
+	background-color: #09F;
+	margin-top: 0px;
+	clear: left;
+	padding-top: 3px;
+	padding-right: 0px;
+	padding-bottom: 5px;
+	padding-left: 5px;
+	margin-left: 0px;
+	margin-bottom: 5px;
+}

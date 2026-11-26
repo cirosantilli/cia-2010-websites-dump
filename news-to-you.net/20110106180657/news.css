@@ -1,0 +1,317 @@
+body {
+	margin: 0;
+	padding: 0;
+	background: #999999 url(images/tile.gif);
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #000000;
+	font-weight : normal;
+	line-height: 1.5em;
+}
+
+p {
+	margin: 15px 5px 8px 5px;
+	padding: 0;
+}
+
+a:link {
+	color: #990000;
+	font-size: 12px;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+a:visited {
+	color: #999999;
+	font-size: 12px;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+a:hover, a:active {
+	color: #990000;
+	font-size: 12px;
+	font-weight: bold;
+	text-decoration: underline;
+}
+
+img {
+	margin: 0;
+	padding: 0;
+}
+
+img.left {
+	margin: -12px 0 0 10px;
+	padding: 0;
+}
+
+img.right {
+	float: right;
+	margin: 0 0 13px 0;
+	padding: 0;
+	border: none;
+}
+
+/* Banner */
+
+#banner {
+	clear: both;
+	width: 925px;
+	height: 150px;
+	margin: 0 auto 0;
+	padding: 0;
+	border-bottom: 1px solid #999999;
+}
+
+#banner ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+#banner li {
+	display: inline;
+}
+
+#banner a {
+	display: block;
+	float: left;
+	width: 37px;
+	height: 150px;
+}
+
+#banner1 { background: url(images/banner_01.jpg) no-repeat center; }
+#banner2 { background: url(images/banner_02.jpg) no-repeat center; }
+#banner3 { background: url(images/banner_03.jpg) no-repeat center; }
+#banner4 { background: url(images/banner_04.jpg) no-repeat center; }
+#banner5 { background: url(images/banner_05.jpg) no-repeat center; }
+#banner6 { background: url(images/banner_06.jpg) no-repeat center; }
+#banner7 { background: url(images/banner_07.jpg) no-repeat center; }
+#banner8 { background: url(images/banner_08.jpg) no-repeat center; }
+#banner9 { background: url(images/banner_09.jpg) no-repeat center; }
+#banner10 { background: url(images/banner_10.jpg) no-repeat center; }
+#banner11 { background: url(images/banner_11.jpg) no-repeat center; }
+#banner12 { background: url(images/banner_12.jpg) no-repeat center; }
+#banner13 { background: url(images/banner_13.jpg) no-repeat center; }
+#banner14 { background: url(images/banner_14.jpg) no-repeat center; }
+#banner15 { background: url(images/banner_15.jpg) no-repeat center; }
+#banner16 { background: url(images/banner_16.jpg) no-repeat center; }
+#banner17 { background: url(images/banner_17.jpg) no-repeat center; }
+#banner18 { background: url(images/banner_18.jpg) no-repeat center; }
+#banner19 { background: url(images/banner_19.jpg) no-repeat center; }
+#banner20 { background: url(images/banner_20.jpg) no-repeat center; }
+#banner21 { background: url(images/banner_21.jpg) no-repeat center; }
+#banner22 { background: url(images/banner_22.jpg) no-repeat center; }
+#banner23 { background: url(images/banner_23.jpg) no-repeat center; }
+#banner24 { background: url(images/banner_24.jpg) no-repeat center; }
+#banner25 { background: url(images/banner_25.jpg) no-repeat center; }
+
+/* Content */
+
+#page {
+	width: 925px;
+	margin: 0 auto;
+	padding: 0;
+	background: #ffffff url(images/img4.gif) repeat-x;
+}
+
+#col1 {										/* first column */
+	width: 150px;
+	margin: 0;
+	padding: 0;						              
+	float: left;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+#col1 .box {
+	width: 150px;
+	margin: 0 0 22px 0;
+	padding: 0 0 3px 0;
+	float: left;
+	border: 1px solid #999999;
+	border-top: none;
+}
+
+#col1 .adbox {
+	width: 150px;
+	margin: 0;
+	padding: 0;
+	float: left;
+	border: 1px solid #999999;
+	border-top: none;
+}
+
+#col1 .adbox ul {
+	list-style: none;
+	line-height: normal;
+}
+
+#col1 .adbox li {
+	margin: 0 0 25px -35px;
+	padding-left: 0;
+	font-size: 11px;
+	font-weight: normal;
+}
+
+#col1 .adbox a:link, #col1 .adbox a:visited {
+	color: #339900;
+	font-size: 11px;
+	font-weight: normal;
+	text-decoration: none;
+}
+
+#col1 .adbox a:hover, #col1 .adbox a:active {
+	color: #339900;
+	font-size: 11px;
+	font-weight: normal;
+	text-decoration: underline;
+}
+
+#col1 .adbox .title {
+	font-size: 11px;
+	font-weight: bold;
+}
+
+#col1 h2 {
+	margin: 0 0 -12px 0;
+	padding: 1px 0 1px 12px;
+	color: #ffffff;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	background: #990000;
+}
+
+#col1 ul {
+	list-style: url(images/reddiamond.gif);
+	line-height: normal;
+}
+
+#col1 li {
+	margin: 0 0 2px -10px;
+	padding-left: 0px;
+}
+
+#col1 a:link, #col1 a:visited {
+	color: #333333;
+	font-size: 11px;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+
+#col1 a:hover, #col1 a:active, #col1 a#current {
+	color: #cc0000;
+	font-size: 11px;
+	font-weight: bold;
+}
+
+#col2 {										/* second column */
+	width: 587px;
+	margin: 0 5px 0 15px;
+	padding: 0;						              
+	float: left;
+}
+
+#col2 h2 {
+	margin: 0;
+	padding: 0;
+	color: #000000;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	border-bottom: 1px solid #999999;
+}
+
+#col2 .box {
+	width: 278px;
+	height: 100px;
+	margin: 0 20px 0 0;
+	padding: 0;
+	float: left;
+	border: 1px solid #999999;
+}
+
+#col2 .box h2 {
+	margin: 0 0 -12px 0;
+	padding: 1px 0 1px 5px;
+	color: #000000;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+#col2 .box2 {
+	width: 278px;
+	height: 100px;
+	margin: 0;
+	padding: 0;
+	float: left;
+	border: 1px solid #999999;
+}
+
+#col2 .box2 h2 {
+	margin: 0 0 -12px 0;
+	padding: 1px 0 1px 5px;
+	color: #000000;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+.date {
+	float: right;
+	color: #000000;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	font-style: italic;
+	margin: -18px 0 0 0;
+	padding: 0 8px 0 8px;
+}
+
+.post {
+	float: left;
+	width: 588px;
+	margin: -10px 0 0 0;
+	padding: 0;
+	border: none;
+}
+
+#col3 {										/* third column */
+	width: 165px;
+	margin: 0;
+	padding: 0;						              
+	float: left;
+}
+
+/* Feed */
+
+.rss-item  {
+	color: #000000;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+  	font-weight : normal;
+  	list-style: none;
+  	margin: 0 5px 15px -18px;
+	padding: 0;
+}
+
+/* Footer */
+
+#footer {
+	clear: both;
+	margin: 0 auto;
+	padding: 0;
+	width: 925px;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	background: #ffffff;
+}
+
+#footer p {
+	margin: 0;
+	padding: 30px 0 2px 0;
+	color: #000000;
+	text-align: center;
+}

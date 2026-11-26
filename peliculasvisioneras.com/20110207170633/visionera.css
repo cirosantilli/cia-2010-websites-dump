@@ -1,0 +1,86 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {font-family:"Times New Roman", Times, serif; margin:0; padding:0;}
+
+.scroll {filter:Chroma(Color=#123456); scrollbar-face-color:#123456; scrollbar-shadow-color:#123456; scrollbar-highlight-color:#123456;scrollbar-3dlight-color:#123456; scrollbar-darkshadow-color:#123456; scrollbar-track-color:#123456; scrollbar-arrow-color:#000000; }
+ul	{list-style: none; margin: 0; padding: 0; } /*whole list info*/
+li	{display: block;  padding: 0px; margin: 0px; color:#2485d9; font-size:12px;} /*row & description of link*/
+li a {text-decoration: none; color: #295b91; font-size:14px; font-weight:600;} /*link*/
+li a:hover {color:#295b91; text-decoration: underline;}
+
+#wrap {float:left; width:900px; height:1083px;}
+
+#header-1 {float:left; width:900px; height:67px;}
+
+#header-2-whole {float:left; width:900px; height:80px;}
+#header-2-left {float:left; width:123px; height:80px; background:url(images/film-spanish_06.jpg) no-repeat;}
+#header-2-right {float:left; width:777px; height:80px;}
+
+#header-3 {float:left; width:900px; height:19px;}
+
+#header-4 {float:left; width:900px; height:101px;}
+
+#header-5 {float:left; width:900px; height:20px; background:url(images/film-spanish_21.jpg) no-repeat;}
+
+#header-6-whole {float:left; width:900px; height:50px;}
+#header-6-left {float:left; width:548px; background:url(images/nav.jpg) no-repeat;}
+#header-6-right {float:left; width:352px; height:50px; background:url(images/titulo.jpg) no-repeat;}
+
+#col-1-whole {float:left; width:210px; height:709px;}
+#col-1-top {float:left; width:210px; height:54px;}
+#col-1-bottom {float:left; width:210px; height:655px; background:url(images/film-spanish_28.jpg) no-repeat;}
+#col-1-text {float:left; width:180px; height:635px; margin:5px 0 0 17px; display:inline; overflow:auto; visibility:visible;}
+
+#col-2 {float:left; width:490px; height:709px; background:url(images/film-spanish_26.jpg) no-repeat;}
+#col-2-text {float:left; width:470px; height:685px; margin:8px 0 0 7px; display:inline; visibility:visible; overflow:auto;}
+
+#col-3-whole {float:left; width:200px; height:709px;}
+#col-3-top {float:left; width:200px; height:54px;}
+#col-3-bottom {float:left; width:200px; height:655px; background:url(images/film-spanish_29.jpg) no-repeat;}
+#col-3-text {float:left; width:178px; height:635px; margin:5px 0 0 8px; display:inline; overflow:auto; visibility:visible;}
+
+#footer {float:left; width:900px; height:37px; background:url(images/film-spanish_30.jpg) no-repeat;}
+
+ #tabsB {
+      float:left;
+      width:600px;
+      font-size:12px;
+      line-height:normal;
+      }
+    #tabsB ul {
+	margin:24px 0 0 213px;
+	padding:0px 0px 0 0px;
+	list-style:none;
+      }
+    #tabsB li {
+      display:inline;
+      margin:0;
+      padding:0;
+      }
+    #tabsB a {
+      float:left;
+      background:url(images/tableftB.gif) no-repeat left top;
+      margin:0;
+      padding:0 0 0 4px;
+      text-decoration:none;
+      }
+    #tabsB a span {
+      float:left;
+      display:block;
+      background:url(images/tabrightB.gif) no-repeat right top;
+      padding:5px 15px 4px 6px;
+      color:#666;
+      }
+    /* Commented Backslash Hack hides rule from IE5-Mac \*/
+    #tabsB a span {float:none;}
+    /* End IE5-Mac hack */
+    #tabsB a:hover span {
+      color:#000;
+      }
+    #tabsB a:hover {
+      background-position:0% -42px;
+      }
+    #tabsB a:hover span {
+      background-position:100% -42px;
+      }

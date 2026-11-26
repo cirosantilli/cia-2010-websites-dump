@@ -1,0 +1,265 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+	font-family:Georgia, "Times New Roman", Times, serif;
+	font-size: 11px;
+	color: #000;
+	margin: 0px;
+	padding: 0px;
+	text-align: center;
+	background: #ccc; 
+}
+
+ul {margin:0; padding:0; display:block; border:0px}
+li {margin:0; padding:10px 5px 0px 5px; list-style:none; border:0px;} 
+
+a:link {  text-decoration:none; font-weight:bold; color:#84885c; }
+a:visited {	text-decoration:none; font-weight:bold; color:#84885c; }
+a:hover { text-decoration:underline; font-weight:bold; color:#84885c;}
+a:active { text-decoration: none; font-weight:bold;	color:#84885c;}
+
+ul#featured {margin:0; padding:0; display:block; border:0px; font-family: Georgia, "Times New Roman", Times, serif;	font-size: 11px; color: #fff;}
+li#featured {margin:0; padding:10px 5px 0px 5px;  list-style:none; border:0px;} 
+
+ul#featured a:link {  text-decoration:none; font-weight:bold; color:#330000; }
+ul#featured a:visited { text-decoration:none; font-weight:bold; color:#330000; }
+ul#featured a:hover { text-decoration:underline;  font-weight:bold; color:#330000;}
+ul#featured a:active { text-decoration: none; font-weight:bold; color:#330000;}
+
+ul#weather {list-style:none; margin:3px 15px 0px 15px; padding:0px;}
+
+li#weather1 {padding:5px 5px 5px 5px;  border: 1px dotted #52543a; border-width: 1px 0px 1px 0px;} /*Always put at the begining of the css to eliminate the bullets.*/
+
+li#weather2 {padding:5px 5px 5px 5px;  border-bottom: 1px dotted #52543a;} /*Always put at the begining of the css to eliminate the bullets.*/
+
+ul#weather a:link {  text-decoration:none; font-weight:bold; color:#fff; }
+ul#weather a:visited { text-decoration:none; font-weight:bold; color:#fff; }
+ul#weather a:hover { text-decoration:none;  font-weight:bold; color:#52543a;}
+ul#weather a:active { text-decoration: none; font-weight:bold; color:#fff;}
+
+ul#toplinks {list-style:none; margin:0px; padding:0px;}
+
+li#toplinks1 {padding:5px 5px 5px 5px;  border: 1px dotted #af5111; border-width: 1px 0px 1px 0px;} /*Always put at the begining of the css to eliminate the bullets.*/
+
+li#toplinks2 {padding:5px 5px 5px 5px;  border-bottom: 1px dotted #af5111;} /*Always put at the begining of the css to eliminate the bullets.*/
+
+ul#toplinks a:link {  text-decoration:none; font-weight:bold; color:#af5111; }
+ul#toplinks a:visited { text-decoration:none; font-weight:bold; color:#af5111; }
+ul#toplinks a:hover { text-decoration:none;  font-weight:bold; color:#6f4e26;}
+ul#toplinks a:active { text-decoration: none; font-weight:bold; color:#af5111;}
+
+h1 {font-size: 14px; font-weight: bold; margin: 0px 0px 0px 0px; padding: 0px; color:#000; width: auto;}
+
+h2 {font-size: 24px; font-weight: bold; margin: 20px 0px 5px 0px; padding: 0px; color:#000;  width: auto;}
+
+
+img {
+border:0;
+}
+
+#wrap {
+     width:930px; 
+	 height: 1150px;
+	 margin: 0 auto;
+   	 text-align: left;
+	 	 }
+		 
+#nav_bar {
+	width:930px;
+	height:33px;
+	margin:0px;
+	padding:0px;
+	display:inline;
+}		 
+
+#topbanner {
+     width:930px;
+	 height:144px; 
+	 margin:0px; 
+	 padding:0px; 
+	 display:inline; } 
+	 
+	 
+#maincontent {
+      float:left; 
+	  width:930px;
+	  height:973px;
+	  margin:0px; 
+	  padding:0px;
+	  background: #fff; }
+	  
+#topcontent {
+	float:left;
+	width:930px;
+	height:261px;
+	margin:0px;
+	padding:0px;
+}
+
+#topbox {
+	display:inline;
+	float:left;
+	width:133px;
+	height:204px;
+	margin:13px 0px 0px 13px;
+	padding:0px;
+}
+
+#topbox2 {
+	display:inline;
+	float:left;
+	width:130px;
+	height:204px;
+	margin:13px 0px 0px 13px;
+	padding:0px;
+}
+
+#leopard {
+	display:inline;
+	float:left;
+	width:100px;
+	height:230px;
+	margin:15px;
+	padding:0px;
+}
+
+#topcenter {
+	float:left;
+	width:594px;
+	height:230px;
+	margin:15px 0px 15px 0px;
+	padding:0px;
+	background:#ead4b4;
+}
+
+#boar {
+	display:inline;
+	float:left;
+	width:175px;
+	height:230px;
+	margin:15px;
+	padding:0px;
+}
+
+#bottom_content {
+	float:left;
+	width:930px;
+	height:712px;
+	margin:0px;
+	padding:0px;
+}
+
+#mountain {
+	display:inline;
+	float:left;
+	width:100px;
+	height:697px;
+	margin:0px 15px 0px 15px;
+	padding:0px;
+}
+
+#iframe_box {
+	float:left;
+	width:595px;
+	height:698px;
+	margin:0px 15px 0px 0px;
+	padding:0px;
+}
+
+#iframe_content {
+	float:left;
+	width:595;
+	height:698px;
+	margin:0px;
+	padding:0px;
+}
+
+#orange_box {
+	float:left;
+	width:259px;
+	height:697px;
+	margin:0px;
+	padding:0px;
+	background:#c17139;
+}
+	
+#center_box {
+	float:left;
+	width:320px;
+	height:697px;
+	margin:0px 0px 0px 15px;
+	padding:0px;
+}
+
+#outlined_box {
+	width:318px;
+	*width:320px;
+	height:339px;
+	*height:341px;
+	padding:0px;
+	border: 1px solid #929666;
+}
+
+#outlined_box2 {
+	width:318px;
+	*width:320px;
+	height:339px;
+	*height:341px;
+	margin:15px 0px 0px 0px;
+	padding:0px;
+	border: 1px solid #929666;
+}
+
+#outline_scroll {
+	width:318px;
+	height:330px;
+	margin: 0px;
+	padding:0px;
+	overflow:auto;
+}
+
+#green_box {
+	float:left;
+	width:176px;
+	height:697px;
+	margin:0px;
+	padding:0px;
+	background:#929666;
+}
+	   
+.scroll {
+	filter: Chroma(Color=#123456);
+	scrollbar-face-color:#123456;
+	scrollbar-shadow-color:#123456;
+	scrollbar-highlight-color:#123456;
+	scrollbar-3dlight-color: #123456;
+	scrollbar-darkshadow-color:#123456;
+	scrollbar-track-color: #123456;
+	scrollbar-arrow-color: #979c5a;
+	}
+	
+.image {
+float: right;
+margin: 5px 3px 5px 7px;
+padding: 0px;
+}
+
+.image2 {
+float: right;
+margin:10px;
+padding: 0px;
+}
+
+.logo {
+margin: 13px 0px 0px 0px;
+padding: 0px;
+}
+
+.ad {
+margin: 15px 0px 0px 0px;
+padding: 0px;
+}
+
+
+

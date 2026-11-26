@@ -1,0 +1,218 @@
+body {
+	background-color: #333333;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+}
+#wrap {
+	background-repeat: repeat;
+	width: 1080px;
+	margin-right: auto;
+	margin-left: auto;
+	background-image: url(images/bg-wrap.jpg);
+	height: auto;
+}
+#work {
+	float: left;
+	height: auto;
+	width: 1080px;
+}
+
+
+#bttm-img {
+	background-image: url(images/inded_13.jpg);
+	height: 14px;
+	width: 1080px;
+	background-repeat: no-repeat;
+	clear: left;
+}
+
+#left {
+	background-image: url(images/inded_11.jpg);
+	background-repeat: no-repeat;
+	background-position: left top;
+	float: left;
+	height: auto;
+	width: 366px;
+}
+#inside-left {
+	background-repeat: no-repeat;
+	float: left;
+	height: 750px;
+	width: 310px;
+	margin-top: 150px;
+	margin-right: 25px;
+	margin-left: 30px;
+	font-family: Tahoma, Geneva, sans-serif;
+	font-size: 11px;
+	font-weight: normal;
+	color: #FFF;
+	overflow: hidden;
+}
+#inside-left a:link , #inside-left a:visited{
+	color: #1EA2EC;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+#inside-left a:hover {
+	color: #FFF;
+	font-weight: bold;
+}
+#inside-left ul {
+	margin: 0;
+	padding: 0;
+	padding-top: 4px;
+	list-style-image: none;
+	list-style-type: none;
+}
+#inside-left li {
+	display: block;
+}
+
+#mem_space {
+        width: 699px;
+        height: 700px;
+        float: left;
+       
+}
+
+
+#right {
+	background-repeat: no-repeat;
+	background-position: right top;
+	width: 699px;
+	height: suto;
+	float: left;
+	background-image: url(images/inded_12.jpg);
+	font-family: Tahoma, Geneva, sans-serif;
+	font-size: 11px;
+	font-weight: normal;
+	color: #FFF;
+	padding-right: 15px;
+
+}
+
+#right a:link , #right a:visited{
+	color: #1EA2EC;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+#right a:hover {
+	color: #FFF;
+	font-weight: bold;
+}
+#right ul {
+	margin: 0;
+	padding: 0;
+	padding-top: 4px;
+	list-style-image: none;
+	list-style-type: none;
+}
+#right li {
+	display: block;
+}
+
+#content-header {
+	font-family: Tahoma, Geneva, sans-serif;
+	font-size: 24px;
+	font-weight: normal;
+	color: #FFF;
+	text-decoration: none;
+	float: left;
+	height: auto;
+	width: 690px;
+	margin-top: 5px;
+	margin-bottom: 10px;
+	border-bottom-width: thin;
+	border-bottom-style: solid;
+	border-bottom-color: #1EA2EC;
+}
+
+
+#head {
+	background-image: url(images/inded_02.jpg);
+	background-repeat: no-repeat;
+	height: 175px;
+	width: 1080px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+	margin-left: 0px;
+	background-position: bottom;
+}
+#nav_area {
+	background-image: url(images/inded_03.jpg);
+	background-repeat: no-repeat;
+	background-position: left;
+	height: 32px;
+	width: 1080px;
+}
+#nav_area_mem {
+	background-image: url(images/inded_03.jpg);
+	background-repeat: no-repeat;
+	background-position: left;
+	height: 32px;
+	width: 1080px;
+}
+
+#content-wrap {
+	margin: 0px;
+	float: left;
+	height: auto;
+	width: 714px;
+	font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+	font-weight: bold;
+}
+#content-main {
+	float: left;
+	height: 745px;
+	width: 555px;
+	border-right-width: thin;
+	border-right-style: solid;
+	border-right-color: #333;
+	overflow: auto;
+	font-family: Tahoma, Geneva, sans-serif;
+	font-size: 11px;
+	color: #FFF;
+	padding-right: 5px;
+	padding-left: 5px;
+	visibility: visible;
+}
+
+
+#bttm-links {
+	background-color: #FFF;
+	height: 200px;
+	width: 1050px;
+	margin-top: 10px;
+	margin-right: auto;
+	margin-left: auto;
+	margin-bottom: 10px;
+}
+
+
+.bttm_lnks {
+	font-family: Verdana, Geneva, sans-serif;
+	font-size: 10px;
+	font-weight: normal;
+	color: #666;
+	background-color: #FFF;
+}
+.bttm_lnks a {
+	font-family: Tahoma, Geneva, sans-serif;
+	font-size: 10px;
+	font-weight: normal;
+	color: #09F;
+	text-decoration: none;
+}
+.bttm_lnks a:hover {
+	font-family: Tahoma, Geneva, sans-serif;
+	font-size: 10px;
+	font-weight: normal;
+	color: #03F;
+	text-decoration: none;
+}
+#mems_log {
+}

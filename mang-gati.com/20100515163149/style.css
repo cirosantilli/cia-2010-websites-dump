@@ -1,0 +1,73 @@
+@charset "utf-8";
+/*mang-gati CSS Document */
+body { margin-top: 0px; margin-left: 0px; background-image: url(images/mang_img_bkgd.jpg); background-repeat: repeat-x; }
+#wrap { float: left; width: 975px; height: 1200px; }
+h1 { font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 16px; font-weight: bold; color: #996600; }
+
+.scroll {
+filter: Chroma(Color=#123456);
+scrollbar-face-color:#123456;
+scrollbar-shadow-color:#123456;
+scrollbar-highlight-color:#123456;
+scrollbar-3dlight-color: #123456;
+scrollbar-darkshadow-color:#123456;
+scrollbar-track-color: #123456;
+scrollbar-arrow-color: #000000; } 
+
+/*mang-gati main page information */
+#mangban01 { float: left; width: 166px; height: 118px; }
+#mangban01-1 { float: left; width: 683px; height: 118px; }
+#rotating_img { float: left; width: 126px; height: 118px; background-image: url(images/mang_img_02.jpg); }
+#mangban02 { float: left; width: 399px; height: 84px; }
+#mangbtn { float: left; width: 576px; height: 84px; background-image: url(images/mang_img_08.jpg); }
+#mangbox { float: left; width: 975px; height: 748px; }
+#mangfooter01 { float: left; width: 168px; height: 250px;  }
+#mangfooter02 { float: left; width: 778px; height: 250px; }
+#mangfooter02-1 { float: left; width: 778px; height: 21px; background-image: url(images/mang_img_18.jpg); background-repeat: repeat-x; }
+#mangfooter02-2 { float: left; width: 778px; height: 20px; }
+#mangfooter02-3 { float: left; width: 778px; height: 18px; }
+#mangfooter02-4 { float: left; width: 778px; height: 83px; }
+#computer_news { float: left; width: 778px; height: 36px; background-color: #FFFFFF; }
+#magazines { float: left; width: 778px; height: 36px; background-color: #FFFFFF; }
+#security { float: left; width: 778px; height: 36px; background-color: #FFFFFF; }
+#mangfooter03 { float: left; width: 29px; height: 250px; }
+
+/*- Menu Tabs 6--------------------------- */
+#tabs6 { float:left; width:100%;font-size:93%; line-height:normal; }
+#tabs6 ul { margin:0; padding:43px 10px 0 25px; list-style:none; }
+#tabs6 li { display:inline;  margin:0; padding:0; }
+#tabs6 a { float:left; background:url("images/tableft6.gif") no-repeat left top; margin:0; padding:0 0 0 4px; text-decoration:none; }
+#tabs6 a span { float:left; display:block; background:url("images/tabright6.gif") no-repeat right top; padding:5px 15px 4px 6px; color:#FFF; } /* Commented Backslash Hack hides rule from IE5-Mac \*/
+#tabs6 a span {float:none;}/* End IE5-Mac hack */
+#tabs6 a:hover span { color:#FFF; }
+#tabs6 a:hover { background-position:0% -42px; }
+#tabs6 a:hover span { background-position:100% -42px; }
+
+/*mang-gati sub page information */
+#mangsub01 { float: left; width: 426px; height: 748px; }
+#mangsub02 { float: left; width: 520px; height: 748px; }
+#mangsub02-1 { float: left; width: 520px; height: 50px; }
+#mangsub02-2 { float: left; width: 520px; height: 698px; }
+#mangsub03 { float: left; width: 29px; height: 748px; background-image: url(images/mang_img_mag_11.jpg); background-repeat: repeat-y; }
+
+#infobox { float: left; width: 490px; height: 698px; padding: 10px 10px 10px 20px; }
+#infobox a:link {  text-decoration: none; color: #996600;}
+#infobox a:visited { text-decoration: none; color: #996600; }
+#infobox a:hover { text-decoration: none; color: #CCCC00; }
+#infobox a:active { text-decoration: none; color: #996600; }
+
+.ddcolortabs{ padding: 0; width: 100%; background: transparent; margin: 1px 0 0 15px; }
+.ddcolortabs ul{ font: normal 11px Arial, Verdana, sans-serif; margin:0; padding:0; list-style:none; }
+.ddcolortabs li{ display:inline; margin:0 2px 0 0; padding:0; text-transform:uppercase; }
+.ddcolortabs a{ float:left; color: white; background: black url(images/color_tabs_left2.gif) no-repeat left top; margin:0 2px 0 0; padding:0 0 1px 3px; text-decoration:none; letter-spacing: 1px; }
+.ddcolortabs a span{ float:left; display:block; background: transparent url(images/color_tabs_right2.gif) no-repeat right top; padding: 4px 8px 2px 7px; }
+.ddcolortabs a span{ float:none; }
+.ddcolortabs a:hover{ background-color: #006699; }
+.ddcolortabs a:hover span{ background-color: #006699; }
+.ddcolortabs .selected a, #ddcolortabs .selected a span{ /*currently selected tab*/ background-color: #006699; }
+.ddcolortabsline{ clear: both; padding: 0; width: 100%; height: 8px; line-height: 8px; background: black; border-top: 1px solid #fff; /*Remove this to remove border between bar and tabs*/ }
+/* ######### Style for Drop Down Menu ######### */
+.dropmenudiv_a{ position:absolute; top: 0; border: 1px solid black; /*THEME CHANGE HERE*/ border-top-width: 8px; /*Top border width. Should match height of .ddcolortabsline above*/ border-bottom-width: 0; font:normal 12px Arial; line-height:18px; z-index:100; background-color: white; width: 200px; visibility: hidden; }
+.dropmenudiv_a a{ width: auto; display: block; text-indent: 5px; border-top: 0 solid #678b3f; border-bottom: 1px solid #678b3f; /*THEME CHANGE HERE*/ padding: 2px 0; text-decoration: none; color: black; }
+* html .dropmenudiv_a a{ /*IE only hack*/ width: 100%; }
+.dropmenudiv_a a:hover{ /*THEME CHANGE HERE*/ background-color: #006699; color: white; }

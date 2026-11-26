@@ -1,0 +1,344 @@
+<html>
+	<head>
+		<title>[Costa rica vacation package]  | Zomba | Windhoek | Vocation | Travel to honduras | Travel to ecuador | South american travel | San pedro sula | Punta del este | Punta arena | Peru vacation | Peru tour | Nigeria | National park of costa rica | Loreto mexico | Lima peru | Job title | Costa rico | Costa rica vacation | Costa rica ecotourism | Costa rica canopy tour | Costa rica | Costa allegra | Carnival in rio | Career testing | Career inventory | Career advice | Caracas venezuela | Brazil vacation package | Become a travel agent | Amazon travel | Amazon river | African tour | African safari vacation | African safari tour | Africa vacation</title>
+		<META NAME="DESCRIPTION" CONTENT="Costa rica vacation package">
+		<META NAME="KEYWORDS" CONTENT=",Zomba,Windhoek,Vocation,Travel to honduras,Travel to ecuador,South american travel,San pedro sula,Punta del este,Punta arena,Peru vacation,Peru tour,Nigeria,National park of costa rica,Loreto mexico,Lima peru,Job title,Costa rico,Costa rica vacation,Costa rica ecotourism,Costa rica canopy tour,Costa rica,Costa allegra,Carnival in rio,Career testing,Career inventory,Career advice,Caracas venezuela,Brazil vacation package,Become a travel agent,Amazon travel,Amazon river,African tour,African safari vacation,African safari tour,Africa vacation">
+		<META NAME="distribution" CONTENT="Global">
+		<META NAME="revisit-after" CONTENT="30 days">
+		<META NAME="robots" CONTENT="FOLLOW,INDEX">
+
+<script LANGUAGE="JavaScript">
+// Browser Detection
+isMac = (navigator.appVersion.indexOf("Mac")!=-1) ? true : false;
+NS4 = (document.layers) ? true : false;
+IEmac = ((document.all)&&(isMac)) ? true : false;
+IE4plus = (document.all) ? true : false;
+IE4 = ((document.all)&&(navigator.appVersion.indexOf("MSIE 4.")!=-1)) ? true : false;
+IE5 = ((document.all)&&(navigator.appVersion.indexOf("MSIE 5.")!=-1)) ? true : false;
+
+IE6 = ((document.all)&&(navigator.appVersion.indexOf("MSIE 6.")!=-1)) ? true : false;
+ver4 = (NS4 || IE4plus) ? true : false;
+NS6 = (!document.layers) && (navigator.userAgent.indexOf('Netscape')!=-1)?true:false;
+
+IE5plus = IE5 || IE6;
+IEMajor = 0;
+
+if (IE4plus)
+{
+	var start = navigator.appVersion.indexOf("MSIE");
+	var end = navigator.appVersion.indexOf(".",start);
+	IEMajor = parseInt(navigator.appVersion.substring(start+5,end));
+	IE5plus = (IEMajor>=5) ? true : false;
+}
+
+// Body onload utility (supports multiple onload functions)
+var gSafeOnload = new Array();
+function SafeAddOnload(f)
+{
+	if (IEmac && IE4)  // IE 4.5 blows out on testing window.onload
+	{
+		window.onload = SafeOnload;
+		gSafeOnload[gSafeOnload.length] = f;
+	}
+	else if  (window.onload)
+	{
+		if (window.onload != SafeOnload)
+		{
+			gSafeOnload[0] = window.onload;
+			window.onload = SafeOnload;
+		}		
+		gSafeOnload[gSafeOnload.length] = f;
+	}
+	else
+		window.onload = f;
+}
+function SafeOnload()
+{
+	for (var i=0;i<gSafeOnload.length;i++)
+		gSafeOnload[i]();
+}
+
+function isInt(numIn)
+{
+	var checknum = parseInt(numIn);
+	return !isNaN(checknum);
+}
+
+function PUW_Init()
+{
+	if (gPopupWindow.CheckFrequency())
+	{
+		setTimeout("gPopupWindow.Show()",gPopupWindow.showDelay);
+	}
+}
+
+function PUW_Show()
+{
+	var settings = "width="+this.width+",height="+this.height+",top="+this.top+",left="+this.left+",";
+	settings += "scrollbars=" + ((this.scrollbars) ? "yes," : "no,");
+	settings += "toolbar=" + ((this.toolbar) ? "yes," : "no,");
+	settings += "location=" + ((this.locationbar) ? "yes," : "no,");
+	settings += "menubar=" + ((this.menubar) ? "yes," : "no,");
+	settings += "status=" + ((this.statusbar) ? "yes," : "no,");
+	settings += "resizable=" + ((this.resizable) ? "yes" : "no");
+	
+	var newWin = window.open(this.url,this.name,settings);
+	
+	if (! this.ontop)
+		window.focus();
+}
+
+function PUW_CheckFrequency()
+{
+	var shouldShow = this.frequency != 0;
+	if (this.frequency > 0)
+	{
+		var allCookies = document.cookie;
+		var start = allCookies.indexOf("PUWCount=");
+		if (start >= 0)
+		{
+			var end = allCookies.indexOf(";",start);
+			if (end < 0)
+				end = allCookies.length;
+			var freqStr = allCookies.substring(start+9,end);
+			if (isInt(freqStr))
+				this.frequency = parseInt(freqStr);
+		}
+
+		if (this.frequency>0)
+			this.frequency--;
+		else
+			shouldShow = false;
+			
+		var exp = new Date();
+		exp.setTime(exp.getTime()+this.renew*60*6000);
+		document.cookie = "PUWCount="+this.frequency+ "; expires=" + exp.toGMTString();
+	}
+	
+	return shouldShow;
+}
+
+
+function PopupWindow(url,width,height)
+{
+	this.width = width;
+	this.height = height;
+	this.top = screen.availHeight/2 - height/2; // center
+	this.left = screen.availWidth/2 - width/2; // center
+	this.name = "mypopupwin";
+	this.url = url;
+	this.showDelay = 2000;
+	this.frequency = 1; // how many times show per renewal time period
+	this.renew = 1; // renew showing every x hours
+	this.scrollbars= false;
+	this.toolbar= false;
+	this.statusbar= false;
+	this.resizable = false;
+	this.locationbar = false;
+	this.menubar = false;
+	this.ontop = false;
+	
+
+	
+	this.Init = PUW_Init;
+	this.Show = PUW_Show;
+	this.CheckFrequency = PUW_CheckFrequency;
+}
+
+function PUWStart()
+{
+	gPopupWindow.Init();
+}
+
+SafeAddOnload(PUWStart);
+
+gPopupWindow = new PopupWindow("http://www.travelconnectionsonline.com/001.html", 720, 300);
+gPopupWindow.toolbar = false;
+gPopupWindow.statusbar = false;
+gPopupWindow.resizable = false;
+gPopupWindow.ontop = false;
+</script>
+
+        <style type="text/css">
+		A:hover {background: #FFCC00; color: black;}
+		</style>
+
+	</head>
+		<body bgcolor="#FFFFFF" text="#000000">
+
+<!-- header -->
+<table width="100%" cellspacing=0 cellpadding=0>
+<form name="search" target="_top" action="ochnl.asp">
+<tr> 
+      <td nowrap valign=top style="padding:10px; font-family:Verdana, Arial, Helvetica, sans-serif; line-height:30px;"> 
+        <font color="#999999" face="Verdana, Arial, Helvetica, sans-serif"><b>Directory:</b> 
+
+               <a href='http://Costa_rica_vacation_package.triple7.biz'>Costa rica vacation package</a><br>
+        </font>
+</td>
+<td align='center'>
+<input type="text" maxLength="50" size="30" name="keywords" value="">
+<input type="hidden" name="t" value="b">
+<input type="hidden" name="chnl" value="2">
+<input type="submit" value="Search" name="submit" style="line-height:18px;">
+</td>
+<td align='right'>
+
+</td>
+</tr>
+</form>
+</table>
+<!-- end header -->
+
+			<table cellSpacing="0" cellPadding="0" border="0" width="100%">
+  <tr valign="bottom"> 
+ <td colspan="3" bgcolor="#666699" background="images/tile.gif"><img src="images/x.gif" width="1" height="35">
+  </tr>
+
+				<tr valign="top" style="padding:5px;"> 
+				
+    <TD width="75%"> 
+      <table width="80%" border="0" cellspacing="0" cellpadding="0">
+
+        <tr>
+          <td>
+		    <ul>
+            <BR><font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1OvTEDhBDlX9wa8nHf%2BoWFHcLpSNBSjkcScccr2Nmk5j28A4mRQnbY52eZ23uvFzO1Szg5WPtdsxT8feYXbIp%2BPofTHcnTH58I6ClUDOTGAEWNBiQISrjnB%2FElqavjKmcI1WR6s%2B3eJgNVOGiDFimBqEXAkBL%2FjQicV5GowXNTKc%2FDLeZ4fNuDvrzMUJU1RHqV0zDLAmEuUGqGFaHrqs1Evi6Rn3OzP5xLTSXUTuvg9mu7brTOsRDWVGcb1rgDPWdeiLRgjBg2NtnXE2cOXNg1TbJdMdvUXsnLKkq31uHQ6e%2BcfxyoOTukv%2Fxvot8wHng%3D&amp;yargs=www.costarica-travelinfo.com">Costa Rica Vacation Package</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Chat with our travel agents to custom design your Costa Rica vacation package. We can book all your hotel reservations online and coordinate transportation and tours anywhere in the country.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1OvTEDhBDlX9wa8nHf%2BoWFHcLpSNBSjkcScccr2Nmk5j28A4mRQnbY52eZ23uvFzO1Szg5WPtdsxT8feYXbIp%2BPofTHcnTH58I6ClUDOTGAEWNBiQISrjnB%2FElqavjKmcI1WR6s%2B3eJgNVOGiDFimBqEXAkBL%2FjQicV5GowXNTKc%2FDLeZ4fNuDvrzMUJU1RHqV0zDLAmEuUGqGFaHrqs1Evi6Rn3OzP5xLTSXUTuvg9mu7brTOsRDWVGcb1rgDPWdeiLRgjBg2NtnXE2cOXNg1TbJdMdvUXsnLKkq31uHQ6e%2BcfxyoOTukv%2Fxvot8wHng%3D&amp;yargs=www.costarica-travelinfo.com">www.costarica-travelinfo.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakW1vwSDCxRiV%2F%2BRexNJAfctLLIGtpsmJHg43dklIaiWAYe4uX69upcmLPjjvHj79y76Yc3v1vxNnktzlm8t7HA4zTq96Di7Ti2gFi0Fhg594vSelsGHO0VHSPt%2FvrU0nENnuZTqkz05vcsyUUq9oyYjswJQgGGHxwMACa7iJHSNW7ucFAtANVLNL6yQKPpqMEEOQUKa6aED%2BQWZmVhypJbLbJWTqLXHmbvNazjpAjuvJQsVpdFu3ulW214Xka6CD8ZzFGqONb2Ib%2B3JS47RIh9n4PwPju79nYfids5e4EsUls3QDgBXStlHHYXs3lMjRc7BN1t3u%2BmntOyXneZBNC35K%2FEpB6T3B%2F9X6a38GiqVO&amp;yargs=www.orbitz.com">Discount Costa Rica Packages - Orbitz</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Search from thousands of packages by charter, destination, resort or activity. Whether you're planning a romantic getaway, family vacation or business trip, Orbitz has a deal for you.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakW1vwSDCxRiV%2F%2BRexNJAfctLLIGtpsmJHg43dklIaiWAYe4uX69upcmLPjjvHj79y76Yc3v1vxNnktzlm8t7HA4zTq96Di7Ti2gFi0Fhg594vSelsGHO0VHSPt%2FvrU0nENnuZTqkz05vcsyUUq9oyYjswJQgGGHxwMACa7iJHSNW7ucFAtANVLNL6yQKPpqMEEOQUKa6aED%2BQWZmVhypJbLbJWTqLXHmbvNazjpAjuvJQsVpdFu3ulW214Xka6CD8ZzFGqONb2Ib%2B3JS47RIh9n4PwPju79nYfids5e4EsUls3QDgBXStlHHYXs3lMjRc7BN1t3u%2BmntOyXneZBNC35K%2FEpB6T3B%2F9X6a38GiqVO&amp;yargs=www.orbitz.com">www.orbitz.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1uzSDDhBDFX24nwLEMGA4HSf7cpehy2j3UYKagApiUsS%2B3rSFIrBPdztJ8zm3MizMYJls302%2FmHbjVC3RuJp3yYl5dghqwlx4rSCWCSS62VDugicZKbBi8T1ibMZ76kg6h8BWAOfWCKUvGmFSCdN5xIUgPtolw1nuJiM4xK2jfxrvNMv2XCtt5X2c7SaE5PmsTII%2FbHflmYlLgdKBU8Jedjvm4NH3FAqt5XZ%2FQYfAHqrV8hoIXZOKHmOHqqSa25rytGKMKhCNM5FZQmwfELF%2BTVnyunyuQzwjpRtKzOLE4v%2BX%2B6KDiXxX%2FAP2mVQR6&amp;yargs=serendipityadventures.com">Costa Rica Vacation Adventure Package</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Costa Rica vacation package. Intense adventure and nature with respected outfitter. Animals, active volcanoes, raft, hike, climb trees, horseback, sea kayak and bike. Toll-free USA/Canada.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1uzSDDhBDFX24nwLEMGA4HSf7cpehy2j3UYKagApiUsS%2B3rSFIrBPdztJ8zm3MizMYJls302%2FmHbjVC3RuJp3yYl5dghqwlx4rSCWCSS62VDugicZKbBi8T1ibMZ76kg6h8BWAOfWCKUvGmFSCdN5xIUgPtolw1nuJiM4xK2jfxrvNMv2XCtt5X2c7SaE5PmsTII%2FbHflmYlLgdKBU8Jedjvm4NH3FAqt5XZ%2FQYfAHqrV8hoIXZOKHmOHqqSa25rytGKMKhCNM5FZQmwfELF%2BTVnyunyuQzwjpRtKzOLE4v%2BX%2B6KDiXxX%2FAP2mVQR6&amp;yargs=serendipityadventures.com">serendipityadventures.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1vMSDDhRCK%2FxunI60MGEMDa4VbKe6GhdEtWGptkAj9VHX3qkhSyr1v96d6fXWX%2B9mL8ZTKDHLkqY0aPuR16LfKODRww7WD6Z32ThXISscjVErnHqEq0MvZuq5UMIcIGGK32FBs3mrBKfskllOfGkbEQg2xSO088%2BM%2F4oMnxvWOZ%2FNCD166cEdh9jWAdg2UUtcoK8jbIc2%2FHNHB5hxxsxchHmpN2o7yK5oqOcw%2Bt5BFu%2B2qJlqJWzVwOwhlSpKeLvHi%2Be8piGN6S6J%2Fo2XfdLuwaI%2Fza%2FGqA5euOf%2FwfoYoAHRcVw%3D%3D&amp;yargs=www.jdwatersports.com">Costa Rica Vacation Package Specialist</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Contact JD's to have an entire customized Costa Rica vacation, including air, hotels, car rentals and tours throughout Costa Rica. We've been operating nature and eco tours since 1992.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1vMSDDhRCK%2FxunI60MGEMDa4VbKe6GhdEtWGptkAj9VHX3qkhSyr1v96d6fXWX%2B9mL8ZTKDHLkqY0aPuR16LfKODRww7WD6Z32ThXISscjVErnHqEq0MvZuq5UMIcIGGK32FBs3mrBKfskllOfGkbEQg2xSO088%2BM%2F4oMnxvWOZ%2FNCD166cEdh9jWAdg2UUtcoK8jbIc2%2FHNHB5hxxsxchHmpN2o7yK5oqOcw%2Bt5BFu%2B2qJlqJWzVwOwhlSpKeLvHi%2Be8piGN6S6J%2Fo2XfdLuwaI%2Fza%2FGqA5euOf%2FwfoYoAHRcVw%3D%3D&amp;yargs=www.jdwatersports.com">www.jdwatersports.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1vPSDD%2FRCeK60YwMMM2TUMpEkZbEe6WoRKLRQKpEj7%2FNJQsqob1N7vr72a64bMjFzWd3CUuU2JYRRVNChKSiDZIjiTQPUZxswenbcRsZo2QQ0DKnwSipH9sBVzgYYh%2FolE%2BS8Js3UCEeMF%2FpO8uc%2B6QUXdm4GWbJAblPlymH6cJ4HnrKREmJE5j7KdTNvCWJ2D41L%2Fd82NF5s9pfc1S3dANTMLheSeof3qmk95R7E3IOQFUmBL8c5SVybJnBjHRWIvHxamnpOJxXNnMboYr3V%2Fjkj5K0F%2FBQ9vXes%3D&amp;yargs=www.costanicatours.com">Superb Vacation Packages in Costa Rica</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Choose from several low cost packages or have us design yours from scratch. Free quotes. Compare and save.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1vPSDD%2FRCeK60YwMMM2TUMpEkZbEe6WoRKLRQKpEj7%2FNJQsqob1N7vr72a64bMjFzWd3CUuU2JYRRVNChKSiDZIjiTQPUZxswenbcRsZo2QQ0DKnwSipH9sBVzgYYh%2FolE%2BS8Js3UCEeMF%2FpO8uc%2B6QUXdm4GWbJAblPlymH6cJ4HnrKREmJE5j7KdTNvCWJ2D41L%2Fd82NF5s9pfc1S3dANTMLheSeof3qmk95R7E3IOQFUmBL8c5SVybJnBjHRWIvHxamnpOJxXNnMboYr3V%2Fjkj5K0F%2FBQ9vXes%3D&amp;yargs=www.costanicatours.com">www.costanicatours.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1uzSDDhBDFX44n2BYe%2FDQ4K7aW5e9DmtYNWGupkCh%2BVFL7qtLUsiE9MO3t8%2Fbc12bBOWwntxcz2LFsU4g%2BsJtOt3GFNTRtJi7WCA1AI9EJo7jGceQbiolBuJAMMH9NEDhYQaQnaiR0KDxFTSV3UBqJhtNFYmKFR3%2BFcFifeyM4xqlrfuwvNn32uNbzzGLQWqZ6oeS0lA%2Beqokq1ELirZH5vo6T1W87wMjW6l0PK4jmD14N6ue9G4O6ZIGK3fHioZRaal4TjHP57nQKkII51mtoTYLiFp3o8s%2BBcVtc1Hgfyna9esX5Z4Qb36L%2F5forqAJ8lS0%3D&amp;yargs=www.jetawayholidays.com">Costa Rica Vacation Packages</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Jet-a-Way Holidays offers exciting vacation packages to Costa Rica, Barbados, Belize, Grand Cayman and Jamaica. Excellent service and some of the best possible prices. Call us today.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1uzSDDhBDFX44n2BYe%2FDQ4K7aW5e9DmtYNWGupkCh%2BVFL7qtLUsiE9MO3t8%2Fbc12bBOWwntxcz2LFsU4g%2BsJtOt3GFNTRtJi7WCA1AI9EJo7jGceQbiolBuJAMMH9NEDhYQaQnaiR0KDxFTSV3UBqJhtNFYmKFR3%2BFcFifeyM4xqlrfuwvNn32uNbzzGLQWqZ6oeS0lA%2Beqokq1ELirZH5vo6T1W87wMjW6l0PK4jmD14N6ue9G4O6ZIGK3fHioZRaal4TjHP57nQKkII51mtoTYLiFp3o8s%2BBcVtc1Hgfyna9esX5Z4Qb36L%2F5forqAJ8lS0%3D&amp;yargs=www.jetawayholidays.com">www.jetawayholidays.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1vMSDDhBSK%2F0YnAevDBtDAjdgtlHdDmesE0jHVEC79S3X3q0lSynrf7u%2FdOx99XRYxCk2%2F83gl8w6Mte0mGNPnuj1HId1cnFQaxFANmkiCttExKDJBdJKp8FwzRvroKqO0vTIGQ2Z3SQZNkJikAo3Sq%2Fg1Lwk8eqZpsVG8j93i8s5vuUAz46EHq3kye3N9PLjoHEzGa4YVqafJm4W8MRJ%2Bc4s%2FmA2MYymgtcd9q4u3oq1YMWgw%2B3STGzp1ClNTS1mrIA2RYzmzzMaL6NvHsyw02WGH3rcJ4sHQY7H2V2h3or%2BRkiAdlt%2F%2FL6cg05B5&amp;yargs=www.resortflamingobeach.com">Costa Rica Vacation Package</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>When visiting Costa Rica for ecotourism, watersports, or canopy tours in national parks, Flamingo Beach Resort offers ideal beach location and amenities to spend the vacation of your dreams.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1vMSDDhBSK%2F0YnAevDBtDAjdgtlHdDmesE0jHVEC79S3X3q0lSynrf7u%2FdOx99XRYxCk2%2F83gl8w6Mte0mGNPnuj1HId1cnFQaxFANmkiCttExKDJBdJKp8FwzRvroKqO0vTIGQ2Z3SQZNkJikAo3Sq%2Fg1Lwk8eqZpsVG8j93i8s5vuUAz46EHq3kye3N9PLjoHEzGa4YVqafJm4W8MRJ%2Bc4s%2FmA2MYymgtcd9q4u3oq1YMWgw%2B3STGzp1ClNTS1mrIA2RYzmzzMaL6NvHsyw02WGH3rcJ4sHQY7H2V2h3or%2BRkiAdlt%2F%2FL6cg05B5&amp;yargs=www.resortflamingobeach.com">www.resortflamingobeach.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1uvSDDfhBPFTo3D4cMCIkMS10y2Y90cTBUUnbHRoHb6iHXKq29S771z%2F9YtYfnW6HO9IpuBsls7z%2FGm5DoaxH7CzORnNmEtoVzrLlSuovrZCGm7t5SGGrbt9qHIhpSS6FBhhb9Mg0UJcTn6qu7L7jUlROEaoKQqrg%2Bf%2F6vG9bXzBC%2BTQrdW7DAWBCNTT3GaIRLSCCtZh3dMv50ZwJpxzD8QrlbMW73fa%2Fo8dxSs61PycQj0cMsMMl5KWTuEXJG2jjGkBg%2Bgu%2FeT9PGzTz8C9g0rWVc8D1TrOf0s%2FJKCNe84v%2Fy9BdvDXj8zA%3D%3D&amp;yargs=www.billbeardcostarica.com">Bill Beard's Adventure Travel Costa Rica</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Book a trip to Costa Rica for scuba diving and adventure-tour packages. Family, individual and group packages. Fill out our online form and a representative will contact you.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1uvSDDfhBPFTo3D4cMCIkMS10y2Y90cTBUUnbHRoHb6iHXKq29S771z%2F9YtYfnW6HO9IpuBsls7z%2FGm5DoaxH7CzORnNmEtoVzrLlSuovrZCGm7t5SGGrbt9qHIhpSS6FBhhb9Mg0UJcTn6qu7L7jUlROEaoKQqrg%2Bf%2F6vG9bXzBC%2BTQrdW7DAWBCNTT3GaIRLSCCtZh3dMv50ZwJpxzD8QrlbMW73fa%2Fo8dxSs61PycQj0cMsMMl5KWTuEXJG2jjGkBg%2Bgu%2FeT9PGzTz8C9g0rWVc8D1TrOf0s%2FJKCNe84v%2Fy9BdvDXj8zA%3D%3D&amp;yargs=www.billbeardcostarica.com">www.billbeardcostarica.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1uwSDDRBDFfz2nC1psGBwOJxxykaHLaPdQTeqLFxqliH3%2B0i2yqr3UzO7Rm%2FY8FLAXRqRzTdVfdJzd0R9ipWsBwxRmAhKNKVp4zuMJdQz325xCgOWDhzUoRxSzGDBhJbycg8tjkrj8jatr9jR3kilHFJU3TXz8%2FF4zh%2B5YEny1KPVophHQzVqceqExCS2Zd14vkDCLuGOBfzmln8yGxqmUyFrTvqurt6KtVClkMPu6Qw1cusOZqRWqasKuEPMUouw28ez63SmwlupsRNs82znxfp837vIU%2BI4Dm9lp%2F8X6K8sGcnmm&amp;yargs=www.sobertraveladventures.com">Sober Travel Adventures</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Alcohol-free vacations for health conscious people who crave adventure-one day at a time. Costa Rica adventure tour packages.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1uwSDDRBDFfz2nC1psGBwOJxxykaHLaPdQTeqLFxqliH3%2B0i2yqr3UzO7Rm%2FY8FLAXRqRzTdVfdJzd0R9ipWsBwxRmAhKNKVp4zuMJdQz325xCgOWDhzUoRxSzGDBhJbycg8tjkrj8jatr9jR3kilHFJU3TXz8%2FF4zh%2B5YEny1KPVophHQzVqceqExCS2Zd14vkDCLuGOBfzmln8yGxqmUyFrTvqurt6KtVClkMPu6Qw1cusOZqRWqasKuEPMUouw28ez63SmwlupsRNs82znxfp837vIU%2BI4Dm9lp%2F8X6K8sGcnmm&amp;yargs=www.sobertraveladventures.com">www.sobertraveladventures.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1PPTDE%2FQydK128NOXSTRkM21C3SMDd8n4KhSuiSW0lQj3%2BgCElUFk8%2B%2FJ78oo%2FNbk6Ju8FtOh5%2B%2BvOJLQLmpwJDBE0i9RDE6qYvFRxsINoam6tvMYYlBESyW7oMKJfxkGWmoaL7qutL%2FjUmiAQbgpCdt7P%2FdHlTr%2FLBpHY0KPpXOYBaEy1pEo40QgtcAd1vOlzcZ9bwD6y0W8upKY2r3dynnqvqqovHJ2%2FJRAul8%2B7HGtuayawiYQbhQtMtHjBfBcU8tuvZbp19Fym%2BE8vrlw%2F7Ar0i%2FJBCNd24v%2Fw9Be%2FCXLvig%3D%3D&amp;yargs=www.costa-rica-villa-rental.com">All-Inclusive Private Villa - Costa Rica</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>A private, all-inclusive villa rental for groups of 6 to 24, located in a safe beach village, close to all tours, pool, full gym and staff. Vacation packages available. Costa Rica.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1PPTDE%2FQydK128NOXSTRkM21C3SMDd8n4KhSuiSW0lQj3%2BgCElUFk8%2B%2FJ78oo%2FNbk6Ju8FtOh5%2B%2BvOJLQLmpwJDBE0i9RDE6qYvFRxsINoam6tvMYYlBESyW7oMKJfxkGWmoaL7qutL%2FjUmiAQbgpCdt7P%2FdHlTr%2FLBpHY0KPpXOYBaEy1pEo40QgtcAd1vOlzcZ9bwD6y0W8upKY2r3dynnqvqqovHJ2%2FJRAul8%2B7HGtuayawiYQbhQtMtHjBfBcU8tuvZbp19Fym%2BE8vrlw%2F7Ar0i%2FJBCNd24v%2Fw9Be%2FCXLvig%3D%3D&amp;yargs=www.costa-rica-villa-rental.com">www.costa-rica-villa-rental.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1uyyDD%2FBCfFVo45gvgedlglI4OW0e5WoRtLShqSOD7%2BdJisqq91GatZnbWdpi9KfXom3msU19rpiMlGauVQLwUxgOUJbN1FBGZBA9YYJQHEANa3GzWaw0YSW9HQ2ElcET%2FKXJyPQVyI4xkgrM%2FD9nIzn3qGqYco%2BKhOnRGByvqbB0lFAfuk1cU5RLoY9X0PL81kF%2BLdL7dzWMEzD%2Fc6w9sdzRNY3526UHSeFoYYtpy3ndAKc2ZOpeYajmjZ87LS6Sh8C%2FQUzeJmubPfjA3du1U5p0Tr2FK4BfSX7E3cJ5G&amp;yargs=www.costaricajust4u.com">Costa Rica Just 4 U Travel Agency</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Costa Rica Just 4 U offers complete itineraries and custom packages for your family vacation or business trip to Costa Rica. Tours, hotels, and transportation available.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1uyyDD%2FBCfFVo45gvgedlglI4OW0e5WoRtLShqSOD7%2BdJisqq91GatZnbWdpi9KfXom3msU19rpiMlGauVQLwUxgOUJbN1FBGZBA9YYJQHEANa3GzWaw0YSW9HQ2ElcET%2FKXJyPQVyI4xkgrM%2FD9nIzn3qGqYco%2BKhOnRGByvqbB0lFAfuk1cU5RLoY9X0PL81kF%2BLdL7dzWMEzD%2Fc6w9sdzRNY3526UHSeFoYYtpy3ndAKc2ZOpeYajmjZ87LS6Sh8C%2FQUzeJmubPfjA3du1U5p0Tr2FK4BfSX7E3cJ5G&amp;yargs=www.costaricajust4u.com">www.costaricajust4u.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1OzTDDhBAlX3wX5Gt1v4PjQoWkEnreXuCNbSxVHEInbG8S609QgvYku7rN87LMyxVXEe432HKQ2UYysW88PLCm60REHlYf8xcdEkaxtDY4gAwT4pgWktd4YrZC4MDAVJ4O1xbFSlDZztIwJb25Q1xmJTL8GVe5tpqbwEAekIH3TXmzH%2FHQzs8yoIPFoPdevGT3YQSNJJAjJtK0yQ1Zh3OY%2FXgWIjCnmn2hktGa475VxTC3itWzFhMPh0lho5a0UzWitTVkHJTmMUXJbePZ9DpjYc1evkaf1rzvFTJ1L34rtBvSX8lJEIbz7%2F830XFAW3g%3D&amp;yargs=www.travel-to-costarica.com">Costa Rica Vacation Packages</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Vacation packages for as low as $400. Whitewater rafting, rainforest canopy and other tours also available. Friendly and bilingual staff.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1OzTDDhBAlX3wX5Gt1v4PjQoWkEnreXuCNbSxVHEInbG8S609QgvYku7rN87LMyxVXEe432HKQ2UYysW88PLCm60REHlYf8xcdEkaxtDY4gAwT4pgWktd4YrZC4MDAVJ4O1xbFSlDZztIwJb25Q1xmJTL8GVe5tpqbwEAekIH3TXmzH%2FHQzs8yoIPFoPdevGT3YQSNJJAjJtK0yQ1Zh3OY%2FXgWIjCnmn2hktGa475VxTC3itWzFhMPh0lho5a0UzWitTVkHJTmMUXJbePZ9DpjYc1evkaf1rzvFTJ1L34rtBvSX8lJEIbz7%2F830XFAW3g%3D&amp;yargs=www.travel-to-costarica.com">www.travel-to-costarica.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1uvTCEhBCFX13KgtBf8eLhRALuuvSKz2iJOIIV7YnKQ4fbiTOkIrFszs18ztuaDNHVx%2BnO7Bbkw2xeGtYTH3vuzgh%2BYEYjAjcMcoqVO3MbAs5NBe6UfzoUy9EFrmdWu6qa%2BEV0t9qhqJyiJTLUBPB%2FwVzViWOyM4zI2uf27PKsPjyGPU%2BmBVComR0Htp%2FW7LgJBFNRlcXpJFC89X0X4zgx%2BftnU2Lm80Gvjri2F7MaK85MJM8vnoK6KbJeKyBy5qu5DUhgDbOZ2pLgOMN%2BLOTZhMNdW69horOhe%2FZteD4m%2FriRABwV%2FgN9GDs3eQ%3D%3D&amp;yargs=www.adventure-life.com">Costa Rica vacation package</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Our fresh approach uses local transport and family-run lodges. Specialists in Costa Rica, we can design your perfect tour or you can join one of our many fixed departure vacation packages.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1uvTCEhBCFX13KgtBf8eLhRALuuvSKz2iJOIIV7YnKQ4fbiTOkIrFszs18ztuaDNHVx%2BnO7Bbkw2xeGtYTH3vuzgh%2BYEYjAjcMcoqVO3MbAs5NBe6UfzoUy9EFrmdWu6qa%2BEV0t9qhqJyiJTLUBPB%2FwVzViWOyM4zI2uf27PKsPjyGPU%2BmBVComR0Htp%2FW7LgJBFNRlcXpJFC89X0X4zgx%2BftnU2Lm80Gvjri2F7MaK85MJM8vnoK6KbJeKyBy5qu5DUhgDbOZ2pLgOMN%2BLOTZhMNdW69horOhe%2FZteD4m%2FriRABwV%2FgN9GDs3eQ%3D%3D&amp;yargs=www.adventure-life.com">www.adventure-life.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1rMTDDhRCK%2F40n5OYp06DW2EFkDdDLXD3TVLiKK5aBqfv%2BpRoYpXB6vdPfe33jze7nPM0w236FWFvCoSUZ2mgJYA4qAI9Cd06RTk5WOiLhV4NKFrjFK5bwoC2k0oDRv6LajKOAH640ieqhn4dzy5941Cw%2BOZAhg8HFGT28keAjqFInaLbptDlFaK3xr0vlXnjy4n1hhcyVm439p18FJs3PPZ0Ql5EXZ0%2BhK61V7dTtlkFuOZxllTZKFPjgSll8uuMvqW8zpKVpRz1SG2r1qvLOJBe68v%2Fj%2BisfBm5taw%3D%3D&amp;yargs=www.casielcielo.com">Costa Rica Rental at Playa Dominical</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Costa Rica bed and breakfast vacation villa at Playa Dominical near Quepos encircled by rainforest and wildlife with beach access is an all inclusive resort for your tropical vacation.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1rMTDDhRCK%2F40n5OYp06DW2EFkDdDLXD3TVLiKK5aBqfv%2BpRoYpXB6vdPfe33jze7nPM0w236FWFvCoSUZ2mgJYA4qAI9Cd06RTk5WOiLhV4NKFrjFK5bwoC2k0oDRv6LajKOAH640ieqhn4dzy5941Cw%2BOZAhg8HFGT28keAjqFInaLbptDlFaK3xr0vlXnjy4n1hhcyVm439p18FJs3PPZ0Ql5EXZ0%2BhK61V7dTtlkFuOZxllTZKFPjgSll8uuMvqW8zpKVpRz1SG2r1qvLOJBe68v%2Fj%2BisfBm5taw%3D%3D&amp;yargs=www.casielcielo.com">www.casielcielo.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1OvTEDhBDlX5cq9ad2LwWxRNiXSj6CmNpYE%2FOEO2F4kQ57hAdiTpnbZvmXNYwtWoiUvv3aIizQV05Z4SrirJ0AxB8Jgyd8SAyCbr0XrVmp4mchtf5IIpVrbgDf7MZ%2FvcE2Fm1oVLT%2F1k8ofenoQnu3oJS8nYFzv51aAxV4KzylFc4ztrIkX%2FKeJ%2FM0i%2FnnYwONroWGG%2BJMvUlDhpFFKylqrM8P7mHII1SjN3YBYEUqB55tpgpSWFRLS49WXvH360zlIBg2t9d8yW9Hv5CsRZsuf%2F5fTcxgMW0%3D&amp;yargs=www.aaatours.net">Triple A Tours &amp; Travel - Costa Rica</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Complete information and reservations on one day tours, multiday tours, complete packages, custom packages, honeymoons, hotels, tours, car rental and more.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1OvTEDhBDlX5cq9ad2LwWxRNiXSj6CmNpYE%2FOEO2F4kQ57hAdiTpnbZvmXNYwtWoiUvv3aIizQV05Z4SrirJ0AxB8Jgyd8SAyCbr0XrVmp4mchtf5IIpVrbgDf7MZ%2FvcE2Fm1oVLT%2F1k8ofenoQnu3oJS8nYFzv51aAxV4KzylFc4ztrIkX%2FKeJ%2FM0i%2FnnYwONroWGG%2BJMvUlDhpFFKylqrM8P7mHII1SjN3YBYEUqB55tpgpSWFRLS49WXvH360zlIBg2t9d8yW9Hv5CsRZsuf%2F5fTcxgMW0%3D&amp;yargs=www.aaatours.net">www.aaatours.net</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1vPSDDhhCK%2F0YnMOuGHyGBidgtlPdDQugWrbXFECn9R3X3q0hSyvGP3h7057be92H0YTXTXEexhsSQyhnkoAoJ84I1lhxQPb2Y7FPdVWucC2LbsH9sl%2Bkok94VgbyVnFG%2FqaUjnYZUaIQvjBTuq%2FNnP%2BIDBg5lBnuzQvdWfGTofGfWiRUwybUt%2BSKYGMy5X6%2FhxE80xp8pzRVjXdBt8aKoWHfoLfswInl46RQyXmpZUyBLAYvCcqeYGiGi7x7POdNhzM%2BlriPErWtnPlTre%2FRK8iZEV9hS%2F%2Fi%2BhSYBb%2BFA&amp;yargs=www.welinktravel.com">Your Costa Rica Vacation Starts Here</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Find the Costa Rica travel packages and vacation deals of your dreams right here. WeLinkTravel brings you the travel deals and vacation packages you've been wishing for. Stop by now.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1vPSDDhhCK%2F0YnMOuGHyGBidgtlPdDQugWrbXFECn9R3X3q0hSyvGP3h7057be92H0YTXTXEexhsSQyhnkoAoJ84I1lhxQPb2Y7FPdVWucC2LbsH9sl%2Bkok94VgbyVnFG%2FqaUjnYZUaIQvjBTuq%2FNnP%2BIDBg5lBnuzQvdWfGTofGfWiRUwybUt%2BSKYGMy5X6%2FhxE80xp8pzRVjXdBt8aKoWHfoLfswInl46RQyXmpZUyBLAYvCcqeYGiGi7x7POdNhzM%2BlriPErWtnPlTre%2FRK8iZEV9hS%2F%2Fi%2BhSYBb%2BFA&amp;yargs=www.welinktravel.com">www.welinktravel.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakW1rTTDDhgxK%2F%2FUvkCUj%2BeJxGYOSWU9CYyui91642muZJQTt7%2Fo656MtnzDpZO9BaStues7mmFc3lB9DiDnL4fCijerov2s1wepIeYw%2BNYIn5QcNH9OaQx%2BErBwK%2Fvvxraysn1RObWSTYBQZ2twjJTOoNRySUhxQsq13gmSYwV30edpPzzJVeQ01tONoqOycdwYSXp9UxJzwVAiA0ZEFv4FwnKtNluQoKyx769Pla3zjibTb5wwVgkGiqJcy03m61kMmSSi435FMjsN2iuH0FP9DoyPV%2F%2FHdNurqxwcx23Iknc04wlKOUyzR2jH1gba9KNK8a7cBhx%2FQMQv7jYTl26QibljXEtz4IfLchKT4L%2F8L9KQb%2BI8%3D&amp;yargs=www.skyauction.com">SkyAuction.com: Bid on Costa Rica</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Costa Rica travel auctions start at just $1. Visit Skyauction for huge savings on airline tickets, hotel rooms, cruises, all-inclusive island getaways, safari adventures and more.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakW1rTTDDhgxK%2F%2FUvkCUj%2BeJxGYOSWU9CYyui91642muZJQTt7%2Fo656MtnzDpZO9BaStues7mmFc3lB9DiDnL4fCijerov2s1wepIeYw%2BNYIn5QcNH9OaQx%2BErBwK%2Fvvxraysn1RObWSTYBQZ2twjJTOoNRySUhxQsq13gmSYwV30edpPzzJVeQ01tONoqOycdwYSXp9UxJzwVAiA0ZEFv4FwnKtNluQoKyx769Pla3zjibTb5wwVgkGiqJcy03m61kMmSSi435FMjsN2iuH0FP9DoyPV%2F%2FHdNurqxwcx23Iknc04wlKOUyzR2jH1gba9KNK8a7cBhx%2FQMQv7jYTl26QibljXEtz4IfLchKT4L%2F8L9KQb%2BI8%3D&amp;yargs=www.skyauction.com">www.skyauction.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1rPTDD%2FRBZKy2qLubLZyDWa4qQJ0MtoPciqE0VVyUNkvf5lbVilk3o9wd97muNu7LDH%2FtW1JhYNuatOdWToy71Pf%2Bgx6ifk%2FdpCYYMiWlZCLEM4gSByAGy%2BWypAQVu%2B7VqF7ZFYLZJL%2Bsio94qBFN54KN%2FhLgJtoA12lV9ivGmyrn72rwjT88hT2EJUEWqbs9D8zsJ1dELPZJRouDpYZA4%2BLw7t8rT93lzJc2Y9KC6h82aahIpM5atLEhPHqESCygF5DYHYEkVJzOSWkFsHSqyB57MP%2FPozU2FlaVHPNjtSvUy8oqIV2HF%2F6XoL2AbeYLX&amp;yargs=www.your-costa-rica-connection.com">Costa Rica Vacation Package</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Your Costa Rica Connection is dedicated to providing you with the vacation of a lifetime in beautiful and exotic Costa Rica.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1rPTDD%2FRBZKy2qLubLZyDWa4qQJ0MtoPciqE0VVyUNkvf5lbVilk3o9wd97muNu7LDH%2FtW1JhYNuatOdWToy71Pf%2Bgx6ifk%2FdpCYYMiWlZCLEM4gSByAGy%2BWypAQVu%2B7VqF7ZFYLZJL%2Bsio94qBFN54KN%2FhLgJtoA12lV9ivGmyrn72rwjT88hT2EJUEWqbs9D8zsJ1dELPZJRouDpYZA4%2BLw7t8rT93lzJc2Y9KC6h82aahIpM5atLEhPHqESCygF5DYHYEkVJzOSWkFsHSqyB57MP%2FPozU2FlaVHPNjtSvUy8oqIV2HF%2F6XoL2AbeYLX&amp;yargs=www.your-costa-rica-connection.com">www.your-costa-rica-connection.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1vMSDDhRCK%2F0YnbOuGDMGBVOCWynuhIXSLVmKaiBf%2BpWL7qpJUsoQW3e4fe77vwzc663T5kw928wmOs4M2WLQW%2BB%2FFNolt1ViUAHyMXPesNgqk9D1A2rTHB9ZjMNnhl5SApPeYoKitpdAQCXHYfzH5VrCMjEZxYTuTnvdXKTnnKEDlSYHL2tyR0LYLUQdJohKSokFLcdLqoV8yib8%2FRS%2F72FUnq7Vzon3RWnJiJ7N48VDKV3W8N0DmjNbCdvyQlBTBs4clvPFLzJ9WmG8Kex6P%2BRvSaOsU5Z0Qb8uJ%2Fy7RX8YPdiDf&amp;yargs=www.adventureincostarica.com">Costa Rica Vacation packages by ACR</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Adventure in Costa Rica offers great vacation packages to our country for individuals and groups.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1vMSDDhRCK%2F0YnbOuGDMGBVOCWynuhIXSLVmKaiBf%2BpWL7qpJUsoQW3e4fe77vwzc663T5kw928wmOs4M2WLQW%2BB%2FFNolt1ViUAHyMXPesNgqk9D1A2rTHB9ZjMNnhl5SApPeYoKitpdAQCXHYfzH5VrCMjEZxYTuTnvdXKTnnKEDlSYHL2tyR0LYLUQdJohKSokFLcdLqoV8yib8%2FRS%2F72FUnq7Vzon3RWnJiJ7N48VDKV3W8N0DmjNbCdvyQlBTBs4clvPFLzJ9WmG8Kex6P%2BRvSaOsU5Z0Qb8uJ%2Fy7RX8YPdiDf&amp;yargs=www.adventureincostarica.com">www.adventureincostarica.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakFVvPSDDRRSK%2F7YnD1oR86AzxiqUrUMt6PdahaopU2OWIO%2F6SYsorYhsvcP3Rwj25bsv7%2BApjDL1tYr2XhNQhlf4ggrQNqsSQCmnSTjAShPr5sjayvZMdE4Zujtp61xX9lY0nOYlaiutoA4AEbSh%2FBUsRez200hCeMH%2Baz5fddxQ0PvOAxvYofVOXGQNa3PvCS8zUVUl0kszwZ59fz%2FFiZ5ptH5jncrC%2FaP6znBVqxYtBTcmJE%2BOHqpZNea1lbIEyWgRyZpDoIYNnTkuJ4z7P5%2BMzEaFI4j73A00Z%2Fslcykiaz%2FRFAmzaODYeD9yoMA%3D&amp;yargs=www.ubid.com">Bid on Costa Rica Vacations at uBid.com</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>With uBid travel auctions, you can afford your dream vacation! Cruises, resort packages and international travel are available at some of the lowest prices anywhere! Visit uBid.com today!</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakFVvPSDDRRSK%2F7YnD1oR86AzxiqUrUMt6PdahaopU2OWIO%2F6SYsorYhsvcP3Rwj25bsv7%2BApjDL1tYr2XhNQhlf4ggrQNqsSQCmnSTjAShPr5sjayvZMdE4Zujtp61xX9lY0nOYlaiutoA4AEbSh%2FBUsRez200hCeMH%2Baz5fddxQ0PvOAxvYofVOXGQNa3PvCS8zUVUl0kszwZ59fz%2FFiZ5ptH5jncrC%2FaP6znBVqxYtBTcmJE%2BOHqpZNea1lbIEyWgRyZpDoIYNnTkuJ4z7P5%2BMzEaFI4j73A00Z%2Fslcykiaz%2FRFAmzaODYeD9yoMA%3D&amp;yargs=www.ubid.com">www.ubid.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1uyzCD%2FBAuFZHx%2BNo%2BARVYVJg9QqkErlFjkbUobUq7avqJpfeo0JSKrT1ndmZn6%2BfMltRe%2BcU7sa0rcaIsNmnw1lQ7Gvg8mH5phx7nrtc26Sa4jJtX%2BXc%2Fg7u93A%2FsbKWBnwgWxcJCB9IEzyKyCyt4lJHCrLbVNcJYrbi5xf6inkBABb6LAROMGYT%2FpzG%2FSw4VmqU1YozIUs2%2FfN4C9PUuxbRykPOcjBpB8yFGLII%2BB8wILxlsQCwmrk4G%2B1laP2d2haohUmRd%2Bn0NjeLJVm31mhD2dpKUsRRBlBZwtBBHynvbtGHRN3Co3JyjNHOPXTbX7zOwxrQXLRvqq8oIEI3TXf4P0F%2BdGYI%3D&amp;yargs=www.nwaworldvacations.com">Costa Rica Vacation Packages</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Northwest Airlines WorldVacations offers incredible air and hotel vacation packages to Costa Rica, Mexico, the Caribbean, Hawaii, Florida, Las Vegas, Europe, Asia and more.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1uyzCD%2FBAuFZHx%2BNo%2BARVYVJg9QqkErlFjkbUobUq7avqJpfeo0JSKrT1ndmZn6%2BfMltRe%2BcU7sa0rcaIsNmnw1lQ7Gvg8mH5phx7nrtc26Sa4jJtX%2BXc%2Fg7u93A%2FsbKWBnwgWxcJCB9IEzyKyCyt4lJHCrLbVNcJYrbi5xf6inkBABb6LAROMGYT%2FpzG%2FSw4VmqU1YozIUs2%2FfN4C9PUuxbRykPOcjBpB8yFGLII%2BB8wILxlsQCwmrk4G%2B1laP2d2haohUmRd%2Bn0NjeLJVm31mhD2dpKUsRRBlBZwtBBHynvbtGHRN3Co3JyjNHOPXTbX7zOwxrQXLRvqq8oIEI3TXf4P0F%2BdGYI%3D&amp;yargs=www.nwaworldvacations.com">www.nwaworldvacations.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1vOyDD%2FhCeK90YaeNge%2BxwykShlkR7aggdUAFw6kcvv6nBSyrxvbvute%2FJbNRMJD6Nc0l%2BdTfBN5VqEvx5YsbToKXXpm3%2BZD2kFgYloigwBJQlRjERioB28YZPfdAZ7JFihonxJL3RiYtwGBKcxoNC%2FDERJfQdtJznI1OCDtbLr727CRsOZQp7o7w3TSmiUD9rsc9EiFB2kmuiOlFUzvxeG%2FXlafu82pKkx1mqT%2Blh9aeq6v9yoes4ih1Tx1U2GrNai3oAQEgVJzOSWkFsHSqyZ55nP3n0uVKwuktWWshQ7jeov5QoQhvOf%2F0%2FQUSJ%2FH0%3D&amp;yargs=www.escortedsouthamericatours.com">Costa Rica Vacation Packages</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Choose from over 50 itineraries to Costa Rica including specialty packages for family travel and honeymooners.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1vOyDD%2FhCeK90YaeNge%2BxwykShlkR7aggdUAFw6kcvv6nBSyrxvbvute%2FJbNRMJD6Nc0l%2BdTfBN5VqEvx5YsbToKXXpm3%2BZD2kFgYloigwBJQlRjERioB28YZPfdAZ7JFihonxJL3RiYtwGBKcxoNC%2FDERJfQdtJznI1OCDtbLr727CRsOZQp7o7w3TSmiUD9rsc9EiFB2kmuiOlFUzvxeG%2FXlafu82pKkx1mqT%2Blh9aeq6v9yoes4ih1Tx1U2GrNai3oAQEgVJzOSWkFsHSqyZ55nP3n0uVKwuktWWshQ7jeov5QoQhvOf%2F0%2FQUSJ%2FH0%3D&amp;yargs=www.escortedsouthamericatours.com">www.escortedsouthamericatours.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1uyyDD%2FBBfFdHCYeUcwOVQjthblL0OmEeWkDE2cAT8pIl9qt3Usq09Z3ZmZ1pnBZO9E08baDMemMQmYJeTbumJwuz8tf6Mq1UhtOIdLnA3gcWYn6DKI5aBwggdWYEJQmulIaOz2b5CtoRAYTi21WZvT6%2BQ7AIkR%2B0QlEwTzXkVGS9%2FATGKG47rRlJVST%2B3N5s1ezFy67CkCXCCgdE%2BS4Igu%2FaDinMQRMvSDRPeuDkD0zVo8bq1JkmLXhUv6W71YIoqtSruZT8I3f7iTZBVlViJIMlLuA4IpCoE0XVpybB4qs709Gei8YZyyWGTGOUlpnZRXgr%2B6IH6V4L%2FAb6WJCl9&amp;yargs=www.respond.com">Customized Costa Rican Vacation Packages</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Submit one request-for-quote and within hours get e-mailed packages from up to five local certified travel agents. Free service.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1uyyDD%2FBBfFdHCYeUcwOVQjthblL0OmEeWkDE2cAT8pIl9qt3Usq09Z3ZmZ1pnBZO9E08baDMemMQmYJeTbumJwuz8tf6Mq1UhtOIdLnA3gcWYn6DKI5aBwggdWYEJQmulIaOz2b5CtoRAYTi21WZvT6%2BQ7AIkR%2B0QlEwTzXkVGS9%2FATGKG47rRlJVST%2B3N5s1ezFy67CkCXCCgdE%2BS4Igu%2FaDinMQRMvSDRPeuDkD0zVo8bq1JkmLXhUv6W71YIoqtSruZT8I3f7iTZBVlViJIMlLuA4IpCoE0XVpybB4qs709Gei8YZyyWGTGOUlpnZRXgr%2B6IH6V4L%2FAb6WJCl9&amp;yargs=www.respond.com">www.respond.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1uzSDDhBDFX44nYtZsfhwOKCxuUvQ5ER4SjBTUQLvlEuvtVWKllXXuvmfdmR77vPbiho2z09NTT5eIjVxJyFAMHaHoYID51oFlIBmI7pU2sfDM1UE%2FCnPaGJFrqdCWjPUO0%2FRATX%2BAuXWRZoMzjFdCttsPeV6fHUJG8wmAC9JujYGrPVFGDpSjESUMXByoIhbzz0L0xs5%2BOTdJYufFmw%2B68XsKTTbO6w8JbERzcPlLXLS1vMWA5RIe0dASppJ9pcGCUKfNXmX1Vrbp7t720466z24VU0O9Bv68ofLsFf8DfXghdnE%3D&amp;yargs=www.whitesandweddings.net">WhiteSand Vacation Package</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Have your dream vacation or wedding on the pristine white sand beaches of Costa Rica.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1uzSDDhBDFX44nYtZsfhwOKCxuUvQ5ER4SjBTUQLvlEuvtVWKllXXuvmfdmR77vPbiho2z09NTT5eIjVxJyFAMHaHoYID51oFlIBmI7pU2sfDM1UE%2FCnPaGJFrqdCWjPUO0%2FRATX%2BAuXWRZoMzjFdCttsPeV6fHUJG8wmAC9JujYGrPVFGDpSjESUMXByoIhbzz0L0xs5%2BOTdJYufFmw%2B68XsKTTbO6w8JbERzcPlLXLS1vMWA5RIe0dASppJ9pcGCUKfNXmX1Vrbp7t720466z24VU0O9Bv68ofLsFf8DfXghdnE%3D&amp;yargs=www.whitesandweddings.net">www.whitesandweddings.net</a></font><br><br>
+
+
+</ul>
+          </td>
+        </tr>
+      </table>
+
+    </td>
+				<TD style="padding:1px solid #E8E8E8"> 
+						
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr> 
+								
+          <td bgcolor="#CCCCFF"> <font color="#990000" size="2" face="Verdana, Arial, Helvetica, sans-serif"> 
+            <b>Related Searches</b> </font> </td>
+							</tr>
+						</table>
+   
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Zomba&t=r&chnl=2 '>Zomba</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Windhoek&t=r&chnl=2 '>Windhoek</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Vocation&t=r&chnl=2 '>Vocation</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Travel to honduras&t=r&chnl=2 '>Travel to honduras</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Travel to ecuador&t=r&chnl=2 '>Travel to ecuador</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=South american travel&t=r&chnl=2 '>South american travel</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=San pedro sula&t=r&chnl=2 '>San pedro sula</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Punta del este&t=r&chnl=2 '>Punta del este</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Punta arena&t=r&chnl=2 '>Punta arena</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Peru vacation&t=r&chnl=2 '>Peru vacation</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Peru tour&t=r&chnl=2 '>Peru tour</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Nigeria&t=r&chnl=2 '>Nigeria</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=National park of costa rica&t=r&chnl=2 '>National park of costa rica</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Loreto mexico&t=r&chnl=2 '>Loreto mexico</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Lima peru&t=r&chnl=2 '>Lima peru</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Job title&t=r&chnl=2 '>Job title</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Costa rico&t=r&chnl=2 '>Costa rico</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Costa rica vacation&t=r&chnl=2 '>Costa rica vacation</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Costa rica ecotourism&t=r&chnl=2 '>Costa rica ecotourism</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Costa rica canopy tour&t=r&chnl=2 '>Costa rica canopy tour</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Costa rica&t=r&chnl=2 '>Costa rica</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Costa allegra&t=r&chnl=2 '>Costa allegra</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Carnival in rio&t=r&chnl=2 '>Carnival in rio</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Career testing&t=r&chnl=2 '>Career testing</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Career inventory&t=r&chnl=2 '>Career inventory</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Career advice&t=r&chnl=2 '>Career advice</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Caracas venezuela&t=r&chnl=2 '>Caracas venezuela</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Brazil vacation package&t=r&chnl=2 '>Brazil vacation package</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Become a travel agent&t=r&chnl=2 '>Become a travel agent</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Amazon travel&t=r&chnl=2 '>Amazon travel</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Amazon river&t=r&chnl=2 '>Amazon river</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=African tour&t=r&chnl=2 '>African tour</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=African safari vacation&t=r&chnl=2 '>African safari vacation</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=African safari tour&t=r&chnl=2 '>African safari tour</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Africa vacation&t=r&chnl=2 '>Africa vacation</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href="mchnl.asp?keywords=Costa&t=r&chnl=2">Costa</a></font><br>
+
+
+      				</td>
+			</tr>
+		</table>
+		</body>
+		</html>

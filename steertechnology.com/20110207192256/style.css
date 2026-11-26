@@ -1,0 +1,110 @@
+@charset "utf-8";
+/* CSS Document for Steer Technology */
+
+body {font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px; margin: 0px; padding: 0px; background-color: #000; color: #333;}
+	
+img {border: none;margin: 0px;padding: 0px;}
+p {margin:0 0 0 10px; padding:0;}
+
+.left_img {float:left; padding:4px;}
+.right_img {float:right; padding:4px;}
+
+ul {margin:0;padding:0;	display:block;border:0;}
+li {margin:0; padding:3px 8px; list-style:none; border:0;}
+
+a:link {  text-decoration:none;  color:#cc6633; }
+a:visited {	text-decoration:none;  color:#cc6633; }
+a:hover { color:#cccc00; }
+a:active {text-decoration: none;color:#cc6633;}
+
+.lowernav a:link {  text-decoration:none;  color:#000; }
+.lowernav a:visited {	text-decoration:none;  color:#000;}
+.lowernav a:hover { text-decoration:underline; }
+.lowernav a:active {text-decoration: none;color:#000;}
+
+.topcontent a:link { text-decoration:none; padding:0 0 0 3px;  color: #000; background-color:#CCC;}
+.topcontent a:visited {text-decoration:none; padding:0 0 0 3px;  color:#000; background-color:#CCC; }
+.topcontent a:hover { color:#FFF; padding:0 0 0 10px; background-color:#CCC; }
+.topcontent a:active {text-decoration: none;color:#000; padding:0 0 0 3px; background-color:#CCC;  }
+
+h1 {font-size: 13px; margin: 5px 15px 4px 15px; color:#900; font-weight: bold;
+	width: auto; text-decoration: underline;}
+h2 {font-size: 11px; margin: 0; padding: 4px 0 10px 10px; color: #900; text-decoration: underline; text-transform:uppercase;}
+h3 {font-size: 12px; margin: 10px 0 10px 0; color:#3399cc; height: 15px; font-weight: bold;
+	width: auto; text-decoration: underline;}
+h4 {font-size: 12px; margin: 0 0 10px 10px; color:#F90; font-weight: bold;
+	width: auto; text-decoration: underline;}
+
+
+#wrappage {width:950px; height:100% auto; margin:0; padding:0; position:relative; left:50%; margin-left:-475px;}
+
+#wrap_nav {width:950px; height:40px; float:left; margin:0; background-image:url(images/index_01.jpg); background-repeat:no-repeat; float:left; }
+
+/*  Navigation  */
+#nav {height: 19px; font-size:11px; font-weight:bold; padding: 15px 0 6px 10px;}
+#nav ul {float: left;list-style: none;	width: 900px; text-transform: uppercase; display: inline;}
+#nav ul li {display: inline; margin:0;}
+#nav ul li a {margin: 0; padding: 0 5px; text-transform: uppercase;	text-decoration: none; color: #FFF;}
+#nav ul li a:hover, #nav ul li a:active {color: #FC6; background: none;	border: none;}
+#nav ul li#current a {color: #FC0;	}
+
+#wrap_title {width:950px; height:82px; margin:0; padding:0; float:left;}
+
+#wrap_search {width:950px; height:91px; float:left; margin:0;}
+#s_area {width:380px; height:91px; float:left; margin:0; padding:0; background-image:url(images/index_12.jpg); background-repeat:no-repeat;}
+#right_imgs {width:570px; height:91px; float:left; margin:0;}
+
+#wrap_google {width:950px; height:117px; float:left; margin:0;}
+#ads_area {width:718px; height:117px; float:left; padding:0; background-image:url(images/google_ads.jpg); background-repeat:no-repeat;}
+#subtitle {width:232px; height:117px; float:left; margin:0;}
+.content_ad_1 {width:167px;	height:auto; padding:5px; float: left; border-right: 1px dashed #CCCCCC;}
+.content_ad_2 {width:167px;	height:auto; padding:5px; float: left;}
+
+#maincontent {width:950px; height: auto; margin:0px; padding:0px; float:left; background-color:#FFF;}
+#col_1 {width:738px; height:auto; margin:0; float:left;}
+
+#left_content{width:287px; height:673px; margin:0; padding:10px 10px 5px 12px; float:left; overflow:auto;}
+#middle_content {width:122px; height:695px; margin:0; padding:0 0 0 0; float:left;}
+
+#right_content{width:278px; height:673px; margin:0; padding:10px 10px 5px 12px; float:left; overflow:auto;}
+
+#techno_news3 {width:738px; height:399px; margin:0; padding:0; float: left; background-color:#FFF; border-top:1px dashed #999;}
+#sidecontent_2 {width:212px; height:400px; margin:0; padding:0; float: left; border-left:1px dashed #999; background-color:# CCC;}
+#btm_cont_left{width:228px; height:400px; margin:0; padding:10px 0 10px 15px ; float:left; overflow:auto; border-right:1px  dashed #999;}
+#btm_cont_middle{width:205px; height:400px; margin:0; padding:10px 15px 10px 10px; float:left; overflow:auto; border-right:1px  dashed #999;}
+#btm_cont_right{width:228px; height:400px; margin:0; padding:10px 15px 10px 10px; float:left; overflow:auto; border-right:1px  dashed #999;}
+
+#col_2 {width:211px; height:680px; margin:0; padding:0; float:left; position:relative; border-left:1px dashed #999;}
+#diduknow {width:208px; height:auto; margin:0;}
+#reviews {width:212px; height:auto; margin:0;}
+
+#other_pages {width:950px; height:auto; margin:0; float:left;}
+#n_feeds {width:425px; height:680px; margin:0 0 5px 0; padding:10px 15px; float:left; overflow:auto;}
+#n_links {width:449px; height:675px; margin:0 0 5px 0; padding:10px 15px; float:left; overflow:auto; border-right:1px dashed #999;}
+
+#world_news {width:950px; height:200px; margin:0; padding:0; float: left;}
+#left_btm_imgs{ width:155px; height:200px; margin:0; padding:0; float:left;}
+#applet {width:71px; height:200px; margin:0; float:left;}
+#tools_list{width:724px; height:200px; margin:0; float:left; background-image:url(images/index_40.jpg); background-repeat:no-repeat; }
+
+#bandwidth {height: auto; color: #000; margin-top: 10px; font-style: 10px;}
+.url {font-size:9px; color:#999;}
+
+#footer {width:950px; height:30px; color: #cc6633; font-size:10px; font-weight:bold; float: left; text-align: center; clear:both;	position:relative; padding-top: 10px; background-color: #FFF; border-top:1px dashed #CCC;}
+
+.scroll{scrollbar-face-color: #FFF;	scrollbar-shadow-color: #FFF; scrollbar-highlight-color: #FFF; scrollbar-3dlight-color: #FFF;	scrollbar-darkshadow-color:#FFF; scrollbar-track-color:#FFF; scrollbar-arrow-color:#ffcc33; background-color: #FFF;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

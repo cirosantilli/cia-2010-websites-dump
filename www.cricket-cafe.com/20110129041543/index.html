@@ -1,0 +1,140 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Cricket Cafe</title>
+
+<script src="http://www.google.com/jsapi/?key=notsupplied-wizard"
+	      type="text/javascript"></script>
+
+<script type="text/javascript" src="feedscripts.js"></script>
+
+<script type="text/javascript">
+	google.load("feeds", "1");
+</script>
+
+<script>
+  google.setOnLoadCallback(loadCricket);
+  google.setOnLoadCallback(loadICC);
+  google.setOnLoadCallback(loadIntlCricket);
+ </script>
+
+<link href="cricket.css" rel="stylesheet" type="text/css" />
+<link href="gfeed.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+<div id="container">
+<div id="nav">
+	<ul>
+		<li><a href="index.html" target="_parent">Homepage</a> ::</li>
+        <li><a href="intlnews.html" target="contentarea">International Cricket News</a> ::</li>
+        <li><a href="players.html" target="contentarea">Players</a> ::</li>
+		<li><a href="matches.html" target="contentarea">Matches</a> ::</li>
+        <li><a href="blogs.html" target="contentarea">Blogs</a> ::</li>
+        <li><a href="grounds.html" target="contentarea">Famous Grounds</a></li>
+	</ul>
+</div><!--end nav-->
+<div id="mainpg">
+
+<div id="left">
+ 	<img src="images/hd1.jpg" align="top" /><img src="images/hd2.jpg" align="top" /><br />
+ 	<img src="images/leftbk.jpg" align="top" /><img src="images/middle.jpg" align="top" />
+ 	<div class="box">
+       <div id="content">
+          <iframe name="contentarea" src="news.html" width="420" height="500" allowTransparency frameborder="0" scrolling="auto"></iframe>
+       </div>
+     </div><!--class box-->
+	<br class="clearfloat" />
+
+     <div class="box">
+     <h2>Popular Cricket Links</h2>
+
+     <ul id="poplinks" class="col1">
+     	 <li><a href="http://icc-cricket.yahoo.net/"><img src="images/icc.jpg" border="0" /><br />International Cricket Council</a><br>
+    The official site of cricket's world governing body. Includes ICC
+    members, rules and regulations, press releases and development
+    programmes.</li>
+
+      <li><a href="http://www.cricinfo.com/ci/engine/current/match/scores/live.html"><img src="images/cricinfo.gif" border="0" /><br />Live Cricket Scores | Ball by Ball coverage | Cricinfo.com</a><br>
+    Live Cricket Scores and commentary as covered by Cricinfo.</li>
+
+      <li><a href="http://www.cricket20.com/" target="_blank"><img src="images/cricket20.gif" border="0" /><br />cricket20 :: The Home of Twenty20 Cricket</a><br />
+    cricket20 is the home of Twenty20 cricket, the site includes news, articles, match reports, batting and bowling stats and articles written by players.</li>
+
+      <li><a href="http://www.cricbuzz.com/"><img src="images/cricbuzz.gif" border="0" /><br />Cricbuzz.com</a><br>
+    Blazing fast live cricket score, commentary at par with live action, Indian Premier League, IPL</li>
+
+      <li><a href="http://www.bbc.co.uk/news/sport2/hi/cricket/default.stm"><img src="images/bbcsport.jpg" border="0" /><br />BBC
+    SPORT | Cricket</a><br>
+    The latest BBC Cricket news plus blogs, analysis, fixtures, scorecards, results, audio and video.</li>
+
+	 </ul>
+
+      <ul class="col2">
+        <li><a href="http://cricket.yahoo.com/"><img src="images/yahoo_cricket.gif" border="0" /><br />Yahoo!India Cricket</a><br />
+        Live cricket scores, news, and matches.</li>
+
+      <li><a href="http://www.cricket365.com/"><img src="images/cricket365.gif" border="0" /><br />Cricket365 Home</a><br>
+        Cricket365 - Cricket365 brings you the latest Cricket news from around the World. View live scores, read experts blogs and see fixtures for every game</li>
+
+      <li><a href="http://www.action8cricket.com/"><img src="images/action8cricket.jpg" border="0" /><br />Watch Live Cricket. Free Streaming Cricket TV with Live Online Feeds</a><br>
+        Watch live cricket online on your pc.</li>
+
+      <li><a href="http://cricketnext.in.com/"><img src="images/cricketnext.jpg" border="0" /><br />India cricket : Live Cricket Scores, Cricket News &amp; Updates ...</a><br>
+        India live cricket scores, commentary, statistics, match analysis with 24X7 online coverage of cricket. Latest cricket news, vidoes, ...</li>
+
+        <li><a href="http://www.clt20.com/index.htm" target="_blank"><img src="images/clt20_com.jpg" border="0" /></a></li>
+      </ul>
+	 </div><!--end box-->
+</div><!--end left-->
+
+<div id="right">
+  <ul id="ads">
+	<li><a href="http://www.crickeynews.com/"><img src="images/logo_crickeynews.jpg" border="0"/></a></li>
+	<li><a href="http://icc-cricket.yahoo.net/events_and_awards/CWC/index.php"><img src="images/icc_cricket_wc2011.gif" border="0"/></a></li>
+  </ul>
+	<h2 class="box">Cricket Headlines</h2>
+
+  	<div id="news" class="box">Loading Cricket News...please wait</div>
+    <br />
+
+	<div class="imgcenter">
+		<object type="application/x-shockwave-flash" data="http://www.widgets.cricinfo.com/o/482d7c9bdbd9105b/4ad6863bd1eb81b3/482d7c9bdbd9105b/abd22fcc" id="W482d7c9bdbd9105b4ad6863bd1eb81b3" width="300" height="250"><param name="movie" value="http://www.widgets.cricinfo.com/o/482d7c9bdbd9105b/4ad6863bd1eb81b3/482d7c9bdbd9105b/abd22fcc" /><param name="wmode" value="transparent" /><param name="allowNetworking" value="all" /><param name="allowScriptAccess" value="always" /></object>
+      </div><!--end imgcenter-->
+    </div><!--end news-->
+	<br />
+	<div id="icc" class="box">Loading ICC News...please wait</div>
+	<br />
+	<p class="imgcenter"><a href="http://www.cricketlovers.com" target="_blank"><img src="images/cricketlovers_com.jpg" border="0" /></a></p>
+	<br />
+	 <div id="cricketnext" class="box">
+	<h2>Cricket Photogallery</h2>
+	<h3>Cricketnext.com</h3>
+         <script language="JavaScript" src="http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fcricketnext.in.com%2Fxml%2Fwideangle.xml&amp;chan=n&amp;num=3&amp;targ=y&amp;html=a" type="text/javascript"></script>
+
+        <noscript>
+        <a href="http://www.feed2js.org//feed2js.php?src=http%3A%2F%2Fcricketnext.in.com%2Fxml%2Fwideangle.xml&amp;chan=n&amp;num=3&amp;targ=y&amp;html=y">View RSS feed</a>
+        </noscript>
+	 </div><!--end cricketnext-->
+
+	<br />
+
+
+
+
+	    <div id="applet" class="imgcenter">
+        <APPLET archive="news.jar" code="vjgp.wic.anhq.irzj" width=150 height=90 mayscript/></APPLET>
+        </div>
+
+
+
+
+
+
+</div><!--end right-->
+
+<div id="footer"></div>
+</div>
+</body>
+</html>

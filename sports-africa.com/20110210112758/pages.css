@@ -1,0 +1,77 @@
+body {
+	margin: 3px 0;
+	padding: 0;
+	background: #ffffff;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #000000;
+}
+
+h1 {
+	margin: 0;
+	padding: 0px 0 0px 8px;
+	color: #333333;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+}
+
+p {
+	margin: 12px 0 0 0;
+	padding: 0;
+}
+
+ul {
+	margin: 0 0 1.5em 1.5em;
+	line-height: 1.5em;
+	list-style: none;
+}
+
+a:link {
+	color: #0033ff;
+	text-decoration: none;
+}
+
+a:visited {
+	color: #666666;
+	text-decoration: none;
+}
+
+a:hover, a:active {
+	color: #0033ff;
+	text-decoration: underline;
+}	
+
+img {
+	border: 1px solid #cccccc;
+}
+
+img.left {
+	float: left;
+	margin: 0 20px 5px 5px;
+}
+
+img.right {
+	float: right;
+	margin: 0 10px 0 5px;
+}
+
+/* Page Content */
+
+#content {
+	float: left;
+	width: 482px;
+	margin: 0 5px 0 5px;
+	padding: 0;
+}
+
+/* Feed */
+
+.rss-item  {
+	color: #000000;
+	font-size: 12px;
+  	font-weight : normal;
+  	list-style: none;
+  	margin: 0 5px 15px -5px;
+	padding: 0;
+}

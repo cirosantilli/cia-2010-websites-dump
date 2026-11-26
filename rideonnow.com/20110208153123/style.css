@@ -1,0 +1,78 @@
+@charset "utf-8";
+
+body {font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px; margin: 0; padding: 0; background-color: #000; color:#FFF;}
+	
+img {border: none; margin: 0; padding: 0;}
+p {margin:0; padding:0 10px 10px 15px;}
+
+.image_left{float: left; margin-top:10px; padding:0 16px 15px 10px;}
+.image_right{float: right; margin-top:10px; padding:0 16px 15px 10px;}
+
+ul {margin:0; padding:0; display:block; border:0;}
+li {margin:0; padding:3px 8px; list-style:none; border:0;} 
+
+a:link {  text-decoration:none;  color: #9CF; }
+a:visited {	text-decoration:none;  color:#9CF; }
+a:hover { text-decoration:underline; color:#FFCC00; }
+a:active {text-decoration: none;color:#9CF;}
+
+.sidelinks a:link {  text-decoration:none;  color: #FFF; }
+.sidelinks a:visited {	text-decoration:none;  color:#FFF; }
+.sidelinks a:hover { text-decoration:underline; color:#FC3; }
+.sidelinks a:active {text-decoration: none;color:#FFF;}
+
+.sidelinks_2 a:link {  text-decoration:none;  color: #FFF; }
+.sidelinks_2 a:visited {	text-decoration:none;  color:#000; }
+.sidelinks_2 a:hover { text-decoration:underline;}
+.sidelinks_2 a:active {text-decoration: none;color:#000;}
+
+h1 { height:20px; font-size: 13px; width:auto; font-weight: bold; text-transform: uppercase; margin: 0; padding: 8px 0 2px 5px; color:#000; background-image:url(images/bkp_subtitle.jpg); background-repeat:repeat-x; }
+h2 {font-size: 14px;margin: 11px 0 5px 10px; padding:0; color: #900; text-transform: uppercase;}
+h3 {font-size: 14px; margin:0; padding: 15px 0 5px 10px; color: #fab541; text-transform:uppercase;}
+h4 {font-size: 15px; color: #3CF; margin:0; padding:15px 0 10px 9px; text-transform:uppercase; font-weight:bold;}/* main title*/
+h5 {height:20px; font-size: 13px; width:250px; font-weight: bold; text-transform: uppercase; margin: 0; padding: 6px 0 0 8px; color:#F33; }
+.url {font-size:9px; color:#FC3; font-weight:bold;}
+	
+#wrappage {	width:1000px; height:100%; padding:8px 0 0 0; position:relative; left:50%; margin:0 0 0 -475px;}
+
+#wrap_topbanner {width:1000px; height:348px; margin:0; padding:0; float:left;}
+
+#wrap_navigation {width:180px; height:306px; float:left; margin:0; z-index:1; top:39px;	left:787px;	position:absolute; visibility:visible; font-size:12px;}
+#navigation {font-family: Arial, Helvetica, sans-serif; margin-top:20px; margin-left:14px;}
+#navigation ul {list-style: none; margin: 0; padding: 0;}
+#navigation li {border-bottom: 1px dashed #678694;}
+#navigation li a:link, #navigation li a:visited  {display: block; padding: 5px 5px 5px 0.5em;	border-left: 10px solid #09C; background-color:  #000/*999*/; color: #FFF; text-decoration: none;}
+#navigation li a:hover {background-color: #CCC; color:#000;}
+
+#maincontent {width:1000px; height:1000px; margin:0; padding:0; float:left; background-image:url(images/index_06.jpg); background-repeat:repeat-y;}
+
+#column1 {width:362px; height:auto; margin:0; padding:0; float:left; background-image:url(images/bkg.jpg); background-repeat:repeat-y;}
+#left_top {width: 360px; height:auto; padding:0; margin: 0;	border:1px solid #FFF; float:left;}
+.cl_1 { width:174px; padding:0 3px 0 3px; float:left; }
+.cl_2 { width:180px; padding:0; float:right;}
+
+.divider {color:#FFF; font-weight:bold; font-size:10px;}
+
+#column2 {width:422px; height:auto; margin:0;   float:left; background-image:url(images/index_12.jpg); background-repeat:no-repeat;}
+#m_content { width:400px; height:920px; overflow:auto; float:left; margin-left:5px;  }
+
+#column3 {width:199px; height:auto; padding:0 10px 0 3px; float:left;}
+
+#lower_subtitles {width:1000px; height:57px; float:left; margin:0;}
+
+#wrap_lowercontent {width:1000px/*998px*/; height:245px; margin:0 0 0 0; padding-top:15px; float:left; background-image:url(images/bkg.jpg); background-repeat:repeat-y; /*border:1px solid #CCC;*/}
+#wrap_boxes {width:980px; height:auto; float:left; margin:0; border:1px solid #CCC;}
+#box1 {width:196px; height:auto; float:left; margin:0; padding:0;}
+
+#motorcyle_c_links {width: 784px; height:auto; padding:0; margin: 0;  float:left; overflow:auto;}
+#m_feeds {width:365px; height:900px; margin:0; padding:10px 0 10px 15px; float:left; overflow:auto;}
+#m_links {width:375px; height:900px; margin:0; padding:10px 0 10px 0;  float:left; overflow:auto;}
+
+#wrap_login { width:1000px; height:500px; margin:0; padding:40px 0 0 0; float:left; text-align:center; background-color:#000; /*background-image: url(images/bkg.jpg); background-repeat: repeat-y;*/}
+
+#wrap_logos { width:1000px; height:78px; margin:0; float: left; background-image:url(images/bkg.jpg);}
+
+.scroll{scrollbar-face-color: #000;	scrollbar-shadow-color: #000; scrollbar-highlight-color: #000; scrollbar-3dlight-color: #000; scrollbar-darkshadow-color:#000; scrollbar-track-color:#000; scrollbar-arrow-color:#FFF; background-color: #000;}
+
+#footer {width:1000px; height:30px; margin-top:0; padding-top:20px; color: #fab240; font-size:10px; font-weight:bold; float: left; text-align: center; clear:both; position:relative; background-color: #000;}
+	

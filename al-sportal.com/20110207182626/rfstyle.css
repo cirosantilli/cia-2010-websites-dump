@@ -1,0 +1,37 @@
+/* CSS Document */
+
+/*****  BEGIN CONTENT FEED WRAP  *****/
+#textwrap  {
+	background-color: #ffffff;
+	color:#706E6E;
+	width:550px;
+	height:80px;
+	font-family:Arial, Helvetica, sans-serif;
+}
+
+#textfeed {
+	background-color: #ffffff;
+/*	background-color: #f2f2f0; */
+	color:#706E6E;
+	width:530px;
+	height: 700px; 
+	margin: 0;
+	padding: 10px;
+	overflow: auto;
+	border-top:#584b2b thin dashed;
+	border-bottom:#584b2b thin dashed;
+	font-family:Arial, Helvetica, sans-serif;	
+}
+#textfeed a {
+	text-decoration:none;
+	padding:0 0 0 0;
+	color:#00F;
+	font-weight:bold;
+	font-size:14px;
+}
+	
+#textfeed a:hover {
+	text-decoration:none;
+	color:#F90;
+	font-weight:bold;
+}

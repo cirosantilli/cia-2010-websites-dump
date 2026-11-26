@@ -1,0 +1,280 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #fff;
+	margin: 0px;
+	padding: 0px;
+	text-align: center;
+	background: #666666; 
+}
+
+a:link {  text-decoration:none; font-weight:bold; color:#d8bca6; }
+a:visited {	text-decoration:none; font-weight:bold; color:#d8bca6; }
+a:hover { text-decoration:underline; font-weight:bold; color:#d8bca6;}
+a:active { text-decoration: none; font-weight:bold;	color:#d8bca6;}
+
+ul {margin:0; padding:0; display:block; border:0px}
+li {margin:0; padding:5px 6px 5px 6px; list-style:none; border:0px;} /*Always put at the begining of the css to eliminate the bullets.*/
+
+ul#blue {margin:0; padding:0; display:block; border:0px;}
+li#blue {margin:0; padding:11px 10px 0px 10px; list-style:none; border:0px;} /*Always put at the begining of the css to eliminate the bullets.*/
+
+ul#blue a:link {color: #67879b; text-decoration: none; }
+ul#blue a:visited { color: #67879b; text-decoration: none; }
+ul#blue a:hover { color: #67879b; text-decoration: underline; }
+ul#blue a:active { color: #67879b; text-decoration: none; }
+
+ul#blue2 {margin:0; padding:0; display:block; border:0px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px;
+	color: #000;}
+li#blue2 {margin:0; padding:5px 6px 5px 6px; list-style:none; border:0px;} /*Always put at the begining of the css to eliminate the bullets.*/
+
+ul#blue2 a:link {color: #67879b; text-decoration: none; }
+ul#blue2 a:visited { color: #67879b; text-decoration: none; }
+ul#blue2 a:hover { color: #67879b; text-decoration: underline; }
+ul#blue2 a:active { color: #67879b; text-decoration: none; }
+
+ul#white {margin:0; padding:0; display:block; border:0px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px;
+	color: #000;}
+li#white {margin:0; padding:0px 6px 10px 6px; list-style:none; border:0px;} /*Always put at the begining of the css to eliminate the bullets.*/
+
+ul#white a:link {color: #fff; text-decoration: none; }
+ul#white a:visited { color: #fff; text-decoration: none; }
+ul#white a:hover { color: #fff; text-decoration: underline; }
+ul#white a:active { color: #fff; text-decoration: none; }
+
+ul#mag {margin:0; padding:0; display:block; border:0px}
+li#mag {margin:0; padding:6px 6px 0px 6px; list-style:none; border:0px;} /*Always put at the begining of the css to eliminate the bullets.*/
+
+h1 {font-size: 10px; font-weight: bold; text-transform: uppercase; letter-spacing: .2em; margin: 0px; padding: 0px; color:#000; width: auto;}
+
+img {
+border:0;
+}
+
+/* wrap defines the size of the website.*/
+#wrap {
+     width:900px; 
+	 height: 1235px;
+	 margin: 0 auto; 
+	 text-align: left;
+	 	 }
+	 
+ /* topbanner defines the size of the banner*/
+#topbanner {
+     width:800px;
+	 height:253px; 
+	 margin:0px; 
+	 padding:0px; 
+	 display:inline; }
+	 
+ /* navbar defines the size of the navbar*/
+#navbar {
+     width:900px;
+	 height:32px; 
+	 margin:0px; 
+	 padding:0px; 
+	 display:inline; } 
+	 
+
+
+/* maincontent defines the size of the main content below the banner*/
+#maincontent {
+      float:left; 
+	  width:900px;
+	  height:950px;
+	  margin:0px; 
+	  padding:0px;
+	  background: #d8bca6; }
+	  
+#left_bar {
+	float:left;
+	width:8px;
+	height:950px;
+	padding:0px;
+	margin:0px;
+	}
+	  
+	  
+/* content_box defines the size of the main content below the banner*/
+#content_box {
+      float:left; 
+	  width:892px;
+	  height:950px;
+	  margin:0px; 
+	  padding:0px;
+	  background: #d8bca6;
+	  }
+	  
+/* Defines the area for the left content*/
+#left_content {	
+	float:left;
+	width: 269px;
+	height: 942px;
+	padding: 0px;
+	margin: 0px 8px 0px 0px;
+	}	 
+
+/* Defines the area for the left content top box*/
+#left_top {	
+	float:left;
+	width: 269px;
+	height: 174px;
+	padding:0px;
+	margin: 0px;
+	background: url(images/doc_box.jpg); 
+		} 
+		
+/* Defines the area for the left content middle box*/
+#left_middle {	
+	float:left;
+	width: 269px;
+	height: 174px;
+	padding:0px;
+	margin: 8px 0px 0px 0px;
+	background: url(images/girl_box.jpg); 
+	}
+	
+/* Defines the area for the left content middle2 box*/
+#left_middle2 {	
+	float:left;
+	width: 269px;
+	height: 174px;
+	padding:0px;
+	margin: 8px 0px 0px 0px;
+	background: url(images/critics_box.jpg); 
+	} 
+	
+/* Defines the area for the left bottom*/
+#left_bottom {	
+	float:left;
+	width: 267px;
+	height: 394px;
+	padding: 0px;
+	margin: 8px 0px 0px 0px;
+	border:1px solid #000;
+	}
+	
+/* Defines the area for the middle content*/
+#middle_content {	
+	float:left;
+	width: 330px;
+	height: 942px;
+	margin: 0px;
+	padding: 0px;
+	background:#000;
+	}
+
+#middle_top {
+	float:left;
+	width:330px;
+	height:132px;
+	margin: 0px;
+	padding:0px;
+}
+		
+#middle_bottom {
+	float:left;
+	width: 330px;
+	height:810px;
+	padding: 0px;
+	margin: 0px;
+	overflow:auto;
+}
+	
+	
+/* Defines the area for the right content*/
+#right_content {	
+	float:left;
+	width: 269px;
+	height: 942px;
+	background: url(images/bckgnd.gif);
+	padding: 0px;
+	margin: 0px 0px 0px 8px;
+	}
+	
+#right_top {
+	float:left;
+	width: 269px;
+	height: 174px;
+	padding:0px;
+	margin: 0px;
+}
+
+#right_middle {	
+	float:left;
+	width: 267px;
+	height: 172px;
+	padding:0px;
+	margin: 8px 0px 0px 0px;
+	border:1px solid #000;
+}
+	
+#right_bottom {
+	float:left;
+	width: 269px;
+	height:577px;
+	padding: 0px;
+	margin: 8px 0px 0px 0px;
+	background:#fff;
+	overflow:auto;
+}
+
+#right_scroll {
+	float:left;
+	width: 269px;
+	height:577px;
+	padding: 0px;
+	margin: 0px;
+	overflow:auto;
+}
+
+
+.scroll {
+	filter: Chroma(Color=#123456);
+	scrollbar-face-color:#123456;
+	scrollbar-shadow-color:#123456;
+	scrollbar-highlight-color:#123456;
+	scrollbar-3dlight-color: #123456;
+	scrollbar-darkshadow-color:#123456;
+	scrollbar-track-color: #123456;
+	scrollbar-arrow-color: #d8bca6;
+	}
+	
+.scroll2 {
+	filter: Chroma(Color=#123456);
+	scrollbar-face-color:#123456;
+	scrollbar-shadow-color:#123456;
+	scrollbar-highlight-color:#123456;
+	scrollbar-3dlight-color: #123456;
+	scrollbar-darkshadow-color:#123456;
+	scrollbar-track-color: #123456;
+	scrollbar-arrow-color: #67879b;
+	}
+
+
+.image {
+float: left;
+margin: 10px 10px 0px 0px;
+padding: 0px;
+}
+
+.image2 {
+float: right;
+margin-left: 5px;
+margin-bottom: 3px;
+padding: 0px;
+}
+
+.image3 {
+float: left;
+margin-right: 5px;
+margin-bottom: 3px;
+padding: 0px;
+}
+
+
+
+

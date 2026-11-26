@@ -1,0 +1,80 @@
+/* CSS Document */
+
+body {
+	font-family:  Trebuchet MS, Arial, Helvetica, sans-serif; font-size: 11px; color:#069; margin: 0px; padding: 0px; background-color:#999; 	}
+	
+h1 {font-size: 10px; font-weight: normal; text-transform: uppercase; letter-spacing:.1em; margin: 0px; padding: 0px; color:#F30;}
+ 
+a:link {  text-decoration:none; font-weight:normal; color:#999; }
+a:visited {	text-decoration:none; font-weight:normal; color:#999; }
+a:hover { text-decoration:underline; font-weight:normal; color:#09F;}
+a:active { text-decoration: none; font-weight:normal; color:#333;}
+
+ul {margin:0; padding:0; display:block; border:0;}
+li {margin:0; padding:3px 0px; list-style:none; border:0;} /*Always put at the begining of the css to eliminate the bullets.*/
+
+img{border: 0px; padding: 0px;}
+
+.scroll {
+	filter:Chroma(Color=#123456);
+	scrollbar-face-color:#123456;
+	scrollbar-shadow-color:#123456;
+	scrollbar-highlight-color:#123456;
+	scrollbar-3dlight-color:#123456;
+	scrollbar-darkshadow-color:#123456;
+	scrollbar-track-color:#123456;
+	scrollbar-arrow-color:#000;
+	}
+	
+#wrap {position:relative; width:1000px; height:1300px; left:50%; margin:0px 0px 0px -500px; background-color:#FFFFFF;    }
+
+#topbanner {float: left; width:1000px; height:216px; margin:0px; padding:0px; border:0px; background-image:url(images/index_01.jpg); background-position:left; background-repeat:no-repeat;  }
+  
+#search {float:right; width:300px; height:30px; margin: 25px 10px 5px 0px; padding: 0px; border: 0px;  }
+input { width:150px; padding:2px; margin-right: 10px; border:1px solid #F30; font:10 Verdana, sans-serif; color:#000; }
+input.button { font: bold 11px Arial, Sans-serif; height: 22px; width:80px; margin: 0; padding: 2px 4px; color: #FFF; background:#ff3300; border:1px solid #F30; }
+
+#subbanner {float: left; width:1000px; height:207px; margin:0px; padding:0px; border:0px; }
+	  
+#navigation { float: left; width:1000px; height:34px; padding:0px; margin:0px; background-image:url(images/index_03.jpg); background-repeat:no-repeat;}
+
+ul#nav { margin:0px; padding-top:8px; text-align:left; }
+ul#nav li {display:inline; text-align:left;}
+ul#nav li a{color:#fff; font-size: 12px; text-decoration:none; padding:0px 10px; }
+ul#nav a:visited {color:#fff; }
+ul#nav a:hover{color:#003; text-decoration:none; }
+
+#bar {float: left; width:1000px; height:80px; margin:0px; padding-top:15px; border:0px; }
+  
+#maincontent{ float:left; width:1000px; height:1000px; margin:0px; padding:0px; border:0px; background-color:#fff;   }	
+
+#container{float:left; display:inline; width:1000px; height:1200px; padding: 0px; margin: 0px; background-color:#FFF;  }
+#info{float:left; width:1000px; height:1200px; margin:0px; padding:0px; border:0px; background-color:#FFF;  }
+
+#column1 { float:left; display: inline; width:180px; height: 1000px; padding: 0px; margin-left: 15px; color:#999; }
+#column1 li a {border-bottom:1px dotted #09F;}
+#column1 li a:hover {text-decoration:none;} 
+	
+#feature { float:left; display: inline; width:430px; height: 140px; padding: 5px; margin-bottom: 20px; border: 1px solid #999; 	background-color:#fff; 	}	
+#feature_header {font-size: 12px; padding-right:6px; font-weight: bold; color:#FFF; background-color:#52070b;}
+
+#column2 { float:left; display: inline; width:515px; height: 1000px; padding: 0px; margin: 0px 5px 10px 10px;   	 }
+#column2_feature { float:left; display: inline; width:515px; height: 100% auto; padding: 0px; margin: 0px;  color:#ff3300; overflow:auto; 	 }
+#column2_feature  a{color:#ff3300;}
+#column2_news { float:left; display: inline; width:515px; height: 850px; padding: 0px; margin-top: 20px;  color:#069; overflow:auto; 	 }
+#column2_news  a{color:#069;}
+#column2_news img{padding-right: 5px; }
+
+#rssfeed{ float:left; display: inline; width:515px; height: 850px; padding: 0px; margin-top: 20px;  color:#069; overflow:auto; 	 }
+#rssfeed  a{color:#069;}
+#rssfeed img{padding-right: 5px; align:left; }
+	 
+#column3 { float:right; display: inline; width:240px; height: 1000px; padding: 0px; margin: 0px 10px 0px 10px;  	 }	 
+#column3_covers { float:left; display: inline; width:200px; height: 120px; padding: 20px; margin-bottom: 10px; background-color:#FC6; text-align:center; }
+#column3_feature_blue { float:left; display: inline; width:200px; height: 100% auto; padding: 20px; margin-bottom: 10px; background-color:#e9faff; text-align:center; }
+#column3_links{ float:left; display: inline; width:240px; height: 100% auto; padding: 0px; margin: 0px; overflow:auto;  }
+#column3_links li a{color:#F30;}	 
+
+#footer {float:left; width: 1000px; height:100px; padding: 0px; margin-top: 20px; text-align:center; color: #ccc;  }
+#footer2 {float:left; width: 1000px; height:100% auto; padding: 0px; margin-top: 20px; text-align:center; color: #ccc;  }	   
+

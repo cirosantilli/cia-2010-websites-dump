@@ -1,0 +1,117 @@
+@charset "utf-8";
+/* CSS Document */
+body{margin: 0px; padding: 0px; color: #000; font-family:"Lucida Grande", "Trebuchet MS", "Bitstream Vera Sans", Verdana, Helvetica, sans-serif; font-size: 12px; background: #fff url(images/bkgrnd.jpg) repeat-x;}
+
+
+#outerwrap{float: left; width: 1200px; height: 100% auto;}
+#wrap{float: left; width: 961px; height: 100% auto; margin: 0px auto; background: url(images/wrapbk.jpg) repeat-y;}
+#girl{float: left; width: 120px; height: 100% auto; margin: 0px; background: url(images/bkgrnd.jpg) repeat-x; min-height: 1400px;}
+#header{float: left; width: 961px; height: 100% auto; margin: 0px; padding: 0px;}
+
+#content{float: left; width: 961px; height: 100% auto;  margin: 0px; background: url(images/wrapbk.jpg) repeat-y; }
+
+ul{margin: 0px; padding: 0px; list-style: none;}
+li{ display: block; margin: 0px; padding: 3px 0px;padding-left: 3px; margin: 0px 4px;border-bottom: 1px dotted #9C3; }
+p{margin: 0px; padding: 0px 5px 4px 5px;}
+
+img{border: none;}
+
+a:link, a:visited, a:visited{ color:#000; text-decoration: none; font-weight: normal;}
+a:hover{ color:#F39;}
+
+h1{font-size: 1.6em; margin: 0px; padding: 0px; color: #333; font-weight: bold;}
+
+h2, .rss-title{color: #000; margin: 0px; padding: 0px 0px 0px 10px; font-size: 1.3em; font-weight: normal; text-transform: uppercase; font-family:"Lucida Grande", "Trebuchet MS", "Bitstream Vera Sans", Verdana, Helvetica, sans-serif;  }
+h2.right{padding-right: 10px;}
+
+h3{font-size: 1em; margin: 0px; padding: 0px; color: #fff; font-weight: normal;text-transform: uppercase;}
+
+#toplinks{float: left; width: 436px; height: 154px; background: url(images/title2.jpg) no-repeat; color: #9c3;}
+#toplinks a{color: #fff;}
+#toplinks a:hover{color: #9C3;}
+#toplinks ul{margin: 10px; width: 275px; height: 125px; margin-left: 140px; /*border: 1px solid #f39;*/ padding: 3px 0px; }
+#toplinks li{display: block; padding: 0px 5px 3px 0px; border: none;font-size: 14px;}
+#toplinks li a:active{color: #f93;}
+
+#sidebar{float: left; width: 221px;  height: 100% auto; margin: 0px; background: url(images/wrapbk.jpg) repeat-y ; }
+
+#main{clear: right; float: left; width: 479px; height: 100% auto; margin: 0px; }
+#main li, #trends li{border: none;}
+#main li a, #trends li a{font-weight: bold; color: #f39; border-bottom: 1px solid #fff;}
+#main li a:hover, #trends li a:hover{color: #000; border-bottom: 1px solid #F39;}
+
+#celeb h3{color: #9c3; }
+
+#sidebar2{float: right; width: 261px;  height: 100% auto; min-height: 1056px; margin: 0px; background: url(images/sidebar2bk.jpg) top no-repeat; }
+#sidebar2 h2{margin-top: 10px;}
+#sidebar2 li{padding: 2px 0px 2px 5px; font-size: 1em; border: none;}
+#sidebar2 li a:hover{color: #fff;}
+
+
+#magazines{float: left; background: url(images/mag.jpg); width: 221px; height: 568px; }
+/*#magazines li{padding-left: 3px; margin: 0px 4px;border-bottom: 1px dotted #9C3; }*/
+
+#shop{float: left; background: url(images/shop.jpg) top no-repeat; width: 221px; min-height: 238px; height: 100% auto;}
+#shop li{border: none;}
+#beauty{float: left; width: 221px; height: 100% auto; margin-top: 10px;}
+
+#hot{float: left; background: url(images/hot.jpg); width: 479px; height: 566px;}
+#hot h2{padding: 20px 0px 0px 20px;}
+#hot ul{margin-left: 20px; width: 425px; height: 480px; overflow: hidden; }
+
+#celeb{float: left; background: url(images/celeb.jpg) no-repeat; width: 479px; height: 100% auto; min-height: 490px;}
+#celeb ul{margin-left: 0px; width: 425px; height: 100% auto;}
+#celeb h3{margin-left: 8px;}
+
+#stylenews ul{margin-left: 5px;}
+#stylenews h3{color: #9c3; padding-left: 10px;}
+
+#blog ul{margin-left: 5px;}
+#blog h3{color: #9c3; padding-left: 10px;}
+
+#bloglinks{height: 180px;}
+#designers, #jewelry{float: left;  width: 261px; height: 100% auto; }
+
+#fashion{float: left; width: 261px; height: 100% auto; background: inherit;}
+#world{margin:0px 5px;}
+
+#footer{clear: both; width: 961px; height: 147px;  margin: 0px; padding: 0px; text-align: center; font-size: 10px; background: url(images/footer.jpg) repeat-x;}
+#footer p{padding: 150px 0px 0px 0px; color: #666;}
+
+
+#moreinfo{float: left; width: 479px; height: 107px; margin-top: 20px;}
+#fashionshows{float: left; width: 200px; height: 100px; padding: 5px;}
+#fashionshows a, #beautynews a{color: #f39;}
+#fashionshows a:hover, #beautynews a:hover{color: #fff;}
+
+#beautynews{float: left; width: 200px; height: 100px; padding: 5px;}
+
+#sidebar ul#ads, ul#ads2{text-align: center; padding: 10px;}
+
+#logolinks{float: left; width: 241px; height: 100% auto; margin: 10px;}
+#logolinks ul{background: #fff;}
+#logolinks ul li{padding: 10px 0px; text-align: center;}
+
+#stylenews img{width:50%; height: 50%;}
+
+.col1{float: left; width: 45%; padding-left: 5px;}
+.col2{float: right; width: 45%; padding-right: 5px; }
+
+.clearfloat { clear:both;   height:0;    font-size: 1px;    line-height: 0px;} 
+.box{margin: 5px; padding: 5px; 
+     border: 2px solid #f39;
+	-khtml-border-radius: 20px;
+	-moz-border-radius: 20px;
+	-webkit-border-radius: 20px;
+	border-radius: 20px;
+
+	-khtml-border-bottom-left-radius: 20px;
+	-moz-border-radius-bottomleft: 20px;
+	-webkit-border-bottom-left-radius: 20px;
+	border-bottom-left-radius: 20px;
+}
+
+.imgcenter{text-align: center;}
+.pink{color:#F39;}
+.white{color:#FFF;}
+.right{text-align: right;}

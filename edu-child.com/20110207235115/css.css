@@ -1,0 +1,96 @@
+body,td,th {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+}
+.buttons {
+	color: #999933;
+	width: 115px;
+	display: block;
+	font-weight: bold;
+	text-align: center;
+	height: 20px;
+	margin: 1px;
+	padding: 1px;
+	float: none;
+	position: static;
+	top: auto;
+	vertical-align: middle;
+}
+a:link {
+	color: #000000;
+	text-decoration: none;
+}
+a:visited {
+	text-decoration: none;
+	color: #000000;
+}
+a:hover {
+	text-decoration: none;
+	color: #FFFF00;
+}
+a:active {
+	text-decoration: none;
+	color: #000000;
+}
+
+.titles {
+	color: #FB9D2F;
+	display: block;
+	font-weight: bold;
+	padding-right: 3px;
+	padding-left: 3px;
+	border: #000000;
+	font-size: 12px;
+}
+.addresses {
+	font-size: 11px;
+	color: #003399;
+	text-align: center;
+}
+.slogen {
+	font-size: 14px;
+	font-weight: bolder;
+	color: #336666;
+}
+.TABLES {
+	border-top-width: 1px;
+	border-right-width: 1px;
+	border-bottom-width: 1px;
+	border-left-width: 1px;
+	border-top-style: solid;
+	border-right-style: solid;
+	border-bottom-style: solid;
+	border-left-style: solid;
+	border-top-color: #6666CC;
+	border-right-color: #666666;
+	border-bottom-color: #666666;
+	border-left-color: #6666CC;
+}
+.companyname {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 16px;
+	font-weight: bolder;
+	color: #3C6777;
+	text-decoration: none;
+	font-style: normal;
+}
+.txt1 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #000000;
+	font-weight: normal;
+}
+.txt2 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	font-weight: normal;
+	color: #630031;
+}
+.txt3 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #666699;
+}
+.borders {
+	border: 2px solid #FB9D2F;
+}

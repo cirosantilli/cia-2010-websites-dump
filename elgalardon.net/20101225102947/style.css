@@ -1,0 +1,220 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #000000;   
+	margin: 0px;
+	padding: 0px;
+	background-color:#666666;
+	}
+
+img {
+    border: none; 
+	margin: 0px; 
+	padding: 0px;}
+	
+a:link {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color:#000000;
+}
+a:visited {
+	color: #000000;
+	
+}
+a:hover {
+	/*color: #CC3333;*/
+	color:#FFFFFF;
+	text-decoration: underline;
+}
+a:active {
+	color: #000000;
+}
+ul {margin:0; padding:0; display:block;border:0;}
+li {margin:0; padding:3px 0px; list-style:none; border:0;} /*Always put at the begining of the css to eliminate the bullets.*/
+h5 {
+   font-style:normal;
+   font-weight:bold;
+   color:#D5C8B5;
+}
+/* wrappage defines the size of the website.  The left margin is half the size of the website (ie: 800px)*/
+#wrappage {
+     margin-top:0px;
+	 padding:0px;
+     width:800px; 
+	 height: 100% auto; 
+	 position:relative; 
+	 left:50%; 
+	 margin-left:-400px;
+}
+#wrapbanner {
+     width:800px; 
+	 height:479px;
+	 position:relative; 
+	 margin:0px; 
+	 padding:0px; 
+}
+#wrapcontent {
+	width:800px;
+	height:100% auto;
+	margin:0px;
+	padding:0px;
+	background-image:url(images/text.jpg);
+}
+/*Defines the space allocated for the iframe*/
+#maincontent{
+    padding: 0px; 
+	margin: 0px;
+	width:780px;
+	height:468px;
+}
+/*Defines the main content within the subpages*/
+.winecontent {
+	width:745px;
+	height:430px;/*used to be 400*/
+	padding:0px 4px 2px 4px;
+	float:left;
+	margin:2px;
+	overflow:auto; 
+}
+/*Subpages defines the size of the iframe subpages*/
+.subpages {
+	width:770px;
+	height:500px;
+	padding:0px;
+	margin:0px;
+	background-image:url(images/text.jpg);
+}
+.titlepage {
+	width:200px;
+	height:15px;
+	margin-left: 10px;
+}
+.winelinks {
+	padding: 4px 5px 4px 5px;
+	margin-left:10px;
+	width:300px;
+	float:right;
+	height:360px; /*340 before*/
+    border:#B2140B dotted 1px;
+	color:#333333;
+}
+.winesubtitleleft {
+    color:#D9E4C6;
+	font-size:11px;
+	text-decoration:underline;
+}
+.winesubtitleright {
+  	color: #000000;
+	font-size:11px;
+	text-decoration:underline;
+	font-weight:bold;
+}
+.subtitle {
+	font-size:14px;
+	color:#4298D5;
+	font-weight:bold;
+	text-decoration:underline;
+	float:right;
+	margin-bottom:8px;
+	margin-right: 18px;
+}
+.subtitle2 {
+    font-size:11px;
+    text-decoration:underline;
+}
+.tiposdevinos {
+    font-weight:bold;
+}
+.loginarea {
+	width:800px;
+	height:70px;
+	margin:0px;
+	padding:0px;
+	clear:both;
+	color:#FFFFFF;
+	float:left;
+	font-size:11px;
+	background-color: #B2140B;
+}
+.imageblock {
+    padding-left:2px;
+	padding-right:6px;
+	padding-top:-5px;
+	clear: none;
+	width:135px;
+	float:left;
+	background-color: transparent;
+}
+.imageblock_1 {
+    padding-left:2px;
+	padding-right:6px;
+	padding-top:-5px;
+	padding-bottom:2px;
+	clear: none;
+	width:107px;
+	float:left;
+	background-color: transparent;
+}
+.imageblock_2 {
+    padding-left:2px;
+	padding-right:6px;
+	padding-top:4px;
+	padding-bottom:3px;
+	clear: none;
+	width:111px;
+	float:left;
+	background-color: transparent;
+}	
+.scroll{
+	filter:Chroma(Color=#123456);
+	scrollbar-face-color:#123456;
+	scrollbar-shadow-color:#123456;
+	scrollbar-highlight-color:#123456;
+	scrollbar-3dlight-color:#123456;
+	scrollbar-darkshadow-color:#123456;
+	scrollbar-track-color:#123456;
+	scrollbar-arrow-color:#B3150C;
+}
+.cortesy {
+    font-size:9px;
+	color:#CCCCCC;
+}
+.logos {
+	width:800px;
+	height:95px;
+	margin-left:0px;
+	margin-right:0px;
+	background-color:#B2140B;
+}
+.extralinks {
+    font-weight:bold;
+	text-transform:uppercase;
+	font-size:10px;
+	color:#990000;
+}
+.copyright {
+	width:800px;
+	height: 15px;
+	font-size:10px;
+	color: #CCCCCC;
+	margin:0px;
+	text-align:center;
+	background-color:#B2140B;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 

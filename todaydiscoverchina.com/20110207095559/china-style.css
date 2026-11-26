@@ -1,0 +1,59 @@
+/* CSS Document */
+
+body {margin: 0px; padding: 0px; background-color: #000000;}
+
+#wrap {position: relative; width: 790px; height: 100% auto; left: 50%; margin-left: -345px;}
+#applet_h3{color: #fff;  margin: 10px; text-align: center; font-size: 12px;}
+
+
+#left_col {width: 211px; height: 100% auto; margin: 0px; padding: 0px; float: left; }
+#mid_col {width: 375px; height: 100% auto; margin: 0px; padding: 0 0 0 10px; float: left;margin: 15px 0 0 0;}
+#right_col {width: 175px; height: 100% auto; margin:0px 0 0 0; padding: 0px; float: right;}
+
+/**BASICS**/
+
+img {border: none;} 
+p {color: #fff;}
+h1 {color: #b61d02; font-size: 14px;}
+h2 {color: #fff; background-color: #b61d02; height: 100% auto; margin: 0px; text-align: center; }
+h3 {color: #fff; background-color: #b61d02; height: 100% auto; margin: 0px; text-align: center; font-size: 12px;}
+
+#right_col a:link, #right_col a:visited{color: #fff; font-weight: bold;}
+
+ul {list-style: none; margin: 0px; padding: 0px;}
+li {color: #acbf67; font-size: 11px }
+li a {padding: 0; color: #FF6600; text-decoration: none; font-size: 12px;}
+li a:hover {text-decoration: underline; }
+
+
+
+#ads {margin: 15px 0 0 8px;}
+.scroll {
+	scrollbar-3dlight-color:#000; 
+	scrollbar-arrow-color:#ff6600;
+	scrollbar-base-color:#000;
+	scrollbar-darkshadow-color:#000;
+	scrollbar-face-color:#000; 
+	scrollbar-highlight-color:#000;
+	scrollbar-shadow-color:#000; }
+
+
+
+/***MENU**/
+#menu {width: 175px;margin: 15px 0 0 0;float: right;}
+#menu li a {height: 32px;	height: 24px;text-decoration: none; font-size: 14px;}	
+#menu li a:link, #menu li a:visited {color: #FFF;display: block;background:  url(images/menu.gif);padding: 8px 0 0 10px;}
+#menu li a:hover {color: #FFF;background:  url(images/menu.gif) 0 -32px;padding: 8px 0 0 10px;}
+
+#menu2 {width: 175px;margin: 15px 0 0 0;float: right;}
+#menu2 li a {height: 32px;	height: 24px;text-decoration: none; font-size: 14px;}	
+#menu2 li a:link, #menu2 li a:visited {color: #FFF;display: block;background:  url(images/menu2.gif);padding: 8px 0 0 10px;}
+#menu2 li a:hover {color: #FFF;background:  url(images/menu2.gif) 0 -32px;padding: 8px 0 0 10px;}
+
+/**Links**/
+#box {width: 208px; height: 100% auto; margin: 0px; padding: 0px; border-right: 3px dotted #d61d02;}
+#box li a {padding: 50px; color: #b61d02; text-decoration: none; font-size: 12px;}
+#box li a:hover {text-decoration: underline; }
+
+/**FOOTER**/
+#footer {clear: both; width: 790px; height: 15px; color: #fff; background-color: #b61d02; font-size: 10px; padding: 5px; font-family: Verdana, Arial, Helvetica, sans-serif;}

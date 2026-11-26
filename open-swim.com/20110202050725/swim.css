@@ -1,0 +1,48 @@
+body{
+	margin:0px;
+	padding:0px;
+	background-color:#C4E9FF;
+}
+pre {
+margin:0px;
+padding:0px;
+}
+td {
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:11px;
+}
+.footer {
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	font-size:11px;
+	color:#014D66;
+	text-align:center;
+	padding-bottom:10px;
+	padding-top:16px;
+}
+
+.menu {
+    font-family:Verdana, Arial, Helvetica, sans-serif;
+	color:#013749;
+	text-align:left;
+	padding-left:16px;
+	font-size:11px;
+}
+.menu a { color: #013749; text-decoration:none;}
+.menu a:hover { color:#014D66; text-decoration:none; font-weight:bold;}
+
+.copyright {
+font-size:9px;
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#014D66;
+padding-bottom:20px;
+}
+
+#rotating_image {
+width:105px; 
+height:156px; 
+float:left; 
+margin:0; 
+padding:0; 
+background-image:url(images/index_31.jpg); 
+background-repeat:no-repeat;
+}

@@ -1,0 +1,78 @@
+@charset "utf-8";
+/* CSS Document */
+
+body { margin: 0; padding: 0; font-family:"Trebuchet MS", Arial, Helvetica, sans-serif; font-size:12px; color: #fff; background: #010731; }
+#wrap { position: relative; width:1020px; height:100% auto; margin-left: -510px; left: 50%}
+#bannerwrap { width: 1020px; height: 310px; margin: 0; padding: 0;float: left; }
+#banner1 { width: 1020px; height: 138px; margin: 0; padding: 0; background: url(images/banner1.jpg) no-repeat;float: left; }
+#banner2 { width: 1020px; height: 124px; margin: 0; padding: 0; background: url(images/banner2.jpg) no-repeat;float: left; }
+#mainwrap { width: 1020px; height: 3000px; margin: 0; padding: 0; float: left;background: url('images/back.gif') repeat-y; }
+
+.backimg { width: 1020px; height:146px; background: url('images/backimg.jpg') no-repeat; }
+#framecontainer { width: 1020px; height: 100% auto; margin: 0; padding: 0; float: left; }
+#main { width: 960px; height: 100% auto; margin:0 30px 30px; 0; padding: 0; float: left; }
+#clock { position: absolute; top: 312px; height: 20px; left: 766px; width: 220px; }
+
+.rss-item a { color: #fff; padding: 2px; }
+#feed1, #feed2, #feed3 { margin: 2px 0; }
+
+ul { list-style: none; margin:0 0 0 8px; padding: 0px; }
+li { display: block; color: #E3CB68; margin: 2px 0px; padding: 0px 0px; }
+li a { text-decoration: none; color:#fff; }
+li a:hover { text-decoration: underline; }
+
+h1 { font-size: 14px; margin: 0px; color: #E3CB68; }
+h2 { font-size: 12px; text-transform:uppercase; font-weight: normal; color:#E3CB68; padding: 0px; margin:8px 0; }
+h3 { font-size: 11px; margin: 0 0 3px 0px; color: #fff; }
+h4 { font-size: 14px; font-weight : bold; color : #fff; background-color: #900; line-height : 1.4em; overflow : hidden; white-space : nowrap; margin: 10px 0 0 0; }
+h5 {font-size: 14px; margin: 0px;color: #E3CB68; text-transform:uppercase; margin: 10px 0 3px 0;}
+
+img { border: none; }
+
+.floatl { float: left; }
+.floatr { float: right; }
+.clearfix:after { content: "."; display: block; height: 0; clear: both; visibility: hidden; _zoom: 1; }
+.m { margin: 10px; }
+.ml { margin: 0 0 0 10px; }
+.mr { margin: 0 10px 0 0; }
+.mlr { margin: 0 10px; }
+.mtb { margin: 10px 0; }
+.m1 { margin: 10px 15px 10px 15px; }
+.m2 { margin: 60px 10px 10px 10px; }
+.m3 { margin: 80px 0px 10px 20px; }
+.m4 { margin: 80px 0px 10px 50px; }
+
+.box2_1 { width: 40px; padding: 0; _display: inline; }
+.box2_2 { width:100px; padding: 0; _display: inline; }
+.box2_3 { width:160px; padding: 0; _display: inline; }
+.box2_4 { width:220px; padding: 0; _display: inline; }
+.box2_5 { width:280px; padding: 0; _display: inline; }
+.box2_6 { width:340px; padding: 0; _display: inline; }
+.box2_7 { width:400px; padding: 0; _display: inline; }
+.box2_8 { width:460px; padding: 0; _display: inline; }
+.box2_9 { width:520px; padding: 0; _display: inline; }
+.box2_10 { width:580px; padding: 0; _display: inline; }
+.box2_11 { width:640px; padding: 0; _display: inline; }
+.box2_12 { width:700px; padding: 0; _display: inline; }
+.box2_13 { width:760px; padding: 0; _display: inline; }
+.box2_14 { width:820px; padding: 0; _display: inline; }
+.box2_15 { width:880px; padding: 0; _display: inline; }
+.box2_16 { width:940px; padding: 0; _display: inline; }
+
+#ads ul { margin: 0 0 0 10px; }
+#ads li { padding: 8px; }
+#navbar { width:1020px; height:48px; margin: 0; padding: 0; float: left; }
+
+#tabsE { width:1020px; height: 48px; background: url(images/nav.jpg) no-repeat; font-size:93%; line-height:normal;float:left; }
+#tabsE ul {margin:0; padding:10px 10px 0 50px; list-style:none; }
+#tabsE li {display:inline; margin:0; padding:0; }
+#tabsE a {float:left; background:url("images/tableftE.gif") no-repeat left top; margin:0; padding:0 0 0 4px; text-decoration:none; }
+#tabsE a span {float:left; display:block; background:url("images/tabrightE.gif") no-repeat right top; padding:5px 15px 4px 6px; color:#FFF; }
+/* Commented Backslash Hack hides rule from IE5-Mac \*/
+#tabsE a span {float:none; }
+/* End IE5-Mac hack */
+#tabsE a:hover span {color:#FFF; }
+#tabsE a:hover {background-position:0% -42px; }
+#tabsE a:hover span, {background-position:100% -42px; } 
+
+#footer {clear: both; width: 1020px; height: 20px; color: #900; background: #152386; font-size: 10px; color: #fff; text-align: center;}

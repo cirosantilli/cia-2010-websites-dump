@@ -1,0 +1,48 @@
+@charset "utf-8";
+/*hunters orange CSS Document */
+body { margin: 0px; }
+h1 { margin: 20px 0 0 105px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 18px; font-weight: bold; color:#eaa105; }
+a:link{  text-decoration: none; color: #015b79;}
+a:visited{ text-decoration: none; color: #015b79; }
+a:hover{ text-decoration: none; color: #eaa105; }
+a:active{ text-decoration: none; color: #015b79; }
+ul{ list-style-type: none; margin-left: 0px; margin: 0; padding: 0; }
+
+#wrap { float: left; width: 975px; height: auto 100%; background: url(images/hunter_img_14.jpg) repeat-y; }
+#lft_bar { float: left; width: 238px; height: auto 100%; }
+#lft_hder { float: left; width: 238px; height: 154px; }
+#lft_ads { float: left; width: 238px; height: auto; background: url(images/hunter_img_10.jpg) top no-repeat; }
+#lft_ads_logo { float: right; width: 165px; height: auto; margin-top: 75px }
+#img_border { border: 1px solid #eaa105; }
+#cter_btn { float: left; width: 238px; height: auto; background: url(images/hunter_img_03.jpg) top no-repeat; }
+#cter_box { float: left; width: 478px; height: auto; background: url(images/hunter_img_17.jpg) right bottom no-repeat; }
+#cter_box_ad { float: left; width: 468px; height: 60px; margin: 10px 0 0 6px; }
+*html #cter_box_ad { float: left; width: 468px; height: 60px; margin: 10px 0 0 3px; }
+#cter_box_feed { float: left; width: 468px; height: 830px; margin-left: 3px; }
+#cter_box_hder01 { float: left; width: 468px; height: 84px; background: url(images/hunter_img_hder_01.jpg) left no-repeat; }
+#cter_box_hder02 { float: left; width: 468px; height: 84px; background: url(images/hunter_img_hder_02.jpg) left no-repeat; }
+#cter_box_hder03 { float: left; width: 468px; height: 84px; background: url(images/hunter_img_hder_03.jpg) left no-repeat; }
+#cter_box_text { float: left; width: 455px; height: 746px; margin-left: 10px; overflow: auto; visibility: visible;   }
+#cter_box_text { float: left; width: 445px; height: 746px; margin-left: 10px; overflow: auto; visibility: visible;   }
+#rght_box { float: left; width: 21px; height: auto; background: url(images/hunter_img_05.jpg) top no-repeat; }
+#footerimg { float: left; width: 975px; height: 315px; }
+#footerapp { float: left; width: 934px; height: auto 100%; background: url(images/hunter_img_29.jpg) top no-repeat; padding:10px }
+*html #footerapp { float: left; width: 954px; height: auto 100%; background: url(images/hunter_img_29.jpg) top no-repeat; padding:10px }
+
+.wireframemenu{ width: 154px; margin: 120px 0 0 84px }
+* html .wireframemenu{ /*IE only rule. Original menu width minus all left/right paddings */ width: 154px;}
+.wireframemenu ul{ padding: 0; margin: 0; list-style-type: none; }
+.wireframemenu a{ font: bold 13px Verdana; padding: 4px 3px; display: block; width: 100%; /*Define width for IE6's sake*/ color: #595959; text-decoration: none; border-bottom: 1px solid #eaa105; }
+.wireframemenu a:visited{ color: #595959; }
+html>body .wireframemenu a{ /*Non IE rule*/ width: auto; }
+.wireframemenu a:hover{ background-color: #eaa105;  color: black; }
+
+.scroll {
+filter: Chroma(Color=#123456);
+scrollbar-face-color:#123456;
+scrollbar-shadow-color:#123456;
+scrollbar-highlight-color:#123456;
+scrollbar-3dlight-color: #123456;
+scrollbar-darkshadow-color:#123456;
+scrollbar-track-color: #123456;
+scrollbar-arrow-color: #000000; } 

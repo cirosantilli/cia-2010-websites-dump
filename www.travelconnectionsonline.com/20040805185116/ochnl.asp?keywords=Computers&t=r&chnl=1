@@ -1,0 +1,344 @@
+<html>
+	<head>
+		<title>[Computers]  | Yagi | Vt220 | Usb specification | Usb serial | Unloopers | Technology | Strandware | Ssa | Speed up | Speed | Scsi | Pv | Portable word processor | Polycom | Pcb design | Pc104 | Pc mall | Pc 104 plus | Oki c7200 | Multiplexer | Multifunction machine | Micro atx | Lsi | Linux hardware | Jandrcom | Geforce4 mx440 | Fiber channel | Ess technology | Dpm | Dnc | Computer update | Computer info | Computer equipment lease | Clean pc | Circuit board</title>
+		<META NAME="DESCRIPTION" CONTENT="Computers">
+		<META NAME="KEYWORDS" CONTENT=",Yagi,Vt220,Usb specification,Usb serial,Unloopers,Technology,Strandware,Ssa,Speed up,Speed,Scsi,Pv,Portable word processor,Polycom,Pcb design,Pc104,Pc mall,Pc 104 plus,Oki c7200,Multiplexer,Multifunction machine,Micro atx,Lsi,Linux hardware,Jandrcom,Geforce4 mx440,Fiber channel,Ess technology,Dpm,Dnc,Computer update,Computer info,Computer equipment lease,Clean pc,Circuit board">
+		<META NAME="distribution" CONTENT="Global">
+		<META NAME="revisit-after" CONTENT="30 days">
+		<META NAME="robots" CONTENT="FOLLOW,INDEX">
+
+<script LANGUAGE="JavaScript">
+// Browser Detection
+isMac = (navigator.appVersion.indexOf("Mac")!=-1) ? true : false;
+NS4 = (document.layers) ? true : false;
+IEmac = ((document.all)&&(isMac)) ? true : false;
+IE4plus = (document.all) ? true : false;
+IE4 = ((document.all)&&(navigator.appVersion.indexOf("MSIE 4.")!=-1)) ? true : false;
+IE5 = ((document.all)&&(navigator.appVersion.indexOf("MSIE 5.")!=-1)) ? true : false;
+
+IE6 = ((document.all)&&(navigator.appVersion.indexOf("MSIE 6.")!=-1)) ? true : false;
+ver4 = (NS4 || IE4plus) ? true : false;
+NS6 = (!document.layers) && (navigator.userAgent.indexOf('Netscape')!=-1)?true:false;
+
+IE5plus = IE5 || IE6;
+IEMajor = 0;
+
+if (IE4plus)
+{
+	var start = navigator.appVersion.indexOf("MSIE");
+	var end = navigator.appVersion.indexOf(".",start);
+	IEMajor = parseInt(navigator.appVersion.substring(start+5,end));
+	IE5plus = (IEMajor>=5) ? true : false;
+}
+
+// Body onload utility (supports multiple onload functions)
+var gSafeOnload = new Array();
+function SafeAddOnload(f)
+{
+	if (IEmac && IE4)  // IE 4.5 blows out on testing window.onload
+	{
+		window.onload = SafeOnload;
+		gSafeOnload[gSafeOnload.length] = f;
+	}
+	else if  (window.onload)
+	{
+		if (window.onload != SafeOnload)
+		{
+			gSafeOnload[0] = window.onload;
+			window.onload = SafeOnload;
+		}		
+		gSafeOnload[gSafeOnload.length] = f;
+	}
+	else
+		window.onload = f;
+}
+function SafeOnload()
+{
+	for (var i=0;i<gSafeOnload.length;i++)
+		gSafeOnload[i]();
+}
+
+function isInt(numIn)
+{
+	var checknum = parseInt(numIn);
+	return !isNaN(checknum);
+}
+
+function PUW_Init()
+{
+	if (gPopupWindow.CheckFrequency())
+	{
+		setTimeout("gPopupWindow.Show()",gPopupWindow.showDelay);
+	}
+}
+
+function PUW_Show()
+{
+	var settings = "width="+this.width+",height="+this.height+",top="+this.top+",left="+this.left+",";
+	settings += "scrollbars=" + ((this.scrollbars) ? "yes," : "no,");
+	settings += "toolbar=" + ((this.toolbar) ? "yes," : "no,");
+	settings += "location=" + ((this.locationbar) ? "yes," : "no,");
+	settings += "menubar=" + ((this.menubar) ? "yes," : "no,");
+	settings += "status=" + ((this.statusbar) ? "yes," : "no,");
+	settings += "resizable=" + ((this.resizable) ? "yes" : "no");
+	
+	var newWin = window.open(this.url,this.name,settings);
+	
+	if (! this.ontop)
+		window.focus();
+}
+
+function PUW_CheckFrequency()
+{
+	var shouldShow = this.frequency != 0;
+	if (this.frequency > 0)
+	{
+		var allCookies = document.cookie;
+		var start = allCookies.indexOf("PUWCount=");
+		if (start >= 0)
+		{
+			var end = allCookies.indexOf(";",start);
+			if (end < 0)
+				end = allCookies.length;
+			var freqStr = allCookies.substring(start+9,end);
+			if (isInt(freqStr))
+				this.frequency = parseInt(freqStr);
+		}
+
+		if (this.frequency>0)
+			this.frequency--;
+		else
+			shouldShow = false;
+			
+		var exp = new Date();
+		exp.setTime(exp.getTime()+this.renew*60*6000);
+		document.cookie = "PUWCount="+this.frequency+ "; expires=" + exp.toGMTString();
+	}
+	
+	return shouldShow;
+}
+
+
+function PopupWindow(url,width,height)
+{
+	this.width = width;
+	this.height = height;
+	this.top = screen.availHeight/2 - height/2; // center
+	this.left = screen.availWidth/2 - width/2; // center
+	this.name = "mypopupwin";
+	this.url = url;
+	this.showDelay = 2000;
+	this.frequency = 1; // how many times show per renewal time period
+	this.renew = 1; // renew showing every x hours
+	this.scrollbars= false;
+	this.toolbar= false;
+	this.statusbar= false;
+	this.resizable = false;
+	this.locationbar = false;
+	this.menubar = false;
+	this.ontop = false;
+	
+
+	
+	this.Init = PUW_Init;
+	this.Show = PUW_Show;
+	this.CheckFrequency = PUW_CheckFrequency;
+}
+
+function PUWStart()
+{
+	gPopupWindow.Init();
+}
+
+SafeAddOnload(PUWStart);
+
+gPopupWindow = new PopupWindow("http://www.travelconnectionsonline.com/001.html", 720, 300);
+gPopupWindow.toolbar = false;
+gPopupWindow.statusbar = false;
+gPopupWindow.resizable = false;
+gPopupWindow.ontop = false;
+</script>
+
+        <style type="text/css">
+		A:hover {background: #FFCC00; color: black;}
+		</style>
+
+	</head>
+		<body bgcolor="#FFFFFF" text="#000000">
+
+<!-- header -->
+<table width="100%" cellspacing=0 cellpadding=0>
+<form name="search" target="_top" action="ochnl.asp">
+<tr> 
+      <td nowrap valign=top style="padding:10px; font-family:Verdana, Arial, Helvetica, sans-serif; line-height:30px;"> 
+        <font color="#999999" face="Verdana, Arial, Helvetica, sans-serif"><b>Directory:</b> 
+
+               <a href='http://Computers.triple7.biz'>Computers</a><br>
+        </font>
+</td>
+<td align='center'>
+<input type="text" maxLength="50" size="30" name="keywords" value="">
+<input type="hidden" name="t" value="b">
+<input type="hidden" name="chnl" value="2">
+<input type="submit" value="Search" name="submit" style="line-height:18px;">
+</td>
+<td align='right'>
+
+</td>
+</tr>
+</form>
+</table>
+<!-- end header -->
+
+			<table cellSpacing="0" cellPadding="0" border="0" width="100%">
+  <tr valign="bottom"> 
+ <td colspan="3" bgcolor="#666699" background="images/tile.gif"><img src="images/x.gif" width="1" height="35">
+  </tr>
+
+				<tr valign="top" style="padding:5px;"> 
+				
+    <TD width="75%"> 
+      <table width="80%" border="0" cellspacing="0" cellpadding="0">
+
+        <tr>
+          <td>
+		    <ul>
+            <BR><font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakl1vXyDCwBCNP7Y8KFAHlNpiNuKTM%2BmZNXwltVLKB2nZdP2%2BLigZcXA87j%2FHD03dYPdjfW06zs49W50m%2B%2Br6aDb3Xe240llx5a%2FLAtGckWxN0UQEJCCgLKx87gNR9vncBsFPkhu7r2q%2BAmYcPW3pmHs6APJBz4eghC3ds%2Bvb4CaL%2FZkoPdx2oV4wnxlh%2Bq3UnUtHOk5pK%2By%2FfUeOqjc3VuE9dsvlkU5YHC5tGaRdufl9QGUE3CLdNIHFIFbDnD5YEUSMZ8QzSWPJJSqKHIOoVRKmsdbR2OT4AgXF9YgJLzjOSIIRpvcGYFFJksmYlhQXX%2BJezZVfcYCsPSQwpSWBknZ%2BlVhWhFgYMCe8p34AYj0acW%2B6NtAwZiIfYVS8nMCyt61lAoEsI2Ep8Ngg1jZlG26F9q1xuqtHxvruq7c4eDGRxLdAqJnDf%2BA4f8Z%2FkSYAol43&amp;yargs=www.dell4me.com">Buy a Dell Computer - Official Site</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Buy a computer at Dell. Up to $250 off instantly on select new Dell Home systems. Offer ends 8/4. Click for details.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakl1vXyDCwBCNP7Y8KFAHlNpiNuKTM%2BmZNXwltVLKB2nZdP2%2BLigZcXA87j%2FHD03dYPdjfW06zs49W50m%2B%2Br6aDb3Xe240llx5a%2FLAtGckWxN0UQEJCCgLKx87gNR9vncBsFPkhu7r2q%2BAmYcPW3pmHs6APJBz4eghC3ds%2Bvb4CaL%2FZkoPdx2oV4wnxlh%2Bq3UnUtHOk5pK%2By%2FfUeOqjc3VuE9dsvlkU5YHC5tGaRdufl9QGUE3CLdNIHFIFbDnD5YEUSMZ8QzSWPJJSqKHIOoVRKmsdbR2OT4AgXF9YgJLzjOSIIRpvcGYFFJksmYlhQXX%2BJezZVfcYCsPSQwpSWBknZ%2BlVhWhFgYMCe8p34AYj0acW%2B6NtAwZiIfYVS8nMCyt61lAoEsI2Ep8Ngg1jZlG26F9q1xuqtHxvruq7c4eDGRxLdAqJnDf%2BA4f8Z%2FkSYAol43&amp;yargs=www.dell4me.com">www.dell4me.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakF1vTyDDxQyNv5uPKYkDkDSHpH963r3YKSLRXUgyVIG32ksfTTd9m2yy3v9b08L%2F4xYKTU3eWdvrDnXr4Qw57S5ccm5OZlsuNJgqqzTcckhLWWVi0vy8FRwR1ito78vX37YxHAji1mPaDNJrUKhWKq%2FRkm3VyGu%2BQ0QStbP4cXlW71bjT0PIWJOilzA%2BB0N0E1ekxBapgrVYfI9I%2FOGTAcHxdN%2B%2FMdmsSEZjhysxsJ%2BDNEa7mji9mNqN0U1nZSnS2dp7ZM0%2BhKYfElWh1I9v2oJM%2FLR%2FI1QCYp%2BW&amp;yargs=www.panasonic.com">Panasonic Toughbooks: Official Web Site</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Rugged, dependable and reliable notebook computers, handheld and tablet PCs for business professionals. Contact us for customized industry-specific solutions.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakF1vTyDDxQyNv5uPKYkDkDSHpH963r3YKSLRXUgyVIG32ksfTTd9m2yy3v9b08L%2F4xYKTU3eWdvrDnXr4Qw57S5ccm5OZlsuNJgqqzTcckhLWWVi0vy8FRwR1ito78vX37YxHAji1mPaDNJrUKhWKq%2FRkm3VyGu%2BQ0QStbP4cXlW71bjT0PIWJOilzA%2BB0N0E1ekxBapgrVYfI9I%2FOGTAcHxdN%2B%2FMdmsSEZjhysxsJ%2BDNEa7mji9mNqN0U1nZSnS2dp7ZM0%2BhKYfElWh1I9v2oJM%2FLR%2FI1QCYp%2BW&amp;yargs=www.panasonic.com">www.panasonic.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUV1uyyDD%2FBBwmrGMPMGhFHXIKRrmp3vQ8YS2qk2COAr%2BVZS%2BTUQ4Vcsxzs4szjJPr923exZ0HYw5zRh33ns11DVnNq%2BLAnKSibI%2F2z%2FDhHR9L6TLm4PooNtBJFDBSdrNnRbnNpgqOcEOu%2FM%2FZrZdOl5h3ZEV21x8rDyWKqMwwmNzDnsExgcJCLxIJZdHgpVGiVVe8xME1llQQnecS90bTluCJS4z3cu25C5dzyVUh2owoKLFiK7FqCzTMcIvFYa7RDWGCqPJPvKgTj5wV%2FtpghiTsjmBqYFJWlsfIZEUgenh4lRC%2BucyG3Z6p%2FMV%2Bg4bpMevgLpxuiVGKlHROPtXg%2FGjHGM4dbB5u8lk%2Fsp138Iis7D3B9pAT%2FLh%2Bo8UG4kPyQ%3D%3D&amp;yargs=www.gateway.com">Gateway Computers - Official Site</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Gateway desktop and notebook computers featuring Intel Pentium 4 processors, starting at just $499.99 after discounts. Save now with back-to-school specials.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUV1uyyDD%2FBBwmrGMPMGhFHXIKRrmp3vQ8YS2qk2COAr%2BVZS%2BTUQ4Vcsxzs4szjJPr923exZ0HYw5zRh33ns11DVnNq%2BLAnKSibI%2F2z%2FDhHR9L6TLm4PooNtBJFDBSdrNnRbnNpgqOcEOu%2FM%2FZrZdOl5h3ZEV21x8rDyWKqMwwmNzDnsExgcJCLxIJZdHgpVGiVVe8xME1llQQnecS90bTluCJS4z3cu25C5dzyVUh2owoKLFiK7FqCzTMcIvFYa7RDWGCqPJPvKgTj5wV%2FtpghiTsjmBqYFJWlsfIZEUgenh4lRC%2BucyG3Z6p%2FMV%2Bg4bpMevgLpxuiVGKlHROPtXg%2FGjHGM4dbB5u8lk%2Fsp138Iis7D3B9pAT%2FLh%2Bo8UG4kPyQ%3D%3D&amp;yargs=www.gateway.com">www.gateway.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakV1vWyDCxxSNPyo8lpcDy0oxMa2bM26Zpq9stoJrA7Rsun7fTRQMujgezj%2FnJc%2F8FTCVM1pt7vtrg3n7jaOhSX9%2Fxhcrzy%2FfrtWRmGcizQLdMEAnpBlHjLYs4iqU8WPMXOj1pLixG2HEdNenq9E7OsdcHEwh4dsa4831GLzyMI%2BIDYPm2p87qbQbiw2%2FRoNVYwnfO3rLc4YMUj4%2BmpjaBPAmLglJvt9UZhCWoBEIZJg5QpjHDHKSUWFOMlSWVSKYC5FOtCKiIQwEuICJ8PoiEnMGcw7EIT4kMGHr40ViRFcKcN3JanNar3TCDcrZgdKKAYITE4IYcYqcCkSXwVDYQUT1ul4H5pXU7O2Mp%2Fbz0EP4DiHdwLYw5gReJL6HBAXKnatrbIbX8ranZxVNc3TXHjMV6tLbs9XujL2%2BB1f%2FF%2Fk1NU6Z&amp;yargs=www.dell.com">Shop Dell for Business System Savings</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Shop Dell Small Business to find outstanding weekly savings on powerful, reliable Dell desktops, notebooks and servers to power your business. Save on software and peripherals, too.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakV1vWyDCxxSNPyo8lpcDy0oxMa2bM26Zpq9stoJrA7Rsun7fTRQMujgezj%2FnJc%2F8FTCVM1pt7vtrg3n7jaOhSX9%2Fxhcrzy%2FfrtWRmGcizQLdMEAnpBlHjLYs4iqU8WPMXOj1pLixG2HEdNenq9E7OsdcHEwh4dsa4831GLzyMI%2BIDYPm2p87qbQbiw2%2FRoNVYwnfO3rLc4YMUj4%2BmpjaBPAmLglJvt9UZhCWoBEIZJg5QpjHDHKSUWFOMlSWVSKYC5FOtCKiIQwEuICJ8PoiEnMGcw7EIT4kMGHr40ViRFcKcN3JanNar3TCDcrZgdKKAYITE4IYcYqcCkSXwVDYQUT1ul4H5pXU7O2Mp%2Fbz0EP4DiHdwLYw5gReJL6HBAXKnatrbIbX8ranZxVNc3TXHjMV6tLbs9XujL2%2BB1f%2FF%2Fk1NU6Z&amp;yargs=www.dell.com">www.dell.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1vSyDD%2FgzjNZlYITiwcCymqQ8et692oSgSGzJNkyDv%2BuiHabSPs17%2B9v5iv6bxMkMkNr135BevbPd6oOn240%2BceM6E%2B9vDmGpVITFBAOIkCrFCL5aXA6T9FGrY011CcUKhnkSX9ZyR7xUAaKICOIb%2BjMfczXROpKi5%2BLq8JZszKAiNJ3XQxJ8yVQmO04TVRCwlQmSUuOldIfnWjM7WXoPl%2FnJPbbA2PHivEQPa5eST7J2AL%2FINi0zkyXB46dYOZOuz57nX8JquqHR5f9dEy7cWyn%2BdX2SeQQ%3D%3D&amp;yargs=www.smartcertify.com">Free Computer Courses</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Try free computer courses, including MCSE, CIW, Cisco, A+ and more. Register to win a new Dell computer. Registration required.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1vSyDD%2FgzjNZlYITiwcCymqQ8et692oSgSGzJNkyDv%2BuiHabSPs17%2B9v5iv6bxMkMkNr135BevbPd6oOn240%2BceM6E%2B9vDmGpVITFBAOIkCrFCL5aXA6T9FGrY011CcUKhnkSX9ZyR7xUAaKICOIb%2BjMfczXROpKi5%2BLq8JZszKAiNJ3XQxJ8yVQmO04TVRCwlQmSUuOldIfnWjM7WXoPl%2FnJPbbA2PHivEQPa5eST7J2AL%2FINi0zkyXB46dYOZOuz57nX8JquqHR5f9dEy7cWyn%2BdX2SeQQ%3D%3D&amp;yargs=www.smartcertify.com">www.smartcertify.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakV1PUTCDhRTNf7b6UtHwKBjQmAbg8TKGfE0dIk67oyKW2P4ZFb0Zln3tz2o3ud%2B9%2FhnTDhuyGbWYW3ptaHknOu7fp7OzclYrvdBdNUZjkgcp0lSNQOAs5%2BeddTLXyq1ql%2BREhtEY08o0splCezuTg%2BNUnFZBYbrTKh80JQaoEfSH9L2RuF6FLFzel9XfOLOlyJI%2Fc1AYI5MoeWOsAXcGZfYF82X%2BWFy0qD3M5tPFBOIh%2B64h4ecGCVhLeZZmKeRBQlGE6CIpHRgnDHkoHNfQkyGnI%2FH4N0ml7APrhWY0jTGGQlXpN9ngZzp4GfdexVjMoBo21oQE2PiRd5zSLEaRCnvJD8o48lqisnTk%2B7%2B3vOrE4FYNFtgXQVGOWWGgdVN4xqtCNApXS1pY7sK1pWYs5hzZDebSC7%2F938lDL2aW&amp;yargs=www.sonystyle.com">Computer Deals - Official Sony Store</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Get a $200 e-coupon and free shipping at Sony's official store. 6 months, No payments, No interest financing. Shop Sony VAIO desktops with the Intel® Pentium® 4 Processor with HT Technology.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakV1PUTCDhRTNf7b6UtHwKBjQmAbg8TKGfE0dIk67oyKW2P4ZFb0Zln3tz2o3ud%2B9%2FhnTDhuyGbWYW3ptaHknOu7fp7OzclYrvdBdNUZjkgcp0lSNQOAs5%2BeddTLXyq1ql%2BREhtEY08o0splCezuTg%2BNUnFZBYbrTKh80JQaoEfSH9L2RuF6FLFzel9XfOLOlyJI%2Fc1AYI5MoeWOsAXcGZfYF82X%2BWFy0qD3M5tPFBOIh%2B64h4ecGCVhLeZZmKeRBQlGE6CIpHRgnDHkoHNfQkyGnI%2FH4N0ml7APrhWY0jTGGQlXpN9ngZzp4GfdexVjMoBo21oQE2PiRd5zSLEaRCnvJD8o48lqisnTk%2B7%2B3vOrE4FYNFtgXQVGOWWGgdVN4xqtCNApXS1pY7sK1pWYs5hzZDebSC7%2F938lDL2aW&amp;yargs=www.sonystyle.com">www.sonystyle.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1rTTDD%2FQzzNUVtHI4%2By%2BGYDSbW9O7DdSU1DNL1dsz7C8v3QJLSYU9R6%2B8i8TFzW7jp9nfpvc5lD8ZB3jDL1gxHG8OCtjbDQohKymcxhySRRXNIWk4sEhouWVsK22nZ21sew38W2H8xSzWcbNdJAAoRuKHFfAJA9qGVrbUWgJLl23wzs3l3KgQHpWGJbPnFpqHqtmagGylS1FYrE47Lmvh9rmHvH7fjk5mPTBPix8vhk%2B0VXmCeztgGT6n0ZQTJQpd9CSc%2B%2Bx%2BH4uxzkuda0q0iNi1NG3lmx%2FoL%2FBQzOWQ%3D&amp;yargs=www.hpshopping.com">Computers at HPshopping.com</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Free shipping on items over $100 including the full line of HP and Compaq computers at the official Hewlett-Packard store. Ends soon.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1rTTDD%2FQzzNUVtHI4%2By%2BGYDSbW9O7DdSU1DNL1dsz7C8v3QJLSYU9R6%2B8i8TFzW7jp9nfpvc5lD8ZB3jDL1gxHG8OCtjbDQohKymcxhySRRXNIWk4sEhouWVsK22nZ21sew38W2H8xSzWcbNdJAAoRuKHFfAJA9qGVrbUWgJLl23wzs3l3KgQHpWGJbPnFpqHqtmagGylS1FYrE47Lmvh9rmHvH7fjk5mPTBPix8vhk%2B0VXmCeztgGT6n0ZQTJQpd9CSc%2B%2Bx%2BH4uxzkuda0q0iNi1NG3lmx%2FoL%2FBQzOWQ%3D&amp;yargs=www.hpshopping.com">www.hpshopping.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUV2PTSDC%2FRByNUTZTKcaBQxDNH57MdExQbvcSmxGQLvjd1%2B%2Fd2xG4zA4Jm9m8694kn9q6bVa2f3jWXNqOh27jHIuKcixBTDgEc8i6P8sDw13UYbO1IGo6HtdjZnM%2B8MOOnO39A6pct0vr3j27O83BEJ0WNlJfd8aet6bZ3CY74L%2B9vrdJCr4lD67n1rKsp1byjK3uRhHkYiHOcfh0hkIOQUUKgwllMUKopQUHArd6DYAwznIjMo%2FrISCMowXnBlIyn8ciLFypNosTgMErfzrHJWbnDCLciuQNsa4nNjHli1UKwfEBYkEK7uJ5Q6tucTupug%2Bbd%2FlJPr27KMyCnxm6Uvk2QIfa%2BsbbWUdfB1r3k4dOnVtOnLkmRNH6MX64iaX0JAwvQD%2Fb%2BrbkA%3D%3D&amp;yargs=www.staples.com">Staples: Computers</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Low prices on office essentials. Fast and free delivery on most product orders of $50 or more. Staples makes buying office products easy.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUV2PTSDC%2FRByNUTZTKcaBQxDNH57MdExQbvcSmxGQLvjd1%2B%2Fd2xG4zA4Jm9m8694kn9q6bVa2f3jWXNqOh27jHIuKcixBTDgEc8i6P8sDw13UYbO1IGo6HtdjZnM%2B8MOOnO39A6pct0vr3j27O83BEJ0WNlJfd8aet6bZ3CY74L%2B9vrdJCr4lD67n1rKsp1byjK3uRhHkYiHOcfh0hkIOQUUKgwllMUKopQUHArd6DYAwznIjMo%2FrISCMowXnBlIyn8ciLFypNosTgMErfzrHJWbnDCLciuQNsa4nNjHli1UKwfEBYkEK7uJ5Q6tucTupug%2Bbd%2FlJPr27KMyCnxm6Uvk2QIfa%2BsbbWUdfB1r3k4dOnVtOnLkmRNH6MX64iaX0JAwvQD%2Fb%2BrbkA%3D%3D&amp;yargs=www.staples.com">www.staples.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakF1uwSDDRBAmv4x7gxY4F3BwWO0tyt6HgiOMkRrqiBf8pV19UifupHce5nbuabNv3eIceJr82R4xjXlOHpf6KsMKd4FNcTf4UZLBLcEZj3AVYaWrFVIe4mQtay1JIaqctZ7tjIJQbhAwxcdosGxCYiJr9KWdmxRLo%2Bqoa1rh8hHl13wzs3tix%2BJ%2FGihOorTC1D1KSAr2NlKTXFBWC863Nzw42cDOOWY%2FX6PF7sgny%2BcpRriPgy0g1WxcsyomTxS4sEqa%2BWT8H4uTrprdz0n05rqzZfYhk%2F8vf5wWAWG%2FCA%3D%3D&amp;yargs=tech.devryschools.com">Computer</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Launch your computer technology career with a degree from DeVry. Request free campus and online training information today.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakF1uwSDDRBAmv4x7gxY4F3BwWO0tyt6HgiOMkRrqiBf8pV19UifupHce5nbuabNv3eIceJr82R4xjXlOHpf6KsMKd4FNcTf4UZLBLcEZj3AVYaWrFVIe4mQtay1JIaqctZ7tjIJQbhAwxcdosGxCYiJr9KWdmxRLo%2Bqoa1rh8hHl13wzs3tix%2BJ%2FGihOorTC1D1KSAr2NlKTXFBWC863Nzw42cDOOWY%2FX6PF7sgny%2BcpRriPgy0g1WxcsyomTxS4sEqa%2BWT8H4uTrprdz0n05rqzZfYhk%2F8vf5wWAWG%2FCA%3D%3D&amp;yargs=tech.devryschools.com">tech.devryschools.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUV1uQSDDfBA5TQvGwYtQHMdkFImS9e9DwRGlKBx1cBf%2FJMS%2BlIlwqsRh7O7MziL0Lotc3Jp3ple5u3yQw%2FSpeb2237f0Rb3JK2EEqIouMMsyXZKixVLkioLCgEDiLLvoYDthlC6uY67uGnyNwp0%2FOez%2BfW6TsNZP%2BaeXuatPOK%2FfrrzdVfDfyLCYBCbOb%2FH3GByrEMBRkaJTAYIAXEnXdFlNuotsQZZBW2qOLgBwSnKSmmfNgNSQHErJ8qkcZUlm01VW5pVUfAB8%2Fov4sNPdnIEWQteStLn0VKFVbTs2ohIlRkVUftJ9RHa6sTO4Zj8OqzqnGQts%2B4mmg65MXyBuSsgahMG4NL2gPg0TecGPJvXuuZvYSxzEeOFG3BHJ5kkT%2Fxz%2FUb4CiNS9&amp;yargs=www.circuitcity.com">Shop for Computers at CircuitCity.com</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>We have the electronic products you are looking for at great prices. View side-by-side comparisons and customer reviews. Buy it online and pick it up at any Circuit City store nationwide.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUV1uQSDDfBA5TQvGwYtQHMdkFImS9e9DwRGlKBx1cBf%2FJMS%2BlIlwqsRh7O7MziL0Lotc3Jp3ple5u3yQw%2FSpeb2237f0Rb3JK2EEqIouMMsyXZKixVLkioLCgEDiLLvoYDthlC6uY67uGnyNwp0%2FOez%2BfW6TsNZP%2BaeXuatPOK%2FfrrzdVfDfyLCYBCbOb%2FH3GByrEMBRkaJTAYIAXEnXdFlNuotsQZZBW2qOLgBwSnKSmmfNgNSQHErJ8qkcZUlm01VW5pVUfAB8%2Fov4sNPdnIEWQteStLn0VKFVbTs2ohIlRkVUftJ9RHa6sTO4Zj8OqzqnGQts%2B4mmg65MXyBuSsgahMG4NL2gPg0TecGPJvXuuZvYSxzEeOFG3BHJ5kkT%2Fxz%2FUb4CiNS9&amp;yargs=www.circuitcity.com">www.circuitcity.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1vOyDD%2FhBhNYCMGCNUBqbZvJHoZWEeEkOOSx7tUjh9%2Fo0ptVTbd7499tcMF2XD3sN1h%2BVJcHBcKXwXh%2B79y%2BTtoa47s5ywHbL5l2A20cDJ5wjyNphkDAAw0LQCg3vhBeGi6GuJm24dRrKl5JUVjHC1pKCGT%2FaRDRavzStATNCa%2FYqC1Qpa2KDWpJXa8Ix8YPepaDvjUVBpSzIr832ZtCDhRglaA0Vqt1Lpgv8XgySXm9P5Y2SW65ICndjjDJ7VZuZh5CCkhycOacZoxwG6NMZ45TD8DHJ5MznJ%2FIs0qS8vtkig%2BuL7D4oLbBZu&amp;yargs=www.refurbdepot.com">Buy Factory Refurbished Computers</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Factory Direct Outlet: HP, Compaq, Gateway, eMachines and More. Factory Reconditioned and sealed with manufacturers warranty, up to 80% off. Join the smart shoppers. Shop RefurbDepot.com.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1vOyDD%2FhBhNYCMGCNUBqbZvJHoZWEeEkOOSx7tUjh9%2Fo0ptVTbd7499tcMF2XD3sN1h%2BVJcHBcKXwXh%2B79y%2BTtoa47s5ywHbL5l2A20cDJ5wjyNphkDAAw0LQCg3vhBeGi6GuJm24dRrKl5JUVjHC1pKCGT%2FaRDRavzStATNCa%2FYqC1Qpa2KDWpJXa8Ix8YPepaDvjUVBpSzIr832ZtCDhRglaA0Vqt1Lpgv8XgySXm9P5Y2SW65ICndjjDJ7VZuZh5CCkhycOacZoxwG6NMZ45TD8DHJ5MznJ%2FIs0qS8vtkig%2BuL7D4oLbBZu&amp;yargs=www.refurbdepot.com">www.refurbdepot.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1uQSDDfBA4TQtGL2tAcLEVKRMct496g7AqWnbXVIHv6u2LVah7u81aZmjudsV%2FN3quhAtAZenTyi3%2BT80O805b3JXaCcq8CF0988j7g3pWAgI%2FRC1JpZrCAOGqeINJRoZbCzXbwt2y7azhTXlIBhRrKqj79UoD1Ki1oVFkAisgfOHPG93nWER0LKgrUbDZyrjTY8XWGTKk1MsVGec3Tb7d71hpxjD8UT%2F507hie5DLKKfZdgExcT6P0JqQx0uD6NeXB%2B39uDpQ0hrcYuSw6%2Bh5liR%2F5t%2FSjDlOZQ%3D%3D&amp;yargs=www.calibex.com">Computer - Cheaper Prices</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Before you buy, compare prices at Calibex. We have a complete selection of computers, electronics, video games and office products from online stores.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1uQSDDfBA4TQtGL2tAcLEVKRMct496g7AqWnbXVIHv6u2LVah7u81aZmjudsV%2FN3quhAtAZenTyi3%2BT80O805b3JXaCcq8CF0988j7g3pWAgI%2FRC1JpZrCAOGqeINJRoZbCzXbwt2y7azhTXlIBhRrKqj79UoD1Ki1oVFkAisgfOHPG93nWER0LKgrUbDZyrjTY8XWGTKk1MsVGec3Tb7d71hpxjD8UT%2F507hie5DLKKfZdgExcT6P0JqQx0uD6NeXB%2B39uDpQ0hrcYuSw6%2Bh5liR%2F5t%2FSjDlOZQ%3D%3D&amp;yargs=www.calibex.com">www.calibex.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakF1uyyDDRRAmv50sbAELwPlUSJFl2X3RMERQcuxtrgC%2F1CEvKpZmdY83e6O270LDBaI3o4pvGWljZz5dXowv6cbrhUJj9XbxzrQHDnPaIHIwbFohoqdcXR0aWYePPyQAkXMUltZDOYE1lFwHWVcrWx1OZ1RnAU0KbQX9Vr26iUf3URIIKCoRMf8co1khib7aDWEFrboDPm9s7eQknzqUKGMNRz3r0zoBENx8hrSQtWbxQFKyX3kfhpWk3FsmU%2Bt7jRbhR5Vy8JhSAvRjAS2VXc6PaXi3tarR83BSZgzRSbfgpTv8TFjR3zt2oCf%2BsP9DtgJt3eg%3D&amp;yargs=secure.logmein.com">Access Your Computer Anywhere, Anytime</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Easy setup for tech novices. Access and control your computer from anywhere. Also lets your support team fix your PC anytime, anywhere. Free fully-functional trial.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakF1uyyDDRRAmv50sbAELwPlUSJFl2X3RMERQcuxtrgC%2F1CEvKpZmdY83e6O270LDBaI3o4pvGWljZz5dXowv6cbrhUJj9XbxzrQHDnPaIHIwbFohoqdcXR0aWYePPyQAkXMUltZDOYE1lFwHWVcrWx1OZ1RnAU0KbQX9Vr26iUf3URIIKCoRMf8co1khib7aDWEFrboDPm9s7eQknzqUKGMNRz3r0zoBENx8hrSQtWbxQFKyX3kfhpWk3FsmU%2Bt7jRbhR5Vy8JhSAvRjAS2VXc6PaXi3tarR83BSZgzRSbfgpTv8TFjR3zt2oCf%2BsP9DtgJt3eg%3D&amp;yargs=secure.logmein.com">secure.logmein.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1uQSDDfBC4TVq5jFiA4dsqUiQ5bm70B2GutdtcHAG%2FqSEvoqn3djs2mjvtmbYpnVybj8V3yJBaN3KmqoCdoCAqX%2FPWw%2B5%2FpNC60%2BdFTHfWrITHefxwT%2B%2B0ZQklIDIIJmi7IaiiFxg4FE7Lg3lNSJppHUrbZJyqAQEfSCU1R%2B2A0FAK4oI9QmKjXAWmNjUWKSofALeXy%2FHIadhz8CMIWpFT9unqYCy68QWjQUoSeJJRXMv3m%2Fl2DOZe%2FotETfHCKaReqy0gVyXkDRKUzs5x62PwbRy86Gyb53SybkipL3%2FymtV7Q%2B2QJ%2F6w%2FpP0AXHuYQ%3D%3D&amp;yargs=shopper.cnet.com">Computers at CNET</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Computers - Compare prices at CNET Shopper.com, a comprehensive pricing guide that will help you find the latest tech products at great prices.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1uQSDDfBC4TVq5jFiA4dsqUiQ5bm70B2GutdtcHAG%2FqSEvoqn3djs2mjvtmbYpnVybj8V3yJBaN3KmqoCdoCAqX%2FPWw%2B5%2FpNC60%2BdFTHfWrITHefxwT%2B%2B0ZQklIDIIJmi7IaiiFxg4FE7Lg3lNSJppHUrbZJyqAQEfSCU1R%2B2A0FAK4oI9QmKjXAWmNjUWKSofALeXy%2FHIadhz8CMIWpFT9unqYCy68QWjQUoSeJJRXMv3m%2Fl2DOZe%2FotETfHCKaReqy0gVyXkDRKUzs5x62PwbRy86Gyb53SybkipL3%2FymtV7Q%2B2QJ%2F6w%2FpP0AXHuYQ%3D%3D&amp;yargs=shopper.cnet.com">shopper.cnet.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1vSzCD%2FgzNNTmR5CTIcQCBepVh6yr3aIVGjTqBpWn7%2FdoF0qmL7Nsl698G%2FovLnuUWPEO9Me8dXmKmr8Zdj5Yp2XmWseOuGHc48hA%2FqtYSuPSUlKaRsBLS1ySSoiblgkRQ1Whz2zqmsZuy9cSc9iUMJc1gGmhamSn%2BAsJ2cCTbZdRaK0zsAfm1Vww2b9haDHcteCtEmMm4H20CIFvNGKeKOkjMLOech%2BFu9Kea%2BZtHc%2BHiVZgCylNyMPKOQOjZ0eQehApDni6P0PkuNOGcuj4TpHMz1ebJE4VcSUH%2BAv9DG5tl&amp;yargs=computer.careersmart.org">Learn Computer Science Online</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Earn your applied computer science degree 100% online at Thomson Education Direct. Request a free, no-risk infopak today.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1vSzCD%2FgzNNTmR5CTIcQCBepVh6yr3aIVGjTqBpWn7%2FdoF0qmL7Nsl698G%2FovLnuUWPEO9Me8dXmKmr8Zdj5Yp2XmWseOuGHc48hA%2FqtYSuPSUlKaRsBLS1ySSoiblgkRQ1Whz2zqmsZuy9cSc9iUMJc1gGmhamSn%2BAsJ2cCTbZdRaK0zsAfm1Vww2b9haDHcteCtEmMm4H20CIFvNGKeKOkjMLOech%2BFu9Kea%2BZtHc%2BHiVZgCylNyMPKOQOjZ0eQehApDni6P0PkuNOGcuj4TpHMz1ebJE4VcSUH%2BAv9DG5tl&amp;yargs=computer.careersmart.org">computer.careersmart.org</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakF1uvTDDhAyG30Fj1lnA37bBIFyGW4HuCKIAqHbHuSTeQI4%2BoBLJaMeRx4%2F%2B23zCfkzli30aqlo8EhI1TytGqLYjYYIxvYL2Tptla1St9Vb69XtTxC74YITOkI0gwvgTketsK2912TujcfIl5PdeK2EDz61jkUnbFWnPTIYFGGZIR7iZRpE5Q5ysy84O5c3efMvdo7rmkJUfIMSO9Rp7gfgzhCFLow5l9olidy6JUp9cmJcJ5NME9ivSJiEZX28Nhk7%2BvD9D0QBbuD8%3D&amp;yargs=www.circuitmicro.com">Cheap Name Brand Computers &amp; Electronics</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Save up to 80%, $0 down, cheap monthly financing, bad credit - no credit no problem, from $9.99 month. Instant credit.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakF1uvTDDhAyG30Fj1lnA37bBIFyGW4HuCKIAqHbHuSTeQI4%2BoBLJaMeRx4%2F%2B23zCfkzli30aqlo8EhI1TytGqLYjYYIxvYL2Tptla1St9Vb69XtTxC74YITOkI0gwvgTketsK2912TujcfIl5PdeK2EDz61jkUnbFWnPTIYFGGZIR7iZRpE5Q5ysy84O5c3efMvdo7rmkJUfIMSO9Rp7gfgzhCFLow5l9olidy6JUp9cmJcJ5NME9ivSJiEZX28Nhk7%2BvD9D0QBbuD8%3D&amp;yargs=www.circuitmicro.com">www.circuitmicro.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1uwTCD%2FQzmmiU4czEhwiiaqRShp9ppCrVVNDKjSaDaQC%2FfToRm0%2Fyf%2FPz89L%2FmdmLduHtnpEtxl67pDsPXqrePxx1NODTrxi7ZhQ2ZK3LZFBzTS4zQUIRdppqdJM%2FiWTTBAVkvOMuYN6H8sCw1EivLi172EvnJbkqig7ykRXqGM4JCXGA%2B%2FoIIcmYVX0BYkS5jwm7zjT%2BpogPqrNAowPpOwHjyJAFDecQ5BZLm44SqBM8dpF%2FD09w4j9XidY2PXGLRPIzYCizSMxdo4wbtlA2c%2B1Yzkw69fOZ16s%2FM%2BW2xMlwlhD7xPD%2FTb%2B1Afvlv&amp;yargs=www.inkquik.com">Lowest Computer Printer Cartridge Prices</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>We also have a 30-day money-back guarantee.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1uwTCD%2FQzmmiU4czEhwiiaqRShp9ppCrVVNDKjSaDaQC%2FfToRm0%2Fyf%2FPz89L%2FmdmLduHtnpEtxl67pDsPXqrePxx1NODTrxi7ZhQ2ZK3LZFBzTS4zQUIRdppqdJM%2FiWTTBAVkvOMuYN6H8sCw1EivLi172EvnJbkqig7ykRXqGM4JCXGA%2B%2FoIIcmYVX0BYkS5jwm7zjT%2BpogPqrNAowPpOwHjyJAFDecQ5BZLm44SqBM8dpF%2FD09w4j9XidY2PXGLRPIzYCizSMxdo4wbtlA2c%2B1Yzkw69fOZ16s%2FM%2BW2xMlwlhD7xPD%2FTb%2B1Afvlv&amp;yargs=www.inkquik.com">www.inkquik.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1PTTDD%2FQzkNQ1UTidx81CIkL8OJjD0biHIU1GqtdHJJfaQCe%2BE2fYElsE%2FbPe%2Ff85WwbJ3vMds4o4cv4t7sDgoquUF4MbA9YbD4WHdN9svz5AU08KV7ozVIAHiUupMc%2FJKCWBoQkoEJrZCWVWs1jsqACpVMlPGho3mkhg9hkBCAHSLq%2FElCFVwlbdQqAErm3jG7GDTxyCHYyvAWiGmSYOf6parsg%2BJtQaK0O3E5oo5bYhc87N%2FMqSaPW3Bx7CTDe1yZSkD%2BSlAMut6POMzeD860ca9hqYfwuQ%2FYeTZv5dJ%2BtXV5tEThlhIQf8Df6ItIWY%3D&amp;yargs=www.pcmag.com">Computers - Find Reviews, Check Prices</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>PC Magazine lab-tests, reviews and rates hundreds of Desktops. Compare systems, check prices and find the best deal. Also includes complete desktop buying guide.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1PTTDD%2FQzkNQ1UTidx81CIkL8OJjD0biHIU1GqtdHJJfaQCe%2BE2fYElsE%2FbPe%2Ff85WwbJ3vMds4o4cv4t7sDgoquUF4MbA9YbD4WHdN9svz5AU08KV7ozVIAHiUupMc%2FJKCWBoQkoEJrZCWVWs1jsqACpVMlPGho3mkhg9hkBCAHSLq%2FElCFVwlbdQqAErm3jG7GDTxyCHYyvAWiGmSYOf6parsg%2BJtQaK0O3E5oo5bYhc87N%2FMqSaPW3Bx7CTDe1yZSkD%2BSlAMut6POMzeD860ca9hqYfwuQ%2FYeTZv5dJ%2BtXV5tEThlhIQf8Df6ItIWY%3D&amp;yargs=www.pcmag.com">www.pcmag.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakGVrSzDDhBBNfyx0ySvZWVEHhPxqnOlKKDUgstcGV1agSr7%2FnapH0pOkHb6zDflz5munrRhl2clL%2BIJopH9snfES6JcnaLlw89rQnOvT9vPz8oCdUO42NL6hma%2BC1RrDVzMoUgVARrBLr9VR3l2JNntUrVV9S09pc1GfVgaDcK45zxRIuz8FS15ZJTWylhHIbeQy8jm%2B6w1a6VkJ2Ik2KA%2Bly6JlACjLWWiRYHizUvCWn4PhM1nzL%2F67zk6hwlzXB6iXSKuzjMaG9ezij0jGlpo4JHCZN4boZONjUlW0i8%2F8rWb6WBT%2F8D%2B8XwF5PGM%3D&amp;yargs=www.pcprodirect.com">PCProDirect.com: Custom Computer Systems</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Brand new custom computer systems optimized for price range and components. We ship to U.S. customers only.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakGVrSzDDhBBNfyx0ySvZWVEHhPxqnOlKKDUgstcGV1agSr7%2FnapH0pOkHb6zDflz5munrRhl2clL%2BIJopH9snfES6JcnaLlw89rQnOvT9vPz8oCdUO42NL6hma%2BC1RrDVzMoUgVARrBLr9VR3l2JNntUrVV9S09pc1GfVgaDcK45zxRIuz8FS15ZJTWylhHIbeQy8jm%2B6w1a6VkJ2Ik2KA%2Bly6JlACjLWWiRYHizUvCWn4PhM1nzL%2F67zk6hwlzXB6iXSKuzjMaG9ezij0jGlpo4JHCZN4boZONjUlW0i8%2F8rWb6WBT%2F8D%2B8XwF5PGM%3D&amp;yargs=www.pcprodirect.com">www.pcprodirect.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakF1uzSDDhBBm39WPDgIHPzgOpbFy3D3oDiKRkrgoI4Dt5Z2LVUh7u%2B1am%2Bis0WF%2F5THPOoQ%2BwpJ9WmWKw9cppE7iQiWFKLZUc3MO6gxGL0Nhmeydv2XYZ7e0CarnHJGiyhInRJIPRvwCZfybuGRKYWRyz%2B%2F%2FpxpyGfeGB%2BGdJPxsIP22ucghGc0XVxTqEmF5lvpP7myY8Uy3W8ucXVpyhmi%2BxUK2B%2FAlCNCbF3Rr%2B1n7KW3qZrlsF%2Fd1sGuIrSr84oqqq5vjoFP%2FLD%2FQLjYsXg%3D%3D&amp;yargs=www.northhillsolutions.com">Computer Financing - $0 Down</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Computer financing for people with less than perfect credit. Let us help you get the computer your family needs.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakF1uzSDDhBBm39WPDgIHPzgOpbFy3D3oDiKRkrgoI4Dt5Z2LVUh7u%2B1am%2Bis0WF%2F5THPOoQ%2BwpJ9WmWKw9cppE7iQiWFKLZUc3MO6gxGL0Nhmeydv2XYZ7e0CarnHJGiyhInRJIPRvwCZfybuGRKYWRyz%2B%2F%2FpxpyGfeGB%2BGdJPxsIP22ucghGc0XVxTqEmF5lvpP7myY8Uy3W8ucXVpyhmi%2BxUK2B%2FAlCNCbF3Rr%2B1n7KW3qZrlsF%2Fd1sGuIrSr84oqqq5vjoFP%2FLD%2FQLjYsXg%3D%3D&amp;yargs=www.northhillsolutions.com">www.northhillsolutions.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakF1vQSDDhQyN%2F5OPCDHByDSHUjQ9b17silFItsk0ToC%2F6kZvTSt9m%2FP0nvft3iwvJYb4pdcRdNBYEGxoEjRWhCIpHNOjrA1RSNp3s90OvNgRCZXODAWFn9CRoyi2tW%2FdaUTZUOudL3WrO75R7y4107Yy9xlVErWvkDMefiOkE7cLkE7LFndh6nyVLl4Id15%2BL%2BZy3reuMxrDlAWRN5lW3DfAHCOufcxzhTzVPJfJjlPXyTl4vyWQFQWfeJE0Vji8ygUP%2BgD9ZgSAWg%3D%3D&amp;yargs=www.ecollegepc.com">eCollegePC.com</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Great prices. eCollegePC.com offers high quality computer systems using Asus and Gigabyte motherboards. Free shipping on all items. Check out our excellent feedback.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakF1vQSDDhQyN%2F5OPCDHByDSHUjQ9b17silFItsk0ToC%2F6kZvTSt9m%2FP0nvft3iwvJYb4pdcRdNBYEGxoEjRWhCIpHNOjrA1RSNp3s90OvNgRCZXODAWFn9CRoyi2tW%2FdaUTZUOudL3WrO75R7y4107Yy9xlVErWvkDMefiOkE7cLkE7LFndh6nyVLl4Id15%2BL%2BZy3reuMxrDlAWRN5lW3DfAHCOufcxzhTzVPJfJjlPXyTl4vyWQFQWfeJE0Vji8ygUP%2BgD9ZgSAWg%3D%3D&amp;yargs=www.ecollegepc.com">www.ecollegepc.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakF1qwTDDRBCmv5Y61pWlliiDHY5uQ%2FQ5ZB6heccCJXbQOY%2B%2FBKK7Stx7mdnsx81%2FSOwiYfxaiuIj8Huu9HD9hqN69pDMQF4ZCUPFQE01XAJKJaDq3VoodRAHkHgqqg88mPGwDCvuwBp5Gioj9QCNi1QN0Oqyt61F4CTy66%2FpoGRwzKhEKVqG%2B%2FnN64HdYzkOGjNS1JYrG05xmn6ds5i6y5t8voyJ7YsCs6ei4Yd5nLwy3dnGtIYwUAXevJ%2BXjbNANE1mXUubzwmE0tZ4vdYifNuL6z9IO2IdYg%3D%3D&amp;yargs=www.aberdeeninc.com">Computers at Aberdeen</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Aberdeen is an award-winning mail-order computer hardware company. We specialize in high-performance peripherals and custom configured systems.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoakF1qwTDDRBCmv5Y61pWlliiDHY5uQ%2FQ5ZB6heccCJXbQOY%2B%2FBKK7Stx7mdnsx81%2FSOwiYfxaiuIj8Huu9HD9hqN69pDMQF4ZCUPFQE01XAJKJaDq3VoodRAHkHgqqg88mPGwDCvuwBp5Gioj9QCNi1QN0Oqyt61F4CTy66%2FpoGRwzKhEKVqG%2B%2FnN64HdYzkOGjNS1JYrG05xmn6ds5i6y5t8voyJ7YsCs6ei4Yd5nLwy3dnGtIYwUAXevJ%2BXjbNANE1mXUubzwmE0tZ4vdYifNuL6z9IO2IdYg%3D%3D&amp;yargs=www.aberdeeninc.com">www.aberdeeninc.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1rSzDD%2FgzzNUVtxH4OdthiC0n1vXuwHUlMwzS93bP%2Bwtz9UCR0mJIS174F%2FWLm13DT7O%2FDe5zLHxlydMM3XTEfb4wXvLYUSuImUXE0G0gYWKCZaprrKVT4rWF71L1QnBU4GqLAee8pe0lIlfcYEVpraN3oxQbLIFfttDSN1bz4Evm23wxXHsPmg55SMIr2%2BsQaIDpjSWnIytlbUmozjsvH%2FG1uJW6YD9MnVr3zRPjx8pSEHamm1IHkTkAqQ0%2BTXBglCvkMfJyKHM8fqHGlIUQ118a7GCcNPJOD%2FwP%2BCWI%2FZA%3D%3D&amp;yargs=www.target.com">Target.com: Computers</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Find all of your favorite name-brand products for less at Target.com. Find a huge selection of apparel, furniture, decor, toys, electronics and more. Also take advantage of Web-only sales.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1rSzDD%2FgzzNUVtxH4OdthiC0n1vXuwHUlMwzS93bP%2Bwtz9UCR0mJIS174F%2FWLm13DT7O%2FDe5zLHxlydMM3XTEfb4wXvLYUSuImUXE0G0gYWKCZaprrKVT4rWF71L1QnBU4GqLAee8pe0lIlfcYEVpraN3oxQbLIFfttDSN1bz4Evm23wxXHsPmg55SMIr2%2BsQaIDpjSWnIytlbUmozjsvH%2FG1uJW6YD9MnVr3zRPjx8pSEHamm1IHkTkAqQ0%2BTXBglCvkMfJyKHM8fqHGlIUQ118a7GCcNPJOD%2FwP%2BCWI%2FZA%3D%3D&amp;yargs=www.target.com">www.target.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1uyyED%2FAxwmgysseZQHLJFlKkOW0e9g2SkEmwtVIHfypKXVbRfa40sPGfrnrFfLgbq181zxC7PELplNKROlz56mqcK6NvHyYrbVL3wJk05Q6P0KBTNCLdVt2FKQgVEsIOJihux2vxWPMlDUuYgDIYKNRLfiBo%2FD4HR64tKkHoPgDXkeby9A7Ze3Ag5SjIqAjcU118kXJNqDAepd1KaCzpjyN1i5O%2BKx%2BbZaQ3t6mVaCfJTgGFd7NGuE2ccpnBqkOXs%2FT%2BqZh1S1%2FfKGRTnv3m4FOiWUtJ%2FzZ9ojR0%3D&amp;yargs=www.computertrainingschools.com">Computer Training Schools</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Find a Computer Training Schools today. Come browse our comprehensive list of classes, schools and certification training.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www61.overture.com/d/sr/?xargs=05u3hs9yoaUF1uyyED%2FAxwmgysseZQHLJFlKkOW0e9g2SkEmwtVIHfypKXVbRfa40sPGfrnrFfLgbq181zxC7PELplNKROlz56mqcK6NvHyYrbVL3wJk05Q6P0KBTNCLdVt2FKQgVEsIOJihux2vxWPMlDUuYgDIYKNRLfiBo%2FD4HR64tKkHoPgDXkeby9A7Ze3Ag5SjIqAjcU118kXJNqDAepd1KaCzpjyN1i5O%2BKx%2BbZaQ3t6mVaCfJTgGFd7NGuE2ccpnBqkOXs%2FT%2BqZh1S1%2FfKGRTnv3m4FOiWUtJ%2FzZ9ojR0%3D&amp;yargs=www.computertrainingschools.com">www.computertrainingschools.com</a></font><br><br>
+
+
+</ul>
+          </td>
+        </tr>
+      </table>
+
+    </td>
+				<TD style="padding:1px solid #E8E8E8"> 
+						
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr> 
+								
+          <td bgcolor="#CCCCFF"> <font color="#990000" size="2" face="Verdana, Arial, Helvetica, sans-serif"> 
+            <b>Related Searches</b> </font> </td>
+							</tr>
+						</table>
+   
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Yagi&t=r&chnl=2 '>Yagi</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Vt220&t=r&chnl=2 '>Vt220</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Usb specification&t=r&chnl=2 '>Usb specification</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Usb serial&t=r&chnl=2 '>Usb serial</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Unloopers&t=r&chnl=2 '>Unloopers</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Technology&t=r&chnl=2 '>Technology</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Strandware&t=r&chnl=2 '>Strandware</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Ssa&t=r&chnl=2 '>Ssa</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Speed up&t=r&chnl=2 '>Speed up</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Speed&t=r&chnl=2 '>Speed</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Scsi&t=r&chnl=2 '>Scsi</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Pv&t=r&chnl=2 '>Pv</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Portable word processor&t=r&chnl=2 '>Portable word processor</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Polycom&t=r&chnl=2 '>Polycom</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Pcb design&t=r&chnl=2 '>Pcb design</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Pc104&t=r&chnl=2 '>Pc104</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Pc mall&t=r&chnl=2 '>Pc mall</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Pc 104 plus&t=r&chnl=2 '>Pc 104 plus</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Oki c7200&t=r&chnl=2 '>Oki c7200</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Multiplexer&t=r&chnl=2 '>Multiplexer</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Multifunction machine&t=r&chnl=2 '>Multifunction machine</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Micro atx&t=r&chnl=2 '>Micro atx</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Lsi&t=r&chnl=2 '>Lsi</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Linux hardware&t=r&chnl=2 '>Linux hardware</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Jandrcom&t=r&chnl=2 '>Jandrcom</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Geforce4 mx440&t=r&chnl=2 '>Geforce4 mx440</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Fiber channel&t=r&chnl=2 '>Fiber channel</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Ess technology&t=r&chnl=2 '>Ess technology</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Dpm&t=r&chnl=2 '>Dpm</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Dnc&t=r&chnl=2 '>Dnc</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Computer update&t=r&chnl=2 '>Computer update</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Computer info&t=r&chnl=2 '>Computer info</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Computer equipment lease&t=r&chnl=2 '>Computer equipment lease</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Clean pc&t=r&chnl=2 '>Clean pc</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Circuit board&t=r&chnl=2 '>Circuit board</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href="mchnl.asp?keywords=Computers&t=r&chnl=2">Computers</a></font><br>
+
+
+      				</td>
+			</tr>
+		</table>
+		</body>
+		</html>

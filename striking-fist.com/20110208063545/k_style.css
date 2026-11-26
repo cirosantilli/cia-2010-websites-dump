@@ -1,0 +1,73 @@
+@charset "utf-8";
+/* CSS Document */
+
+body { margin: 0; body: 0; background-color: #FFF; font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;  }
+
+#wrap { position: relative; margin: auto; padding: 0; width: 1000px; }
+
+#header { float: left; margin: 0; padding: 0; }
+
+#menu { float: left; width: 150px; color: #FFF; }
+
+#menu ul { margin: 0; padding: 0; border: 1px solid; }
+
+#menu li { list-style: none; margin: 6px; padding: 0; color: #000; }
+
+#menu a:link, #menu a:visited { display: block; padding: 5px 5px 5px 0.5em; border-left: 12px solid #711515; border-right: 3px solid #711515; background-color: #000; color: #FFF; text-decoration: none; font-weight: bold; font-size: 15px;  }
+
+#menu li a:hover { background-color: #711515; color: #000; }
+
+#menu a:hover { color: #F00; }
+
+#menu a.menu_img { border: none; margin: 10px 10px 6px 0px; padding: 0; }
+
+#menu img { border: none; }
+
+#text { float: left; width: 325px; margin: 0; padding: 0; border-right: 1px solid #CCC; }
+
+#text_config { margin: 10px; padding: 0; font-size: 13px; }
+
+#feeds { float: left; width: 298px; margin: 0; padding: 0; height: 100%; }
+
+#feed_config ul { margin: 5px; padding: 0;  }
+
+#feed_config li { list-style: none; margin: 6px; padding: 0; color: #000; font-size: 13px; }
+
+#feed_config a:link, #link_config a:visited, #text_config a:link, #text_config a:visited { text-decoration: none; color: #000; font-weight: bold; }
+
+#feed_config a:hover, #text_config a:hover { color: #711515; }
+
+#feed_config .rss-title { margin: 6px; padding: 0; }
+
+#links { float: left; width: 225px; margin: 0; padding: 0; border-right: 1px solid #CCC;}
+
+#link_config ul { margin: 5px; padding: 0;  }
+
+#link_config li { list-style: none; margin: 6px; padding: 0; color: #000; font-size: 13px; }
+
+#link_config a:link, #link_config a:visited { text-decoration: none; color: #000; font-weight: bold; }
+
+#link_config a:hover { color: #711515; }
+
+#link_config h3 { font-size: 14px; margin: 10px; padding: 0; }
+
+#link_config img { margin: 10px; padding: 0; border: 1px solid #CCC;}
+
+#clear { clear: both; }
+
+#footer { width: 1000px; height: 75px; background-color: #FFF; }
+
+#rss_1 { width: 300px; height: 75px; margin: 10px 15px 10px 25px; padding: 0; background-color: #FFF; border: 1px solid #CCC; float: left; }
+
+#rss_2 { width: 300px; height: 75px;  margin: 10px; padding: 0; background-color: #FFF; border: 1px solid #CCC; float: left; }
+
+#rss_3 { width: 300px; height: 75px;  margin: 10px; padding: 0; background-color: #FFF; border: 1px solid #CCC; float: left; }
+
+h3 { font-size: 14px; margin: 6px; padding: 0; }
+
+.desc_img { float:right; margin: 0 5px 10px 20px; border: 1px solid #CCC;  }
+
+.link_body {  }
+
+.desc_body {  }
+

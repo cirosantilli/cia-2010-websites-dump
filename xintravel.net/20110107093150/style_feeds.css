@@ -1,0 +1,29 @@
+@charset "utf-8";
+/* CSS Document */
+
+/*FEED STYLES*/
+body {margin:0;padding:0;font-family:Arial, Helvetica, sans-serif;font-size:11px;line-height:110%;background-color:transparent;}
+h1{font-size: 13px;font-weight: bold;color:#000;border-bottom: solid 1px #000;margin:0;}
+h2 {width:420px;font-size:14px;margin:0;padding:10px 0 10px 0;font-weight:bold;color:#99CC33;line-height:20px;}
+h3 {font-size: 13px; font-weight: bold;text-align:center;color: #000;}
+ul {margin:0; padding:0;display:block;border:0; }
+li {margin:0;list-style:none;border:0px;}
+
+.list ul {margin:0; padding:0; display:block; border:0; }
+.list li {margin:0;list-style:none; border:0px;padding-bottom:10px;}
+.list a {font-size:11px; color: #000;font-weight:bold;text-decoration: underline;}
+.list a:hover {font-size:11px;color: #FFF;font-weight: none;text-decoration: underline;}
+
+
+#feed {width:425px;height:535px;margin:0 0 0 0;overflow:-moz-scrollbars-vertical;overflow-x:hidden;overflow-y:auto;visibility:visible;}
+#feed a{ font-size:12px;text-decoration: underline; color: #000; font:Arial, Helvetica, sans-serif; font-weight: bold; display: block; }
+#feed a:hover{ text-decoration: none; color: #BA5009; }
+.scroll {
+	filter: Chroma(Color=#123456);
+	scrollbar-face-color:#123456;
+	scrollbar-shadow-color:#123456;
+	scrollbar-highlight-color:#123456;
+	scrollbar-3dlight-color:#123456;
+	scrollbar-darkshadow-color:#123456;
+	scrollbar-track-color: #123456;
+	scrollbar-arrow-color: #000000; }

@@ -1,0 +1,100 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" dir="ltr">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>TechTopix</title>
+<link href="techstyle.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+<div id="cont">
+
+<div id="sb">
+	<div id="banner1">
+		<img src="images/bannertop.jpg" align="top" />
+		<img src="images/bannerbtm.jpg" align="top" />
+	</div>
+	
+	<div id="nav1">
+	
+	<ul id="menu1">
+		
+		<li>Apple :: <a href="feeds/applelinks.php" id="apple">Apple News</a> | <a href="feeds/appleblogs.php" id="apple2">Blogs</a> | <a href="feeds/macnews.php" id="apple3">Mac News</a></li><br />
+		<li>Microsoft :: <a href="feeds/microsoft.php" id="microsoft">Microsoft News</a> | <a href="feeds/msftlinks.php" id="microsoftlinks">Links</a></li>
+	</ul>
+	</div>
+	<div id="content1">
+		<p class="imgcenter"><img src="images/ajax-loader.gif" /></p>
+	</div>
+	<div id="nav3">
+	<ul id="menu3">
+	<li>Members :: <a href="https://ssl.tech-topix.com/cgi-bin/tech.cgi" id="login" target="_parent">Login</a> |  <a href="register.php" id="login" target="_parent">Register</a></li>
+	</ul>
+	</div>
+</div>
+<div id="mn">
+	<img src="images/bannertitle.jpg" align="top" />
+	<div id="nav2">
+	<ul id="menu2">
+	<li><a href="feeds/latest.php" id="latest">Latest News</a></li>
+	<li><a href="feeds/gadgets.php" id="gadgets">Gadgets</a></li>
+	<li><a href="feeds/wireless.php" id="wireless">Wireless</a></li>
+	<li><a href="feeds/reviews.php" id="reviews">Reviews</a></li>
+	<li><a href="feeds/security.php" id="security">Security</a></li>
+	<li><a href="feeds/techlinks.php" id="security">Resources</a></li>
+
+	</ul>
+</div>
+<div id="content2">
+	<p class="imgcenter"><img src="images/ajax-loader.gif" /></p>
+</div>
+
+</div>
+<br class="clearfloat" />
+
+<div id="ft">
+<ul id="btm_ads">
+	<li><a href="http://www.avira.com/en/"><img src="images/avira.gif" border="0" /></a></li>
+	<li><a href="http://www.cnet.com"><img src="images/cnet.gif" border="0" /></a></li>
+	<li><a href="http://www.pcworld.com"><img src="images/pcworld.gif" border="0" /></a></li>
+	
+	<li><a href="http://news.yahoo.com/technology"><img src="images/tech_logo.gif" border="0" /></a></li>
+	<li><a href="http://www.google.com/tv/"><img src="images/googletv.jpg" border="0" /></a></li>
+	</ul>
+	
+<p> All Rights Reserved. &copy; 2010. </p>
+</div>
+</div>
+
+		<script src="jquery-1.4.2.min.js"></script>
+		<script>
+			var jq = jQuery.noConflict(true);jq(function(){
+
+
+	
+	   			
+			
+				function navToContent(nav,cId,loadingMsg) {
+					jq('#'+nav).delegate('a', 'click', function(e) {
+						e.preventDefault();
+						var parent = jq(this).parent();
+						parent.addClass('selected');
+						parent.siblings().removeClass('selected');
+						jq('#'+cId).html(loadingMsg);
+						jq('#'+cId).load(jq(this).attr('href'));
+					});
+					jq('#'+nav + ' li.selected a').click();	
+				}
+				navToContent('menu1','content1','<img src="images/ajax-loader.gif" width="43" height="11" />');
+navToContent('menu2','content2','<img src="images/ajax-loader.gif" width="43" height="11" />');
+
+					 function startClicks(sel_css) {
+							jq(sel_css).click(); 
+					 }
+			startClicks('#latest');
+startClicks('#apple');
+			});
+		</script>
+
+</body>
+</html>

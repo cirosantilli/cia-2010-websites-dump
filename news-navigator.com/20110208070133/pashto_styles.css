@@ -1,0 +1,50 @@
+@charset "utf-8";
+/* CSS Document */
+
+body{margin: 0px; padding: 0px; color: #333; background: #fff; font-family: Pokhto,"Times New Roman","Pashto Kror Asiatype",Tahoma, Arial; font-size: 14px;}
+
+#wrap{position: relative; margin: 0px; padding: 0px; width: 800px; height: 100% auto; background: #336699 url(images/bkgrnd.jpg) repeat-y; right: 50%; margin-right: -400px;}
+
+#banner{float: left; width: 800px; height: 191px; margin: 0px; padding: 0px; background: #fff; }
+
+#sidebar{float: right; width: 148px; height: 100% auto; margin-right: 1px; border-left: 1px solid #ccc;}
+
+#main{float: left; width: 650px; height: 100% auto; min-height: 500px; margin: 0px; padding: 0px; background: url(images/banner_btm.jpg) left top no-repeat;}
+
+a{font-weight: bold; color: #FF9900; text-decoration: none; }
+a:hover{color: #99CC00;}
+
+img a{border: none;}
+form{margin: 0px; padding: 0px;}
+
+h1{margin: 0px 0px 2px 0px; padding: 2px 3px; font-size: 16px; background: #FF9900; color: #fff; border-bottom: 2px solid #333; border-top: 1px solid #333;}
+h2, .rss_title{margin: 5px 10px 2px 0px; border-bottom: 1px solid #ccc; font-size: 14px; color: #333;}
+h3{ font-size: 14px; color: #99CC00; margin: 0px 10px 0px 0px; padding: 0px;}
+
+/*#sidebar img.a, #sidebar img.a:hover{border: none;}*/
+ul{list-style:none; margin: 0px; padding: 0px;}
+li{display: block; padding: 3px;}
+
+ul.imgcenter li {text-align: center; border: 0px;}
+#google_pashto p{margin: 0px; padding: 0px;}
+
+.col1{float: left; width: 42%; margin: 0px 3px;}
+.col2{float: right; width: 54%; margin: 0px 3px;}
+.fullcol{float: left; width: 100%; margin: 0px 3px;}
+
+.box{padding: 10px; margin: 10px 5px;}
+.box2{padding: 5px; margin: 10px 3px 5px 3px;}
+.gray{border: 1px solid #ccc;}
+.bkshade{background: #eee;}
+.green{background: #d5e9d9;}
+.yellow{background: #f9e9bb;}
+.peach{background: #f7ece2;}
+.bump{margin-top: 70px;} /*move down under compass */
+
+
+#gallery{clear: float; width: 615px; height: 100% auto;}
+.adcenter{text-align: center;}
+.clearfloat {font-size: 1px; line-height: 0px; clear: both; height: 0px;}
+.scroll{background: #fff;}
+
+#footer{clear: float; width: 800px; height: 33px; text-align: center; background: url(images/footer.jpg) no-repeat; }

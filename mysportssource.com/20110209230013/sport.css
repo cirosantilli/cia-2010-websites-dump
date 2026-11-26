@@ -1,0 +1,89 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {font-family:Arial, Helvetica, sans-serif; font-size: 11px; color:#666; margin:0px; padding: 0px; background-color:#FFF; }
+
+.scroll {filter:Chroma(Color=#123456); scrollbar-face-color:#123456; scrollbar-shadow-color:#123456; scrollbar-highlight-color:#123456;scrollbar-3dlight-color:#123456; scrollbar-darkshadow-color:#123456; scrollbar-track-color:#123456; scrollbar-arrow-color:#000000; }
+
+h1 {font-size: 12px; font-weight: bold; color:#C30;  margin:10px 10px 0px 15px; }
+h4 {width: 100% auto; height:12px; font-size: 12px; font-weight: bold; color:#FFF; margin:0px 10px 0px 20px; background-color:#3c5ca3; padding:2px;}
+h3 {width: 100% auto; height:12px; font-size: 12px; font-weight: bold; color:#FFF; margin:0px 0px 0px 0px; background-color:#3c5ca3; padding:2px;}
+
+ul	{list-style: none; margin: 0; padding: 0; } /*whole list info*/
+li	{display: block;  padding: 0px; margin: 0px;} /*row & description of link*/
+li a {text-decoration: none; color: #3b5ba1; font-weight: normal; } /*link*/
+li a:hover {color:#3b5ba1; text-decoration: underline;}
+
+img{border: 0px; padding: 0px;}
+
+#wrap {position:relative; width:850px; height:965px; left:50%; margin:20px 0px 0px -425px; background-color:#FFF;}
+#wrap2 {position:relative; width:850px; height:965px; left:50%; margin:20px 0px 0px -425px; background-image:url(images/splash_bkgd.jpg); background-repeat:repeat-x;}
+
+#banner1 {float:left; width:850px; height:220px; margin:0px; padding:0px;}
+#banner2 {float:left; width:850px; height:208px; margin:0px; padding:0px;}
+#banner3 {float:left; width:850px; height:108px; margin:0px; padding:0px; background-image:url(images/index_03.jpg); background-repeat:no-repeat;}
+
+
+#header1 {float:left; width:850px; height:37px; margin:0px; padding:0px; background-image:url(images/sports_01.jpg); background-repeat:no-repeat;}
+#header2 {float:left; width:850px; height:163px;}
+
+#navigation_lang{ float:right; width: 361px; height:100% auto; margin-right:20px; padding:0px; }
+
+ul#nav_lang{ margin: 0px 20px 0px 0px; width: 360px; text-align: right; color:#3b5ba1;}
+ul#nav_lang li{display:inline; width: 360px; padding: 0px 10px; }
+ul#nav_lang li a{padding: 0px; font-size: 12px; width: 360px;  text-decoration:none; font-weight:normal; color:#3b5ba1; }
+ul#nav_lang li a:hover {color:#36F; text-decoration: underline;}
+
+#navigation_lang2{ float:right; width: 500px; height:100% auto; margin:20px 200px 0px 0px; padding:0px;  }
+
+#col-1-whole {float:left; width:214px; height:700px;}
+#col-1-top {float:left; width:214px; height:98px; background:url(images/sports_17.jpg) no-repeat;}
+#col-1-mid {float:left; width:214px; height:281px; background:url(images/sports_21.jpg) no-repeat;}
+#col-1-bottom {float:left; width:214px; height:321px; background:url(images/sports_25.jpg) no-repeat;}
+#col-1-text {float:left; width:194px; height:317px; margin:10px 0 0 20px; overflow:auto; visibility:visible; display:inline; font-size:12px;}
+
+.box-right {float:left; width: 442px; height:650px; margin:8px 0 0 15px; display:inline; visibility:visible; overflow:auto;}
+
+#col-2 {float:left; width:462px; height:700px; background:url(images/sports_18.jpg) no-repeat;}
+#col-2 li a {font-size: 12px;}
+
+#col-3-whole {float:left; width:174px; height:700px; background-image:url(images/kicker.jpg); background-position:top; background-repeat:no-repeat; }
+#col-3-news {float:left; width:164px; height:250px; margin:150px 0px 15px 10px; overflow:auto;}
+#logos {float:left; width:174px; height:100% auto; margin:0px;}
+
+
+#login {float:left; width:850px; height:40px;}
+
+#footer {float:left; width:850px; height:15px; background:url(images/Untitled-1.jpg) no-repeat; margin:10px 0 0 0;}
+#footer2 {float:left; width:850px; height:40px; background-color:#fff; margin:10px 0 0 0;}
+
+#menu8 {
+	width: 214px;
+	margin-top: 0px;
+	font-size:12px;
+	}
+	
+#menu8 li a {
+	text-decoration: none;
+	height: 32px;
+  	voice-family: "\"}\""; 
+  	voice-family: inherit;
+  	height: 16px;
+	}
+	
+#menu8 li a:link, #menu8 li a:visited {
+	color: #3b5ba1;
+	display: block;
+	background: url(images/menu8.gif);
+	padding: 8px 0 0 20px;
+	}
+	
+#menu8 li a:hover {
+	color: #3b5ba1;
+	text-decoration:underline;
+	}
+	
+#menu8 li a:active {
+	color: #3b5ba1;
+	text-decoration:underline;
+	}

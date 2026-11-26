@@ -1,0 +1,225 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta name="keywords" content="" />
+<meta name="description" content="" />
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<title>Index</title>
+<link href="default.css" rel="stylesheet" type="text/css" media="screen" />
+</head>
+<body>
+<div id="wrapper">
+
+	<!-- begin #header -->
+	<div id="header">
+	  <div id="logo">
+    <h1><a href="index.php">ITNL Xchange</a></h1>
+    <p>magazine of world news</p>
+</div>
+	  
+    
+   		<!-- begin #search -->
+		<div id="search">
+		<span class="todaysdate"></span> | <a href="https://secure.itnl-xchange.com/cgi-bin/world.cgi">Members Login</a>
+		  <form method="get" action="http://www.google.com/search">
+  <fieldset>     
+      <input type="text" name="as_q" size="25" style="background-image:url(google.gif); background-repeat: no-repeat; border: solid 1px #7E9DB9;" onclick="this.style.backgroundImage='url()';this.onclick=null;" />
+      <input value="Search" type="Submit" />
+  </fieldset>
+</form>
+</div>
+        <!-- end #search -->
+        
+	</div>
+	<!-- end #header -->
+    
+    <!-- begin #menu -->
+	<div id="menu">
+		  <ul>
+	  <li><a href="index.php">Home</a></li>
+	  <li><a href="world.php">World</a></li>
+	  <li><a href="business.php">Business</a></li>
+	  <li><a href="sports.php">Sports</a></li>
+	  <li><a href="technology.php">Technology</a></li>
+	  <li><a href="politics.php">Politics</a></li>
+      <li><a href="health.php">Health</a></li>
+      <li><a href="internet.php">Internet</a></li>
+  </ul>	</div>
+	<!-- end #menu -->
+    
+    <!-- begin #page -->
+	<div id="page">
+		<div id="page-bgtop">
+			<div id="page-bgbtm">
+            
+           	 	<!-- begin #content -->
+				<div id="content">
+								  		<div class="post">
+						<h2 class="title"><a href="world.php">Xchange World News </a></h2>
+						<p class="meta">World news articles posted for <span class="todaysdate"></span> &nbsp;&bull;&nbsp; 
+                  <a href="http://rss.news.yahoo.com/rss/world" target="_blank" class="comments">Yahoo! News: World News</a>
+                  &nbsp;&bull;&nbsp; 
+                  <a href="world.php" class="comments">Full articles</a></p>
+                  
+                        <!-- BEGIN RSS FEED VIA PHP INCLUDE -->
+						<div class="entry">
+							<div class="rsscontent">
+                            <img src="images/img05.jpg" width="143" height="143" alt="" class="alignleft border" > 
+                            <div id="myfeed1">Loading World News Stories Feed...</div>  
+									<script type="text/javascript" src="jquery-1.4.2.min.js"></script>
+                                    <script>
+                                        $(document).ready(function(){
+                                         $('#myfeed1').load('feeds/world_sm.inc.php');
+                                         });
+                                    </script> 
+
+                            </div>
+                            <!-- END RSS FEED VIA PHP INCLUDE -->
+						</div>
+					</div>
+                    
+					<div style="clear: both;">&nbsp;</div>
+                    
+                    <div class="post">
+						<h2 class="title"><a href="popular.php">Top Stories &amp; Headlines </a></h2>
+						<p class="meta">Posted <span class="todaysdate"></span> &nbsp;&bull;&nbsp; <a href="http://www.cnn.com/" class="comments">CNN Top Stories </a> &nbsp;&bull;&nbsp; <a href="popular.php" class="comments">Full articles</a></p>
+                        
+                        <!-- BEGIN RSS FEED VIA PHP INCLUDE -->
+						<div class="entry">
+							<div class="rsscontent">
+                            <img src="images/img10.jpg" width="143" height="143" alt="" class="alignleft border" >
+                            <!-- http://rss.cnn.com/rss/cnn_topstories.rss -->
+                            <div id="myfeed2">Loading Top Stories Feed...</div> 
+									<script type="text/javascript" src="jquery-1.4.2.min.js"></script>
+                                    <script>
+                                        $(document).ready(function(){
+                                         // loading feeds if appropriate
+                                         $('#myfeed2').load('feeds/topnews_sm.inc.php');
+                                         });
+                                    </script>   
+                            </div>
+                            
+                            <!-- END RSS FEED VIA PHP INCLUDE -->
+						</div>
+					</div>
+                    
+					<div style="clear: both;">&nbsp;</div>
+					
+					<div class="post">
+						<h2 class="title"><a href="business.php">The Global Business News</a></h2>
+						<p class="meta">Posted <span class="todaysdate"></span> &nbsp;&bull;&nbsp; <a href="http://www.economist.com/" class="comments">The Economist </a> &nbsp;&bull;&nbsp; <a href="business.php" class="comments">Full articles</a></p>
+                            
+                        <!-- BEGIN RSS FEED VIA PHP INCLUDE -->
+						<div class="entry">
+							<div class="rsscontent">
+                            <img src="images/img06.jpg" width="143" height="143" alt="" class="alignleft border" >     
+                            <div id="myfeed3">Loading Business Stories Feed...</div>
+									<script type="text/javascript" src="jquery-1.4.2.min.js"></script>
+                                    <script>
+                                        $(document).ready(function(){
+                                         // loading feeds if appropriate
+                                         $('#myfeed3').load('feeds/business_sm.inc.php');
+                                         });
+                                    </script> 
+                            </noscript>
+                            </div>
+                            <!-- END RSS FEED VIA PHP INCLUDE -->
+						</div>
+					</div>
+                    
+					<div style="clear: both;">&nbsp;</div>
+					
+                    
+					<div class="post">
+						<h2 class="title"><a href="popular.php">Technology Headlines </a></h2>
+						<p class="meta">Posted <span class="todaysdate"></span> &nbsp;&bull;&nbsp; <a href="http://news.cnet.com/" class="comments">CNET Tech News </a> &nbsp;&bull;&nbsp; <a href="technology.php" class="comments">Full articles</a></p>
+                        
+                        <!-- BEGIN RSS FEED VIA PHP INCLUDE -->
+						<div class="entry">
+							<div class="rsscontent">
+                            <img src="images/img25.jpg" width="143" height="143" alt="" class="alignleft border" >
+                            <!-- http://rss.cnn.com/rss/cnn_topstories.rss -->
+                            <div id="myfeed4">Loading Technology Stories Feed...</div> 
+									<script type="text/javascript" src="jquery-1.4.2.min.js"></script>
+                                    <script>
+                                        $(document).ready(function(){
+                                         // loading feeds if appropriate
+                                         $('#myfeed4').load('feeds/technology_sm.inc.php');
+                                         });
+                                    </script>   
+                            </div>
+                            
+                            <!-- END RSS FEED VIA PHP INCLUDE -->
+						</div>
+					</div>
+                    
+					<div style="clear: both;">&nbsp;</div>
+			    </div>
+				<!-- end #content -->
+                
+                <!-- begin #sidebar -->
+				<div id="sidebar">
+			      <ul>
+    <li>
+        <h2>The World Now</h2>
+        <p>Inspiring stories. Diverse news &amp; views. The latest breaking news and information on the latest top stories, weather, business, entertainment, politics, and more. Browse 1or search news.</p>
+    </li>
+    <li>
+        <h2>World</h2>
+        <ul>
+           <li><a href="africa.php" title="Africa">Africa</a></li>
+           <li><a href="americas.php" title="Americas">Americas</a></li>
+           <li><a href="asia.php" title="Asia">Asia</a></li>
+           <li><a href="britain.php" title="Britain">Britain</a></li>
+           <li><a href="china.php" title="China">China</a></li>
+           <li><a href="europe.php" title="Europe">Europe</a></li>
+           <li><a href="india.php" title="India">India</a></li>
+           <li><a href="japan.php" title="Japan">Japan</a></li>
+           <li><a href="latam.php" title="Latin America">Latin America</a></li>
+           <li><a href="mideast.php" title="Middle East">Middle East</a></li>
+           <li><a href="mexico.php" title="Mexico">Mexico</a></li>
+           <li><a href="nkorea.php" title="North Korea">North Korea</a></li>
+           <li><a href="oceania.php" title="Oceania">Oceania</a></li>
+           <li><a href="russia.php" title="Russia">Russia</a></li>
+        </ul>
+    </li>
+    <li>
+        <h2>Entertainment</h2>
+        <ul>
+        	<li><a href="http://www.accesshollywood.com/" target="_blank">Access Hollywood</a> - Get Hollywood gossip on famous people.</li>
+			<li><a href="http://www.eonline.com/" target="_blank">E! Online</a> - Breaking headlines, celebrity gossip, games, and community.</li>
+            <li><a href="http://www.etonline.com/" target="_blank">Entertainment Tonight</a> - (ET) the most watched entertainment news program in the world!</li>
+            <li><a href="http://www.ew.com/ew" target="_blank">Entertainment Weekly</a>- news on celebrities, TV shows, movies, music and books.</li>
+			<li><a href="http://www.tmz.com/" target="_blank">TMZ</a>- provides an inside look at the latest celebrity scandals.</li>
+		</ul>
+    </li>
+</ul>			  </div>
+				<!-- end #sidebar -->
+                
+				<div style="clear: both;">&nbsp;</div>
+			</div>
+            <!-- end #page-bgbtm -->
+		</div>
+        <!-- end #page-bgtop -->
+	</div>
+	<!-- end #page -->
+</div>
+
+<!-- begin #footer -->
+<div id="footer">
+  <p>&copy; Copyright 
+2011  
+ITNL Xchange. All rights reserved.</p>
+
+</div>
+<!-- end #footer -->
+
+<!-- loading todays date -->
+<script type="text/javascript" src="jquery-1.4.2.min.js"></script>
+<script>
+	$(document).ready(function(){
+	 $('.todaysdate').load('todaysdate.php');
+	 });
+</script> 
+</body>
+</html>

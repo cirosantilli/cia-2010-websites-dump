@@ -1,0 +1,149 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #000000;
+	margin: 0px;
+	padding: 0px;
+	background-color:#666666;
+}
+a:link {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #CC0000;
+}
+a:visited {
+	color: #FFCC00;
+}
+a:hover {
+	color: #CC0000;
+	text-decoration: underline;
+}
+a:active {
+	color: #FF9900;
+}
+
+ul {margin:0; padding:0; display:block;border:0;}
+li {margin:0; padding:3px 0px; list-style:none; border:0;} /*Always put at the begining of the css to eliminate the bullets.*/
+
+/* wrappage defines the size of the website.  The left margin is half the size of the website (ie: 800px)*/
+#wrappage {
+     width:800px; 
+	 height: auto; 
+	 position:relative; 
+	 left:50%; 
+	 margin-left:-400px; 
+	}
+
+ /* wrapbanner defines the size of the banner*/
+#wrapbanner {
+     width:800px; 
+	 height:143px; 
+	 position: relative; 
+	 margin:auto; 
+	 padding:0px; 
+	 display:inline;}
+
+/* searchbararea defines the area where the search bar is going to be*/
+#searchbararea{	clear: both;
+     float:left;	
+	 width:800px; 
+	 height:60px; 
+	 font-size:11px; 
+	 line-height:normal; 
+	 font-family:Verdana, Arial, Helvetica, sans-serif;
+	 background-color:#FFFFFF;
+	 }
+/* wrapcontent defines the size of the main content below the banner*/
+#wrapcontent {clear: both;
+      width:800px;
+	  height:100% auto;
+	  background-color:#FFFFFF; 
+	  position: relative; 
+	  float:left; 
+	  margin:0px; 
+	  padding:0px;}
+
+/* The below will define the three columns in the content area*/
+#navigation{float:left; width:150px; height:100% auto; background-color:#FFFFFF; margin:0; padding:0; border: 0;}/* This is the wrap for the left navegation*/
+
+#navigation ul {width: 150px;
+      list-style: none; 
+	  margin: 0; 
+	  padding: 0;
+	  border:0;}
+
+#navigation li { width:150px; 
+      border-bottom: 1px solid #ED9F9F; padding:0; }
+
+#navigation li a:link, #navigation li a:visited {
+      display: block; 
+	  padding: 4px 5px 5px 0.5em; 
+	  border-left: 12px solid #711515;
+	  border-right: 1px solid #711515; 
+	  background-color: #B51032;
+	  color: #FFFFFF;
+	  text-decoration: none;}
+
+#navigation li a:hover {
+      background-color: #95BAEA;
+	  color: #FFFFFF;}
+	  
+/*Below defines the size of the right column*/
+#column1 {padding: 0px; margin: 0px;
+	width:650px;
+	float:left;
+	height:500px;
+	background-color:#FFFFFF;
+		}
+
+/* The login content text*/
+#wraplogin {clear: both;
+	width:800px;
+	height:60px;
+	text-align:center;
+	float:left;
+	background-color:#FFFFFF;
+}
+ 
+/* This area is for all the logos*/
+#wraplogos {
+    clear:both;
+	width:800px;
+	height:79px;
+	float:left;
+	background-color:#FFFFFF;
+	padding:0px;
+}
+#wraplogos ul { width:800px;}
+#wraplogos li {display:inline; }	  
+
+/*Defines the formatting for the copyright section*/
+.copyright {
+      font-size:10px;
+      color: #990000;
+	  text-align:center;
+	  margin:0px;
+	  background-color:#FFFFFF;} 
+
+/*Size of the login text*/	  
+.login {
+      font-size:10px;
+      color: #990000;
+	  margin-top:20px;} 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 

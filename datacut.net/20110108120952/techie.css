@@ -1,0 +1,17 @@
+a:link {
+	font-family: Geneva, Arial, Helvetica, san-serif;
+	font-size: x-small;
+	font-style: normal;
+	font-weight: bold;
+	font-variant: normal;
+	color: #666699;
+	text-decoration: none;
+}
+a:visited {
+	font-family: Geneva, Arial, Helvetica, san-serif;
+	font-size: x-small;
+	font-style: normal;
+	font-weight: normal;
+	color: #CCCCCC;
+	text-decoration: none;
+}

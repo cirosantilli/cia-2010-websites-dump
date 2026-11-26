@@ -1,0 +1,48 @@
+@charset "utf-8";
+/* CSS Document */
+
+body { margin: 0; padding: 0; font-family: arial, verdana; }
+
+#wrap { position: relative; margin: auto; height: 100%; padding: 0; width: 1000px;  }
+
+#header { width: 1000px; margin: 0; padding: 0; float: left; }
+
+#left_col { width: 254px; float: left; background-color: #e5e4e4; margin: 0; padding: 0; height: 750px; }
+
+#left_col img { margin: 5px 5px 5px 10px; padding: 0; border: none; }
+
+#mid_r_col { width: 746px; float: left; background-color: #e5e4e4; margin: 0; padding: 0; }
+
+#content-wrap { width: 746px; position: relative; background-color: #e5e4e4; margin: 0; padding: 0; }
+
+#links { width: 224px; float: left; margin: 0; padding: 0; height: 100%; background-color: #e5e4e4; } 
+
+#links h3, #small_feed h3, #feed h3 { padding: 4px; margin: 10px 0 0 5px; font-size: 15px; background-color: #8d8d8d; color: white; font-weight: bold;  } 
+
+#links ul, #small_feed ul { margin: 0 0 5px 5px; padding: 0; border: 1px solid #c7c7c7; background-color: white; }
+
+#links li, #small_feed li { list-style: none; margin: 5px; padding: 0; }
+
+#links a:link, #links a:visited, #small_feed a:link, #small_feed a:visited { color: #6a6a6a; text-decoration: none; }
+
+#links a:hover, #small_feed a:hover { color: #a2000c; }
+
+#feed { width: 522px; float: left;  margin: 0; padding: 0; height: 500px; background-color: #e5e4e4; background-image: url(images/top_all_12.jpg); background-repeat: no-repeat;  } 
+
+#feed ul { margin: 10px 0 0 0; padding: 0; }
+
+#feed li { list-style: none; margin: 5px 8px 5px 10px; padding: 0; color: #000; font-size: 13px; font-weight: bold; border-bottom: 1px dotted;  }
+
+#feed a:link, #feed a:visited { color: #a2000c; text-decoration: none; font-weight: bold; }
+
+#feed a:hover { color: white; }
+
+#clear { clear: both; }
+
+#scroll { width: 1000px; height: 30px; background-color: #e5e4e4; }
+
+#footer { width: 1000px; height: 30px; background-color: white; text-align: center; font-size: 12px;  }
+
+
+ 
+

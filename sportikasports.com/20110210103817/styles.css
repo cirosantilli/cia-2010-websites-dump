@@ -1,0 +1,172 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+	margin: 0 0 0 0;
+	padding: 0 0 0 0;
+	font-family:Verdana, Geneva, sans-serif;
+}
+#wrap {
+	position: relative;
+	width: 960px;
+	height: 100% auto;
+	margin: 0 0 0 -480px;
+	left: 50%;
+}
+
+#header {
+	width: 960px;
+	height: 128px;
+	margin: 0;
+	padding: 0;
+	float: left;
+}
+
+#main {
+	width: 960px;
+	height: 100%;
+	margin: 3px 0 0 0;
+	padding: 0 0 0 0;
+	background:#f1f1f1;
+	float: left;
+}
+
+.bar {
+	width: 7px;
+	height: 900px;
+	background: url(images/bar.gif) repeat-y;
+	float: left;
+}
+
+img {
+	border: none;
+}
+
+#feeds {
+	font-size:12px;
+	width: 450px; 
+	height: 100%; 
+	margin: 5px 0 0 10px;
+	padding: 0px;
+}
+#feeds ul {
+	margin:0 0 0 0; 
+	padding:0 0 0 0;
+	list-style:none;
+	display:inline;
+}
+#feeds li {
+	margin:0 0 0 0; 
+	padding:10px 5px 0 0;
+}
+#feeds li a{
+	margin:0 0 0 0; 
+	padding:0 0 0 0; 
+}	
+
+#linkbox {
+	font-size:12px;
+	width: 201px; 
+	height: 100%; 
+	margin: 5px 0 0 15px;
+	padding-left: 0;
+}
+	
+#linkbox ul {
+	margin: 0;
+	padding: 0px;
+	list-style: none;
+	display: inline;
+}
+	
+#linkbox li {
+	margin: 0; 
+	padding: 0px 0px 5px 0px;
+	
+}
+#linkbox li a{
+	margin: 0; 
+	padding: 0px 0px 5px 0px;
+	line-height: 18px;
+}
+
+#menubox {
+	width: 205px; 
+	height: 100%; 
+	margin: 5px 0 0 5px;
+	padding: 0;
+}
+	
+#menubox ul {
+	margin: 0;
+	padding: 0px;
+	list-style: none;
+	display: inline;
+}
+	
+#menubox li {
+	margin: 0; 
+	padding: 0px 0px 3px 0px;
+}
+#menubox li a{
+	margin: 0; 
+	padding: 0px 0px 3px 0px;
+}
+
+#right {}
+#right ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+#right li {
+	margin: 0;
+	padding: 0;
+}
+#right li a  {
+	margin: 0;
+	padding: 0;
+}
+
+.box3 {
+	width: 233px;
+	padding: 0;
+	margin-left: 0;
+	display: inline;
+	background:#f1f1f1;
+	float:left;
+}
+.box6 {
+	width: 475px;
+	margin: 0 0 0 0;
+	padding: 0 0 0 0;
+	display: inline;
+	background:#f1f1f1;
+	float:left;
+}
+
+#newsfeed {
+	width: 213px;
+	height: 600px;
+	margin: 0 0 0 10px;
+}
+#textwrap {
+	width: 450px;
+	height: 900px;
+	margin: 0 0 0 0;
+	padding: 0 0 0 0;
+	background:#f1f1f1;
+}
+
+#footer {
+	clear: both; 
+	width: 960px; 
+	height: 30px; 
+	margin: 0;
+	padding: 10px 0;
+	background: #000;
+	border-top:#F90 solid 2px;
+	font-size: 9px;
+	text-align: center;
+	color: #fff;
+}

@@ -1,0 +1,73 @@
+@charset "utf-8";
+/* CSS Document */
+
+body{margin: 0px; padding: 0px; color: #333; background: #000 url(images/gradient.jpg) top repeat-x; 
+font-family: "Lucida Grande", "Trebuchet MS", "Bitstream Vera Sans", Verdana, Helvetica, sans-serif; font-size: 12px;}
+
+#wrap{position: relative; margin: 0px; padding: 0px; width: 900px; height: 100% auto; margin-left: -450px; left: 50%; background: #fff;}
+#header{float: left; width: 900px; height: 200px;}
+
+
+h2{margin: 5px 0px 0px 0px; padding: 0px 0px; font-size: 1.2em; color: #333; border-bottom: 2px solid #d8ba35; font-weight: normal;}
+h3{margin: 0px 2px; padding: 0px 2px; font-size: .9em;}
+h4{font-size: 10px; color: #ccc;}
+
+
+a{color: #900; text-decoration: none; }
+a:hover{color: #063;}
+a:active, a#focus{color: #000; text-decoration: none; border-bottom: 1px solid #600;}
+
+ul{margin: 0px; padding: 0px;}
+li{list-style: none; display: block; margin: 0px; padding:5px 3px;}
+
+#nav{float: left; width: 900px; height: 100% auto; background: #000; }
+
+#nav ul{ float: left;	margin: 0;padding: 0;
+list-style-type: none;font-size: 14px; cursor: default;width: auto;
+font-family: "Lucida Grande", "Trebuchet MS", "Bitstream Vera Sans", Verdana, Helvetica, sans-serif;}
+
+#nav ul li{	margin: 0; 	padding: 0;	list-style-type: none;	font-size:  100%;
+position: relative; text-align: left;	cursor: pointer;	width: 11em;	float: left;}
+
+
+/* Menu items are a black block with padding and no text decoration */
+#nav ul a{	display: block;	cursor: pointer;	background-color: #000;	
+padding: 0.5em 0.75em;	color: #fff; font-weight: bold;	text-decoration: none;}
+
+/* Menu items that have mouse over or focus have a red background and gray text */
+#nav ul a:hover, #nav ul a:focus, #nav ul a#active:focus{background-color: #900;	color: #EEE;}
+
+#nav ul a#active{background-color: #d8ba35; color: #000;}
+
+#content{clear:both; margin: 0px; padding: 0px; background: #fff url(images/bkgrnd.jpg) repeat-y;}
+#main{float: left; width: 360px; margin: 0 .5em; 	padding: 0 .2em 0 0em;}
+#sidebar{float: left; width: 510px; border-left: 1px solid #900;padding: 0px 0px 0px 5px;}
+
+#casinos li{margin: 10px 0px; }
+
+#pre_footer{clear: both; width: 900px; height: 100% auto;}
+
+#footer{clear: both; width: 900px; height: 39px; background: url(images/footer.jpg) no-repeat;}
+
+#glossary{height: 900px; overflow: auto;}
+#topads p{padding: 5px 0px;}
+
+#bottomads li, #problem{display: inline; padding: 3px 5px;}
+
+.imgcenter{text-align: center;}
+imgpadleft{padding-right: 5px; padding-bottom: 2px;}
+imgpadright{padding-left: 5px; padding-bottom: 2px;}
+
+.clearfloat { clear:both; height:0; font-size: 1px; line-height: 0px;}
+.scroll{background: #fff; scrollbar-face-color:white;  scrollbar-highlight-color:white; scrollbar-3dlight-color:white; scrollbar-darkshadow-color:white; scrollbar-shadow-color:white; scrollbar-arrow-color:#900; scrollbar-track-color:white; }
+.col1{float: left; width: 45%;}
+.col2{float: right; width: 45%;}
+.minicol{float: left; width: 42%; margin-right: 5px;}
+
+dt{color: #063;}
+dt, dd{font-size: 90%;}
+dd{margin: 0px; padding: 0px;}
+.fltrt { float: right;	margin-left: 5px;}
+.fltlft {	float: left;	margin-right: 5px;}
+
+.box{float: left; width: 800px; margin: 10px; min-height: 300px;}

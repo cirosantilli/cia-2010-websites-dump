@@ -1,0 +1,81 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+<link href="stylesheet.css" rel="stylesheet" type="text/css" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Play On News - Because Football Never Stops</title>
+
+</head>
+
+<body class="dyn_body">
+
+<div id="dyn_wrapper">
+
+<div id="dyn_links">
+
+<ul>
+	<li><a href="http://news.bbc.co.uk/sport2/hi/football/default.stm" target="_blank">BBC Football</a></li>
+	<li><a href="http://www.bigsoccer.com/" target="_blank"> BigSoccer.com</a></li>
+	<li><a href="http://soccernet.espn.go.com/" target="_blank">ESPN Soccernet.com</a></li>
+	<li><a href="http://soccernet.espn.go.com/section?id=global&cc=5901" target="_blank">ESPN SoccerNet Global</a></li>
+	<li><a href="http://www.fifa.com/" target="_blank">FIFA.com</a></li>
+	<li><a href="http://www.footballfancast.com/" target="_blank"> FootballFancast.com</a></li>
+	<li><a href="http://msn.foxsports.com/foxsoccer" target="_blank">FOX Soccer.com</a></li>
+	<li><a href="http://www.soccer365.com/" target="_blank"> Soccer365.com</a></li>
+	<li><a href="http://www.soccerassociation.com/" target="_blank">SoccerAssociation.com</a></li>
+	<li><a href="http://soccerlens.com/" target="_blank"> Soccerlens.com</a></li>
+	<li><a href="http://www.soccernews.com/" target="_blank">Soccernews.com</a></li>
+	<li><a href="http://www.soccerphile.com/" target="_blank">Soccerphile.com</a></li>
+	<li><a href="http://www.soccerway.com/" target="_blank"> SoccerWay.com</a></li>
+	<li><a href="http://www.tribalfootball.com/" target="_blank">Tribal Football </a></li>
+	<li><a href="http://www.worldfootballinsider.com/" target="_blank"> World Football Insider</a></li>
+	<li><a href="http://www.wldcup.com/" target="_blank"> World Soccer News </a></li>
+	<li><a href="http://sports.yahoo.com/soccer" target="_blank"> Yahoo! World Soccer News </a></li>
+</ul>
+
+</div> <!-- dyn_links -->
+
+<div id="dyn_feed">
+
+<div id="dyn_feed1">
+
+	<h3>FIFA News</h3>
+    <ul></ul>
+
+</div> <!-- dyn_feed1 -->
+
+</div> <!-- dyn_feed -->
+
+
+</div> <!-- dyn_wrapper -->
+
+<script type="text/javascript" src="http://yui.yahooapis.com/3.0.0/build/yui/yui-min.js"></script>
+<script type="text/javascript" src="http://www.google.com/jsapi"></script>
+<script type="text/javascript"src="http://www.google.com/uds/?file=feeds&v=1"></script>
+<script type="text/javascript">
+		YUI().use("node","substitute", function(Y) {
+
+
+			var feedHTML = '<li class="article_title"><a href="{link}" target="_blank">{title}</a><br />{contentSnippet}</li>'
+			var rssFeed1 = new google.feeds.Feed("http://www.fifa.com/rss/index.xml");
+			rssFeed1.setNumEntries(10);
+			rssFeed1.load(function(result){
+				if(!result.error) {
+					var str = "";
+					var entries = result.feed.entries;
+					for (var i=0; i<entries.length; i++) {
+						str += Y.substitute(feedHTML,entries[i])
+					}
+					Y.one("#dyn_feed1 ul").set('innerHTML',str);
+				}
+			});
+
+
+});
+
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,61 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {margin:0; padding:0; background:url(images/exar-img-bkgd.jpg) repeat-x;}
+p {font: 11px Verdana, Arial, Helvetica, sans-serif; color:#000000;}
+b {font: bold 11px Verdana, Arial, Helvetica, sans-serif; color:#009fd7; line-height:25px; padding: 0;}
+a{ text-decoration: none; color: #b66217; font: 11px Verdana, Arial, Helvetica, sans-serif; }
+a:hover{ text-decoration: none; color: #c0c0c0; }
+ul {font: 11px Verdana, Arial, Helvetica, sans-serif; list-style: none; padding: 0; margin: 10px; line-height:13px; }
+hr { color: #e9e9e9; }
+ 
+
+#wrap {float:left; width:975px; height:auto; }
+#nav {float:left; width:975px; height:48px; }
+#header {float:left; width:975px; height:auto; }
+#left-col {float:left; width:508px; height:auto; background:url(images/exar-img_18.jpg) no-repeat; }
+#left-header {float:left; width:508px; height:auto;border-bottom: dashed 1px #b15302; }
+#left-feed{float:left; width:325px; height:auto;border-right: 1px dotted #C0C0C0;}
+#left-btn{float:left; width:175px; height:6900px; margin: 0 0 0 5px;border-right: 1px dotted #C0C0C0;}
+#right-col {float:left; width:467px; height: auto; background:url(images/exar-img_22.jpg) left 77px no-repeat; }
+#right-img {float:left; height:77px; }
+#right-rotating {float:left; width:93px; height:77px; background:url(images/exar-img_20.jpg) no-repeat; }
+#right-box {float:left; width:225px; height: auto;overflow: auto; visibility: visible; /**/border-bottom: double 3px #b15302; margin: 15px 0 0 5px; }
+#right-box ul {list-style: none;margin: 5px 5px 15px 5px;padding: 0;}
+h2 {font: bold 11px Verdana, Arial, Helvetica, sans-serif; color:#000; line-height:37px; margin: 0; padding: 5px 5px 5px 5px; height:auto; width:auto; /*background-color:#3b433a;border-bottom: double 3px #2f422d;*/ }
+#ads-box{width: 170px; height:auto; margin:15px 0 0 0;}
+#ads-box img { margin:5px 0 5px 0;}
+
+#footer {float:left; width:975px; height:auto; }
+
+/* ---------------------- Redslate nav ---------------------- */
+.red #slatenav{position:relative;display:block;height:42px;font-size:11px;font-weight:bold;font-family:Arial,Verdana,Helvitica,sans-serif;text-transform:uppercase; margin:6px 0 0 0;}
+.red #slatenav ul{margin:0px;padding:0;list-style-type:none;width:auto;}
+.red #slatenav ul li{display:block;float:left;margin:0 1px 0 0;}
+.red #slatenav ul li a{display:block;float:left;color:#000;text-decoration:none;padding:14px 22px 0 22px;height:42px;}
+.red #slatenav ul li a:hover,.red #slatenav ul li a.current{color:#fff;background:transparent url(images/redslate_backgroundOVER.jpg) no-repeat top center;}
+/* ---------------------- END Redslate nav ---------------------- */
+
+.wireframemenu{ /*border: 1px dotted #C0C0C0; background-color: white;*/ border-bottom-width: 0; width: 170px; margin:10px 0 0 0; }
+* html .wireframemenu{ /*IE only rule. Original menu width minus all left/right paddings */ width: 164px;}
+.wireframemenu ul{ padding: 0; margin: 0; list-style-type: none; }
+.wireframemenu a{ font: bold 11px Verdana; padding: 4px 3px; display: block; width: 100%; /*Define width for IE6's sake*/ color: #595959; text-decoration: none; border-bottom: 1px dotted #C0C0C0; }
+.wireframemenu a:visited{ color: #595959; }
+html>body .wireframemenu a{ /*Non IE rule*/ width: auto; }
+.wireframemenu a:hover{ background-color: #ffff0e; color: black; }
+
+#infofeed {float:left; width:318px; height:6746px; overflow: auto; visibility: visible; /**/border-top: 1px dotted #C0C0C0; margin: 0 0 0 5px;}
+/**html #infofeed {width:339px; height:1148px;}*/
+#infofeed ul {list-style: none;margin: 5px 5px 0 5px;padding: 0;}
+h4 {font: bold 11px Verdana, Arial, Helvetica, sans-serif; color:#000; line-height:33px; margin: 0; padding: 5px 5px 5px 5px; height:auto; width:auto; /*background-color:#3b433a;border-bottom: double 3px #2f422d;*/ }
+h3 {font: bold 13px Verdana, Arial, Helvetica, sans-serif; color:#000; line-height:33px; margin: 0; padding: 5px 5px 5px 5px; height:auto; width:auto; /*background-color:#3b433a;border-bottom: double 3px #2f422d;*/ }
+
+.scroll {
+filter: Chroma(Color=#123456);
+scrollbar-face-color:#123456;
+scrollbar-shadow-color:#123456;
+scrollbar-highlight-color:#123456;
+scrollbar-3dlight-color: #123456;
+scrollbar-darkshadow-color:#123456;
+scrollbar-track-color: #123456;
+scrollbar-arrow-color: #000000; }

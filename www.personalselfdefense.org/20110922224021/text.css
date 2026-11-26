@@ -1,0 +1,21 @@
+/* CSS Document */
+body,td,th {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #000000;
+}
+a:link {
+	color: #655017;
+}
+a:visited {
+	color: #655017;
+}
+a:hover {
+	color: #A38500;
+}
+a:active {
+	color: #655017;
+}
+
+h1 {color: #E24502; font-size:12px; }
+li.bullets{list-style-type:square;}

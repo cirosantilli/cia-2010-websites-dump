@@ -1,0 +1,218 @@
+/* CSS Document */
+
+body, ul, ol, p, li, hr {
+	padding:0px;
+	margin:0px;
+	list-style:none;
+}
+
+body {
+	font:13px Georgia, Tahoma, Arial, Helvetica, sans-serif;
+	color:#706e6e;
+	background:#706f3f url(../images/bg.gif) left top repeat-x;
+}
+a  {
+	color:#706e6e;
+	text-decoration:underline;
+}
+a:hover  {
+	text-decoration:none;
+}
+h1, h2, h3, h4 {
+	line-height:normal;
+	padding:0px 20px 0px 40px;
+}
+#layout {
+	width:900px;
+	text-align:justify;
+	line-height:20px;
+	margin:0px auto;
+}
+
+#topzone {
+	height:93px;
+}
+
+#topzoneleft {
+	width:212px;
+	float:left;
+	padding:34px 0px 0px 0px;
+}
+
+#topzoneright {
+	width:638px;
+	float:right;
+	padding:40px 0px 0px 0px;
+}
+
+#bodycontainer {
+	padding:0px;
+	margin:0px;
+	background:url(../images/rightbg.gif) right top repeat-y;
+}
+
+#leftcontainer {
+	width:212px;
+	float:left;
+	padding:25px 0px 0px 0px;
+}
+
+#rightcontainer {
+	width:581px;
+	float:right;
+	background-color: #ffffff;
+	background:url(../images/righttop.gif) left top no-repeat;
+	padding:24px 28px 0px 29px;
+}
+
+
+#banner {
+	height:257px;
+	width:581px;	
+	background:url(../images/banner2.jpg) left top no-repeat;
+}
+
+#welcomezone {
+	background-color: #f2f2f0;
+	padding:10px 0px 0px 0px;
+}
+
+#welcomeleft {
+	float:left;
+}
+
+#welcomeright {
+	background-color: #f2f2f0;
+	width:400px;
+	float:right;
+}
+
+.feedcolumn {
+	background-color: #ffffff;
+}
+
+.clear {
+	clear:both;
+	margin:0px;
+	padding:0px;
+}
+
+p.clear {
+	clear:both;
+	margin:0px;
+	padding:0px;
+}
+
+/*	Login Style Start Here  */
+
+#loginzone {
+	width:211px;
+	background:url(../images/loginbg.gif) left top repeat-y;
+	margin:0px 0px 40px 0px;
+}
+
+#logintop {
+	background:url(../images/logintop.gif) left top no-repeat;
+}
+
+#loginbottom {
+	background:url(../images/loginbottom.gif) left bottom no-repeat;
+	padding:10px 10px 10px 10px;
+}
+
+/*	Text Style Start Here  */
+
+#welcomezone h1 {
+	font:25px Georgia, Arial, Helvetica, sans-serif;
+	color:#404040;
+	padding:0px 0px 0px 34px;
+	background-color: #f2f2f0;
+	background: 0px 0px no-repeat;
+	margin:0px;
+}
+
+#loginzone h1 {
+	font:18px Georgia, Arial, Helvetica, sans-serif;
+	color:#fff;
+	padding:5px 0px 10px 25px;
+	background:url(../images/loginicon.gif) 0px 3px no-repeat;
+	margin:0px;
+}
+
+/*	Text Style End Here  */
+
+/*	Menu Style Start Here  */
+
+ul.topmenu {
+	display:block;
+}
+
+.topmenu li {
+	display:block;
+	float:right;
+	background:url(../images/menudevider.gif) right top no-repeat;
+	list-style:none;
+	padding:0px 5px 0px 0px;
+	margin:0px;
+}
+
+.topmenu li a {
+	font:bold 12px Georgia, Tahoma, Arial, Helvetica, sans-serif;
+	color:#fff;
+	text-decoration:none;
+	display:block;
+	float:left;
+	padding:0px 0px 0px 6px;
+	background:url(../images/topmenuleft.gif) left top no-repeat;
+}
+
+.topmenu li a span {
+	display:block;
+	float:left;
+	padding:6px 17px 8px 10px;
+	cursor:pointer;
+	background:url(../images/topmenuright.gif) right top no-repeat;
+}
+
+.topmenu li a:hover {
+	color:#fff;
+	background:url(../images/topmenulefthover.gif) left top no-repeat;
+}
+
+.topmenu li a:hover span {
+	background:url(../images/topmenurighthover.gif) right top no-repeat;
+}
+
+.topmenu li a.active{
+	color:#fff;
+	background:url(../images/topmenulefthover.gif) left top no-repeat;
+}
+
+.topmenu li a.active span {
+	background:url(../images/topmenurighthover.gif) right top no-repeat;
+}
+
+#footer ul {
+	margin:0px;
+	padding:40px 0px 35px 0px;
+}
+
+#footer ul li {
+	display:inline;
+	padding:0px 5px 0px 5px;
+	border-right:1px solid #706f3f;
+}
+
+#footer li a {
+	font:bold 12px Georgia, Arial, Helvetica, sans-serif;
+	color:#706f3f;
+	text-transform:capitalize;
+	text-decoration:none;
+}
+
+#footer li a:hover {
+	color:#000;
+}
+
+/*	Menu Style End Here  */
+

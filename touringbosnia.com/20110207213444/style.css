@@ -1,0 +1,85 @@
+@charset "utf-8";
+/* CSS Document */
+
+body { margin: 0; padding: 0; font-family: "Tahoma", "Helvetica", "Lucida Sans Unicode", "Lucida Grande", sans-serif; font-size: 13px; background-color: #0b1b8b; }
+
+#shell { margin: auto; position: relative; width: 800px; padding: 0; background-color: #FFF; }
+
+#left_side { float: left; width: 269px; background-image:url(images/header_image_01.jpg); background-repeat:no-repeat; height: 100%; }
+
+.rotate { margin: 2px 0 0 10px; }
+
+#left_side .menu { background-color: #FFF; border: 3px solid #0b1b8b; width: 250px; color: #000; margin: 5px; } 
+
+#left_side img { border: none; }
+
+.menu h3 { margin: 4px; background-color: #0b1b8b; margin: 0; padding: 3px; color: #FFF; font-size: 13px;}
+
+.menu ul { padding: 0; margin: 0; }
+
+.menu li { padding: 3px; margin: 0; list-style-type: none; }
+
+.menu li a { text-decoration: none; }
+
+#right_side { float: left; width: 531px; background-image: url(images/header_image_02.jpg); background-repeat:no-repeat; height: 100%; position: relative;}
+
+#rss { float: left; width: 300px; }
+
+#rss ul { padding: 0; margin: 7px; }
+
+#rss li { padding: 2px; margin: 0px; text-decoration: none; list-style-type: none; }
+
+#rss li img { padding: 5px 10px 5px 0; }
+
+#rss li a { text-decoration: none; font-weight: bold; }
+
+#ads { float: left; width: 230px; height: 600px; }
+
+#ads ul { padding: 0; margin: 0; }
+
+#ads li { padding: 2px; margin: 3px; list-style-type: none; }
+
+#ads .rss-box { background-color: #FFFFCC;
+         border: 7px solid #0b1b8b; width: 192px; margin: 7px; }
+
+#ads .rss-title { font-size: 12px;
+	background-color:#0b1b8b;
+	color:white;
+	font-weight:bold;
+	margin: 0px;
+	padding:3px;
+	text-align: left; 
+	text-decoration: none;	}
+
+#ads .rss-items {
+	margin-top:0px;
+	padding:0.5em; 0.5em;
+	margin-left:0px;
+	color: #FFFFFF;
+}
+
+#ads .rss-item  {
+  font-family: small tahoma, "Bitstream Vera Sans", "Trebuchet MS", "Lucida Grande", lucida, helvetica, sans-serif;
+  font-size: 10px;
+  font-weight : normal;
+  list-style:none;
+  padding-bottom:1em;
+}
+
+#ads .rss-item a {
+	text-decoration : none;
+	color: #330066;
+	font-size: 12px;
+	font-weight:light;
+	font-family:small tahoma, "Bitstream Vera Sans", "Trebuchet MS", "Lucida Grande", lucida, helvetica, sans-serif;
+	}
+	
+#ads .rss-item a:visited {
+	color:white;
+}
+
+#ads .menu { background-color: #FFF; border: 3px solid #0b1b8b; width: 200px; color: #000; margin: 7px; } 
+
+#float { clear: both; height: 1px; }
+
+#footer { width: 800px; background-color: #0b1b8b; height: 30px; background-image: url(images/footer.jpg); }

@@ -1,0 +1,63 @@
+@charset "utf-8";
+/* CSS Document */
+
+body { background-color:#000; margin: 0; padding: 0; font-family: Verdana, Geneva, sans-serif; }
+
+h2 { color: #FFF; margin: 0; padding: 3px 8px;}
+
+#widget { padding: 3px 8px; margin: 5px;}
+
+#wrap { width: 800px; margin: auto; padding: 0; position: relative; }
+
+#left { float: left; width: 500px; height: 100%; padding: 0; margin: 0; }
+
+#menu { float: left; width: 495px; height: 25px; margin: 2px 0px; padding-left: 5px; color: #FFF; font-size: 11px;  }
+
+#menu ul { margin: 0; padding: 0; }
+
+#menu li { display: inline;  }
+
+#menu li a { color: #FFF; font-size: 10px; font-weight: bold; text-decoration: none; }
+
+#news { float: left; width: 500px; height: 100%; margin: 0; padding: 0; color: #FFF; }
+
+#right { float: left; width: 300px; height: 100%; margin: 0; padding: 0; background-color: #FFF; }
+
+#clear { clear: both; }
+
+#footer { width: 800px; height: 100%; margin: 0; padding: 0; background-color: #000; }
+
+#footer-menu { width: 800px; height: 50px; background-image:url(images/footer.jpg); background-color: #000; color: white; }
+
+#footer-menu ul { list-style: none; margin: 0; padding: 20px 0 0 10px; }
+
+#footer-menu li { color: #FFF; padding: 0px; margin: 0px; display: inline; font-size: 10px;}
+
+#footer-menu li a { text-decoration: none; color: #FFF; }
+
+.feed ul { list-style: none; margin: 0; padding: 0; }
+
+.feed li { color: #FFF; padding: 3px 5px; margin: 0 2px; font-size: 12px; }
+
+.feed li a { color: #94b9ff; font-weight: bold; text-decoration: none; }
+
+.feed .rss_date { font-size: 10px; }
+
+.feed img, .feed-links img { padding: 3px 5px; border: none; }
+
+.feed-links { background-color: #FFF; color: #000; }
+
+.feed-links ul { margin: 0; padding: 0; }
+
+.feed-links li { padding: 3px 8px; margin: 0 2px; font-size: 13px; border-bottom: 1px solid; }
+
+.feed-links li a:link, .feed-links li a:visited { color: #182451; font-weight: bold; text-decoration: none; }
+
+.feed-links li a:hover { color: #94b9ff; }
+
+.header { padding: 3px 0; }
+
+
+
+
+

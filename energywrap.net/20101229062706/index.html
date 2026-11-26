@@ -1,0 +1,67 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link href="stylesheet.css" rel="stylesheet" type="text/css" />
+<base target="_blank">
+
+<script language="javascript">
+function loadTwo(iframe1URL, iframe2URL, iframe3URL)
+{
+parent.iframe_left.location.href=iframe1URL
+parent.iframe_right.location.href=iframe2URL
+parent.iframe_middle.location.href=iframe3URL
+}
+</script>
+<title>EnergyWrap.net</title>
+</head>
+
+<body>
+
+<div id="mainblock">
+
+<div id="header"><img src="img/bg-template_01.jpg" height="72" width="900" /></div>
+
+<div id="menu">
+	<ul>
+    	<li><a href="javascript:loadTwo('home.html','home-links.html','home-feeds.html')" target="_parent">Home</a> | </li>
+    	<li><a href="javascript:loadTwo('coal-main.html','coal-links.html','coal-feeds.html')" target="_parent">Coal News</a> | </li>
+        <li><a href="javascript:loadTwo('nuke-main.html','nuke-links.html','nuke-feeds.html')" target="_parent">Nuclear News</a> | </li>
+        <li><a href="javascript:loadTwo('oil-main.html','oil-links.html','oil-feeds.html')" target="_parent">Oil & Natural Gas News</a> | </li>
+        <li><a href="javascript:loadTwo('re-main.html','re-links.html','re-feeds.html')" target="_parent">Renewable Energy News</a></li>
+    </ul>
+    
+	 
+</div> <!-- menu -->
+
+<div id="dateformat"><script type="text/javascript">
+var d=new Date()
+var weekday=new Array("Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday")
+var monthname=new Array("Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec")
+
+document.write(weekday[d.getDay()] + " ")
+document.write(monthname[d.getMonth()] + " ")
+document.write(d.getDate() + ", ")
+document.write(d.getFullYear())
+</script>
+</div>
+
+<div id="news" class="col1 box"><!--id="iframe-left"-->
+<iframe name="iframe_left" src="home.html" width="400" height="600" frameborder="0" framespacing="0" scrolling="no"></iframe>
+</div> <!-- iframe-left -->
+
+<div id="news2" class="col2 box"><!-- id="iframe-right"-->
+<iframe name="iframe_right" src="home-links.html" width="200" height="600" frameborder="0" framespacing="0" scrolling="no"></iframe>
+</div> <!-- iframe-right -->
+
+<div id="news3" class="col3 box"><!-- id="iframe-right"-->
+<iframe name="iframe_middle" src="home-feeds.html" width="190" height="600" frameborder="0" framespacing="0" scrolling="no"></iframe>
+</div> <!-- iframe-right -->
+
+<br class="clearfloat" />
+
+<div id="footer">All Rights Reserved.  &copy 2009.</div>
+</div> <!-- mainblock -->
+
+</body>
+</html>

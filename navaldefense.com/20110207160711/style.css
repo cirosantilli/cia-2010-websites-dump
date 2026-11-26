@@ -1,0 +1,71 @@
+/***********************************************/
+/* mainnav.css                             */
+/***********************************************/
+body{
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #000000;
+	margin: 0px;
+	padding: 0px;
+	scrollbar-arrow-color: #FF7F00;
+	}
+
+a:link, a:visited {
+	color:#AB0F02;
+	text-decoration: none;
+	font-weight:bold;
+	font-size:11px;
+}
+
+a:hover {
+text-decoration:underline;
+
+}
+
+/*********************************************/
+/* element to float to the left - rss feed   */
+/*********************************************/
+.content{
+	position:absolute;
+	float:left;
+	font-size:11px;
+	margin:8px;
+	padding:0px 4px 4px 4px;
+	width:592px;
+	}
+/*********************************************/
+/* element to float to the right              */
+/*********************************************/
+
+.links{
+	position:relative;
+	font-weight:normal;
+	font-size:11px;
+	width:190px;
+	float:right;
+	padding: 4px 7px 4px 4px;
+	left: 10;
+	top: 0;
+	border:1px solid dotted;
+	border-color:#AB0F00;
+	
+	}
+.subtitle{
+	font-size:10px;
+	color:#E10000;
+	font-weight:bold;
+	text-transform:uppercase;
+	border-bottom-width:4px;
+	}
+
+.scroll {
+	filter:Chroma(Color=#123456);
+	scrollbar-face-color:#123456;
+	scrollbar-shadow-color:#123456;
+	scrollbar-highlight-color:#123456;
+	scrollbar-3dlight-color:#123456;
+	scrollbar-darkshadow-color:#123456;
+	scrollbar-track-color:#123456;
+	scrollbar-arrow-color:#003162;
+	}
+

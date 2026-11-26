@@ -1,0 +1,57 @@
+@charset "utf-8";
+/* CSS Document */
+
+body{margin: 0px; padding: 0px; font-family:"Lucida Grande", "Trebuchet MS", "Bitstream Vera Sans", Verdana, Helvetica, sans-serif; font-size: 75%; color: #333; background: #333;}
+
+#container{position: relative; width: 900px; height: 100% auto; margin: 0 0 0 -450px; left: 50%; background: url(images/bkgrnd.jpg) repeat-y;}
+
+ul{margin: 0; padding: 0;}
+li{margin: 0; padding: 3px 0; list-style: none;}
+
+a{text-decoration: none; font-weight: bold; color: #369; }
+a:hover{color: #900;}
+a:active, a#focus{color: #C00;}
+
+img{border: 0;}
+a img:hover{border: none;}
+p, td,tr{margin: 0px; padding: 0;}
+
+h2{font-family: Georgia, "Times New Roman", Times, serif; font-size: 150%; font-weight: 200; margin: 0px; padding: 0px;}
+h3{font-size: 100%; color: #900; font-weight: normal; margin: 0px 0px 3px 0px; padding: 0px;}
+
+#nav{float: left; width: 900px; height: 39px; background: url(images/navbk.jpg) no-repeat;}
+#nav ul{width: 800px; margin: 10px 50px;}
+#nav li{display: inline; margin: 0px 5px; padding: 0px; font-family:Georgia, "Times New Roman", Times, serif;}
+#nav li a{color: #fff; padding: 4px; border: none;font-size: 14px; font-weight: normal; font-variant: small-caps;}
+#nav li a:hover{color: #369;}
+#nav ul li a:active, #nav li a#focus{color: #000;}
+
+#mainpg{clear: both; width: 900px; height: 100% auto; min-height: 500px; background: url(images/bkgrnd.jpg) repeat-y;}
+
+#left{float: left; width: 480px; height: 100% auto; min-height: 500px;}
+
+#right{clear: right; float: left; width: 420px; height: 100% auto; min-height: 500px; }
+
+#footer{clear:both; width: 900px; height: 52px; background: url(images/footer.jpg) no-repeat;}
+ul#ads {margin: 10px;}
+ul#ads li{display: inline; padding: 3px 8px;}
+
+ul#poplinks li{padding: 8px 0px; margin: 0px;}
+
+.imgcenter{text-align: center;}
+.col1{float: left; width: 44%; margin: 5px;}
+.col2{float: right; width: 47.5%; margin: 5px;}
+.fullcol{clear:both; width: 100%;}
+
+.box {float: left; width: 400px; height: 100% auto; margin: 0px 5px 10px 5px; padding: 5px; }
+
+.clearfloat { clear:both; height:0; font-size: 1px; line-height: 0px;} 
+
+.scroll{background: #fff;
+      scrollbar-face-color:#FFFFFF;
+      scrollbar-shadow-color:#FFFFFF;
+      scrollbar-highlight-color:#FFFFFF;
+      scrollbar-3dlight-color:#FFFFFF;
+      scrollbar-darkshadow-color:#FFFFFF;
+      scrollbar-track-color:#FFFFFF;
+      scrollbar-arrow-color:#336699;}

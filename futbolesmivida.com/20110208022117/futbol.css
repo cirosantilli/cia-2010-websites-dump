@@ -1,0 +1,63 @@
+@charset "utf-8";
+/* CSS Document */
+
+.scroll {filter:Chroma(Color=#123456); scrollbar-face-color:#123456; scrollbar-shadow-color:#123456; scrollbar-highlight-color:#123456;scrollbar-3dlight-color:#123456; scrollbar-darkshadow-color:#123456; scrollbar-track-color:#123456; scrollbar-arrow-color:#000000; }
+ul	{list-style: none; margin: 0; padding: 0; } /*whole list info*/
+li	{display: block;  padding: 0px; margin: 0px; color:#666; font-size:12px;} /*row & description of link*/
+li a {text-decoration: none; color: #257EB7; font-weight: normal; font-size:14px; } /*link*/
+li a:hover {color:#257EB7; text-decoration: underline;}
+
+#wrap {float:left; width:850px; height:930px;}
+
+#heading {float:left; width:850px; height:129px;}
+
+#navigation {float:left; width:850px; height:81px;}
+
+#column-1 {float:left; width:229px; height:690px; background:url(images/futbol_21.jpg) no-repeat;}
+
+
+#column-2-whole {float:left; width:365px; height:690px;}
+#column-2-top {float:left; width:365px; height:511px; background:url(images/futbol_22.jpg) no-repeat;}
+#column-2-feed {float:left; width:345px; height:491px; margin:20px 0 0 10px; overflow:auto; display:inline; visibility:visible;}
+#column-2-bottom {float:left; width:365px; height:179px;}
+
+#column-3-whole {float:left; width:256px; height:690px;}
+#column-3-top {float:left; width:256px; height:165px;}
+#column-3-bottom {float:left; width:256px; height:535px; background:url(images/futbol_24.jpg) no-repeat; }
+#column-3-bottom-text {float:left; width:236px; height:515px; overflow:auto; visibility:visible; display:inline; margin:10px 0 0 10px;}
+
+#footer {float:left; width:850px; height:40px; margin: 10px 0 0 0; background:url(images/footer.jpg) no-repeat;}
+
+#login {float:left; width:850px; height:50px; margin:10px 0 0 0; text-align:center; display:inline; overflow:auto; visibility:visible;}
+
+#menu8 {
+	width: 219px;
+	margin: 30px 0 0 10px;
+	}
+	
+#menu8 li a {
+	text-decoration: none;
+	height: 32px;
+  	voice-family: "\"}\""; 
+  	voice-family: inherit;
+  	height: 40px;
+	}
+	
+#menu8 li a:link, #menu8 li a:visited {
+	color: #257EB7;
+	display: block;
+
+	}
+	
+#menu8 li a:hover {
+	color: #257EB7;
+	text-decoration:underline;
+
+	}
+	
+#menu8 li a:active {
+	color: #777;
+	text-decoration:underline;
+	}
+	
+#soccer {float:left; width:850px; padding-left:300px;}

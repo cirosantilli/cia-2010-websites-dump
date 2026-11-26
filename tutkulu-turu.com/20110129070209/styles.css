@@ -1,0 +1,91 @@
+/***********************************************/
+/* define <body> tag                           */
+/***********************************************/
+
+body {
+	background-color: #000000;
+	margin-left: 0px;
+	margin-right: 0px;
+}
+
+ /***********************************************/
+/* define <a> tag                                */
+/***********************************************/
+
+a:link {
+	text-decoration: none;
+	color: #660000;
+}
+a:visited {
+	text-decoration: none;
+	color: #660000;
+}
+a:hover {
+	text-decoration: underline;
+	color: #666666;
+}
+a:active {
+	text-decoration: none;
+	color: #660000;
+}
+
+/***********************************************/
+/* define <td> & <th> tags                     */
+/***********************************************/
+
+td,th {
+	font: .8em/1.8em Arial, Helvetica, sans-serif;
+	background-color: #BBA629;
+	margin-left: 0px;
+	margin-right: 0px;
+}
+
+/***********************************************/
+/* define class tags                           */
+/***********************************************/
+
+.txt {
+	FONT-SIZE: 0.8em;
+	FONT-FAMILY: Arial, Helvetica, sans-serif;
+	font-weight: normal;
+	text-transform: capitalize;
+	color: #333333;
+	line-height: normal;
+	text-decoration: none;
+}
+.header {
+	FONT-SIZE: 12px;
+	FONT-FAMILY: Arial, Helvetica, sans-serif;
+	font-weight: bold;
+	text-transform: none;
+	color: #584C12;
+}
+
+.title {
+	FONT-SIZE: 14px;
+	FONT-FAMILY: Arial, Helvetica, sans-serif;
+	color: #333366;
+	font-weight: bolder;
+	text-transform: capitalize;
+	text-decoration: underline;
+}
+.tinyfont {
+	FONT-SIZE: 10px;
+	FONT-FAMILY: Arial, Helvetica, sans-serif;
+	font-weight: normal;
+	color: #333333;
+}
+
+.mediumfont {
+	FONT-SIZE: 12px;
+	FONT-FAMILY: Arial, Helvetica, sans-serif;
+	font-weight: normal;
+	color: #333333;
+}
+
+.largefont {
+	FONT-SIZE: 14px;
+	FONT-FAMILY: Arial, Helvetica, sans-serif;
+	font-weight: normal;
+	color: #333333;
+}

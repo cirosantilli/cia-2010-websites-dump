@@ -1,0 +1,63 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {margin: 0; padding: 0; font-family:"Trebuchet MS", Arial, Helvetica, sans-serif; font-size: 12px;}
+#wrap {position: relative; width: 900px; height: 4500px; margin-left: -450px; left: 50%; background:url(images/back.jpg) repeat-y;}
+#topbanner {width: 900px; height: 43px; margin: 0; padding: 0; float: left;}
+#lcol {width: 277px; height: 3500px; margin: 0; padding: 0; float: left;}
+#mcol {width: 347px; height: 3500px; margin: 0; padding: 0; float: left;}
+#rcol {width: 276px; height: 3500px; margin: 0; padding: 0; float: right;}
+#centerimg {width: 347px; height: 325px; margin: 0; padding: 0; float: left;}
+
+ul	{list-style: none; margin: 0; padding: 0; } /*whole list info*/
+li	{display: block;  padding: 0px; margin: 0px; color: #666;} /*row & description of link*/
+li a {text-decoration: none; color: #e4b824; font-weight: normal; } /*link*/
+li a:hover { text-decoration: underline;}
+
+h1{margin: 10px 0px; padding: 0px; font-size: 14px; text-transform: uppercase; font-weight: bold;  color: #b22020;}
+h1 a{margin: 10px 0px; padding: 0px; font-size: 14px; text-transform: uppercase; font-weight: bold;  color: #b22020; text-decoration: none;}
+h1 a:hover{text-decoration: underline;}
+
+h2{margin: 0px; padding: 3px; font-size: 12px; color: #b22020;  text-transform: uppercase;font-weight:bold;}
+h3{margin: 0px; padding: 0px; font-size: 11px; color: #993300;}
+p{padding: 0px; margin: 3px 1px; color: #ccc; font-family:"Trebuchet MS", Arial, Helvetica, sans-serif; font-size: 12px; text-decoration: none;}
+img {border: none;}
+
+.tnav {height: 230px; margin: 16px; float: left;}
+.tnav ul {margin: 0; padding: 0; list-style: none;}
+.tnav li { display: block;  font-size: 13px; margin: 11px 0;}
+.tnav li a {color:#e4b824; font-size: 13px;}
+.tnav a:hover{text-decoration: none; color: #fff;}
+
+#maglist {width: 250px; height: 400px; margin: 10px 0 0 10px; padding: 0; background: #000; float: left;}
+#rssfeed {width: 347px; height:400px; margin: 0px; padding: 0px; float: left;}
+#linkslist {width: 250px; height: 3500px; margin: 10px 0 0 10px; padding: 0;background: #000; float: left;}
+
+#right {width: 250px; height: 4000px; margin:0; padding:0px; overflow: auto; background: #000; float: right;}
+#left {width: 250px; height:4000px; margin:0; padding: 0; overflow: auto; background: #000; float: left;}
+
+
+
+#feed_wrap {width:327px; height:4000px; padding: 10px;  overflow: auto; float: left;}/**iframe content*/
+#feed_box {margin: 6px; padding: 6px; }/**iframe content*/	
+
+.yellow {color: #e4b824;}
+.brdr {border-bottom: double 2px solid;}
+
+.red {color: #b22020}
+
+ul.yellow	{list-style: none; margin: 0 0 0 5px; padding: 0; } /*whole list info*/
+.yellow li {display: block;  padding: 0px; margin: 0 0 6px 0; color: #ccc} /*row & description of link*/
+.yellow li a{text-decoration: none; color: #e4b824; font-weight: normal;text-decoration: none; } /*link*/
+.yellow li a:hover {text-decoration: underline;}
+
+td {color: #d494s74; }
+#footer {clear:  both; width: 900px; height: 20px; text-align: center; padding: 50px 0 0 0; }
+.scroll{
+ scrollbar-3dlight-color:#000;
+                scrollbar-arrow-color:#e4b824;
+                scrollbar-track-color:#000;
+                scrollbar-darkshadow-color:#000;
+                scrollbar-face-color:#000;
+                scrollbar-highlight-color:#000;
+                scrollbar-shadow-color:#000;}

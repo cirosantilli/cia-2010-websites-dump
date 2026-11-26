@@ -1,0 +1,104 @@
+body {
+	background-color: #6699CC;
+	margin-left: 0px;
+	margin-right: 0px;
+}
+
+td,th {
+	font: .8em/1.8em verdana, arial, sans-serif;
+	background-color: #FFFFFF;
+	margin-left: 0px;
+	margin-right: 0px;
+}
+.text {
+	FONT-SIZE: 0.8em;
+	FONT-FAMILY: verdana, arial, sans-serif;
+	font-weight: normal;
+	text-transform: capitalize;
+	color: #333333;
+	line-height: normal;
+	text-decoration: none;
+}
+.head {
+	FONT-SIZE: 11px;
+	FONT-FAMILY: verdana, arial, sans-serif;
+	font-weight: bold;
+	text-transform: uppercase;
+	color: #666699;
+}
+.headline {
+	FONT-SIZE: 12px;
+	FONT-FAMILY: Arial, Helvetica, sans-serif;
+	color: #666699;
+	font-weight: bolder;
+	text-transform: capitalize;
+}
+.pagetitle {
+	FONT-SIZE: 14px;
+	FONT-FAMILY: Arial, Helvetica, sans-serif;
+	color: #333366;
+	font-weight: bolder;
+	text-transform: capitalize;
+	text-decoration: underline;
+}
+.tiny {
+	FONT-SIZE: 9px;
+	FONT-FAMILY: verdana, arial, sans-serif;
+	font-weight: normal;
+	color: #666699;
+}
+
+ /***********************************************/
+/* defining a tag                                */
+/***********************************************/
+
+a:link {
+	text-decoration: none;
+	color: #FFFFFF;
+}
+a:visited {
+	text-decoration: none;
+	color: #FFFFFF;
+}
+a:hover {
+	text-decoration: none;
+	color: #66FFFF;
+}
+a:active {
+	text-decoration: none;
+	color: #66FFFF;
+}
+
+ /***********************************************/
+/* Layout Divs                                 */
+/***********************************************/
+#box{
+  float:left;
+	margin: 4px;
+	padding: 4px 4px 4px 4px;
+}
+
+/*********************************************/
+/* element to float to the right              */
+/*********************************************/
+.details
+{
+	position:relative;
+	font-weight:normal;
+	font-family:Verdana, Arial, sans-serif;
+	font-size:11px;
+	float:right;
+	padding-top: 4px;
+	padding-right: 4px;
+	padding-bottom: 4px;
+	padding-left: 4px;
+	background-color: #7EA4F7;
+	border: 1px double #6666CC;
+}
+
+.dividers
+{
+font-family: Verdana,Arial,sans-serif;
+ font-size: 9px;
+ color: #5E8CEA;
+ font-weight: bold; }

@@ -1,0 +1,72 @@
+
+body {margin: 0px; padding: 0px;font-family:Verdana, Arial, Helvetica, sans-serif;font-weight: normal; font-size: 11px; color: #fff;}
+
+ul	{margin: 0; padding: 0; } /*whole list info*/
+li	{display: block; list-style: none; padding: 0px; margin: 0px; color: #666;font-weight: normal;} /*row & description of link*/
+li a {text-decoration: none; color: #ac3c63; font-weight: normal; } /*link*/
+li a:hover {text-decoration: underline;}
+
+h1 {font-size: 14px; color: #fff; font-weight: bold;margin: 0 0 0 3px; }
+h2 {font-size: 14px; color:#fc6; font-weight: bold;  }
+h2 a {text-decoration: underline; }
+
+.bar {margin-top: 0px; background: url('images/backbar.jpg') top center repeat-x #fff;}
+#wrap {position: relative; width: 900px; height: 100% auto; left: 50%; margin-left: -450px; }
+#tbanner {width: 900px; height: 324px; margin: 0px; padding: 0px; float: left;}
+#lbanner{width: 675px; height: 280px; margin: 0px; padding: 0px; float: left;}
+#bbar{width:900px; height: 44px; margin: 0px; padding: 0px; background: url('images/nav.jpg') no-repeat; float: left;}
+
+#snav{width: 225px; height: 280px; margin: 0px; padding: 0px; background: url('images/snav.jpg') no-repeat; float: left;}
+#snav ul {margin:0; padding:50px 0 0 0px; list-style:none;}
+#snav li {display:block; margin:8px 8px 8px 80px; padding:0;}
+#snav li a { margin:0; padding:0px; text-decoration:none; color:#fff; font-size: 12px; font-weight: bold; }
+#snav a:hover {text-decoration: underline;}
+
+#maincontent {width: 900px; height: 100% auto; margin: 0; padding: 0; float: left;}
+/**LEFT**/
+#leftcol {width:352px; height: 100% auto; margin: 0px; padding: 0px; float: left; background: #ac3c63;}
+#leftbox {width: 120px; height: 150px; margin: 20px 20px 0 40px; padding: 0; float: left;}
+#rightbox {width: 120px; height: 150px; margin: 20px 0 0 0; padding: 0; float: left;}
+#countrybox{width:352px; height: 200px; margin: 0px; padding: 0px; float: left; }
+#countrybox ul {margin:0; padding:0px 0 0 0px; list-style:none;}
+#countrybox li {display:block; margin:2px 0; padding:0;}
+#countrybox li a { margin:0; padding:0px; text-decoration:none; color:#fff; font-size: 12px; font-weight: normal;} 
+#countrybox a:hover {padding:0px;color:#333;}
+#countrylinks {width:352px; height: 100% auto; margin: 0px; padding: 0px; float: left;}
+/**RIGHT**/
+#rightcol {width: 548px; height: 1200px; margin: 0px; padding: 0px; float: left;}
+#ads {width: 900px; height: 100% auto; margin: 10px 0;; padding: 0; float: left;}
+#ads ul {margin: 0 0 0 15px;}
+#ads li {display: inline; margin: 2px;padding: 0; }
+
+#left_content {width: 548px; height:1000px; margin: 0px; padding: 0px;   float: left; background: #fff; }
+#left_links {width:150px; height: 100% auto; margin: 0px; padding:0px;  overflow: auto; float: left;}
+#left_links ul	{margin: 0 10px 0 10px; padding: 5px 0px; } /*whole list info*/
+#left_links li	{display: block; list-style: none; padding: 0px; margin: 0px; font-size: 11px; color: #ac3c63;} /*row & description of link*/
+#left_links li a {text-decoration: none; color: #ac3c63; color: 12px;  font-weight: normal; } /*link*/
+#left_links li a:hover {color:#f3ea5b; text-decoration: underline;}
+#feed {width: 390px; height: 1500px; margin: 4px; float: left; overflow: auto; border-right: 1px solid #ccc;}
+
+#content_wrap {width: 352px; height: 1000px; margin: 0; padding: 0; background: #ac3c63; float: left;}
+#right_links {width: 300px; height: 100% auto; margin: 0 8px 0 8px; padding:0px; overflow: auto;}
+#right_links ul	{margin: 0px; padding: 5px; } /*whole list info*/
+#right_links li	{display: block; list-style: none; padding: 0px; margin: 8px 0; font-size: 11px; color:#CCC;;} /*row & description of link*/
+#right_links li a {text-decoration: none; color: #fff; font-weight: bold; font-size: 10.5px; } /*link*/
+#right_links li a:hover {color:#f3ea5b; text-decoration: underline;}
+
+
+.scroll {
+	filter: Chroma(Color=#123456); 
+	scrollbar-face-color:#123456; 
+	scrollbar-shadow-color: #123456; 
+	scrollbar-highlight-color: #123456; 
+	scrollbar-3dlight-color: #123456; 
+	scrollbar-darkshadow-color: #123456; 
+	scrollbar-track-color: #123456; 
+	scrollbar-arrow-color: #666; }	
+
+.rss-title a {font-size: 12px; color: #ac3c63; font-weight: normal;}
+.rss-title {font-weight: normal;}
+
+#login {clear: both;width:900px;height: 100% auto; 	padding:0;	margin: 0;background-color:#ac3c63;	}
+#footer {clear: both; width: 900px; height: 20px; padding: 0p 5px; text-align: center; background: #ac3c63; color: #fff; font-size: 10px;}

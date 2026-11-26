@@ -1,0 +1,98 @@
+/* CSS Document */
+
+body {
+	font-family:   Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #666;
+	margin: 0px;
+	padding: 0px;
+	background-color:#000;
+	background-image:url(images/bkgd.jpg);
+	background-position:top;
+	background-repeat:repeat-x;
+	}
+	
+h1 {font-size: 11px; font-weight: normal; letter-spacing:.2em; color:#ac841b;}
+h2 {width:300px; padding:3px; font-size: 11px; font-weight: bold; color:#FFF; background-color:#9bacb3;}
+h3 {padding:3px; font-size: 11px; font-weight: bold; color:#FFF; background-color:#333;}
+h4 {padding:3px; font-size: 11px; font-weight: bold; color:#336666; }
+
+/* transparent scrollbar */
+.scroll {
+	filter: Chroma(Color=#123456); 
+	scrollbar-face-color:#123456; 
+	scrollbar-shadow-color: #123456; 
+	scrollbar-highlight-color: #123456; 
+	scrollbar-3dlight-color: #123456; 
+	scrollbar-darkshadow-color: #123456; 
+	scrollbar-track-color: #123456; 
+	scrollbar-arrow-color: #000000; 
+} 
+
+ 
+a:link {  text-decoration:underline; font-weight:normal; color:#999; }
+a:visited {	text-decoration:underline; font-weight:normal; color:#999; }
+a:hover { text-decoration:none; font-weight:normal; color:#C90;}
+a:active { text-decoration: underline; font-weight:normal; color:#ccc;}
+
+ul {margin:0; padding:0; display:block; border:0;}
+li {margin:0; padding:5px 0px; list-style:none; border:0;} /*Always put at the begining of the css to eliminate the bullets.*/
+
+img { border:0px;}
+
+/* wrap defines the size of the website.  The left margin is half the size of the website (ie: 800px)*/
+#wrap {position:relative;
+     width:1000px; 
+	 height:1200px; 
+	 left:50%; 
+	 margin:40px 0px 0px -500px;
+	 background-color:#FFFFFF;
+     }
+
+#topbanner {float: left; width:1000px; height:33px; margin:0px; padding:0px; border:0px;  }
+#subbanner 	{float: left; width:1000px; height:211px; margin:0px; padding:0px; border:0px; background-image:url(images/index_02.jpg); }
+		
+#navigation1{ float:left; width: 1000px; height:100% auto; margin: 0px; padding: 0px; border:0px; }
+
+ul#nav{padding: 50px 0px 0px 700px; text-align: left;}
+ul#nav li{display:block;  }
+ul#nav li a{padding: 0px; font-size: 11px; text-decoration:none; font-weight:normal; letter-spacing:.1em; color:#936504;}
+ul#nav li a:hover {text-decoration:underline;}
+
+	  
+#maincontent{ float:left; width:1000px; height:100% auto; margin:0px;  padding:0px;  border:0px;  background-color:#FFFFFF;  }	
+
+#container{float:left; display:inline; width:785px; height:830px; padding: 0px; margin: 0px; background-color:#FFF; }
+
+/* Defines the size of the  iframe*/
+#info { float:left; width:785px; height:830px; margin: 0px; padding: 0px; border:0px; background-color:#FFF;	} 
+ 
+
+#column1 {float:left; width:570px; height: 820px; padding-right: 10px; margin: 10px 5px 10px 10px; border-right: 1px solid #c93; color:#999; background-color:#FFFFFF;}	
+#column1_content {height: 750px; color:#999; overflow:auto;}
+#column1_content li a {color:#999; text-decoration:underline;}
+#column1 img {border:0px;}
+#column1_a {width:300px; height: 750px; margin-right: 10px; color:#999; overflow:auto;}
+#column1_b {float:right; width:250px; height: 750px; color:#999; overflow:auto;}
+
+#column2 { float:right; width:180px; height: 820px; padding: 3px; margin: 10px 0px 0px 0px; color:#999; background-color:#5E5745;}
+#column2_features {  height:285px; margin-bottom:10px; padding: 3px; border:1px solid #FFF; color:#333; background-color:#adc6ca; background-image:url(images/feature_bkgd.jpg); background-position:bottom; background-repeat:no-repeat;  }
+#column2_features li a {color:#036;}
+#column2_content { height:550px;  color:#999; overflow:auto; }
+#column2_content li a {color:#adc6ca;}
+
+	 
+#column3{float:left; width:200px; height:804px;  padding: 3px; margin: 10px 0px 0px 0px; color:#FFF; background-color:#5E5745;  } 
+#column3_coins{ width:200px; height:165px;  padding: 0px; margin: 0px; background-color:#5E5745;  }
+#column3_content{float:left; width:200px; height:100% auto;  padding: 0px; margin: 10px 0px 0px 0px; color:#FFF; background-color:#5E5745; overflow:auto; } 
+#column3 li a{color:#FFF}	 
+#footer{float:left; width:1000px; height:200px; margin:0px;  padding:0px;  border-top:1px solid #FFF; color:#333; background-color:#9a8a61; background-image:url(images/footer_bkgd.jpg);
+background-repeat:no-repeat;}	
+#footer li a{color:#FFF;}
+#footer_col1{float:left; width:220px; height:150px; margin:6px 10px 0px 20px;  }
+#footer_col2{float:left; width:220px; height:150px; margin:6px 10px 0px 10px;  }
+#footer_col3{float:left; width:220px; height:150px; margin:6px 10px 0px 10px;  }
+#footer_col4{float:left; width:220px; height:150px; margin:6px 10px 0px 10px;  }
+
+	   
+

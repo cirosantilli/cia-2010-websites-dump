@@ -1,0 +1,12 @@
+###############################
+#
+User-agent: *
+#
+#
+Disallow: /admin/
+Disallow: weather.php
+# 
+#
+#End of robots.txt file
+#
+###############################

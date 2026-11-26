@@ -1,0 +1,86 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Our World News</title>
+<link href="style.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript">
+<!--
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_nbGroup(event, grpName) { //v6.0
+  var i,img,nbArr,args=MM_nbGroup.arguments;
+  if (event == "init" && args.length > 2) {
+    if ((img = MM_findObj(args[2])) != null && !img.MM_init) {
+      img.MM_init = true; img.MM_up = args[3]; img.MM_dn = img.src;
+      if ((nbArr = document[grpName]) == null) nbArr = document[grpName] = new Array();
+      nbArr[nbArr.length] = img;
+      for (i=4; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+        if (!img.MM_up) img.MM_up = img.src;
+        img.src = img.MM_dn = args[i+1];
+        nbArr[nbArr.length] = img;
+    } }
+  } else if (event == "over") {
+    document.MM_nbOver = nbArr = new Array();
+    for (i=1; i < args.length-1; i+=3) if ((img = MM_findObj(args[i])) != null) {
+      if (!img.MM_up) img.MM_up = img.src;
+      img.src = (img.MM_dn && args[i+2]) ? args[i+2] : ((args[i+1])? args[i+1] : img.MM_up);
+      nbArr[nbArr.length] = img;
+    }
+  } else if (event == "out" ) {
+    for (i=0; i < document.MM_nbOver.length; i++) {
+      img = document.MM_nbOver[i]; img.src = (img.MM_dn) ? img.MM_dn : img.MM_up; }
+  } else if (event == "down") {
+    nbArr = document[grpName];
+    if (nbArr)
+      for (i=0; i < nbArr.length; i++) { img=nbArr[i]; img.src = img.MM_up; img.MM_dn = 0; }
+    document[grpName] = nbArr = new Array();
+    for (i=2; i < args.length-1; i+=2) if ((img = MM_findObj(args[i])) != null) {
+      if (!img.MM_up) img.MM_up = img.src;
+      img.src = img.MM_dn = (args[i+1])? args[i+1] : img.MM_up;
+      nbArr[nbArr.length] = img;
+  } }
+}
+//-->
+</script></head>
+
+<body onload="MM_preloadImages('images/home_over_02.jpg','images/home_over_03.jpg','images/home_over_04.jpg','images/home_over_05.jpg','images/home_over_06.jpg','images/home_over_07.jpg','images/home_over_08.jpg')">
+<div id="wrap">
+<div id="top-top"><div id="login"><a href="https://secure.ourworldview.com/cgi-bin/happiness.cgi" target="_parent">Log in</a></div></div>
+<div id="top-bttm"></div>
+<div id="nav-area">
+  <table border="0" cellpadding="0" cellspacing="0">
+    <tr>
+      <td><a href="javascript:;" target="_top" onclick="MM_nbGroup('down','group1','spacer','',1)" onmouseover="MM_nbGroup('over','spacer','','',1)" onmouseout="MM_nbGroup('out')"><img src="images/home_up_01.jpg" alt="" name="spacer" width="192" height="35" border="0" id="spacer" onload="" /></a></td>
+      <td><a href="home.html" target="main" onclick="MM_nbGroup('down','group1','home','',1)" onmouseover="MM_nbGroup('over','home','images/home_over_02.jpg','',1)" onmouseout="MM_nbGroup('out')"><img src="images/home_up_02.jpg" alt="" name="home" width="74" height="35" border="0" id="home" onload="" /></a></td>
+      <td><a href="news.html" target="main" onclick="MM_nbGroup('down','group1','news','',1)" onmouseover="MM_nbGroup('over','news','images/home_over_03.jpg','',1)" onmouseout="MM_nbGroup('out')"><img src="images/home_up_03.jpg" alt="" name="news" width="78" height="35" border="0" id="news" onload="" /></a></td>
+      <td><a href="world.html" target="main" onclick="MM_nbGroup('down','group1','world','',1)" onmouseover="MM_nbGroup('over','world','images/home_over_04.jpg','',1)" onmouseout="MM_nbGroup('out')"><img src="images/home_up_04.jpg" alt="" name="world" width="79" height="35" border="0" id="world" onload="" /></a></td>
+      <td><a href="business.html" target="main" onclick="MM_nbGroup('down','group1','business','',1)" onmouseover="MM_nbGroup('over','business','images/home_over_05.jpg','',1)" onmouseout="MM_nbGroup('out')"><img src="images/home_up_05.jpg" alt="" name="business" width="99" height="35" border="0" id="business" onload="" /></a></td>
+      <td><a href="sports.html" target="main" onclick="MM_nbGroup('down','group1','sports','',1)" onmouseover="MM_nbGroup('over','sports','images/home_over_06.jpg','',1)" onmouseout="MM_nbGroup('out')"><img src="images/home_up_06.jpg" alt="" name="sports" width="83" height="35" border="0" id="sports" onload="" /></a></td>
+      <td><a href="tech.html" target="main" onclick="MM_nbGroup('down','group1','tech','',1)" onmouseover="MM_nbGroup('over','tech','images/home_over_07.jpg','',1)" onmouseout="MM_nbGroup('out')"><img src="images/home_up_07.jpg" alt="" name="tech" width="128" height="35" border="0" id="tech" onload="" /></a></td>
+      <td><a href="entertain.html" target="main" onclick="MM_nbGroup('down','group1','entertain','',1)" onmouseover="MM_nbGroup('over','entertain','images/home_over_08.jpg','',1)" onmouseout="MM_nbGroup('out')"><img src="images/home_up_08.jpg" alt="" name="entertain" width="144" height="35" border="0" id="entertain" onload="" /></a></td>
+      <td><a href="javascript:;" target="_top" onclick="MM_nbGroup('down','group1','spacer2','',1)" onmouseover="MM_nbGroup('over','spacer2','','',1)" onmouseout="MM_nbGroup('out')"><img src="images/home_up_09.jpg" alt="" name="spacer2" width="143" height="35" border="0" id="spacer2" onload="" /></a></td>
+    </tr>
+  </table>
+</div>
+
+
+<iframe id="main" src="home.html" frameborder="0"  name="main" width="1020" height="800" scrolling="auto" allowtransparency="true"></iframe>
+<div id="footer"><p>All Rights Reserved.  &copy; 2010.</p></div>
+
+</div>
+
+</body>
+</html>

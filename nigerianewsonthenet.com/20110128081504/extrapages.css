@@ -1,0 +1,99 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #000000;
+	margin: 0px;
+	padding: 0px;
+	background-color:#FFFFFF;
+	scrollbar-face-color: #FFFFFF; 
+	scrollbar-shadow-color: #FFFFFF; 
+	scrollbar-highlight-color: #FFFFFF; 
+	scrollbar-3dlight-color: #FFFFFF; 
+	scrollbar-darkshadow-color:#FFFFFF; 
+	scrollbar-track-color: #FFFFFF; 
+	scrollbar-arrow-color: #B51032;
+}
+
+a:link {
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #B51032;
+}
+a:visited {
+	color: #B51032;
+}
+a:hover {
+	color: #063D9A;
+	text-decoration: underline;
+}
+a:active {
+	color: #B51032;
+}
+/* wrapcontent defines the size of the main content (iframe text)*/
+#wrapcontent {
+   width:550px; 
+   float:left; 
+   margin:0px;
+   margin: 6px 8px 2px 18px;
+   background-color:#FFFFFF;}
+
+#column1 {
+	width:269px;
+	float:left;
+	height:500px;
+	background-color:#FFFFFF;
+	padding-left:6px;	
+	}
+#column2 {
+	width:265px;
+	float:right;
+	height:100% auto;
+	background-color:#FFFFFF;
+	padding-left:6px;
+	border-left-style:dotted;
+	border-color:#B51032;
+	}
+
+.subtitle{
+      font-size:11px;
+	  font-style: normal;
+	  font-weight: bold;
+      color: #063D9A;
+	  text-decoration:underline;
+	  text-transform:uppercase;
+	  }
+
+.subtitleright{
+	font-size:11px;
+	font-style: normal;
+	font-weight: bold;
+	color: #B51032;
+	text-decoration:underline;
+	background-color:#95BAE4;
+	width:250px;
+	padding-top: 2px;
+	padding-right: 6px;
+	padding-bottom: 2px;
+	padding-left: 6px;
+	height:25px;
+	  }
+.subtext {
+    font-size:10px;
+	padding:opx 5px 0px 5px;
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+ 

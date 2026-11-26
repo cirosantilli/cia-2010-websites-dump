@@ -1,0 +1,252 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	margin: 0px;
+	padding: 0px 0px 0px 0px;
+	background-color: #333333; 
+	color: #000000;
+}
+img {
+	border: none;
+	margin: 0px;
+	padding: 0px;
+}
+/*img.figure {
+	width:24px;
+	float:left;
+	margin-left:2px;
+	margin-right:4px;
+	border:1px solid #666;
+	padding:2px;
+}*/
+a:link {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color:#137aa9;
+}
+a:visited {
+	color: #137aa9;
+}
+a:hover {
+	color:#d13c2d;
+	text-decoration: underline;
+}
+a:active {
+	color: #137aa9;
+}
+h1 {
+	font-size:13px;
+	color:#d13c2d;
+	margin:2px 4px 5px 12px;
+	width:400px;
+	height: 14px;
+	padding:12px 6px 2px 3px;
+}
+h2 {
+	font-size:11px;
+	color:#000000;
+	margin:0px;
+	padding:0px;
+	text-transform:uppercase;
+}
+h3{
+	font-size:10px;
+	color:#000000;
+	margin:0px;
+	padding:0px;
+	text-transform:uppercase;
+}
+ul {
+   list-style:square; 
+}
+ul.btmbullets li {color: #15A8CA;}
+ul.btmbullets li span { color: #000000;}
+
+#wrappage {
+	margin:0px;
+	padding:0px;
+	width:850px;
+	height:100% auto;
+	position:relative;
+	left:50%;
+	margin-left:-425px;
+}
+#wraptitle {  
+     width:850px; 
+	 height:240px;
+	 margin:0px; 
+	 padding:0px;
+	 float:left;
+}
+#wrap_searcharea{
+	width:850px;
+	height:103px;
+	margin:0px;
+	padding:0px;
+	float:left;
+	background-image: url(images/index_18.jpg);
+	background-repeat:no-repeat;
+}
+#searchbar_area{
+	width:330px;
+	height:80px;
+	font-size:11px;
+	z-index:1;
+	float: left;
+	position: absolute;
+	visibility:visible;
+	top:258px;
+	left:497px;
+}
+#wrap_maincontent {
+	width:850px;
+	height:458px;
+	margin:0px;
+	padding:0px;
+	float:left;
+}
+.column1 {
+	width:189px;
+	height:458px;
+	margin:0px;
+	padding:0px;
+	float:left;
+	background-image: url(images/column1.jpg);    
+	background-repeat:no-repeat;
+}
+.content_clm1 {
+	width:160px;
+	height:405px;
+	margin:20px 3px 3px 5px;
+	padding:20px 3px 0px 6px;
+	float:left;
+}
+.column2{
+	width:456px;
+	height:458px;
+	margin:0px;
+	padding:0px;
+	float:left;
+	background-image:url(images/column2.jpg);
+	background-repeat:no-repeat;
+}	
+.sidebar_nav {
+	width:205px;
+	height:458px;
+	margin:0px;
+	padding:0px;
+	float:left;
+	position:relative;
+}
+.sidebar_title_1 {
+	width:140px;
+	height:15px;
+	margin:0px 6px 1px 20px;
+	padding:2px 4px 0px 17px;
+	color: #15A8CA;
+	font-weight: bold;
+	font-size: 12px;
+}
+#wrap_lowercontent{
+	width:850px;
+	height:100px;
+	margin:0px;
+	padding:0px;
+	float:left;
+	position:relative;	
+}
+.slide_show {
+	width:116px;
+	height:100px;
+	margin:0px;
+	padding:0px;
+	float: left;
+}
+.maritima_content1 {
+	width:259px;
+	height:96px;
+	margin:0px;
+	padding:4px 4px 0px 8px;
+	color:#000000;
+	font-size:11px;
+	float: left;
+	background-image: url(images/index_32.jpg);
+	background-repeat:no-repeat;
+}
+.maritima_content2 {
+	width:258px;
+	height:100px;
+	margin:0px;
+	padding:0px;
+	color:#000000;
+	font-size:11px;
+	float: left;
+	background-image:url(images/index_33.jpg);
+	background-repeat:no-repeat;
+}
+.maritima_content3 {
+	width:205px;
+	height:100px;
+	margin:0px;
+	padding:0px;
+	float: left;
+	position:relative;
+}
+#subpages{
+	width:456px;
+	height:458px;
+	padding:0px;
+	margin:0px;
+	float: left;
+}
+.mercante_content {
+	width:420px;
+	height:397px;
+	margin:3px 2px 2px 5px;
+	padding:3px 7px 3px 6px;
+	float:left;
+	overflow:auto;
+}
+.subtitle_2 {
+	margin:0px;
+	padding:0px;
+	color:#d13c2d;
+	font-weight:bold;
+}
+#footer {
+	width:850px;
+	height:39px;
+	padding-top: 8px;
+	float:left;
+	font-size:10px;
+	text-align:center;
+	color:#d13c2d;
+	background-image: url(images/index_35.jpg);
+	background-repeat: no-repeat;
+	position:relative;
+}
+.scroll{
+	filter:Chroma(Color=#123456);
+	scrollbar-face-color:#123456;
+	scrollbar-shadow-color:#123456;
+	scrollbar-highlight-color:#123456;
+	scrollbar-3dlight-color:#123456;
+	scrollbar-darkshadow-color:#123456;
+	scrollbar-track-color:#123456;
+	scrollbar-arrow-color:#f31900;
+}
+.subtitle {
+	color: #ffffff;
+}
+.cortesy {
+	color: #666666; 
+	font-size:9px;
+	font-style:italic;
+}
+.url {
+	font-size:9px;
+	color:#15A8CA;
+}

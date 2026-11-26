@@ -1,0 +1,140 @@
+{
+  "100yardas.com": {
+    "before": "2005-02-07",
+    "beforeNotes": "The March 2004 through February 6, 2005 homepages are acens domain-registration placeholders. The later football site served superbowl.jar."
+  },
+  "all-futbol.com": {
+    "after": "2013-12-16",
+    "afterNotes": "The August 2013 Arabic pages are still in style. On 2013-12-17 even futbol.js returned GoDaddy parking HTML."
+  },
+  "altworldnews.com": {
+    "before": "20090101000000",
+    "beforeNotes": "Inherited from download-websites.sh, which excluded large unrelated sites. The script gave no domain-specific evidence for the January 2009 boundary."
+  },
+  "antique-auto.org": {
+    "before": "2007-02-12",
+    "beforeNotes": "Earlier captures show an Ottawa automobile club, then Sedo domain parking through February 11, 2007. The September 2008 homepage shows the later site."
+  },
+  "azerinews.org": {
+    "after": "20120101000000",
+    "afterNotes": "Inherited from download-websites.sh to exclude later unrelated captures. The catalogued Azeri News site and cable.jar were captured before 2012. The script did not document the transition date."
+  },
+  "bcenews.com": {
+    "before": "20050101000000",
+    "beforeNotes": "The 2003-04 captures show an earlier Korean site. The later news site embeds plan.jar."
+  },
+  "bretzfield.com": {
+    "before": "2009-01-08",
+    "beforeNotes": "The earlier captures show Maurice Bretzfield’s marketing business, including SEO pages on 2009-01-07.",
+    "after": "2013-07-27",
+    "afterNotes": "Family Health was still present in May 2013. On 2013-07-28 even the image URLs returned GoDaddy parking HTML."
+  },
+  "commercialspacedesign.com": {
+    "before": "20040128123053",
+    "beforeNotes": "Through 2004-01-28 12:30:52 UTC the homepage was a Register.com Coming Soon frameset. The lower bound starts one second after that capture."
+  },
+  "cultura-digital.net": {
+    "before": "20060101000000",
+    "beforeNotes": "The March 2005 homepage belongs to an earlier site. The later Cultura Digital site has a 2008 copyright and a members login."
+  },
+  "globaltourist.net": {
+    "after": "20120401000000",
+    "afterNotes": "The 2012-03-01 capture still has the travel site. By 2012-04-18 the domain was parked at GoDaddy, and by August it served WordPress."
+  },
+  "headlines2day.com": {
+    "after": "20120101000000",
+    "afterNotes": "Inherited from download-websites.sh to omit the later site. The Farsi news page and today.jar are both documented in February 2011. The original script did not date the change of use."
+  },
+  "hienglish.net": {
+    "before": "2005-02-08",
+    "beforeNotes": "The 2003 captures include the Paraju shopping mall. The 2004 through February 7, 2005 academy pages list instructors, corporate lessons and directions. The later educational site appears in October 2009 and served banner.jar."
+  },
+  "inews-today.com": {
+    "after": "20130601000000",
+    "afterNotes": "Inherited from download-websites.sh to omit the later site. The catalogued iNews Today page embeds the headlines.jar ticker. The script did not document the exact transition."
+  },
+  "info-news.net": {
+    "before": "2008-02-03",
+    "beforeNotes": "The 2008-02-02 capture appears to belong to an earlier site. The Japanese news site is visible on 2010-12-25.",
+    "after": "2013-06-03",
+    "afterNotes": "The 2013-06-04 capture appears to show an unrelated Russian site again."
+  },
+  "inside-vc.com": {
+    "before": "20050101000000",
+    "beforeNotes": "The 2003-04 captures belong to an earlier site. The later venture-capital site links to capital.cgi."
+  },
+  "material-science.org": {
+    "after": "2013-12-25",
+    "afterNotes": "The July 2013 homepage survives. On December 26 and 27 the site’s image URLs returned GoDaddy parking HTML."
+  },
+  "moyistochnikonlaynovykhigr.com": {
+    "after": "2013-06-04",
+    "afterNotes": "The homepages on June 5 and June 24, 2013 both returned GoDaddy parking HTML. The gaming site’s images survive from February 2011."
+  },
+  "mygadgettech.com": {
+    "after": "2013-06-20",
+    "afterNotes": "The homepage was parked at GoDaddy on June 21, 2013 and subsequent captures through December show the same parking page."
+  },
+  "mysportssource.com": {
+    "before": "2005-01-27",
+    "beforeNotes": "The August 2004 through January 26, 2005 homepages sold licensed sports merchandise, including links to Football Fanatics.",
+    "after": "2013-12-26",
+    "afterNotes": "The bilingual sports site still has archived images in October. On December 27 its image URLs returned GoDaddy parking HTML."
+  },
+  "news-navigator.com": {
+    "after": "2013-12-05",
+    "afterNotes": "On December 6 the site served a domain-parking advertising frame. The December 31 homepage shows the same parked domain."
+  },
+  "newsstone.com": {
+    "before": "2007-01-01",
+    "beforeNotes": "The 2004-06 site is the Stone County, Mississippi newspaper and classifieds. The February 2011 capture belongs to the site with world.jar."
+  },
+  "noticiasmundo.net": {
+    "after": "2013-11-16",
+    "afterNotes": "The November 2013 captures show a different news site, including the 2013-11-18 homepage. The existing window ends on November 16."
+  },
+  "onlineupdatednews.com": {
+    "after": "2011-09-23",
+    "afterNotes": "The February 2011 Arabic news site embeds soccer.jar. By 2011-09-24 the domain served the English Online Latest News Updates site."
+  },
+  "rideonnow.com": {
+    "after": "2012-09-06",
+    "afterNotes": "By 2012-09-07 even robots.txt returned a GoDaddy InstantPage placeholder. The 2011 homepage showed Ride On!"
+  },
+  "sayaara-auto.com": {
+    "after": "2012-10-18",
+    "afterNotes": "The September 25 forum capture belongs to the auto site. By October 19 the index was parked at GoDaddy and the October 25 forum URL returned the same parking page."
+  },
+  "shadesofnews.com": {
+    "after": "2013-12-28",
+    "afterNotes": "On December 29 the news pages and sptgms213.jar returned GoDaddy parking HTML."
+  },
+  "subcontinentnews.com": {
+    "after": "2013-07-18",
+    "afterNotes": "The 2013-07-19 homepage shows a different news site."
+  },
+  "the-meridian.net": {
+    "after": "2013-03-17",
+    "afterNotes": "The 2013-03-18 robots.txt capture served the Legal Services page. The July homepage framed LegalShield."
+  },
+  "the3pointer.com": {
+    "before": "2007-04-30",
+    "beforeNotes": "Earlier captures advertised construction toys or showed parking pages. The April 29, 2007 homepage lists sponsored dog-breed searches. The basketball site appears in a 2011 CQ Counter screenshot."
+  },
+  "theblueskyforecast.com": {
+    "after": "2013-12-09",
+    "afterNotes": "The July 2013 capture still shows the Persian weather site. On 2013-12-10 image and page URLs served GoDaddy parking content."
+  },
+  "thenewsofpakistan.com": {
+    "after": "2013-12-05",
+    "afterNotes": "The June 2013 news homepage survives. On December 6 the news pages and television.jar returned GoDaddy parking HTML."
+  },
+  "todaysnewsupdate.com": {
+    "after": "2013-06-23",
+    "afterNotes": "The June 24 homepage serves NEWS.NET world headlines and weather. The December capture shows the same replacement. The February 2011 site served station.jar."
+  },
+  "world-news-online.net": {
+    "after": "2013-12-07",
+    "afterNotes": "The July 2013 news homepage survives. On December 8 the logo, links page and scrollingnews.jar returned GoDaddy parking HTML."
+  }
+}

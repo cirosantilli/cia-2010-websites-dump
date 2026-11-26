@@ -1,0 +1,116 @@
+@charset "utf-8";
+/* CSS Document para juegos de campeones */
+
+body {font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px; margin: 0; padding: 0;	background-color: #000; color: #000;}
+
+img {border: none; margin: 0; padding: 0;}
+.image_left{float: left; padding: 4px 7px 3px 3px;}
+.image_right{float: right; margin:4px 5px 0 0; padding: 2px 4px 0px 4px;}
+.image_center { margin-left:25px;}
+
+ul {margin:0; padding:0; display:block;	border:0;}
+li {margin:0; padding:3px 8px; list-style:none; border:0;} 
+
+a:link {  text-decoration:none;  color:#f68420; }
+a:visited {	text-decoration:none;  color:#f68420; }
+a:hover { text-decoration:underline; }
+a:active {text-decoration: none; color:#f68420;}
+
+.sidelinks a:link { color:#ede535; }
+.sidelinks a:visited { color:#ede535; }
+.sidelinks a:hover { text-decoration:underline; }
+.sidelinks a:active {color:#ede535;}
+
+.lowernav a:link {  text-decoration:none;  color: #ad4310; font-weight:bold; }
+.lowernav a:visited {	text-decoration:none;  color:#ad4310; font-weight:bold;}
+.lowernav a:hover { text-decoration: ; }
+.lowernav a:active {text-decoration: none;color:#ad4310;font-weight:bold; }
+
+h1 {font-size: 11px; margin: 50px 0 0 8px; padding: 3px 5px 3px 40px; color: #333; height: 15px; text-transform:uppercase;}
+h2 {color:#FFF;	padding:3px 10px; margin:0px; font-size:11px; text-transform:uppercase;
+	background-color:#98c63d; border-left: 12px solid #ffdd02}
+h3 {font-size: 11px; margin: -10px 0 0 15px; padding: 0 5px 3px 10px; color: #333; height: 15px; text-transform:uppercase;}
+h4 {font-size:10px; color:#FFF;  text-transform:uppercase; margin:0;}
+.star {color:#900;}
+.star_2 {color:#000;}
+.google {color:#900; font-size:11px; font-weight:bold;}
+.url {font-size:9px; color:#87b629;}
+
+#wrappage {width:950px;	height:100% auto; margin:0; padding:0; position:relative; left:50%;
+	margin-left:-475px;}
+	
+#wrap_search {width:950px; height:103px; padding:0; margin:0; float:left; background-color:#C00;}
+
+.search {width:300px; height:60px; margin:0; padding:25px 5px 0 25px; float: left; z-index:1; position:absolute; visibility:visible; top:4px; left:611px;	font-size:10px;	color:#B96F10;}
+input {	padding:2px; border:1px solid #666; font: normal 1em Verdana, sans-serif; color:#000;}
+input.button { font: bold 12px Arial, Sans-serif; height: 20px;	margin: 0; padding: 2px 3px 4px 3px; color: #FFF; background: #C33; border: 1px solid #666;}
+	
+#title_banner {width:950px;	height:103px; margin:0; padding:0; float: left; background-color:#39C;}
+
+#logos {width:950px; height:46px; margin:0;	padding:0; float:left; background-color:#06C;}
+	
+#maincontent {width:950px; height:/*748px;*/ auto; margin:0; padding:0; float:left;}
+
+#column1 {	width:587px; height:748px; margin:0; padding:0; float:left; background-color:#C00;/* background-image: url(images/index_21.jpg); background-repeat:no-repeat;*/}
+
+#column_2 {	width:205px; height:748px; margin:0; float:left; background-color: #FFF;}
+#navigation {width: 180px; font-family: Arial, Helvetica, sans-serif; margin-top:10px; margin-left:14px;}
+#navigation ul {list-style: none; margin: 0; padding: 0;}
+#navigation li {border-bottom: 1px dashed #678694;}
+#navigation li a:link, #navigation li a:visited  {display: block; padding: 5px 5px 5px 0.5em;	border-left: 12px solid #ffdd02; border-right: 1px solid #81b335; background-color: #98c63d; color: #FFFFFF; text-decoration: none;}
+#navigation li a:hover {background-color: #F37619;color: #FFFFFF;}
+
+#g_ads {width: 168px; height:338px; float:left; margin: 10px 5px 5px 10px; padding: 0 0 8px 0;  overflow: auto; border:1px solid #999; font-size:10px;}
+
+#column_3 {	width: 158px; height: 748px; padding:0px; margin: 0px; float:left; background-color:#609;}
+
+#wimbledon {width:145px; height:50px; margin:0; float: left;z-index:1; position:absolute; visibility:visible; top:257px; left:794px; font-size:10px; padding-top: 0; padding-right: 3px; padding-bottom: 0;
+padding-left: 5px;}
+
+#events {width:128px; height:50px; margin:0; padding:0 5px 0 10px; float: left;	z-index:1; position:absolute; visibility:visible; top:678px;left:797px; font-size:10px;}
+
+#subpages {width:587px;	height:748px; margin:0; padding:0; float:left; background-image:url(images/index_21.jpg); background-repeat:no-repeat;}
+
+#left_content {width:291px; height:auto; margin:0; float:left;}
+#historia_content {width:240px; height:615px; margin:40px 0px 0px 20px; padding:5px 5px 5px 5px; float:left; overflow:auto; border:1px solid #999;}
+
+/*#top_left_content{width: 275px; height: 345px; margin:45px 4px 4px 15px; padding:0; border:1px solid #999; overflow: auto; float:left; word-wrap: break-word;}
+#btm_left_content{	width: 275px; height: 265px; margin: 10px 4px 4px 15px; padding:0; border:1px solid #999; overflow: auto; float:left;}*/
+
+#right_content {width:275px; height:auto; margin:0; float:left;}/*holder of both right text*/
+/*#right_text{width:261px; height:354px; margin: 12px 4px 4px 6px; padding:0; border:1px solid #999; overflow: auto; float:left;}*/
+
+#right_text{width: 272px; height:354px; margin: 12px 4px 4px 6px; padding:0; border:1px solid #999; overflow: auto; float:left;border:1px solid #999;}
+
+/**** other pages other than the news page ****/
+
+#t_content_feed {width: 275px; height: 630px; margin: 40px 4px 4px 15px; padding:0; border:1px solid #999; float:left; overflow:auto;}	
+	
+#t_content_enlaces {width:264px; height:712px; margin:20px 0 4px 8px; padding:5px 4px; float:left; border:1px solid #999;; overflow:auto;}		
+
+/**** content in the index page ****/
+
+#wrap_famous_players {width:950px; height: auto; margin: 0px; float:left; position: relative;
+background-color: #FFF; padding:2px 0 6px 0; font-size:11px;}
+.player1 {float:left; width: 222px; padding:0; border:1px solid #999; background: #FFF; 
+margin:6px 0 0 10px; color:#000; }
+
+#wrap_rssfeeds {width:950px; height:auto; margin: 0px; float:left; position: relative;
+	background-color: #FFFFFF; padding:2px 0 6px 0; font-size:11px;}
+
+.tennisone {float:left; width: 222px; height: auto; padding:0px; border:1px solid #999; background: #FFF; margin:6px 0 0 10px; color:#000; }
+.tennistwo {float:left; width: 222px; height: auto; padding:0px; border:1px solid #999; background: #FFF; margin:6px 0 0 10px; color:#000; }
+.tennisthree {float:left; width: 222px; height: auto; padding:0px; border:1px solid #999; background: #FFF; margin:6px 0 0 10px; color:#000; }
+.tennisfour {float:left; width: 222px; height: auto; padding:0px; border:1px solid #999; background: #FFF; margin:6px 0 0 10px; color:#000; }
+
+#wrap_lower_nav {width:950px; height:35px;	margin:0 ; padding:0px 0 0 0; float:left;
+ background-color: #FFFFFF; text-align:center; font-size:10px;}
+	
+#footer {width:950px; height:20px; color: #666; font-size:10px; font-weight:bold; float: left;
+	background-color:#FFF; text-align: center; position:relative; padding-top: 5px;}
+	
+.cortesia {font-size:9px; color:#999;}
+.u { text-decoration:underline;}
+.scroll{scrollbar-face-color: #FFF;	scrollbar-shadow-color: #FFF;scrollbar-highlight-color: #FFF;
+	scrollbar-3dlight-color: #FFF; scrollbar-darkshadow-color:#FFF;	scrollbar-track-color:#FFF;
+	scrollbar-arrow-color:#CB220B; background-color: #FFF;}

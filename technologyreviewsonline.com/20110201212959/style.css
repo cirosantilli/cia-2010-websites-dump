@@ -1,0 +1,104 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+	font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px; margin: 0px; padding: 0px; background-color: #000;
+	color: #666666; margin-top:0px;}
+	
+img {border: none; margin: 0px; padding: 0px;}
+
+.image_left{float: left; margin-right:5px; padding: 0px 0px 0px 4px; margin-top: 0px;}
+
+ul {margin:0; padding:0 0 0 0; display:block; border:0px;}
+li {margin:0; padding:3px 0px; list-style:none; border:0px; color: #FFFFFF;}
+
+a:link {  text-decoration:none;  color: #FFCC00; }
+a:visited {	text-decoration:none;  color:#FFCC00; }
+a:hover {text-decoration:underline; color:#99DAEE; }
+a:active {text-decoration: none;color:#FFCC00;}
+
+#bannerlinks a:link {  text-decoration:none;  color: #000; text-decoration:underline;}
+#bannerlinks a:visited {text-decoration:none;  color:#000; text-decoration:underline;}
+#bannerlinks a:hover { color: #99DAEE; text-decoration:underline; }
+#bannerlinks a:active {text-decoration: none;color:#000;text-decoration:underline; }
+
+#bannerlinks_2 a:link {  text-decoration:none;  color: #99DAEE; text-decoration:underline;}
+#bannerlinks_2 a:visited {text-decoration:none;  color:#99DAEE; text-decoration:underline;}
+#bannerlinks_2 a:hover { color: #BAA113; text-decoration:underline; }
+#bannerlinks_2 a:active {text-decoration: none;color:#99DAEE;text-decoration:underline; }
+
+h1 {font-size:18px; color:#FFFFFF; padding:3px 4px 3px 30px; text-decoration:underline; font-weight:bold; width:auto;}
+h2 {font-size:13px; color:#FFFFFF; 	padding:0px 4px 3px 8px; font-weight:bold;width:336px;text-transform: uppercase; border-bottom: 2px double #FFCC00;}
+h3{	font-size:13px; color:#FFFFFF; font-weight:bold; width:auto; margin: 0 0 8px 0; border: 1px solid #CCC; background-color: #B49D13; padding-top: 2px;}
+
+#wrappage {width:950px; height:100% auto; margin:5px 0px; padding:0px; position:relative; left:50%;	margin-left:-475px;}
+
+#wraptitle {width:950px; height:49px; margin:0px; padding:0px; float:left;}
+
+#bannerquote {width:950px; height:59px; margin:0px; padding:0px; float:left;}
+
+.date {	width:240px; height:40px; margin:0px; padding:6px 5px 0px 0px; float: left;	z-index:1; position:absolute;
+	visibility:visible;	top:52px; left:8px;	font-size:10px;	color:#FFFFFF;}
+	
+#google_ads {width:950px; height:110px; margin:0px; padding:0px; float: left;}
+
+#chip {	width:356px; height:110px; margin:0px; padding:0px; float:left;}
+	
+#ad {width:594px; height:100px; float: right; background-image: url(images/index_18.jpg); background-repeat:no-repeat;
+	padding: 5px 0px;}
+	
+.content_ad {width:168px; height:70px; padding:6px 6px 2px 8px; float: left; border-right: 1px dashed #CCCCCC;}
+.content_ad1 {width: 165px; height:70px; padding:6px 6px 2px 8px; float:left;}
+
+.url {font-size:9px;color:#303030;}
+
+.url_below {font-size:9px; color:#FFCC66;}
+
+#maincontent {width:950px; height:581px; margin:0px; padding:0px; float:left;}
+
+#column_1 {	width: 78px; height: 581px; padding:0px; margin: 0px; float:left;}
+ 
+#column_2{width: 155px; height: 381px; padding:200px 0 0 0; margin: 0; float:left; background-repeat:no-repeat;
+	background-image: url(images/navegation.jpg);}
+	
+/*** starts horizontal navegation***/
+ul#nav {list-style-type: none; padding: 0; margin: 0;}
+#nav a:link, #nav a:visited {display: block; width: 123px; padding: 10px 0 16px 32px; font:Verdana, Arial, Helvetica, sans-serif;*/
+	font-size:10px; color: #FFF; background: url(images/over_btms.gif) top left no-repeat; background-repeat:no-repeat;
+	text-transform:uppercase;}
+#nav a:hover {background-position: 0 -69px; text-decoration:underline;}
+#nav a:active {	background-position: 0 -138px; color: #FFF;}
+/***ends_horizontal_nav***/
+
+#column_3{width: 717px; height: 581px; padding:0px; margin: 0px; float:left;}
+
+#subpages {width:717px; height:582px;margin:0px; padding:0px; float:left;}
+
+#subpage_toparea {	width:717px; height:70px; margin:0px; padding:0px; float:left;}
+
+.subpage_titlearea {width:317px; margin:0; padding:0px;	float: left;}
+.subpage_searcharea {width:400px; margin:0; padding:0px; text-align:center;float: right;}
+
+input {padding:2px;	border:1px solid #eee; font: normal 1em Verdana, sans-serif; color: #333333;}
+.searchform p { margin: 0; padding: 0; }
+.searchform input.textbox { width: 500px;color: #777; height: 18px; padding: 2px 2px 2px 5px; border: 1px solid #FFCC00;
+	vertical-align: top;}
+.searchform input.button {width: 60px; height: 24px; padding: 2px 5px; vertical-align: top;}
+
+.google {font-size:18px; font-family:Geneva, Arial, Helvetica, sans-serif;}
+.content_left {width: 340px; height:525px; padding:7px 6px 5px 10px; overflow:auto;	float:left;}
+.content_right {width:346px; height:500px; padding:4px 6px;	overflow:auto; float: left;	border-left:1px dotted #CCC;}
+
+.bandwidth {height: 100% auto; color: #FFFFFF; margin-top: 10px; font-style: 11px;}
+
+#wrap_logos {padding:10px 5px 0px 95px;	margin: 0px; width:850px; height:425px;	float:left;	background-image:url(images/bkg.jpg);	background-repeat:repeat;}
+
+.content_below {width:155px; height:365px; padding:0px 6px; float: left; border-right: 1px solid #999999;}
+.content_below_2 {width:162px; height:365px; padding:0px 6px; float: left; }
+
+.tech_logos {width:950px; height:81px; padding:0; margin:0; float: left;}
+
+#footer {width:950px; height:28px; margin:0px; color: #CCCCCC; font-size:10px; float: left;	text-align: center;
+	position: relative;	padding-top: 3px; background-image:url(images/bkg.jpg);	background-repeat:no-repeat;}
+	
+.scroll{filter:Chroma(Color=#123456); scrollbar-face-color:#123456; scrollbar-shadow-color:#123456; scrollbar-highlight-color:#123456; scrollbar-3dlight-color:#123456; scrollbar-darkshadow-color:#123456; scrollbar-track-color:#123456; scrollbar-arrow-color:#FFF;}

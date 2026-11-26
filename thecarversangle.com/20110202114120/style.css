@@ -1,0 +1,103 @@
+* {margin: 0; padding: 0; }
+
+body {background: #7C6F5C url('images/pattern_036.gif') repeat; color: #222; font: normal 62.5% sans-serif; padding: 2% 0; }
+#wrapper {width: 762px;background: #332 url('images/wrapper.gif') no-repeat left bottom; margin: 0 auto;  }
+#container {width: 750px;background: #FBF9F4; border-top: 6px solid #332; font-size: 1.3em; line-height: 1.3em; margin: 0 auto;  }
+
+#feed1 {width: 690px; height: 50px; margin: 10px; background: #DCDAC9; float: left; }
+
+.title {background: #E2DED4; border-top: 1px solid #996; }
+.title h1 {color: #441; font: normal 2.2em Georgia,"Trebuchet MS",sans-serif; padding: 10px 0 10px 18px; }
+
+.header {border-top: 2px solid #663; height: 220px; }
+
+/* default elements */
+a {color: #642; }
+a:hover {color: #963; }
+img {border: none;}
+big {font-size: 1.1em; }
+h1,h2,h3 {color: #442; padding: 8px 0 2px; }
+h1 {font: normal 2.4em serif,sans-serif; }
+h1 a {text-decoration: none; }
+h1 a:hover {text-decoration: underline; }
+h2 {font: normal 1.6em serif,sans-serif; }
+h3 {font: bold 1.2em serif,sans-serif; }
+h4 {padding: 2px 0 10px; font: normal .9em sans-serif;}
+
+p {padding: 2px 0 10px;  }
+.pright {text-align: right;}
+ul {padding: 0 2em 1.2em; list-style: none;}
+li {line-height: 1.5em; }
+#ads {}
+#ads ul{list-style: none; padding: 0px; margin: 0px;}
+#ads li {display: block; margin: 2px 0px;}
+#ads li a {margin: 8px 0px;}
+
+.brdt {{border-top: 1px dashed #BCBAAC;  }
+
+/* navigation */
+.navigation {background: #DED9D0 url('images/nav.gif') repeat-x; height: 41px; border-top: 1px solid #996; }
+.navigation a {background: #FFF url('images/nav.gif') repeat-x; border-right: 1px solid #C9C6B3; color: #553; float: left; font: bold 1em Tahoma,sans-serif; padding: 0 14px; line-height: 41px; text-align: center; text-decoration: none; }
+.navigation a:hover,.navigation a#active {background-position: left bottom; color: #331; }
+
+/* top */
+.topcol {background: #DCDAC9; border-top: 1px solid #AA8; color: #444; padding: 14px 20px; /*height: 100% auto;*/ }
+.topcol .left,.bottom .right {width: 49%; }
+
+td {padding: 2px 0 0 8px;}
+table {border: 1px solid #707e37;}
+.imgl{float: left; margin: 2px;}
+
+/* gallery */
+.gallery {width: 700px; float: left; }
+.gallery td {vertical-align: top; text-align: center; }
+.gallery em {display: block; }
+
+/* main */
+.main#two-columns {background: #FFF url('images/two-columns.gif') repeat-y; }
+
+/* misc */
+.clear,.clearer {clear: both; } 
+.clearer {font-size: 0; }
+
+.clear,.clearer {clear: both; } 
+.clearer {font-size: 0; }
+.col2 .left {width: 64%; }
+.col2 .right .content {background: #FFF; }
+.col2 .right {width: 33%; }
+.content {padding: 18px 20px; }
+.left {float: left; }
+.right {float: right; }
+.right .content {padding: 18px 12px 12px 12px; }
+
+/* block list */
+ul.block {border-top: 1px dashed #BCBAAC; margin: 4px 0; padding: 0; width: 90%; }
+.block li {border-bottom: 1px dashed #BCBAAC; list-style: none; }
+.block li a,.block li em {color: #553; display: block; }
+.block li em {font-size: 0.9em; font-style: normal; }
+.block li a {padding: 4px 3%; text-decoration: none; width: 94%; }
+.block li a span {font-weight: bold; }
+.block li a:hover {background: #D2D0C0; color: #553; }
+
+.right .block,.right .block li {border-color: #DCDACC; }
+.right .block li a:hover {background: #F2F0EA;}
+
+
+/* bottom */
+.bottom {background: #DCDAC9 url('images/bottom.gif') no-repeat left bottom; border-top: 1px solid #AA8; color: #444; padding: 14px 20px; }
+.bottom .left,.bottom .right {width: 49%; }
+
+/* footer */
+.footer {clear: both; width: 730px;background: #332; color: #EED; padding: 10px;  }
+
+/**glossary**/
+#maintab {width: 720px; height: 15px; margin: 0px; padding: 0px;float: left}
+#maintab ul {margin:0; padding:15px 0px 0 5px; list-style:none;}
+#maintab li {display:inline; margin: 0px ; padding: 15px 0 0 5px; font-size: 14px; color: #442; font-weight: bold; font-family: Georgia, "Times New Roman", Times, serif; }
+#maintab li a{ margin: 0px ; padding: 15px 0 0 20px;font-size: 14px; color: #442; font-weight: bold; font-family: Georgia, "Times New Roman", Times, serif;  text-decoration: none;}
+#maintab a:hover {font-weight: bold; color: #707e37; text-decoration: underline;}
+.tabcontentstyle{ width: 650px; height: 100% auto; margin: 0px; padding: 0px; float: left;}/*style of tab content container*/
+.tabcontent{display:none;}/* content is there but doesn't show until needed*/
+
+
+

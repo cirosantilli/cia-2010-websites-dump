@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: /cart/contact-information.php
+Disallow: /cart/
+Disallow: /exportSearchCSV.php

@@ -1,0 +1,33 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+html, body {font-family:"Times New Roman", Times, serif;margin:0;}
+p{font-size: 12px; line-height: 18px;}
+
+#centerhead{width:569px;display:block;margin-bottom: 8px;font-family:"Times New Roman", Times, serif;font-size: 18px;font-weight: bold;text-align:center;/*border-bottom:1px solid #666;border-top:1px solid #666;*/}
+#smallhead{width:230px;display:block;margin-bottom: 8px;font-family:"Times New Roman", Times, serif;font-size: 18px;font-weight: bold;text-align:center;}
+
+#stuff {background:url(img/stripes.gif);float:left;width:592px;height:550px;padding:10px  9px 5px 9px;overflow-x:hidden;overflow-y:auto;visibility:visible;}
+
+#adz {width:570px;height:90px;}
+#adzbox  {width:110px; height:90px; float:left;border-right:1px solid #999;font-family:Georgia, "Times New Roman", Times, serif;font-size:10px;padding:0 6px 0 6px; }
+#adz  a {font-weight:bold;font-size:9px;color: #0066CC;}
+#adz  a:hover {font-weight:bold;font-size:9px;color: #999;text-decoration:underline;}
+.adz header {width:150px; font-family:Georgia, "Times New Roman", Times, serif;font-weight:bold;font-size:12px;color: #CCC; padding:3px 0 6px 0; margin:0;}
+
+#linkz {float:left;width:258px;padding:0 10px 0 10px;font-family:Georgia, "Times New Roman", Times, serif;font-size:10px;}
+#links ul {display:block;}
+#linkz li {list-style-type:none;padding-bottom:10px;}
+#linkz a {font-weight:bold;font-size:9px;color: #0066CC;}
+#linkz a:hover {font-weight:bold;color: #999;text-decoration:underline;}
+
+.scroll {
+	scrollbar-face-color: #E8E8E8;
+	scrollbar-shadow-color: #FFF;
+	scrollbar-highlight-color: #FFF;
+	scrollbar-3dlight-color: #FFF;
+	scrollbar-darkshadow-color:#FFF;
+	scrollbar-track-color:#FFF;
+	scrollbar-arrow-color:#000;
+	background-color: #FFF;}

@@ -1,0 +1,52 @@
+@charset "utf-8";
+/* CSS Document */
+
+body { font-family: Tahoma, Geneva, sans-serif; }
+
+#wrapper { width: 800px; margin: auto; height: 100%; padding: 0; position:relative; }
+
+#header { width: 800px; margin: 0; padding: 0; float: left; }
+
+#menu_main { width: 200px; background-image:url(images/template_04.jpg); padding: 0; float: left; margin: 0; background-repeat:no-repeat; height: 400px; }
+
+#menu_main ul, #feed_div ul { margin: 0; padding: 0; list-style-type: none; }
+
+#menu_main li { padding: 5px 30px 0 22px; color: #FFF; border-bottom: 1px solid #FFF; font-weight: bold; text-decoration: none; }
+
+#menu_main li a { color: #FFF; text-decoration: none; }
+
+#menu_main img { margin: 20px 20px 0 22px; border: none; }
+
+#feeds { width: 388px; height: 750px; float: left; margin: 0; padding-right: 2px; }
+
+#feed_div .rss-title { margin-left: 2px; padding: 0; font-size: 14px; font-weight: bold; color: #39415e;  }
+
+#feed_div .rss-title a { text-decoration: none; }
+
+#feed_div li { margin: 5px; font-size: 11px;}
+
+#feed_div li a:link, #feed_div li a:visited, #link_box li a:link, #link_box li a:visited { text-decoration: none; color: #39415e; font-weight: bold; }
+
+#links { width: 200px; height: 700px; float: left; margin: 0; }
+
+body.link_class { background-image: url(images/links_bg.jpg); }
+
+#link_box { margin: 0 3px 3px 3px; font-size: 12px; }
+
+#link_box ul { margin: 0; padding: 0; list-style-type: none; }
+
+#link_box li { padding: 3px 5px 3px 10px; font-weight: bold;  text-align: right; }
+
+#feed_div li a:hover, #link_box li a:hover { color: #000; }
+
+#link_box h3 { font-size: 12px; font-weight: bold; text-align: right; padding: 3px 5px 0px 3px; }
+
+#link_box h3 a:link, #link_box h3 a:visited { font-size: 12px; font-weight: bold; text-align: right; padding: 3px 5px 0px 3px; text-decoration: none; color: #39415e;}
+
+#link_box h3 a:hover { color: #000; }
+
+#link_box img { margin: 20px 0 3px 15px; border: none; }
+
+#link_box img.big_img { margin: 20px 20px 3px 5px; border: none; }
+
+#signin { height: 75px; width: 199px; color: #000; margin: 35px 0 0 0; }

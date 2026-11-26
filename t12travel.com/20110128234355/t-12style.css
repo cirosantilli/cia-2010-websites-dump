@@ -1,0 +1,184 @@
+/* CSS Document */
+
+body {
+	font-family: "Lucida Sans", Tahoma, "Trebuchet MS";
+	font-size: 11px;
+	color: #555;
+	margin: 0px;
+	padding: 0px 0px 0px 5px;
+	/*background-color:#fff;*/
+}
+	 
+#wrap{margin: 0px; padding: 0px; position: relative; width: 940px; height: 100% auto; margin-left: -470px; left: 50%;}
+
+
+h1 {font-size: 13px; font-weight: normal;  text-decoration: underline;  color:#000;}
+h2 {font-size: 12px; font-weight: normal;  text-decoration: none;  color:#000;}
+h3 {font-size: 11px; font-weight: bold;  text-decoration: none;  color:#000;}
+
+/*h2 {font-size: 10px; font-weight: bold;  color:#FFF; padding: 8px 0px 0px 0px; background-color: #1e4167;}*/
+
+
+
+a:link {  text-decoration:none; font-weight:bold; color:#0882b6; }
+a:visited {	text-decoration:none; font-weight:bold; color:#999; }
+a:hover { text-decoration:underline; font-weight:bold; color:#0882b6;}
+a:active { text-decoration: none; font-weight:bold; color:#0882b6;}
+
+
+
+ul {margin:0; padding:0; display:block; }
+li {margin:0; padding:5px 0px; list-style:none;} /*Always put at the beginning of the css to eliminate the bullets.*/
+
+
+ /* banner defines the size of the banner*/
+#banner {float: left;
+     width:940px; 
+	 height:224px; 
+	 margin:0px; 
+	 padding:0px; 
+	 }
+	 
+/*#sub-banner {float: left;
+     width:800px; 
+	 height:34px; 
+	 margin:0px; 
+	 padding:0px; 
+	 }*/
+	 
+/* maincontent defines the size of the main content below the banner*/
+#maincontent {/*clear: both;*/
+	float: left;
+      width:940px;
+	  height: 100% auto; 
+	  margin:0px; 
+	  padding:0px;
+	  background:url(images/page-bkgd.jpg) repeat-y;
+	  }
+	  
+#navigation{float: left; width: 160px; height: 100% auto; margin: 15px 0px 0px 0px; padding: 0px;}
+
+ul#nav{margin: 0px 0px 0px 12px; padding: 0px; width: 140px; text-align: left; border-right: 1px solid #a4bec9;}
+
+ul#nav li a:link { text-decoration:none; font-size: 11px; font-weight:bold; color:#000; }
+ul#nav li a:visited {text-decoration:none; font-size: 11px; font-weight:bold; color:#000; }
+ul#nav li a:active {text-decoration: none; font-size: 11px; font-weight:bold; color:#000;}
+ul#nav li a:hover{text-decoration:none; font-size: 11px; font-weight:bold; color:#0882b6;}
+
+/*ul#nav li a{padding: 2px 10px;}*/
+
+#ad-2 {
+	float:left;
+	width:125px;
+	height: 125px; 
+	padding: 0px 0px 0px 0px;
+	margin: 10px 0px 0px 17px;
+	}
+
+
+#left-ads {
+	float:left;
+	width:150px;
+	height: 100% auto; 
+	padding: 0px 0px 0px 0px;
+	margin: 25px 0px 0px 6px;
+	}
+  	
+
+/* Defines the size of the links iframe*/
+#links {
+	float:left;
+	width:300px;
+	height: 100% auto; 
+	padding: 0px 0px 0px 0px;
+	margin: 25px 0px 0px 0px;
+	border:0px;
+	}
+
+#news-col {
+	float:left;
+	width:465px;
+	height: 100% auto;  
+	padding: 0px 0px 0px 0px;
+	margin: 0px 0px 0px 0px;
+	}
+#news_main ul{margin: 2px 0px; }
+#news_main li{display: inline;  padding: 0px 4px;}
+
+ul#news_main li a:link { text-decoration:none; font-size: 11px; font-weight:bold; color:#0882b6; }
+ul#news_main li a:visited {text-decoration:none; font-size: 11px; font-weight:bold; color:#0882b6; }
+ul#news_main li a:active {text-decoration: none; font-size: 11px; font-weight:bold; color:#0882b6;}
+ul#news_main li a:hover{text-decoration:underline; font-size: 11px; font-weight:bold; color:#0882b6;}
+
+
+#news-nav{margin: 0px; padding: 0px 3px 3px 3px; border: 1px solid #a4bec9; background-color:#f1eae2;}
+
+
+#ad-1 {
+	clear: both;
+	width:450px;
+	height: 58px; 
+	padding: 0px 0px 0px 0px;
+	margin: 8px 0px 6px 5px;
+	}
+
+
+#travelstuff {
+	clear: both;
+	width:460px;
+	height: 100% auto;  
+	padding: 10px 0px 0px 0px;
+	margin: 5px 0px 0px 0px;
+	}
+
+
+	#stuff1 {
+	float:left;
+	width: 205px;
+	height: 100% auto;  
+	margin: 0px 0px 0px 0px;
+	padding: 10px 3px 3px 3px;
+	border: 1px solid #b0c0c6;
+	background-color:#dae4ed;
+	}
+#stuff1 ul{margin: 4px 4px; }
+#stuff1 li{display: block;  padding: 2px 4px;}
+
+	
+	#stuff2 {
+	float:right;
+	width:235px;
+	height: 100% auto;  
+	padding: 0px 0px 3px 3px;
+	margin: 0px 0px 0px 0px;
+	}
+	
+
+.scroll{ padding-right: 10px;
+scrollbar-face-color: #FBE9C4;
+scrollbar-highlight-color: #e5d4b0;
+scrollbar-3dlight-color: #FBE9C4;
+scrollbar-darkshadow-color: #FBE9C4;
+scrollbar-shadow-color: #e5d4b0;
+scrollbar-arrow-color: #e7a00f;
+scrollbar-track-color: #FBE9C4;}
+
+#lg-ads {
+	clear: both;
+	width:890px;
+	height: 100% auto; 
+	padding: 0px 0px 0px 0px;
+	margin: 0px 0px 0px 0px;
+	background-color:#c4c975;
+	}
+
+
+#footer {
+	clear: both;
+	width:940px;
+	height: 74px;  
+	padding: 0px 0px 0px 0px;
+	margin: 0px 0px 0px 0px;
+	}
+	
+

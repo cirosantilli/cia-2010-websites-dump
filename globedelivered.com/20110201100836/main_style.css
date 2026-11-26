@@ -1,0 +1,60 @@
+@charset "utf-8";
+/* CSS Document */
+
+body { background-color: #CCC; margin: 0; padding: 0; font-family: "Tahoma", "Lucida Sans Unicode", "Lucida Grande", sans-serif; }
+
+p { margin: 0; padding: 0; }
+
+h4 { margin: 3px 8px 0 0; padding: 0; font-size: 12.5px; font-weight: bold; color: black; border-bottom: 1px dotted #CCC; }
+
+#main_wrap { width: 920px; margin: auto; padding: 0 0 5px 0; position: relative; background-color: #FFF; }
+
+#main_header { width: 900px; margin: auto; padding: 0; position: relative; }
+
+#main_left { width: 390px; height: 900px; margin: 8px; padding: 5px; float: left; border: 1px solid #CCC; background-color: #ebebeb;}
+
+#news { /* background-color: #83983b; */ }
+
+#news ul, #right ul { list-style: none; margin: 0; padding: 0; }
+
+#news li { color: black; padding: 3px 3px; margin: 3px; font-size: 12.5px; }
+
+#news li a:link, #news li a:visited, #right li a:link, #right li a:visited { font-weight: bold; color: #486218; text-decoration: none; }
+
+#main_right { float: left; width: 470px; height: 15px;  margin: 10px 5px 10px 10px; }
+
+#date { color: #CCC; font-size: 10px; border-bottom: 1px dotted #CCC;} 
+
+#right_frames { position: relative; margin: 5px; }
+
+#other_news { float: left; width: 230px; height: 900px; }
+
+#right li { color: black; padding: 3px 3px; margin: 0px; font-size: 12.5px; }
+
+#links { float: left; width: 230px; height: 900px; }
+
+#clear_footer { clear: both; }
+
+#login { width: 900px; height: 100%;  margin: auto; padding: 5px 0; }
+
+#main_footer { width: 900px; background-color: #486218; height: 75px; margin: auto; position: relative; padding: 2px; }
+
+#left_footer { float: left;  width: 275px; color: #FFF; font-size: 10px;  }
+
+#footer_menu { float: left;  width: 600px; font-size: 10px; text-align: right; }
+
+.left_frame {background-color: #ebebeb; }
+
+.frame { background-color: #FFF; }
+
+.footer_text { padding: 0 0 0 20px; }
+
+#footer_menu ul { list-style: none; display:inline; margin: 0; padding: 0;}
+
+#footer_menu li { padding: 2px; margin: 2px; }
+
+#footer_menu li a:link, #footer_menu li a:visited  { color: #FFF; text-decoration: none; }
+
+#footer_menu li a:hover { color: #000; }
+
+

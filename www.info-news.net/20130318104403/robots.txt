@@ -1,0 +1,35 @@
+User-agent: *
+Disallow: /wp-login.php
+Disallow: /wp-register.php
+Disallow: /webstat/
+Disallow: /feed/
+Disallow: /trackback
+Disallow: */trackback
+Disallow: */feed
+Disallow: */comments
+Disallow: /category/*/*
+Disallow: /wp-content/
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /comments
+
+User-agent: Yandex
+Disallow: /wp-login.php
+Disallow: /wp-register.php
+Disallow: /webstat/
+Disallow: /feed/
+Disallow: /trackback
+Disallow: */trackback
+Disallow: */feed
+Disallow: */comments
+Disallow: /category/*/*
+Disallow: /wp-content/
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /comments
+Host: info-news.net
+
+User-agent: Yandex
+Crawl-delay: 5
+
+Sitemap: http://info-news.net/sitemap.xml

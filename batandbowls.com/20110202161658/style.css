@@ -1,0 +1,146 @@
+h1 {
+	background: url(images/wicketkeeper.jpg) top left no-repeat;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+}
+
+#container {
+	background: url(images/ballongrass.jpg) no-repeat 425px 1035px;
+}
+
+p {
+	font-family: Georgia, serif;
+	font-size: 11px;
+	color: #666;
+	margin: 8px 15px 8px 10px;
+	line-height: 12px;
+}
+
+#container #summary .p2 span {
+	position: absolute;
+	top:390px;
+	left:100px;
+}
+
+#pageHeader h1 {
+	width: 750px;
+	height: 404px;
+	margin: 0;
+}
+
+#pageHeader h1 span {
+	display: none;
+}
+
+
+#summary a, #footer a {
+	color: #063;
+	text-decoration: underline;
+}
+
+#summary a:hover {
+	text-decoration: none;
+}
+
+#footer a:hover {
+	color: #FFF;
+	text-decoration: none;
+	background: #063;
+}
+
+#intro {
+	width: 367px;
+	text-align: justify;
+}
+
+#linkList {
+	position: absolute;
+	top: 415px;
+	left: 455px;
+	font-family: Verdana, Arial, sans-serif;
+	font-size: 10px;
+}
+
+#cricket ul, li{
+	display:inline-block;
+	font-family: Georgia, serif;
+	font-size: 11px;
+	margin: 0px 0px 8px 0px;
+	color: #666;
+	
+}
+
+
+
+.cricket li a{
+	background-color: #ffffff;
+	display: inline-block;
+	color: #127F2C;
+	font-family: Georgia, serif;
+	font-size: 11px;
+	line-height: 12px;
+		
+	}
+
+
+.scroll {
+	scrollbar-face-color:#ffffff;
+	scrollbar-shadow-color: #ffffff;
+	scrollbar-highlight-color: #ffffff;
+	scrollbar-3dlight-color: #ffffff;
+	scrollbar-darkshadow-color: #ffffff;
+	scrollbar-track-color: #ffffff;
+	scrollbar-arrow-color:#063;
+	overflow-x:hidden;
+	
+}
+
+#lselect ul {
+	height: 465px;
+	width: 408px;
+	margin: 0;
+	padding: 0;
+}
+
+#lselect li {
+	height: 39px;
+	width: 350px;
+	list-style-type:none;
+	padding: 5px 0 0 55px;
+}
+
+#lselect a {
+	font-family: Arial, Verdana, sans-serif;
+	display: block;
+	font-size: 12px;
+	color: #127F2C;
+	text-decoration: none;
+}
+
+#lselect a:hover{
+	color: #666;
+	text-decoration: none;
+}
+
+#footer {
+	clear: both;
+	width: 605px;
+	border-top: 1px solid #666;
+	font-family: Verdana, Arial, sans-serif;
+	font-size: 12px;
+	text-align: right;
+	margin: 0 0 15px 0;
+}
+
+/* IE6 help for repositioning  */
+
+* html #cricket ul{
+	list-style:none;
+}
+
+/* end sad IE6 */

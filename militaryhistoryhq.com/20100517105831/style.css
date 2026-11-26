@@ -1,0 +1,69 @@
+@charset "utf-8";
+/* CSS Document */
+
+body { margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif;  background-color: #CCC; }
+
+.home { padding: 0; margin: 0; background-color: #FFF; }
+
+.feed_body { background-color: #736764; }
+
+.feed_body_ad { background-color: #FFF; }
+
+h3 { font-size: 13px; font-weight: bold; margin: 2px 5px 8px 5px; padding: 0; border-bottom: 1px dotted; }
+
+#wrapper { position: relative; margin: auto; width: 850px; padding: 0; border: 1px; background-color: #FFF; }
+
+#sidebar { float: left; width: 207px; }
+
+#menu { float: left; margin: 0; padding: 0; width: 152px; background-image:url(images/bg-img_03.jpg); height: 513px; background-color: #FFF; }
+
+#menu ul {  margin: 0; padding: 25px 5px 5px 15px; }
+
+#menu li { list-style: none; margin: 0; padding: 0 0 5px 0; font-size: 11px; font-weight: bold; }
+
+#menu li a:link, #menu li a:visited { color: #000; text-decoration: none; }
+
+#menu li a:hover { color: #713438; }
+
+#menu img { border: none; margin: 8px; }
+
+#links { float: left; width: 300px; height: 750px; font-size: 11px; background-color: #FFF; }
+
+#feeds { float: left; margin: 0; padding: 0; width: 191px; }
+
+#home_sty { margin: 0; padding: 10px 10px 5px 5px; font-size: 12px; background-color: #FFF; text-align: top; }
+	
+#home_sty img { padding-right: 3px; }
+
+#home_sty ul { margin: 0 0 8px 0; padding: 0; text-align: top;}
+
+#home_sty li { list-style: none; margin: 0px; padding: 3px; font-size: 13px; text-align: top; }
+
+#home_sty a:link, #home_sty a:visited { text-decoration: none; color: #000; font-weight: bold; }
+
+#home_sty li a:hover { color: #713438; }
+
+#feed_sty ul { margin: 0; padding: 0; }
+
+#feed_sty li { list-style: none; margin: 0; padding: 10px 7px 5px 9px; font-size: 11px; }
+
+#feed_sty li a:link, #feed_sty li a:visited { text-decoration: none; color: #FFF; font-weight: bold; }
+
+#feed_sty li a:hover { color: #713438; }
+
+.rotate, #feed_sty img { margin: 0; padding: 10px 0 0 20px; }
+
+#clearfloat { clear: both; height: 1px; }
+
+#footer { width: 850px; height: 25px; text-align: center; background-color: #CCC; }
+
+#footer ul { padding: 3px; margin: 0; }
+
+#footer li { display: inline; font-size: 11px; padding: 5px; margin: 0; }
+
+#footer a:link, #footer a:visited { text-decoration: none; color: #000; font-weight: bold; }
+
+#footer a:hover { color: #713438; }
+
+
+

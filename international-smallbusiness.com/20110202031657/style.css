@@ -1,0 +1,128 @@
+/* CSS Document */
+
+body {
+	font-family:  Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #666;
+	margin: 0px;
+	padding: 0px;
+	background-color:#ccc;
+}
+
+h1 {font-size: 12px; font-weight: bold;  color:#2E1F10; text-transform: uppercase; }
+h2 {font-size: 10px; font-weight: bold;  color:#666; }
+h3 {font-size: 10px; font-weight: bold;  color:#339999; text-transform: uppercase;}
+h4 {font-size: 10px; font-weight: bold;  color:#FFF; text-transform: uppercase; background-color:#333399; padding: 3px; width: 125px;}
+
+a:link {  text-decoration:none; font-weight:bold; color:#fff; }
+a:visited {	text-decoration:none; font-weight:bold; color:#fff; }
+a:hover { text-decoration:underline; font-weight:bold; color:#339999;}
+a:active { text-decoration: none; font-weight:bold; color:#333;}
+
+a.grn:link {  text-decoration:none; font-weight:bold; color:#339999; }
+a.grn:visited {	text-decoration:none; font-weight:bold; color:#339999; }
+a.grn:hover { text-decoration:underline; font-weight:bold; color:#fff;}
+a.grn:active { text-decoration: none; font-weight:bold; color:#339999;}
+
+
+ul {margin:0; padding:0; display:block; border:0;}
+li {margin:0; padding:5px 0px; list-style:none; border:0;} /*Always put at the begining of the css to eliminate the bullets.*/
+
+/* wrap defines the size of the website.  The left margin is half the size of the website (ie: 800px)*/
+#wrap {position:relative;
+     width:800px; 
+	 height: 1000px; 
+	 left:50%; 
+	 margin:0px 0px 0px -400px;
+	 background-image:url(images/bkgd.jpg);
+     }
+
+#header {float: left;
+	 width:800px; 
+	 height: 51px;
+	 margin:0px; 
+	 }
+ /* topbanner defines the size of the banner*/
+#topbanner {float: left;
+     width:800px; 
+	 height:163px; 
+	 margin:0px; 
+	 padding:0px; 
+	 display:inline;
+	  }
+	  
+#navigation{ float:left; width: 86px; height: 163px; margin: 0px 0px 0px 0px; background: url(images/nav_bkgd.jpg) no-repeat;}
+
+ul#nav{margin: 10px 5px 10px 0px; width: 86px; text-align: left;}
+ul#nav li{margin:0; padding:2px 3px 2px 0px;display: block; text-align: right;}
+ul#nav li a{color:#3399cc;}
+ul#nav li a:hover{color:#006699;}
+
+#navigation2{ float:left; width: 122px; height: 100% auto; margin: 0px 0px 0px 0px; display:block;}
+
+
+/* maincontent defines the size of the main content below the banner*/
+#maincontent {clear: both;
+	float: left;
+    width:800px;
+	height:100% auto;
+	margin:0px; 
+	padding:0px; 
+	background-image:url(images/bkgd.jpg); 
+	 }
+
+#column1 {
+	float:left;
+	width:430px;
+	height: 100% auto; 
+	padding: 0px 0px 0px 0px;
+	margin: 20px 30px 0px 20px;
+	}
+#column1a {
+	float:left;
+	width:210px;
+	height: 100% auto; 
+	padding: 0px 0px 0px 0px;
+	margin: 20px 10px 0px 20px;
+	}
+#column1b {
+	float:left;
+	width:210px;
+	height: 100% auto; 
+	padding: 0px 0px 0px 0px;
+	margin: 20px 15px 0px 10px;
+	}
+	
+#features{
+	width:445px;
+	height:220px;
+	padding: 0px 0px 0px 0px;
+	margin: 0px 0px 0px 0px;
+	 }
+	 
+
+#column2 {
+	float:left;
+	width:135px;
+	height: 100% auto;
+	font-size: 12px;
+	padding: 30px 0px 0px 0px;
+	margin: 20px 0px 0px 50px;
+	border:none;
+	 }
+	 
+#column3 {
+	float:right;
+	width:122px;
+	height: 100% auto;
+	padding: 0px 0px 0px 0px;
+	margin: 20px 0px 0px 0px;
+	border:none;
+	 }
+	 
+
+	 
+	
+
+
+

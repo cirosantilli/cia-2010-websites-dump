@@ -1,0 +1,59 @@
+@charset "utf-8"; 
+/* CSS Document */
+
+body {margin: 0px;  padding: 0px;  font-family:"Trebuchet MS", Arial, Tahoma, Verdana;  font-size: 12px;  }
+#wrap {position: relative;  width: 800px;  height: 100% auto; }
+#scores {position: absolute; margin-left: 801px; top: 150px; width: 200px; height: 100% auto;border-bottom: 1px solid #669933;}
+#applet {margin: 10px; padding: 0px;}
+
+
+/*basics*/
+
+ul	{margin: 0; padding: 0; } /*whole list info*/
+li	{display: block; list-style: none; padding: 0px; margin: 0px; color:#97B744;} /*row & description of link*/
+li a {text-decoration: none; color: #900; font-weight: normal; font-size: 11px; } /*link*/
+li a:hover {color:#666; text-decoration: underline;}
+
+p{font-size: 12px;	font-family: Verdana, Arial, Helvetica, sans-serif;	color: #728800;	padding: 0px 10px 0px 10px;}
+h1 {font-size: 14px; color: #900;}
+h1 a{font-size: 10px; color: #900;}
+h2 {font-size: 14px; color: #900;}
+h3 {font-size: 12px; color: #728800; margin: 0px; padding: 0px; text-decoration: underline;}
+
+
+.content{font-size:12px; color:#728800; list-style:square; padding: 0 0 0 10px;}
+
+#top {width: 800px;  height: 247px;  float: left;  margin: 0px;  padding: 0px; }
+#title{width:451px;  height: 124px;  margin: 0 ;background: url('images/title.jpg') no-repeat;  float: left; }
+#right_img {width: 255px;  height: 247px;  float: right; }
+#bottom { width: 800px; height: 600px; float: left;}
+#left_col {width: 177px; height: 600px; background: url("images/wicket.jpg") no-repeat bottom; padding: 0px; margin: 0px;float: left;}
+#right_col{width: 600px; height: 600px; margin: 0px; background: url("images/grass.jpg") no-repeat bottom; padding: 0xp;  float: left;}
+#blogs {width: 175px; height: 275px; margin: 2px; padding: 2px; overflow: auto; float: left;}
+
+
+/**Navigation**/
+#navigation {width:480px; background:#e5ecc1;  line-height:normal; margin: 83px 0 0 0; border-bottom:1px solid #b2bb85; float:left;  }
+#navigation ul {margin:0; padding:10px 10px 0 10px; list-style:none; }
+#navigation li {display:inline; margin:0; padding:0; }
+#navigation a { background:url("images/tableft.gif") no-repeat left top; margin:0; padding:0 0 0 4px; text-decoration:none; font-size:11px;float:left;}
+#navigation a span {display:block; background:url("images/tabright.gif") no-repeat right top;padding:5px 15px 4px 6px; color:#728800;float:left;  }
+/* Commented Backslash Hack hides rule from IE5-Mac \*/
+#navigation a span {float:none; }
+/* End IE5-Mac hack */
+#navigation a:hover span {color:#728800; }
+#navigation a:hover {background-position:0% -42px; }
+#navigation a:hover span {background-position:100% -42px; }
+
+#framewrap {margin: 10px; padding: 5px;}
+
+.scroll {
+	scrollbar-3dlight-color:#778800; /*lite green*/ 
+	scrollbar-arrow-color:#c6cfb4;  /*white*/
+	scrollbar-base-color:#fff; /*dk green*/
+	scrollbar-darkshadow-color:#fff; /*dk green*/
+	scrollbar-face-color:#fff; /*lite green*/ 
+	scrollbar-highlight-color:#fff; /*dk green*/
+	scrollbar-shadow-color:#fff; /*lite green*/ 	}
+
+#footer {width: 800px; heigth: 10px; padding: 2px 0px; color: #669933; font-size: 10px; text-align: center;}

@@ -1,0 +1,64 @@
+@charset "utf-8";
+/* CSS Document */
+
+.scroll {
+	filter:Chroma(Color=#ffffff);
+	scrollbar-face-color:#ffffff;
+	scrollbar-shadow-color:#ffffff;
+	scrollbar-highlight-color:#ffffff;
+	scrollbar-3dlight-color:#ffffff;
+	scrollbar-darkshadow-color:#ffffff;
+	scrollbar-track-color:#ffffff;
+	scrollbar-arrow-color:#000000;}
+
+ul {margin:0; padding:0; display:block;border:0;}
+li {margin:0; padding:0; list-style:none; border:0;}
+
+h1 {font-family: Trebuchet MS, Arial, Helvetica, sans-serif; font-size: 14px; color: #FFF; margin:0; padding-top:30px; text-align:center;}
+h2 {font-family: Arial, Helvetica, sans-serif; font-size: 10px;	color: #000; margin:0; padding:0;}
+h3 {font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight:bold; color: #000; margin:0; padding:0;}
+body {font-family: "Times New Roman", Times, serif; font-size: 12px; color: #000;}
+a {font-family: "Times New Roman", Times, serif; font-size: 12px; color: #009;}
+a:visited {color: #00C;}
+a:hover {color: #990;}
+a:active {color: #00C;}
+
+#wrap {width:940px; height:1300px;}
+#column1 {width:320px; height:1300px; float: left; margin:0; padding:0;}
+#title {width:320px; height:250px; float:left; margin:0; padding:0; display:inline;}
+#col1_img {width:320px; height:52px; float:left; margin:0; padding:0; background-image:url(images/index_10.jpg); background-repeat:no-repeat;}
+#col1_border {width:300px; height:990px; float:left; margin:10px 5px 5px 0; padding:0; border:#000 solid 1px;}
+#it_news {width:295px; height:980px; float:left; margin:0; padding:5px; overflow:auto; visibility:visible;}
+
+#column2 {width:620px; height:1300px; float:left; margin:0; padding:0;}
+#xml_wrap {width:620px; height:98px; float:left; margin:0; padding:0;}
+#headings {width:620px; height:20px; float:left; margin:0; padding:0 0 0 10px;font-family:"Courier New", Courier, monospace; font-size:11pt; font-weight:bold; }
+#headings ul {list-style: none; margin: 0; padding: 0;}
+#headings li {display: inline;}
+#headings a:link, #headings a:visited {padding: 0; color: #000; text-decoration: none;}
+#headings a:hover {color: #996600;}
+
+#navigation {width:620px; height:78px; float:left; margin:0; padding:15px 0 0 0;}
+#navigation ul {list-style: none; margin: 0; padding: 0;}
+#navigation li {display: inline;}
+#navigation a:link, #navigation a:visited {padding: 3px 7px 2px 7px; color: #000; text-decoration: none; font-family:"Courier New", Courier, monospace; font-size:10pt;}
+#navigation a:hover {color: #996600;}
+
+#topics {width:620px; height:1220px; float:left; margin:0; padding:0;}
+#electronics_wrap {width:620px; height:152px; float:left; margin:0; padding:0;}
+#electronics {width:120px; height:130px; float:left; margin:5px 5px 0 20px; padding:0; border:#000 solid 1px; text-align:center;}
+#col2_img2 {width:620px; height:52px; float:left; margin:0; padding:0; background-image:url(images/index_11.jpg); background-repeat:no-repeat;}
+#left_wrap {width:275px; height:1200px; float:left; margin:0 0 0 10px; padding:0;}
+#text {width:275px; height:600px; float:left; margin:10px 0 0 0; padding:0 0 0 3px; overflow:auto; visibility:visible; border:#000 solid 1px;}
+/*#widget {width:285px; height:295px; float:right; margin:0; padding:3px;}*/
+#right_wrap {width:285px; height:1200px; float:right; margin:0; padding:0;}
+#feed {width:285px; height:450px; float:right; margin:10px 0 30px 0; padding:3px; overflow:auto; visibility:visible; border:#000 solid 1px;}
+#report {width:275px; height:295px; float:left; margin:40px 0 0 0; padding:0 0 0 3px; overflow:auto; visibility:visible; border:#000 solid 1px;}
+#camera_links {width:600px; height:10px; float: left; margin:10px 0 0 0; padding:0; text-align:center;}
+
+#ads {width:940px; height:100px; float:left; margin:10px 0 10px 0; padding:0;}
+.copyright {width:940px; height:25px; float:left; text-align:center; font-size:12px; color: #fff; margin:5px 0 0 0; padding:5px 0 0 0; background-image:url(images/index_15.jpg); background-repeat: no-repeat;}
+
+#title_wrap {width:940px; height:100px; float:left; margin:0; padding:0;}
+#title_2 {width:320px; height:100px; float:left; margin:0; padding:0;}
+.login {width:930px; height:800px; float: left; margin:5px; padding:0; font-size:14px; color: #000; text-align:center;} 

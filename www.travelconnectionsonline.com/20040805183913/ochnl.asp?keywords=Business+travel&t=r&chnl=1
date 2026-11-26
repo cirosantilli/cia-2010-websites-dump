@@ -1,0 +1,344 @@
+<html>
+	<head>
+		<title>[Business travel]  | World travel | Travel package | Travel map | Travel insurance | Travel guide | Travel book | Travel agent | Travel agency | Travel | Travel | Tourism | Sports Tickets  | Software | Shopping | Online travel | Movies | Last minute travel | International travel | Horoscope | Home &amp; Garden | Hobbies | Health &amp; Fitness | Hardware | Gift Basket | First class travel | Entertainment | Electronics | Discount travel | Dating | Concert Tickets | Computers | Cheap travel | Cheap international travel | Budget travel | Appliances</title>
+		<META NAME="DESCRIPTION" CONTENT="Business travel">
+		<META NAME="KEYWORDS" CONTENT=",World travel,Travel package,Travel map,Travel insurance,Travel guide,Travel book,Travel agent,Travel agency,Travel,Travel,Tourism,Sports Tickets ,Software,Shopping,Online travel,Movies,Last minute travel,International travel,Horoscope,Home &amp; Garden,Hobbies,Health &amp; Fitness,Hardware,Gift Basket,First class travel,Entertainment,Electronics,Discount travel,Dating,Concert Tickets,Computers,Cheap travel,Cheap international travel,Budget travel,Appliances">
+		<META NAME="distribution" CONTENT="Global">
+		<META NAME="revisit-after" CONTENT="30 days">
+		<META NAME="robots" CONTENT="FOLLOW,INDEX">
+
+<script LANGUAGE="JavaScript">
+// Browser Detection
+isMac = (navigator.appVersion.indexOf("Mac")!=-1) ? true : false;
+NS4 = (document.layers) ? true : false;
+IEmac = ((document.all)&&(isMac)) ? true : false;
+IE4plus = (document.all) ? true : false;
+IE4 = ((document.all)&&(navigator.appVersion.indexOf("MSIE 4.")!=-1)) ? true : false;
+IE5 = ((document.all)&&(navigator.appVersion.indexOf("MSIE 5.")!=-1)) ? true : false;
+
+IE6 = ((document.all)&&(navigator.appVersion.indexOf("MSIE 6.")!=-1)) ? true : false;
+ver4 = (NS4 || IE4plus) ? true : false;
+NS6 = (!document.layers) && (navigator.userAgent.indexOf('Netscape')!=-1)?true:false;
+
+IE5plus = IE5 || IE6;
+IEMajor = 0;
+
+if (IE4plus)
+{
+	var start = navigator.appVersion.indexOf("MSIE");
+	var end = navigator.appVersion.indexOf(".",start);
+	IEMajor = parseInt(navigator.appVersion.substring(start+5,end));
+	IE5plus = (IEMajor>=5) ? true : false;
+}
+
+// Body onload utility (supports multiple onload functions)
+var gSafeOnload = new Array();
+function SafeAddOnload(f)
+{
+	if (IEmac && IE4)  // IE 4.5 blows out on testing window.onload
+	{
+		window.onload = SafeOnload;
+		gSafeOnload[gSafeOnload.length] = f;
+	}
+	else if  (window.onload)
+	{
+		if (window.onload != SafeOnload)
+		{
+			gSafeOnload[0] = window.onload;
+			window.onload = SafeOnload;
+		}		
+		gSafeOnload[gSafeOnload.length] = f;
+	}
+	else
+		window.onload = f;
+}
+function SafeOnload()
+{
+	for (var i=0;i<gSafeOnload.length;i++)
+		gSafeOnload[i]();
+}
+
+function isInt(numIn)
+{
+	var checknum = parseInt(numIn);
+	return !isNaN(checknum);
+}
+
+function PUW_Init()
+{
+	if (gPopupWindow.CheckFrequency())
+	{
+		setTimeout("gPopupWindow.Show()",gPopupWindow.showDelay);
+	}
+}
+
+function PUW_Show()
+{
+	var settings = "width="+this.width+",height="+this.height+",top="+this.top+",left="+this.left+",";
+	settings += "scrollbars=" + ((this.scrollbars) ? "yes," : "no,");
+	settings += "toolbar=" + ((this.toolbar) ? "yes," : "no,");
+	settings += "location=" + ((this.locationbar) ? "yes," : "no,");
+	settings += "menubar=" + ((this.menubar) ? "yes," : "no,");
+	settings += "status=" + ((this.statusbar) ? "yes," : "no,");
+	settings += "resizable=" + ((this.resizable) ? "yes" : "no");
+	
+	var newWin = window.open(this.url,this.name,settings);
+	
+	if (! this.ontop)
+		window.focus();
+}
+
+function PUW_CheckFrequency()
+{
+	var shouldShow = this.frequency != 0;
+	if (this.frequency > 0)
+	{
+		var allCookies = document.cookie;
+		var start = allCookies.indexOf("PUWCount=");
+		if (start >= 0)
+		{
+			var end = allCookies.indexOf(";",start);
+			if (end < 0)
+				end = allCookies.length;
+			var freqStr = allCookies.substring(start+9,end);
+			if (isInt(freqStr))
+				this.frequency = parseInt(freqStr);
+		}
+
+		if (this.frequency>0)
+			this.frequency--;
+		else
+			shouldShow = false;
+			
+		var exp = new Date();
+		exp.setTime(exp.getTime()+this.renew*60*6000);
+		document.cookie = "PUWCount="+this.frequency+ "; expires=" + exp.toGMTString();
+	}
+	
+	return shouldShow;
+}
+
+
+function PopupWindow(url,width,height)
+{
+	this.width = width;
+	this.height = height;
+	this.top = screen.availHeight/2 - height/2; // center
+	this.left = screen.availWidth/2 - width/2; // center
+	this.name = "mypopupwin";
+	this.url = url;
+	this.showDelay = 2000;
+	this.frequency = 1; // how many times show per renewal time period
+	this.renew = 1; // renew showing every x hours
+	this.scrollbars= false;
+	this.toolbar= false;
+	this.statusbar= false;
+	this.resizable = false;
+	this.locationbar = false;
+	this.menubar = false;
+	this.ontop = false;
+	
+
+	
+	this.Init = PUW_Init;
+	this.Show = PUW_Show;
+	this.CheckFrequency = PUW_CheckFrequency;
+}
+
+function PUWStart()
+{
+	gPopupWindow.Init();
+}
+
+SafeAddOnload(PUWStart);
+
+gPopupWindow = new PopupWindow("http://www.travelconnectionsonline.com/001.html", 720, 300);
+gPopupWindow.toolbar = false;
+gPopupWindow.statusbar = false;
+gPopupWindow.resizable = false;
+gPopupWindow.ontop = false;
+</script>
+
+        <style type="text/css">
+		A:hover {background: #FFCC00; color: black;}
+		</style>
+
+	</head>
+		<body bgcolor="#FFFFFF" text="#000000">
+
+<!-- header -->
+<table width="100%" cellspacing=0 cellpadding=0>
+<form name="search" target="_top" action="ochnl.asp">
+<tr> 
+      <td nowrap valign=top style="padding:10px; font-family:Verdana, Arial, Helvetica, sans-serif; line-height:30px;"> 
+        <font color="#999999" face="Verdana, Arial, Helvetica, sans-serif"><b>Directory:</b> 
+
+               <a href='http://Business_travel.triple7.biz'>Business travel</a><br>
+        </font>
+</td>
+<td align='center'>
+<input type="text" maxLength="50" size="30" name="keywords" value="">
+<input type="hidden" name="t" value="b">
+<input type="hidden" name="chnl" value="2">
+<input type="submit" value="Search" name="submit" style="line-height:18px;">
+</td>
+<td align='right'>
+
+</td>
+</tr>
+</form>
+</table>
+<!-- end header -->
+
+			<table cellSpacing="0" cellPadding="0" border="0" width="100%">
+  <tr valign="bottom"> 
+ <td colspan="3" bgcolor="#666699" background="images/tile.gif"><img src="images/x.gif" width="1" height="35">
+  </tr>
+
+				<tr valign="top" style="padding:5px;"> 
+				
+    <TD width="75%"> 
+      <table width="80%" border="0" cellspacing="0" cellpadding="0">
+
+        <tr>
+          <td>
+		    <ul>
+            <BR><font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1rTTCE%2FRC9K0c0cZnGNChDGq7b2Hoesl9tmmkDJtZpcX3%2FFiVLSjTnbzDX3pv6BSw3ffrOBrhnM2zoeq6pdXHQePkv0ifGPztQ0uJxJsRQiVZCpsMiRjbRdk17wLakYuNagB0N9kBhtiW2ZElr%2FUCUAILbefTUQZNcVPAg6rLroTUaX3ztnpGbR5AEjWqkxAX23I5QxAdkYUoheWpYKy46LyT5t02T39q7%2FKy8etHjEx7DxY5p412zBVSi8sFEEu5J2OSHkE0Kdlk2zx04wcyddnyreuwq4lXl3i%2Fh8t%2FQv6EXbaCh&amp;yargs=www.travelinsured.com">Business Travel Insurance</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>The Post Departure Plan is ideal for business and student travelers who are concerned about the many unforeseen events that can occur when traveling in or outside the U.S.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1rTTCE%2FRC9K0c0cZnGNChDGq7b2Hoesl9tmmkDJtZpcX3%2FFiVLSjTnbzDX3pv6BSw3ffrOBrhnM2zoeq6pdXHQePkv0ifGPztQ0uJxJsRQiVZCpsMiRjbRdk17wLakYuNagB0N9kBhtiW2ZElr%2FUCUAILbefTUQZNcVPAg6rLroTUaX3ztnpGbR5AEjWqkxAX23I5QxAdkYUoheWpYKy46LyT5t02T39q7%2FKy8etHjEx7DxY5p412zBVSi8sFEEu5J2OSHkE0Kdlk2zx04wcyddnyreuwq4lXl3i%2Fh8t%2FQv6EXbaCh&amp;yargs=www.travelinsured.com">www.travelinsured.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakW1uzTCDhBClXx8n%2FWEYA1ZFnEXlIEOWyO%2BnGHFY2IE0kF9vVOpVSq91O7vM3%2FLuUxTSXUuNjOtWduOfdoZN5zhGjCOKb1MSZ5zLmy%2Fr63hs7a9Dv6x7qdqIvN5x2y5Qgl3NSmTnNbw2g76pJzVCp7EfC0gYDE%2BiCEqA5QIzO9GUrEqa7Vntq8mOpjLDiiztkjAQfUpAKChWBmfSznqOcichQkwVVe7186c%2FZoCM9VgCnrOtKBrrcpECkxUK%2BYINeZbRyZh8aKjux7SOxhoi4SXawdjwhHsyNXWFDnHDknUEsAnnHMEFXaOg8%2FK8YPqwFPs0KjjemzVxrj1qf7KBPL48%2FbA3qw%2F9AvrvDNiB&amp;yargs=www.ba.com">Business Travel Now More Relaxing</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>With British Airways, you can get a proper night's sleep and arrive refreshed, alert and ready for your day. Experience our 180 degrees flat beds in business class for a better sleep.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakW1uzTCDhBClXx8n%2FWEYA1ZFnEXlIEOWyO%2BnGHFY2IE0kF9vVOpVSq91O7vM3%2FLuUxTSXUuNjOtWduOfdoZN5zhGjCOKb1MSZ5zLmy%2Fr63hs7a9Dv6x7qdqIvN5x2y5Qgl3NSmTnNbw2g76pJzVCp7EfC0gYDE%2BiCEqA5QIzO9GUrEqa7Vntq8mOpjLDiiztkjAQfUpAKChWBmfSznqOcichQkwVVe7186c%2FZoCM9VgCnrOtKBrrcpECkxUK%2BYINeZbRyZh8aKjux7SOxhoi4SXawdjwhHsyNXWFDnHDknUEsAnnHMEFXaOg8%2FK8YPqwFPs0KjjemzVxrj1qf7KBPL48%2FbA3qw%2F9AvrvDNiB&amp;yargs=www.ba.com">www.ba.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1vMSDDhRBK%2F7Ynd9o7BjAwDtiylqhlRrqjBNUEXbWRIO%2F7SItIpd9V7vp93m73MM%2Btu3R2LNpdfo68MLYzk68fImm076rvLLwl5dtuV2aAA0SQ3fWjltbzEsQksGJG8jLkfTRUBcjMsvbU6p17d6pUdabqx5tMz4ciUa%2FpAkGmirwSAQKvz2s4QjixU9oeN3Z%2F7DedafdkJYoNHQIB6pkoAtJ1Y1XHfE8JkHBADxKVK2XnJvzPRvzLzyXgtxtmS8IJ9CJ%2FcOEkTCsFKbDkKi7kHIGPtfWzGdKi7%2BHT7eRKlE8ZTpP55blH0fT3bm83%2F%2F0P0AeUNXM%3D&amp;yargs=www.expedia.com">A Better Way to Manage Business Travel</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Expedia Corporate Travel provides all the features and savings of Expedia.com, plus 24/7 agent access, policy control, and full service options that businesses and business travelers demand.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1vMSDDhRBK%2F7Ynd9o7BjAwDtiylqhlRrqjBNUEXbWRIO%2F7SItIpd9V7vp93m73MM%2Btu3R2LNpdfo68MLYzk68fImm076rvLLwl5dtuV2aAA0SQ3fWjltbzEsQksGJG8jLkfTRUBcjMsvbU6p17d6pUdabqx5tMz4ciUa%2FpAkGmirwSAQKvz2s4QjixU9oeN3Z%2F7DedafdkJYoNHQIB6pkoAtJ1Y1XHfE8JkHBADxKVK2XnJvzPRvzLzyXgtxtmS8IJ9CJ%2FcOEkTCsFKbDkKi7kHIGPtfWzGdKi7%2BHT7eRKlE8ZTpP55blH0fT3bm83%2F%2F0P0AeUNXM%3D&amp;yargs=www.expedia.com">www.expedia.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1qwTDDRBClfx0nys3JWkYyxxQhjhy3D3osshESTtU5JL%2FQUa8pCnulWFrM3qzsMS8VPbLT3o7vGjXMxhMbXxyJxTlmpjGcGyz%2B%2F9zL0y%2FN2SznjEoRqjWynJUhCWJAQ47sKY9oZyW2PUFYSg62ASklukpUS8rAYqoqwP18USMKSMSi2g4atp%2F6h8u0%2B%2FIK%2BwwZDQD4%2BIwQDUOigC6ohC1YSWrh0tTGTLjEX3no75lcapujjG0pb4foJPWOHpBbCwKKKkqSUPKOQKQ6BtlM5clweOnWCmTrk6db1%2BFtK1l7Pv3du9Vv%2FQ30t6OTbw%3D%3D&amp;yargs=www.lodging.com">Save On Business Travel: Lodging.com</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>70% off hotel rates at 29,000 hotels nationwide and around the world. Low prices guaranteed 110%. Lodging.com - Get a room.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1qwTDDRBClfx0nys3JWkYyxxQhjhy3D3osshESTtU5JL%2FQUa8pCnulWFrM3qzsMS8VPbLT3o7vGjXMxhMbXxyJxTlmpjGcGyz%2B%2F9zL0y%2FN2SznjEoRqjWynJUhCWJAQ47sKY9oZyW2PUFYSg62ASklukpUS8rAYqoqwP18USMKSMSi2g4atp%2F6h8u0%2B%2FIK%2BwwZDQD4%2BIwQDUOigC6ohC1YSWrh0tTGTLjEX3no75lcapujjG0pb4foJPWOHpBbCwKKKkqSUPKOQKQ6BtlM5clweOnWCmTrk6db1%2BFtK1l7Pv3du9Vv%2FQ30t6OTbw%3D%3D&amp;yargs=www.lodging.com">www.lodging.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1qzTDDhBClXx0n6s2SxxGMtkXIY4ctg96LLERUU7UOSe3k7GuUlr3SMy7M308sMzPjFgy82cHt4FN1cNg5rVAjrQLJZQrK%2BtP68p4LuaMwu59bwx%2F8klLkANoqyGEhgYuhJeKsEqK0WwuG%2B8LXpmidWg8t80V0DQFhWb7UBScDGKFdyAKbs1xk4GK1hLWgu%2BjP7%2F%2BbCnDrthQPX2hA9lhRDAXuiI5KUmLitESVePlqo8eYsgeaZk%2BnE%2FVl%2BIEv8dIwpKwUvMBYILuidAIxMi5PbyrPo6TedHNkwZ43WYOMJ8T7vuXzce%2FXP%2FYL6O88THU%3D&amp;yargs=www.travelocitybusiness.com">Business Travel Discounts - Travelocity</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Save up to 84% on agency fees and up to 26% on airfares when you use Travelocity Business.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1qzTDDhBClXx0n6s2SxxGMtkXIY4ctg96LLERUU7UOSe3k7GuUlr3SMy7M308sMzPjFgy82cHt4FN1cNg5rVAjrQLJZQrK%2BtP68p4LuaMwu59bwx%2F8klLkANoqyGEhgYuhJeKsEqK0WwuG%2B8LXpmidWg8t80V0DQFhWb7UBScDGKFdyAKbs1xk4GK1hLWgu%2BjP7%2F%2BbCnDrthQPX2hA9lhRDAXuiI5KUmLitESVePlqo8eYsgeaZk%2BnE%2FVl%2BIEv8dIwpKwUvMBYILuidAIxMi5PbyrPo6TedHNkwZ43WYOMJ8T7vuXzce%2FXP%2FYL6O88THU%3D&amp;yargs=www.travelocitybusiness.com">www.travelocitybusiness.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1rPTDD%2FRCdK5o0SztbPg0YE462Qd0MLIMqC9iiJKn6B%2BPvpTjShd8bL73y3mZrYsaXnDghvBtsvRsKbS4gTVOIESsnJa9oqsyGugIt1TnI2JKq7FtQ%2Fg6JuUukgk71hWzcnish%2FWRSR42AgSCrAKfiCvcINYpUuh7Wru%2F7u886v9sFA%2BmuBw0rhZxAVUWoE9lJi0lxYbJ4%2BWrjx5hmLzTNn09Yap%2BSSlw5b7uaLAtPHaEKBRBRUsNiCu7J2DzEqLmNvHs%2BzpMF0d2TDnidZr4no%2BZ%2B17%2B7t36D%2F28eZ%2F1M&amp;yargs=www.continental.com">Continental Airlines - Business Class</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Find our lowest online fares at continental.com - Guaranteed.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1rPTDD%2FRCdK5o0SztbPg0YE462Qd0MLIMqC9iiJKn6B%2BPvpTjShd8bL73y3mZrYsaXnDghvBtsvRsKbS4gTVOIESsnJa9oqsyGugIt1TnI2JKq7FtQ%2Fg6JuUukgk71hWzcnish%2FWRSR42AgSCrAKfiCvcINYpUuh7Wru%2F7u886v9sFA%2BmuBw0rhZxAVUWoE9lJi0lxYbJ4%2BWrjx5hmLzTNn09Yap%2BSSlw5b7uaLAtPHaEKBRBRUsNiCu7J2DzEqLmNvHs%2BzpMF0d2TDnidZr4no%2BZ%2B17%2B7t36D%2F28eZ%2F1M&amp;yargs=www.continental.com">www.continental.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1usTDChhClX8eT7Ogds7h7ASGxLHQxTkdasCFLtqHqQRfbEgz1AvvW%2B%2B%2FfTxX5tfbljCNYpGxDVmkFUhQuSVQV3ziu9Cizt6CsqGrqLe0UO2zinfXQCY0YK9eeKRnfDaktBwrkrrrrdebHHjNBA7cdQEEcp5sgtW4axgveMpbVobDWPbINIeHLjZdefh%2FmzhrOOechko8l%2FCxMd2%2BhxA2RjdeG4Ahdztgyp0SHTHFEsfefTCmEvn7DV%2FLpCakuW73f6qd5i%2F8A%2FnY1KmA%3D&amp;yargs=www.goctm.com">Travel Management - Save 20% or More</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Take 100% control of your travel program - get dramatic savings. Our systems enforce policies and negotiated rates. Get all Internet fares in seconds, with a single booking request.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1usTDChhClX8eT7Ogds7h7ASGxLHQxTkdasCFLtqHqQRfbEgz1AvvW%2B%2B%2FfTxX5tfbljCNYpGxDVmkFUhQuSVQV3ziu9Cizt6CsqGrqLe0UO2zinfXQCY0YK9eeKRnfDaktBwrkrrrrdebHHjNBA7cdQEEcp5sgtW4axgveMpbVobDWPbINIeHLjZdefh%2FmzhrOOechko8l%2FCxMd2%2BhxA2RjdeG4Ahdztgyp0SHTHFEsfefTCmEvn7DV%2FLpCakuW73f6qd5i%2F8A%2FnY1KmA%3D&amp;yargs=www.goctm.com">www.goctm.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1qzTDDhBClX%2BiXYlLWVuRPKIMStm5B9DlkHmBb6oGSuOCcr7cHK0tK9heztA3z%2FzN7NssM335LzsVWm8kUOE4mrm%2BR3wpjbuZr%2FUcz2jdRGA8nMgxjCijOjGXGQAArgUpMllOrM1ODnmt9JNtSMZRDUeu2MFVu5P6UFwwLpLzqCqD6z4%2B7y7D78hIT6KIBBpn8grD6avI0JVEKipICV%2FOlZETre9QX8Zl%2BNvbK9ZnLZeKOIvkUMcC0KLxAsQl3YugaQpBtC645Lq8TesFsk%2FV%2FrWZsKYo1x62v5vTf6D85C2wpyw%3D%3D&amp;yargs=www.why--buy.com">Travel Business Opportunities</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Compare hundreds of franchises including listings for food, retail, and service. Find the one that is right for you. Free information - no obligation to purchase anything.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1qzTDDhBClX%2BiXYlLWVuRPKIMStm5B9DlkHmBb6oGSuOCcr7cHK0tK9heztA3z%2FzN7NssM335LzsVWm8kUOE4mrm%2BR3wpjbuZr%2FUcz2jdRGA8nMgxjCijOjGXGQAArgUpMllOrM1ODnmt9JNtSMZRDUeu2MFVu5P6UFwwLpLzqCqD6z4%2B7y7D78hIT6KIBBpn8grD6avI0JVEKipICV%2FOlZETre9QX8Zl%2BNvbK9ZnLZeKOIvkUMcC0KLxAsQl3YugaQpBtC645Lq8TesFsk%2FV%2FrWZsKYo1x62v5vTf6D85C2wpyw%3D%3D&amp;yargs=www.why--buy.com">www.why--buy.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1uzSDDhBClX3CXFrRjFkB8Q5WUsA5bW72h2JUqHYOWIPbynU39VPdRs7rfM%2BXOWbevbymnH2T6Qnwh8090cxuvTdyLi39dPkmUuBy64u0yRqqoNYSlElEEKnHFYCgwMpHTBG1qbUrAVm1PFZ%2F6JSktFWDGcrOA%2B%2BrJD6SFGCDQ11U0e7tebMn8WCk1p9gILZYZIAdvrKW2GyRlhSaotcklGfs%2FVa8dsGQKYfVn%2FIVA9PtOooPwUIqCUYIWSeQFY2AuDj8qn0RNvXRdzaPY7vaNQtbXvN9Z3Pv1%2Fv%2Bb%2Bg%2FKAHHPBg%3D%3D&amp;yargs=www.baymontinns.com">Baymont Inns &amp; Suites Business Rooms</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>We make business travel more relaxing with pillow top mattresses, comfortable pillows, over-sized desk and ergonomic chair, free bottled water and free lobby breakfast.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1uzSDDhBClX3CXFrRjFkB8Q5WUsA5bW72h2JUqHYOWIPbynU39VPdRs7rfM%2BXOWbevbymnH2T6Qnwh8090cxuvTdyLi39dPkmUuBy64u0yRqqoNYSlElEEKnHFYCgwMpHTBG1qbUrAVm1PFZ%2F6JSktFWDGcrOA%2B%2BrJD6SFGCDQ11U0e7tebMn8WCk1p9gILZYZIAdvrKW2GyRlhSaotcklGfs%2FVa8dsGQKYfVn%2FIVA9PtOooPwUIqCUYIWSeQFY2AuDj8qn0RNvXRdzaPY7vaNQtbXvN9Z3Pv1%2Fv%2Bb%2Bg%2FKAHHPBg%3D%3D&amp;yargs=www.baymontinns.com">www.baymontinns.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakW1uzSDDhBClX3CXxasxn1AcxJSUtlRbbvUgEYoqO2OiQO3mIrsileVVLsbuzHM3iXto5bnswXKHvV5c6024MWsVJIURVKK6lyI7OyUxtShYXKDnGgp9UMStypt8XNYM%2FkyJe6U%2BZyK459HMn2S8fOsHrBOacexhIHkyuFlp%2BH%2FN6zynx%2BRB4gnxM2ZWRQw3KBdkqXNTOMmgLuktpLexbi3EjFbFtwaCx5oJrH3ajSWtSacI1kLl6uSUhMDlBbw7NNn7ffnbFwxxr305MMfr6zMewjTWBzrtddYmKOwNokpfvD6Y7s6AgZ5y%2Bq5LeAJhN9TxsEfu9pQNB7xYoiJEorui6MZiYHyewdSQxkmD9EP4I4bhQNHxIBgZz8G2yAV%2F%2F5f9J%2FcAkAw6&amp;yargs=www.americanexpress.com">American Express Corporate Travel</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Business travel solutions tailored to your company's needs - negotiated rates, travel policy development, cost saving technology, emergency travel services and more.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakW1uzSDDhBClX3CXxasxn1AcxJSUtlRbbvUgEYoqO2OiQO3mIrsileVVLsbuzHM3iXto5bnswXKHvV5c6024MWsVJIURVKK6lyI7OyUxtShYXKDnGgp9UMStypt8XNYM%2FkyJe6U%2BZyK459HMn2S8fOsHrBOacexhIHkyuFlp%2BH%2FN6zynx%2BRB4gnxM2ZWRQw3KBdkqXNTOMmgLuktpLexbi3EjFbFtwaCx5oJrH3ajSWtSacI1kLl6uSUhMDlBbw7NNn7ffnbFwxxr305MMfr6zMewjTWBzrtddYmKOwNokpfvD6Y7s6AgZ5y%2Bq5LeAJhN9TxsEfu9pQNB7xYoiJEorui6MZiYHyewdSQxkmD9EP4I4bhQNHxIBgZz8G2yAV%2F%2F5f9J%2FcAkAw6&amp;yargs=www.americanexpress.com">www.americanexpress.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1rXSDDhhTK%2F7yuj0xo0Uikl8m70HYyjF8iEUl1pqd%2FsCy%2FdBmdjMPbvPvLH6YTbIeXmFveneNtueMKR28KXjjKBRw5FPzGThjMvzjNYzs5xx9ZcnfxsA3w1D6mNp1XMixjkhLYAomSM1KLlsBtsq6Lq6taBrCuYqLPy0Bzkn01GJRjBcCUo%2BQVslmspMDE2nJVQNVxfP7c3pW7nbAI6lUQICivyKKCRcurC5RjMESiUb502RPDzzInmnoPpy%2FZTdHGNhSXw%2FQUehfPIYkZo1lmS46Q9C6ApDoGyUzpyXB46dYN5a%2BrhuvXYZYa333j%2Bu3wL7%2F%2BF9P3lPV4&amp;yargs=www.choicehotels.com">Business Travel</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Choice Hotels official site - Book and save now with our Choice e-Rate Guarantee.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1rXSDDhhTK%2F7yuj0xo0Uikl8m70HYyjF8iEUl1pqd%2FsCy%2FdBmdjMPbvPvLH6YTbIeXmFveneNtueMKR28KXjjKBRw5FPzGThjMvzjNYzs5xx9ZcnfxsA3w1D6mNp1XMixjkhLYAomSM1KLlsBtsq6Lq6taBrCuYqLPy0Bzkn01GJRjBcCUo%2BQVslmspMDE2nJVQNVxfP7c3pW7nbAI6lUQICivyKKCRcurC5RjMESiUb502RPDzzInmnoPpy%2FZTdHGNhSXw%2FQUehfPIYkZo1lmS46Q9C6ApDoGyUzpyXB46dYN5a%2BrhuvXYZYa333j%2Bu3wL7%2F%2BF9P3lPV4&amp;yargs=www.choicehotels.com">www.choicehotels.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakF1uvTDDhAwlX0cTtIP9bBoMO2KyAuhlyB6AinAaV2UCUu3kyGOKKROWkgkd9%2F7uzFefOn2j2fjBLTX5cqdODgq3KItESUhOLK12ILoaJ7ZCjkGZFRICC8YRCazP%2BpGkkoS3yPYvVOtcNvIS6bp48WYUb3imPq8vlLExOaZkyDUuYMEc7JUmINTNQdavPo9M7cvOCSWG63ye8eCmOlP%2B7J0hmi9qsOIqTVUeEjeasXAHMfUf4uQnlK6bz9H7NnXbW7ZxIoxPPerus%2BK%2FRvrz7YfhAvjMBZZl&amp;yargs=www.acetravelconcepts.com">Business Travel</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Business Opportunity: Enjoy all the perks given to full-service travel agency for a low one-time fee.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakF1uvTDDhAwlX0cTtIP9bBoMO2KyAuhlyB6AinAaV2UCUu3kyGOKKROWkgkd9%2F7uzFefOn2j2fjBLTX5cqdODgq3KItESUhOLK12ILoaJ7ZCjkGZFRICC8YRCazP%2BpGkkoS3yPYvVOtcNvIS6bp48WYUb3imPq8vlLExOaZkyDUuYMEc7JUmINTNQdavPo9M7cvOCSWG63ye8eCmOlP%2B7J0hmi9qsOIqTVUeEjeasXAHMfUf4uQnlK6bz9H7NnXbW7ZxIoxPPerus%2BK%2FRvrz7YfhAvjMBZZl&amp;yargs=www.acetravelconcepts.com">www.acetravelconcepts.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1vPSDD%2FRBdK2jKZwE8E6qcgmAtlHdD2wtFSI7FJAv7auvrSJKrVXTevdJfe9%2BXg2SM%2F7s2mgJzX7714c5baT96gj0gZkEabEYtJHcKkXQ1ZKVvtOoHMjpmiqNvmZDgkZEl7uUhYaIDsPNRzx8WslGS68Hujjv376Nnlzs%2FZaQBzJgoUMZhIOB70VxrVhMSK0JJWnHyHAXTzhkHcu3eXrhwvySUuHIeV7RIF5460ZCuqqiYkziK5JyUzGyLi8fos%2Bipty6PSWw%2Bpq3YeJqOq63B9Txwl1%2F9C%2BmxSwBq&amp;yargs=www.bizrate.com">Business Travel - Best Prices and Offers</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Compare prices and special offers for airline tickets, hotels, rental cars, cruises and discounted fares. At BizRate.com, search over 30,000 stores instantly.  </font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1vPSDD%2FRBdK2jKZwE8E6qcgmAtlHdD2wtFSI7FJAv7auvrSJKrVXTevdJfe9%2BXg2SM%2F7s2mgJzX7714c5baT96gj0gZkEabEYtJHcKkXQ1ZKVvtOoHMjpmiqNvmZDgkZEl7uUhYaIDsPNRzx8WslGS68Hujjv376Nnlzs%2FZaQBzJgoUMZhIOB70VxrVhMSK0JJWnHyHAXTzhkHcu3eXrhwvySUuHIeV7RIF5460ZCuqqiYkziK5JyUzGyLi8fos%2Bipty6PSWw%2Bpq3YeJqOq63B9Txwl1%2F9C%2BmxSwBq&amp;yargs=www.bizrate.com">www.bizrate.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUW1uyzCD%2FBBelSPiP1nj8APgkARKclUOW5WA5LirhKUO2v9SBr6lKrqqWwfPa%2B7M3s5iH5vR9sk1nch964KIbJx2mdGsnVlP7bTRdbbx3nNxtjprbdeFaM8h3impJsyUG2LTku1it%2B4iUCa%2B%2Bc7cbSbelLGRn3xNr58%2Bqhy8pw6fEgBSlIDSoFQ7UfNWoALnuZYACIqlIilZl0NVrIi9cCUTucsXyGYXJeyMatd2gaCEJFwQ%2FDJLMC4ycDF2whRQqaJ%2Bft2e1YdEsFNTTaAA3n1FMCI1wAJXoPniqaJKH7i%2Bqbrc1C%2Fhmnw2y%2Bq4PYbBtPCJOv7CMagsZDzDWCNJojoDHxrrB2u1i72Ezrezib07tib3xO07r2zDWt1X%2Bfxw0r%2F1N44tWQ%3D%3D&amp;yargs=www.sidestep.com">Search 140 Sites at Once - Travel Deals</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Download now. Find serious business travel discounts with Sidestep, the award-winning travel search engine. Compare prices side-by-side with popular travel sites. Book with brands you trust.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUW1uyzCD%2FBBelSPiP1nj8APgkARKclUOW5WA5LirhKUO2v9SBr6lKrqqWwfPa%2B7M3s5iH5vR9sk1nch964KIbJx2mdGsnVlP7bTRdbbx3nNxtjprbdeFaM8h3impJsyUG2LTku1it%2B4iUCa%2B%2Bc7cbSbelLGRn3xNr58%2Bqhy8pw6fEgBSlIDSoFQ7UfNWoALnuZYACIqlIilZl0NVrIi9cCUTucsXyGYXJeyMatd2gaCEJFwQ%2FDJLMC4ycDF2whRQqaJ%2Bft2e1YdEsFNTTaAA3n1FMCI1wAJXoPniqaJKH7i%2Bqbrc1C%2Fhmnw2y%2Bq4PYbBtPCJOv7CMagsZDzDWCNJojoDHxrrB2u1i72Ezrezib07tib3xO07r2zDWt1X%2Bfxw0r%2F1N44tWQ%3D%3D&amp;yargs=www.sidestep.com">www.sidestep.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG2PPSECRRSK%2F%2BUVMeQIfIUFQzpnYr2x8GFJGRUQZND9%2F2ji2bKvjSd9nvf73DDfsefEYrzGGrmmM2LqnWGePzeJwkJOnDKBta560gRu7L4g9UrWgo%2BB2i7Ndk8GqubITFQl4wXtpgiVf5cVgor57FYGpaveHa%2BfRnDzA5HZswECwvEjO1lrSkkHMXJLTEitXt2ZmYcu4m%2B6XZuk7pkkJWUss1Fge2Uka7sdsqjveuzIqvmjXOwJrgmzhz5cGmfZroxh4l0fJluWv%2BKj3bV%2F%2BvXg03P2D2jdxw%3D%3D&amp;yargs=www.acetelecom.com">Business Travel - Rent A Cellular Phone</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Ace Telecom offers worldwide cellular phone rentals. Keep in touch with family and friends. We offer competitive rates and ship nationwide. Travel with peace of mind.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG2PPSECRRSK%2F%2BUVMeQIfIUFQzpnYr2x8GFJGRUQZND9%2F2ji2bKvjSd9nvf73DDfsefEYrzGGrmmM2LqnWGePzeJwkJOnDKBta560gRu7L4g9UrWgo%2BB2i7Ndk8GqubITFQl4wXtpgiVf5cVgor57FYGpaveHa%2BfRnDzA5HZswECwvEjO1lrSkkHMXJLTEitXt2ZmYcu4m%2B6XZuk7pkkJWUss1Fge2Uka7sdsqjveuzIqvmjXOwJrgmzhz5cGmfZroxh4l0fJluWv%2BKj3bV%2F%2BvXg03P2D2jdxw%3D%3D&amp;yargs=www.acetelecom.com">www.acetelecom.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1uuzDDRQylf0cTeoOWkA0HYm7ZA3QyZA9oRzgEK7YBKff6lHVFAnKLeSXFzv29ZYZdfyXHl66W5fzCjl60YbEkBSDTYpZowkVHdTooaW47L1UiRPRDCAK2l3axZNJmD9tk%2FZo0QI16lm2H91vv%2B1vNerhli0766qFHqdMFWUMQbxA0VZM3DfIGVWFYdp%2FOujCZeew%2FiPBT6sl63dEE%2FXDpgty6VlwSYUlu4I4R5i5H2cYbchjpcP0UsuSfP7cmEVVVn34J9ZYX%2Bv64%2Bm%2BKAmM1rA%3D%3D&amp;yargs=www.tempcorphousing.com">Florida Temporary Corporate Housing</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Fully furnished apartment rentals and corporate housing for temporary work assignments and relocation to Orlando and Tampa.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1uuzDDRQylf0cTeoOWkA0HYm7ZA3QyZA9oRzgEK7YBKff6lHVFAnKLeSXFzv29ZYZdfyXHl66W5fzCjl60YbEkBSDTYpZowkVHdTooaW47L1UiRPRDCAK2l3axZNJmD9tk%2FZo0QI16lm2H91vv%2B1vNerhli0766qFHqdMFWUMQbxA0VZM3DfIGVWFYdp%2FOujCZeew%2FiPBT6sl63dEE%2FXDpgty6VlwSYUlu4I4R5i5H2cYbchjpcP0UsuSfP7cmEVVVn34J9ZYX%2Bv64%2Bm%2BKAmM1rA%3D%3D&amp;yargs=www.tempcorphousing.com">www.tempcorphousing.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1OyzDDRRCFf71NikH8ZsLOeUJSNF13r7DEnINqEkK3bL%2BCOCcIRezEeebcz%2B%2Frk2OPe5z2zmacc5ezPLA7LWNWsA5yo3uaZrcBVFTDtNhS1w175MN4Qt6M3N46SBAjBhIUcjUKKmWVoaCioKV0AvctlrX6CbZrBo11SQYJkqgISgKNfn5c0wRqeUlFBZqh3voeeZ1eFIGezWsBA0SMjILrisQcyw%2BJ5YbXMh4kZha52iD%2FnZ3p5nzNPyOR3OHDEGieMsyhaigzcpOS9aNycQzeH51g4snD0bvXRkafers36FGPLm1%2Fly4vS%2F8CffxXMXQ%3D&amp;yargs=www.nextag.com">Business Travel - Cheaper Hotels</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Before booking a hotel, compare hotel room rates at Nextag.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1OyzDDRRCFf71NikH8ZsLOeUJSNF13r7DEnINqEkK3bL%2BCOCcIRezEeebcz%2B%2Frk2OPe5z2zmacc5ezPLA7LWNWsA5yo3uaZrcBVFTDtNhS1w175MN4Qt6M3N46SBAjBhIUcjUKKmWVoaCioKV0AvctlrX6CbZrBo11SQYJkqgISgKNfn5c0wRqeUlFBZqh3voeeZ1eFIGezWsBA0SMjILrisQcyw%2BJ5YbXMh4kZha52iD%2FnZ3p5nzNPyOR3OHDEGieMsyhaigzcpOS9aNycQzeH51g4snD0bvXRkafers36FGPLm1%2Fly4vS%2F8CffxXMXQ%3D&amp;yargs=www.nextag.com">www.nextag.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1rPTDDhhBK%2F40npOaH02gz7HCyCuhlZB6g5ccCJUkk2b7%2FUq4tKPW9L97lnhh3Kd0lLFSuX5LKadaUqBhYegqwJqCOCwjaWm7bUxu00NQUKSnS79PdTaXxix2s5c9%2FUBaNGhuGPwNbc1upWg4eyM664bjz%2By8WoWR7nkBFHKebIAM2UB8NKWUsO4trvTlZ0NzXjoPzPwXnXzsPOS6UzsvzPnOHy%2BWjyNDrhvBGrZbYFqfRUzIxslikz6JEpy%2BTPnR%2BTZKj1J5tNrblG%2F%2F7eOm%2FhxNnMpo%3D&amp;yargs=www.executivetravelservice.com">Discounted Business Travel Tickets</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Reduced first and business class airline tickets.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1rPTDDhhBK%2F40npOaH02gz7HCyCuhlZB6g5ccCJUkk2b7%2FUq4tKPW9L97lnhh3Kd0lLFSuX5LKadaUqBhYegqwJqCOCwjaWm7bUxu00NQUKSnS79PdTaXxix2s5c9%2FUBaNGhuGPwNbc1upWg4eyM664bjz%2By8WoWR7nkBFHKebIAM2UB8NKWUsO4trvTlZ0NzXjoPzPwXnXzsPOS6UzsvzPnOHy%2BWjyNDrhvBGrZbYFqfRUzIxslikz6JEpy%2BTPnR%2BTZKj1J5tNrblG%2F%2F7eOm%2FhxNnMpo%3D&amp;yargs=www.executivetravelservice.com">www.executivetravelservice.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG2OvTDChBCFX2XKa7T2J3CmyQGiRbijOR4IwflL2wG6Qce3k5iHTnbYvmfNGR%2F6IYbnGvqzLrae0T8XwxViea6DMgCElqlCCFBRyIgErK0rVLU5oqriXO2pBqNc1gaCnEEAo9JRV18lKkghNl7dsK6q%2Ff27fGrJ18glfVdLIHWY2NgMOvCYYVoPstQWJlf3%2B6H05QbDLzNN82v3s3BhDb0T27mFkUH9FCOBZeCy7Ej6nowcs4%2Fa9d4NZ0XRwtHbe0SOOk0mX%2BJhkxr99228Dk5%2BAHqqHp1l&amp;yargs=www.1stair.net">1St Class Travel Up to 50% Savings</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>1st and business class airfare at savings of up to 50% without compromising the services that premium class passengers have come to expect.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG2OvTDChBCFX2XKa7T2J3CmyQGiRbijOR4IwflL2wG6Qce3k5iHTnbYvmfNGR%2F6IYbnGvqzLrae0T8XwxViea6DMgCElqlCCFBRyIgErK0rVLU5oqriXO2pBqNc1gaCnEEAo9JRV18lKkghNl7dsK6q%2Ff27fGrJ18glfVdLIHWY2NgMOvCYYVoPstQWJlf3%2B6H05QbDLzNN82v3s3BhDb0T27mFkUH9FCOBZeCy7Ej6nowcs4%2Fa9d4NZ0XRwtHbe0SOOk0mX%2BJhkxr99228Dk5%2BAHqqHp1l&amp;yargs=www.1stair.net">www.1stair.net</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1vPTDChhBK%2F48n2dEYvrhnBCGxLHQxTkepYlyW2ofUBl9%2FlTCIEO9b0v16c7MOeCEnG1l3mFJ%2BL1V2Js4FQpQ1SiMoAdQ1VaLVv5XrtNklqGmChOt2m8Qs8NkJlYUQWtD3YaoYaVFKDgDgf33%2FdT5%2Ft%2F2oI7ZnpBINaRZINW7psDUHlLB2SdOq7KySjmXGZf6Nk%2FxL8aF9lDl0lH%2FPZLAu27yHExsGGq41wRM7vbAlTUS6Sn54vg%2BbBcncWwh8yvbdIwl5E7i%2FWx4GN98B%2FRZwPmU%3D&amp;yargs=www.allianceworldwide.com">Aonline - Online and Full Service Agency</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Book your air, hotel, car online or use our travel agents for business of pleasure travel. Choose your preferred class of service or price.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1vPTDChhBK%2F48n2dEYvrhnBCGxLHQxTkepYlyW2ofUBl9%2FlTCIEO9b0v16c7MOeCEnG1l3mFJ%2BL1V2Js4FQpQ1SiMoAdQ1VaLVv5XrtNklqGmChOt2m8Qs8NkJlYUQWtD3YaoYaVFKDgDgf33%2FdT5%2Ft%2F2oI7ZnpBINaRZINW7psDUHlLB2SdOq7KySjmXGZf6Nk%2FxL8aF9lDl0lH%2FPZLAu27yHExsGGq41wRM7vbAlTUS6Sn54vg%2BbBcncWwh8yvbdIwl5E7i%2FWx4GN98B%2FRZwPmU%3D&amp;yargs=www.allianceworldwide.com">www.allianceworldwide.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1vOzCD%2FhCdK9I8fjMGYAEPKWKGW5HurHHFYvSFkGz3%2BKSl1Wo3qnSd69%2F5vli37B4x6tmMdaMsOYd%2BGLst3DgPb3%2F80xQ664iFMwGSmnHYCylNQpO6sLDmMQfbTRUeQjVIAlVRxHtsTzWf7SU0kFVQKAOZzvn4cUQoqZLIcLdUOPumvLo3hGGvcx%2FAZDCMSMAI3KO8Q13BFVmkay3yRc7pP3RXXezijTi671OffRhPSu0ZI%2BKnSaaz8FDKgtyii5hyBpi2j0c4OjkMdNgfQfZtS9dbtPhhtCiPpJtKgr%2F%2F9z6deABxDDM%3D&amp;yargs=www.emcvenues.com">Business Meeting and Conference Venues</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>EMC Venues provides meeting planners and training professionals access to book meetings at a variety of IACC certified Conference Centers nationwide. Details online.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoaUG1vOzCD%2FhCdK9I8fjMGYAEPKWKGW5HurHHFYvSFkGz3%2BKSl1Wo3qnSd69%2F5vli37B4x6tmMdaMsOYd%2BGLst3DgPb3%2F80xQ664iFMwGSmnHYCylNQpO6sLDmMQfbTRUeQjVIAlVRxHtsTzWf7SU0kFVQKAOZzvn4cUQoqZLIcLdUOPumvLo3hGGvcx%2FAZDCMSMAI3KO8Q13BFVmkay3yRc7pP3RXXezijTi671OffRhPSu0ZI%2BKnSaaz8FDKgtyii5hyBpi2j0c4OjkMdNgfQfZtS9dbtPhhtCiPpJtKgr%2F%2F9z6deABxDDM%3D&amp;yargs=www.emcvenues.com">www.emcvenues.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1qyzDDRRClf1mr0Zqyw9C8dcLILIsug%2B4PbKDYqcgYpPfylUmgQrZ0OHdy529vXljZaPkywpmxTsH8JGRCw4hjIi0Kb6lfRQEOz6uKaG5TbFLMjCIw2ZfoUGRdCNcj2aigu0qWVDP2XHXYPY0m%2FOtfDIWzlkCDa2ECi4%2F81rQWqmIMojKtVXyGCrxuMx3zFybwtsZtWlulA5H026NDyZ46VZ5ZK1UxpnE3YScIcxdooCnWea7pdckcTLvZ8%2Be78Q4Tta%2FnPqUC%2F%2F%2BvHpukifhh&amp;yargs=thehoteldenver.com">Hotel Denver Glenwood Springs Colorado</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Central location for business travelers who need to work the Glenwood, Aspen and Vail areas. Serving business travelers in Colorado since 1914.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1qyzDDRRClf1mr0Zqyw9C8dcLILIsug%2B4PbKDYqcgYpPfylUmgQrZ0OHdy529vXljZaPkywpmxTsH8JGRCw4hjIi0Kb6lfRQEOz6uKaG5TbFLMjCIw2ZfoUGRdCNcj2aigu0qWVDP2XHXYPY0m%2FOtfDIWzlkCDa2ECi4%2F81rQWqmIMojKtVXyGCrxuMx3zFybwtsZtWlulA5H026NDyZ46VZ5ZK1UxpnE3YScIcxdooCnWea7pdckcTLvZ8%2Be78Q4Tta%2FnPqUC%2F%2F%2BvHpukifhh&amp;yargs=thehoteldenver.com">thehoteldenver.com</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakF2OvSDDhBAlX6UVF2%2BGMMKCQT%2BXSn0iHYRBdHYicA68pCx90Ttu6dW7ZmjNPjf8O%2By9TDkNh9r9C%2FycUujmKkX0zQasFFixUskJCGsAyVXdVeqhXlqhUbYa8ELsRUazXtIGkxlKCpelK1l%2BFyVBEt5QXUKmVyt7fycaczPWBnuUzBgGiwkYQUpsJKSFpihE8knO4T90nl2wZDTj6P7vD8Nu6SfUcAUIUC8UFHklIGgbR%2Bjz9qL0Q9vZjnTYLi7sYOdJlzbiZRlo2%2F%2FN%2B8Bpu3f7wp%2FpF2ZwVw%3D%3D&amp;yargs=www.globaltravelbusiness.us">Travel Business From Home</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Full travel benefits and discounts. Low and quick start-up, free information.</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakF2OvSDDhBAlX6UVF2%2BGMMKCQT%2BXSn0iHYRBdHYicA68pCx90Ttu6dW7ZmjNPjf8O%2By9TDkNh9r9C%2FycUujmKkX0zQasFFixUskJCGsAyVXdVeqhXlqhUbYa8ELsRUazXtIGkxlKCpelK1l%2BFyVBEt5QXUKmVyt7fycaczPWBnuUzBgGiwkYQUpsJKSFpihE8knO4T90nl2wZDTj6P7vD8Nu6SfUcAUIUC8UFHklIGgbR%2Bjz9qL0Q9vZjnTYLi7sYOdJlzbiZRlo2%2F%2FN%2B8Bpu3f7wp%2FpF2ZwVw%3D%3D&amp;yargs=www.globaltravelbusiness.us">www.globaltravelbusiness.us</a></font><br><br>
+<font face='Arial, Helvetica, sans-serif' size='3'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1qwTDDhgxlX90nZBZxy4OdaQ5DEj1vXuzUnEMwduZbttvYOK9jG7pj%2BkqP%2Fvb%2FFht8Ym%2BeRDlzn%2B5J1%2B4PeksLlYWEqqVu1BRNYbKyT9tEcuVt00jVRAyBXMLAWJrwCRmuzVo14nbVR20oagQGqfvsHZ02v%2BEvM82x1iET1tnBInj6vRBMGSFvpmV3TsoGSuFfPB%2FOuLCJePzv%2Fa15tD5DWRyjYKEaKRvcDOEZUug%2BiVhxKFLlwfJTK6t8%2Ft1akaM1tNUm2dYv%2Fvrw0n9LJ2Vr8A%3D%3D&amp;yargs=www.inn-businesstravel.com">Inn-BusinessTravel.com</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'>Your national source for business travel accommodations at Bed and Breakfast inns that are committed to being &quot;business friendly.&quot;</font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'><a href="r.asp?k=http://www60.overture.com/d/sr/?xargs=05u3hs9yoakG1qwTDDhgxlX90nZBZxy4OdaQ5DEj1vXuzUnEMwduZbttvYOK9jG7pj%2BkqP%2Fvb%2FFht8Ym%2BeRDlzn%2B5J1%2B4PeksLlYWEqqVu1BRNYbKyT9tEcuVt00jVRAyBXMLAWJrwCRmuzVo14nbVR20oagQGqfvsHZ02v%2BEvM82x1iET1tnBInj6vRBMGSFvpmV3TsoGSuFfPB%2FOuLCJePzv%2Fa15tD5DWRyjYKEaKRvcDOEZUug%2BiVhxKFLlwfJTK6t8%2Ft1akaM1tNUm2dYv%2Fvrw0n9LJ2Vr8A%3D%3D&amp;yargs=www.inn-businesstravel.com">www.inn-businesstravel.com</a></font><br><br>
+
+
+</ul>
+          </td>
+        </tr>
+      </table>
+
+    </td>
+				<TD style="padding:1px solid #E8E8E8"> 
+						
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr> 
+								
+          <td bgcolor="#CCCCFF"> <font color="#990000" size="2" face="Verdana, Arial, Helvetica, sans-serif"> 
+            <b>Related Searches</b> </font> </td>
+							</tr>
+						</table>
+   
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=World travel&t=r&chnl=2 '>World travel</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Travel package&t=r&chnl=2 '>Travel package</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Travel map&t=r&chnl=2 '>Travel map</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Travel insurance&t=r&chnl=2 '>Travel insurance</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Travel guide&t=r&chnl=2 '>Travel guide</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Travel book&t=r&chnl=2 '>Travel book</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Travel agent&t=r&chnl=2 '>Travel agent</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Travel agency&t=r&chnl=2 '>Travel agency</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Travel&t=r&chnl=2 '>Travel</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Travel&t=r&chnl=2 '>Travel</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Tourism&t=r&chnl=2 '>Tourism</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Sports Tickets &t=r&chnl=2 '>Sports Tickets </a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Software&t=r&chnl=2 '>Software</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Shopping&t=r&chnl=2 '>Shopping</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Online travel&t=r&chnl=2 '>Online travel</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Movies&t=r&chnl=2 '>Movies</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Last minute travel&t=r&chnl=2 '>Last minute travel</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=International travel&t=r&chnl=2 '>International travel</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Horoscope&t=r&chnl=2 '>Horoscope</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Home &amp; Garden&t=r&chnl=2 '>Home &amp; Garden</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Hobbies&t=r&chnl=2 '>Hobbies</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Health &amp; Fitness&t=r&chnl=2 '>Health &amp; Fitness</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Hardware&t=r&chnl=2 '>Hardware</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Gift Basket&t=r&chnl=2 '>Gift Basket</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=First class travel&t=r&chnl=2 '>First class travel</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Entertainment&t=r&chnl=2 '>Entertainment</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Electronics&t=r&chnl=2 '>Electronics</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Discount travel&t=r&chnl=2 '>Discount travel</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Dating&t=r&chnl=2 '>Dating</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Concert Tickets&t=r&chnl=2 '>Concert Tickets</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Computers&t=r&chnl=2 '>Computers</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Cheap travel&t=r&chnl=2 '>Cheap travel</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Cheap international travel&t=r&chnl=2 '>Cheap international travel</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Budget travel&t=r&chnl=2 '>Budget travel</a></font><br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href='http://www.triple7.biz/ochnl.asp?keywords=Appliances&t=r&chnl=2 '>Appliances</a></font><br>
+<br>
+<font face='Arial, Helvetica, sans-serif' size='2'> <a href="mchnl.asp?keywords=Business&t=r&chnl=2">Business</a></font><br>
+
+
+      				</td>
+			</tr>
+		</table>
+		</body>
+		</html>

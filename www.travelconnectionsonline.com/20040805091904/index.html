@@ -1,0 +1,296 @@
+
+<html>
+<head>
+<title>[ travelconnectionsonline ] </title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<META NAME="DESCRIPTION" CONTENT="travelconnectionsonline">
+<META NAME="KEYWORDS" CONTENT="travelconnectionsonline">
+<META NAME="distribution" CONTENT="Global">
+<META NAME="revisit-after" CONTENT="30 days">
+<META NAME="robots" CONTENT="FOLLOW,INDEX">
+
+<script LANGUAGE="JavaScript">
+// Browser Detection
+isMac = (navigator.appVersion.indexOf("Mac")!=-1) ? true : false;
+NS4 = (document.layers) ? true : false;
+IEmac = ((document.all)&&(isMac)) ? true : false;
+IE4plus = (document.all) ? true : false;
+IE4 = ((document.all)&&(navigator.appVersion.indexOf("MSIE 4.")!=-1)) ? true : false;
+IE5 = ((document.all)&&(navigator.appVersion.indexOf("MSIE 5.")!=-1)) ? true : false;
+
+IE6 = ((document.all)&&(navigator.appVersion.indexOf("MSIE 6.")!=-1)) ? true : false;
+ver4 = (NS4 || IE4plus) ? true : false;
+NS6 = (!document.layers) && (navigator.userAgent.indexOf('Netscape')!=-1)?true:false;
+
+IE5plus = IE5 || IE6;
+IEMajor = 0;
+
+if (IE4plus)
+{
+	var start = navigator.appVersion.indexOf("MSIE");
+	var end = navigator.appVersion.indexOf(".",start);
+	IEMajor = parseInt(navigator.appVersion.substring(start+5,end));
+	IE5plus = (IEMajor>=5) ? true : false;
+}
+
+// Body onload utility (supports multiple onload functions)
+var gSafeOnload = new Array();
+function SafeAddOnload(f)
+{
+	if (IEmac && IE4)  // IE 4.5 blows out on testing window.onload
+	{
+		window.onload = SafeOnload;
+		gSafeOnload[gSafeOnload.length] = f;
+	}
+	else if  (window.onload)
+	{
+		if (window.onload != SafeOnload)
+		{
+			gSafeOnload[0] = window.onload;
+			window.onload = SafeOnload;
+		}		
+		gSafeOnload[gSafeOnload.length] = f;
+	}
+	else
+		window.onload = f;
+}
+function SafeOnload()
+{
+	for (var i=0;i<gSafeOnload.length;i++)
+		gSafeOnload[i]();
+}
+
+function isInt(numIn)
+{
+	var checknum = parseInt(numIn);
+	return !isNaN(checknum);
+}
+
+function PUW_Init()
+{
+	if (gPopupWindow.CheckFrequency())
+	{
+		setTimeout("gPopupWindow.Show()",gPopupWindow.showDelay);
+	}
+}
+
+function PUW_Show()
+{
+	var settings = "width="+this.width+",height="+this.height+",top="+this.top+",left="+this.left+",";
+	settings += "scrollbars=" + ((this.scrollbars) ? "yes," : "no,");
+	settings += "toolbar=" + ((this.toolbar) ? "yes," : "no,");
+	settings += "location=" + ((this.locationbar) ? "yes," : "no,");
+	settings += "menubar=" + ((this.menubar) ? "yes," : "no,");
+	settings += "status=" + ((this.statusbar) ? "yes," : "no,");
+	settings += "resizable=" + ((this.resizable) ? "yes" : "no");
+	
+	var newWin = window.open(this.url,this.name,settings);
+	
+	if (! this.ontop)
+		window.focus();
+}
+
+function PUW_CheckFrequency()
+{
+	var shouldShow = this.frequency != 0;
+	if (this.frequency > 0)
+	{
+		var allCookies = document.cookie;
+		var start = allCookies.indexOf("PUWCount=");
+		if (start >= 0)
+		{
+			var end = allCookies.indexOf(";",start);
+			if (end < 0)
+				end = allCookies.length;
+			var freqStr = allCookies.substring(start+9,end);
+			if (isInt(freqStr))
+				this.frequency = parseInt(freqStr);
+		}
+
+		if (this.frequency>0)
+			this.frequency--;
+		else
+			shouldShow = false;
+			
+		var exp = new Date();
+		exp.setTime(exp.getTime()+this.renew*60*6000);
+		document.cookie = "PUWCount="+this.frequency+ "; expires=" + exp.toGMTString();
+	}
+	
+	return shouldShow;
+}
+
+
+function PopupWindow(url,width,height)
+{
+	this.width = width;
+	this.height = height;
+	this.top = screen.availHeight/2 - height/2; // center
+	this.left = screen.availWidth/2 - width/2; // center
+	this.name = "mypopupwin";
+	this.url = url;
+	this.showDelay = 2000;
+	this.frequency = 1; // how many times show per renewal time period
+	this.renew = 1; // renew showing every x hours
+	this.scrollbars= false;
+	this.toolbar= false;
+	this.statusbar= false;
+	this.resizable = false;
+	this.locationbar = false;
+	this.menubar = false;
+	this.ontop = false;
+	
+
+	
+	this.Init = PUW_Init;
+	this.Show = PUW_Show;
+	this.CheckFrequency = PUW_CheckFrequency;
+}
+
+function PUWStart()
+{
+	gPopupWindow.Init();
+}
+
+SafeAddOnload(PUWStart);
+
+gPopupWindow = new PopupWindow("http://www.travelconnectionsonline.com/001.html", 720, 300);
+gPopupWindow.toolbar = false;
+gPopupWindow.statusbar = false;
+gPopupWindow.resizable = false;
+gPopupWindow.ontop = false;
+</script>
+
+<style type="text/css">
+A:hover {background: #FFCC00; color: black;}
+</style>
+</head>
+<body bgcolor="#FFFFFF">
+<!-- header -->
+<table width="100%" cellspacing=0 cellpadding=0>
+
+<form name="search" target="_top" action="ochnl.asp">
+<tr> 
+      <td nowrap valign=top style="padding:10px; font-family:Verdana, Arial, Helvetica, sans-serif; line-height:30px;"> 
+        <font size="3"><b><font color="#999999" face="Verdana, Arial, Helvetica, sans-serif">Directory:</font></b> 
+        <a href='ochnl.asp?keywords=travelconnectionsonline&t=r&chnl=1'>travelconnectionsonline</a></font><br>
+</td>
+<td align='center'>
+<input type="text" maxLength="50" size="30" name="keywords" value="">
+<input type="hidden" name="t" value="b">
+<input type="hidden" name="chnl" value="1">
+<input type="submit" value="Search" name="submit" style="line-height:18px;">
+</td>
+<td align='right'>
+
+</td>
+</tr>
+</form>
+</table>
+<!-- end header -->
+
+<table width="100%" bgcolor="#FFFFFF" border="0" cellspacing="0" cellpadding="0">
+  <tr valign="bottom"> 
+    <td colspan="3" bgcolor="#666699" background="images/tile.gif"><img src="images/x.gif" width="1" height="35">
+    </td>
+  </tr>
+</table>
+<table cellspacing="0" cellpadding="0" border="0" width="100%" style="border: 1px solid #E8E8E8">
+  <tr valign="top" style="padding:5px;"> 
+    <td valign='top'> 
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr> 
+          <td width='30%' valign="top"> 
+            <ul>
+              <br><b><font size='2'><font color='#000000' face='Verdana, Arial, Helvetica, sans-serif'>Related Links</font></font></b>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Online travel&t=r&chnl=1'>Online travel</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Cheap international travel&t=r&chnl=1'>Cheap international travel</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Travel insurance&t=r&chnl=1'>Travel insurance</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Travel guide&t=r&chnl=1'>Travel guide</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Last minute travel&t=r&chnl=1'>Last minute travel</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Travel package&t=r&chnl=1'>Travel package</a></font>
+<br>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=First class travel&t=r&chnl=1'>First class travel</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Discount travel&t=r&chnl=1'>Discount travel</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=International travel&t=r&chnl=1'>International travel</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Travel agency&t=r&chnl=1'>Travel agency</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Travel map&t=r&chnl=1'>Travel map</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Tourism&t=r&chnl=1'>Tourism</a></font>
+<br>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Travel book&t=r&chnl=1'>Travel book</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Business travel&t=r&chnl=1'>Business travel</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Budget travel&t=r&chnl=1'>Budget travel</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=World travel&t=r&chnl=1'>World travel</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Travel agent&t=r&chnl=1'>Travel agent</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Online&t=r&chnl=1'>Online</a></font>
+<br>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Geocities home page&t=r&chnl=1'>Geocities home page</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Webhostingsolution&t=r&chnl=1'>Webhostingsolution</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Webhostcompany&t=r&chnl=1'>Webhostcompany</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Frontpagewebhost&t=r&chnl=1'>Frontpagewebhost</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Kazaa download&t=r&chnl=1'>Kazaa download</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Realplayer&t=r&chnl=1'>Realplayer</a></font>
+<br>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Lowcostwebhost&t=r&chnl=1'>Lowcostwebhost</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Download&t=r&chnl=1'>Download</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Usenet server&t=r&chnl=1'>Usenet server</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Webhostservice&t=r&chnl=1'>Webhostservice</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Travel&t=r&chnl=1'>Travel</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Entertainment&t=r&chnl=1'>Entertainment</a></font>
+<br>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Computers&t=r&chnl=1'>Computers</a></font>
+</td><td valign='top'  width='30%'>
+<br><b><font size='2'><font color='#000000' face='Verdana, Arial, Helvetica, sans-serif'>Illinois travel</font></font></b>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Crystal lake illinois&t=p&chnl=1'>Crystal lake illinois</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Addison&t=p&chnl=1'>Addison</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Lake bluff illinois&t=p&chnl=1'>Lake bluff illinois</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Altamont illinois&t=p&chnl=1'>Altamont illinois</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Champaign illinois&t=p&chnl=1'>Champaign illinois</a></font>
+<br>
+<br><b><font size='2'><font color='#000000' face='Verdana, Arial, Helvetica, sans-serif'>Maine travel</font></font></b>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Travel to maine&t=p&chnl=1'>Travel to maine</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Maine whitewater&t=p&chnl=1'>Maine whitewater</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Ellsworth maine&t=p&chnl=1'>Ellsworth maine</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Maine vacation spot&t=p&chnl=1'>Maine vacation spot</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Northeast harbor maine&t=p&chnl=1'>Northeast harbor maine</a></font>
+<br>
+<br><b><font size='2'><font color='#000000' face='Verdana, Arial, Helvetica, sans-serif'>South carolina travel</font></font></b>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Mauldin south carolina&t=p&chnl=1'>Mauldin south carolina</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Surfside beach south carolina&t=p&chnl=1'>Surfside beach south carolina</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Bishopville south carolina&t=p&chnl=1'>Bishopville south carolina</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Myrtle beach&t=p&chnl=1'>Myrtle beach</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=North myrtle beach south carolina&t=p&chnl=1'>North myrtle beach south carolina</a></font>
+</td><td valign='top'  width='30%'>
+<br><b><font size='2'><font color='#000000' face='Verdana, Arial, Helvetica, sans-serif'>South america travel</font></font></b>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=National park of costa rica&t=p&chnl=1'>National park of costa rica</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Costa allegra&t=p&chnl=1'>Costa allegra</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Costa rica vacation package&t=p&chnl=1'>Costa rica vacation package</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=South american travel&t=p&chnl=1'>South american travel</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Lima peru&t=p&chnl=1'>Lima peru</a></font>
+<br>
+<br><b><font size='2'><font color='#000000' face='Verdana, Arial, Helvetica, sans-serif'>Hawaii travel</font></font></b>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Lahaina maui hawaii&t=p&chnl=1'>Lahaina maui hawaii</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Keaau hawaii&t=p&chnl=1'>Keaau hawaii</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Lanai hawaii&t=p&chnl=1'>Lanai hawaii</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Hawaiian tour&t=p&chnl=1'>Hawaiian tour</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Oahu vacation&t=p&chnl=1'>Oahu vacation</a></font>
+<br>
+<br><b><font size='2'><font color='#000000' face='Verdana, Arial, Helvetica, sans-serif'>South dakota travel</font></font></b>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Eagle butte south dakota&t=p&chnl=1'>Eagle butte south dakota</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Martin south dakota&t=p&chnl=1'>Martin south dakota</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Hill city south dakota&t=p&chnl=1'>Hill city south dakota</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Wagner south dakota&t=p&chnl=1'>Wagner south dakota</a></font>
+<br><font face='Verdana, Arial, Helvetica, sans-serif' size='2'><A href='ochnl.asp?keywords=Faith south dakota&t=p&chnl=1'>Faith south dakota</a></font>
+
+            </ul>
+          </td>
+        </tr>
+      </table>
+    </td>
+    <td valign="top" align="right">
+    </td>
+  </tr>
+
+</table>
+</body>
+</html>

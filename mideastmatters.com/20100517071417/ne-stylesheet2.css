@@ -1,0 +1,94 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+background-color: #bfbbbb;
+width: 800px;
+margin: auto;
+padding: 0; 
+font-family: Verdana, Geneva, sans-serif;
+color: white;
+font-size: 10px; }
+
+#wrap {
+position: relative;	
+width: 800px;
+height: 100% auto;
+margin: 0px;
+padding: 0px; 
+background-color: #FFF;}
+
+#header { float: left; width: 800px; margin: 0; padding: 0; }
+
+#piping {
+float: left;	
+width: 800px;
+height: 5px;
+background-image: url(piping.jpg);
+background-repeat:repeat-x;
+margin: 0;
+padding: 0; }
+
+#current-date { margin: 0 0 3px 0; font-size: 90%; padding: 3px; }
+
+#left { float: left; width: 210px; background-color: #192b86; margin: 0; padding: 0; }
+
+h4 {font-weight: bold; font-size: 110%; margin: 0; padding: 4px 4px 3px 5px; }
+
+ul {list-style: none; margin: 0; padding: 5px; }
+
+li { border-bottom: 1px solid #bfbbbb; padding: 2px; }
+	
+li a:link, li a:visited {text-decoration: none; color: white; }
+
+li a:hover {font-weight: bold; }
+
+ul li img {marign: 0; padding: 0 4px 2px 2px; text-align:right; }
+
+#left img { margin: 5px 0 5px 8px; border: none; }
+
+#right-list img { margin: 5px 8px 5px 0; border: none; }
+
+#middle { float: left; width: 365px; margin: 5px; padding: 2px; }
+
+.rss-box { margin: 0; width: 360px; background-color: #FFFFFF; }
+
+.rss-item { font-size: 100%; }	
+
+.rss-title { margin: 5px; font-size: 110%; font-weight: bold; }
+
+.rss-title a:link, .rss-title a:visited { text-decoration: none; font-weight: bold; color: #192b86;}
+
+.rss-title a:hover { text-decoration: underline; font-weight: bold;} 	
+
+.rss-items { color: black; }
+	
+.rss-item a:link, .rss-item a:visited, .bottom-menu li a:link, .bottom-menu li a:visited {text-decoration: none; color: #192b86; font-weight: bold; }
+
+.rss-item a:hover, .bottom-menu li a:hover {text-decoration: underline; font-weight: bold;}
+
+#right {float: left; width: 211px; height: 100%; background-color: #192b86; margin: 0; padding: 0; text-align: right; color: white; }
+
+#footer {clear: both; text-align: center; font-size: 9px; padding: 3px; font-weight: bold;}
+
+.floatclear { clear:both; height:0; font-size: 1px; line-height: 0px;}
+
+.col1{float: left; width: 390px; padding: 5px; margin: 5px;}
+
+.scroll{ 
+background-color: #FFFFFF;
+padding: 5px;
+scrollbar-face-color:white;  
+scrollbar-highlight-color:white; 
+scrollbar-3dlight-color:white; 
+scrollbar-darkshadow-color:white; 
+scrollbar-shadow-color:white; 
+scrollbar-arrow-color:#e89d27; 
+scrollbar-track-color:white; }
+
+#bottom-menu { margin: 0; padding: 0; }
+#bottom-menu li {display: inline; border-bottom: none;}
+
+.bottom-menu {color: #192b86; margin: 0; padding: 0; font-weight: bold;}
+
+#login { margin: 0; padding: 5px; width: 790px;; height: 450px; background-color: #FFFFFF; color: #192b86;}

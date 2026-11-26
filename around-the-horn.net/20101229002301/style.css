@@ -1,0 +1,72 @@
+@charset "utf-8";
+/* CSS Document */
+
+body{margin: 0px; padding: 0px;	font-family: Verdana, Arial, Helvetica, sans-serif; background: url(images/texture.gif) repeat; font-size: 11px; }
+#wrap{position: relative; width: 800px; height: 100% auto; margin-left: -400px; padding: 0px;  left: 50%;  border: 2px solid #0033CC;}		
+*html #wrap{position: relative; width: 804px; height: 100% auto; padding: 0px; height: 100% auto; left: 50%; margin-left: -400px;    border: 2px solid #0033CC;}
+#content_wrap {width:800px; height: 100% auto; margin: 0px; padding: 0px; background:#00FF66; float: left;}
+#midcontentwrap{width: 392px; height: 100% auto; margin: 0px; padding: 0px; background:#fff; float: left; }
+#newswrap_pgs {width: 392px; height: 480px; margin: 0px; padding:0px; background-color:#00FF66; border: 2px solid #711515; float: left;}
+
+
+
+
+ul	{margin: 0; padding: 0; } /*whole list info*/
+li	{display: block; list-style: none; font-size: 10px; color: #666; padding:1px 0px; margin: 0 0 0 5px;} /*row & description of link*/
+li a {text-decoration: none; color: #8d2f2e; font-size: 11px; font-weight: normal; } /*link*/
+li a:hover {text-decoration: underline;}
+
+
+h1 {background-color:#003366; color:#FFFF00; font-weight: bold; font-size: 12px; text-align: center; padding:10px; margin: 0px; }
+
+
+.column_1 {width: 200px; height: 100% auto; margin: 0px; padding: 0px; border: 2px solid #0033CC; float: left;}
+.navigationcontent {width: 392px; height: 480px; margin: 0px; padding:0px; background-color:#0099CC; float: left; }
+
+.column_3 {width: 200px; height: 100% auto; margin: 0px; padding: 0px; border: 2px solid #0033CC; float: right;  }
+
+.globe {width:460px, height:388px; margin:0px; padding:5px 0 0 0; float:left;}
+
+
+.Accordion {width:200px; height:1005 auto; border-left: solid 1px gray; border-right: solid 1px black; border-bottom: solid 1px gray; overflow: hidden;}
+.AccordionPanel {margin: 0px; padding: 0px;}
+.AccordionPanelTab {background-color: #CCCCCC; border-top: solid 1px black; border-bottom: solid 1px gray; margin: 0px padding: 2px; cursor: pointer; -moz-user-select: none; -khtml-user-select: none;}
+.AccordionPanelContent {overflow: auto; margin: 0px; padding: 0px 3px; height: 200px;}
+.AccordionPanelOpen .AccordionPanelTab {background-color: #EEEEEE;}
+.AccordionPanelTabHover {color:#FFFFFF  /*white*/}
+.AccordionPanelOpen .AccordionPanelTabHover {color:#CCFF00; /*yellow*/}
+.AccordionFocused .AccordionPanelTab {background-color: #3399FF;}
+.AccordionFocused .AccordionPanelOpen .AccordionPanelTab {background-color: #33CCFF;}
+
+
+.box {width: 330px; height:400px; overflow:auto; margin: 10px 20px 10px 20px; padding: 0px;}
+.brdr {border: 1px dashed #532118;}
+
+/*menu*/
+#menu {	width: 130px; margin: 0px; padding: 0px;}
+#menu li {padding: 0px; margin: 0px;}
+#menu li a {height: 32px;  height: 24px; text-decoration: none;}	
+#menu li a:link, #menu li a:visited {color: #8d2f2e; display: block; background:  url('images/menu.jpg');padding: 8px 0 0 30px;}
+#menu li a:hover {color: #8d2f2e; background:  url('images/menu.jpg') 0 -32px; padding: 8px 0 0 30px;}
+
+
+#navigation {float:left; width: 392px; height:60px; font-family: Arial, Helvetica, sans-serif; font-size: 12; background-color: #B51032;}
+#navigation ul {list-style: none; margin: 5px 0px; padding: 0; padding-top: 5px;}
+#navigation li {display: inline;}
+#navigation a:link, #navigation a:visited {padding: 3px 10px 2px 10px; color: #FFFFFF; background-color: #B51032; text-decoration:none; /*border: 1px solid #711515;*/   /*rule around text*/}
+#navigation a:hover {color: #FFFFFF; background-color: #711515;}
+#navigation ul.secondrow {margin-top:10px;}
+#adspace{width: 200px; height:100% auto;}
+#gallery{width:196px; height:165px; background:#00FF66;/* border: 2px solid #711515;*/ float:right; text-align:center;}
+
+/*scroll*/
+.scroll { background: #fff;
+scrollbar-face-color: #fff;
+Scrollbar-highlight-color: #8d2f2e; 
+scrollbar-shadow-color: #ffff; 
+scrollbar-3dhighlight-color: #fff; 
+scrollbar-arrow-color: #8d2f2e; 
+scrollbar-track-color: #fff;
+scrollbar-darkshadow-color: #fff;}
+
+#footer {clear: both; width: 800px; height: 15px; background:#00FF66; border-top:2px solid #0033CC;; color:#666666; font-size: 9px; text-align: center;  }

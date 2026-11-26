@@ -1,0 +1,219 @@
+@charset "utf-8";
+/* CSS Document */
+
+.scroll {
+	filter:Chroma(Color=#123456);
+	scrollbar-face-color:#123456;
+	scrollbar-shadow-color:#123456;
+	scrollbar-highlight-color:#123456;
+	scrollbar-3dlight-color:#123456;
+	scrollbar-darkshadow-color:#123456;
+	scrollbar-track-color:#123456;
+	scrollbar-arrow-color:#000000;}
+body {
+	margin-top: 0px; 
+	margin-left:0px;}
+
+ul {margin:0; padding:0; display:block;border:0;}
+li {margin:0; padding:0; list-style:none; border:0;}
+
+body,td,th {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #000000;}
+a {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #000099;}
+a:link {
+	text-decoration: none;}
+a:visited {
+	text-decoration: none;
+	color: #000099;}
+a:hover {
+	text-decoration: underline;
+	color: #663300;}
+a:active {
+	text-decoration: none;
+	color: #0303ed;}
+#wrap {
+     width:800px; 
+	 height:760px;
+	 background-color:#FFFFFF;}
+#top {
+	width:800px;
+	height:22px;
+	margin:0px;
+	padding:0px;
+	float:left;
+	position:relative;}
+#menu {
+	width:800px;
+	height:24px;
+	margin:0px;
+	padding:0px;
+	float:left;
+	position:relative;
+	background-image:url(images/index_02.jpg);
+	background-repeat:no-repeat;}
+.bluetabs ul{
+	padding:3px 0 0 8px;
+	margin: 0;
+	font: bold 12px Verdana;
+	list-style-type: none;
+	text-align: left;
+	border-right: 1px solid ffffff;}
+.bluetabs li{
+	display: inline;
+	margin: 0;}
+.bluetabs li a{
+	text-decoration: none;
+	padding: 3px 7px;
+	margin-right: 3px;
+	border-right: 1px solid ffffff;
+	color: #000000;}
+.bluetabs li a:visited{
+	color: #000000;}
+.bluetabs li a:hover{
+	color: #fde14a;
+	text-decoration: none;}
+.bluetabs li.selected{
+}
+/*.bluetabs li.selected a{ 
+	background-image: url(media/bluetabactive.gif); 
+	border-bottom-color: white;}*/
+.bluetabs li.selected a:hover{ 
+	text-decoration: none;}
+#banner {
+     width:800px; 
+	 height:193px; 
+	 position: relative; 
+	 margin:0px; 
+	 padding:0px;
+	 display:inline;}
+#content {
+    width:800px;
+	height:521px;
+	float:left; 
+	margin:0px; 
+	padding:0px;
+	background-color:#FFFFFF;}
+#column1 {
+	width:444px;
+	height:100% auto;
+	margin:0;
+	padding:0;
+	float:left;}
+#title {
+	width:444px;
+	height:80px;
+	margin:0;
+	padding:0;
+	position:relative;
+	float:left;}
+#maintext {
+	width:444px;
+	height:441px;
+	margin:0;
+	padding:0;
+	float:left;}
+.basketball_header {
+	width:444px;
+	height:20px;
+	margin:0px;
+	padding:0px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:10pt;
+	font-weight:bold;
+	text-align:center;
+	color:#990000;}
+#basketball_info {
+	width:444px;
+	height:416px;
+	margin:0;
+	padding:5px 0 0 5px;
+	float:left;
+	overflow:auto;}
+#column2 {
+	width:38px;
+	height:516px;
+	margin:0;
+	padding:0;
+	float:left;}
+#column3 {
+	width:318px;
+	height:100% auto;
+	margin:0;
+	padding:0;
+	float:left;}
+#nba_team {
+	width:318px;
+	height:401px;
+	margin:0;
+	padding:0;
+	float:left;
+	background-image:url(images/index_13.jpg);
+	background-repeat:no-repeat;}
+#nba_team_header {
+	width:318px;
+	height:20px;
+	margin:0;
+	padding:0;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:10pt;
+	font-weight:bold;
+	text-align:center;}
+#nba_team_info {
+	width:318px;
+	height:365px;
+	margin:10px 0 0 0;
+	padding:5px 0 0 0;
+	float:left;
+	overflow:auto;}
+.nba_team_text {
+	margin:0;
+	padding:0;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:11px;}
+#column2_bottom {
+	width:233px;
+	height:115px;
+	margin:0;
+	padding:0 0 0 85px;
+	background-color:#FFFFFF;}
+#rotating_images {
+	width:150px;
+	height:115px;
+	float:left;
+	position:relative;
+	margin:0;
+	padding:0;
+	background-image:url(images/sprintcenter.jpg);
+	background-repeat:no-repeat;}
+#horizontal_line {
+	width:800px;
+	height:5px;
+	float:left;
+	position:relative;
+	margin:0;
+	padding:0;}
+#ads {
+	width:800px;
+	height:100% auto;
+	margin:0;
+	padding:0;
+	float:left;
+	background-color:#FFFFFF;}
+.ads_border {
+	width:790px;
+	height:100% auto;
+	margin:0 0 5px 5px;
+	border:#000000 thin solid 1px;}	
+.ads_header {
+	width:200px;
+	height:20px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:12px;
+	font-weight:bold;
+	margin:0px;
+	padding:10px 0 0 10px;}

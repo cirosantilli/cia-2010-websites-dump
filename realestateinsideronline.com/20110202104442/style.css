@@ -1,0 +1,63 @@
+@charset "utf-8";
+/* CSS Document */
+
+.scroll {
+	filter:Chroma(Color=#123456);
+	scrollbar-face-color:#123456;
+	scrollbar-shadow-color:#123456;
+	scrollbar-highlight-color:#123456;
+	scrollbar-3dlight-color:#123456;
+	scrollbar-darkshadow-color:#123456;
+	scrollbar-track-color:#123456;
+	scrollbar-arrow-color:#000000;}
+
+ul {margin:0; padding:0; display:block;}
+li {margin:0; padding:0; list-style: none;}
+body {margin-left: 0px;	margin-top: 0px;}
+body,td,th {color: #000000; font-family:"Times New Roman", Times, serif; font-size:11pt}
+a {font-family:"Times New Roman", Times, serif; font-size:11pt; color: #000099;}
+a:link {text-decoration: none;}
+a:visited {text-decoration: none; color: #0000CC;}
+a:hover {text-decoration: underline; color: #CCCC00;}
+a:active {text-decoration: none; color: #0000CC;}
+
+h1 {width:250px; height: 100% auto; color:#8f0409; margin:0; padding:3px; font-family:"Times New Roman", Times, serif; font-size:12px; font-weight:bold;}
+
+#wrap {width:900px; height:840px;}
+#top_banner {width:900px; height:52px; margin:0; padding:0; float:left;}
+#banner_wrap {width:900px; height:240px; float:left; margin:0; padding:0;}
+#menu {width:275px; height:240px; float:left; margin:0; padding:0; background-image:url(images/index_02.jpg); background-repeat:no-repeat;}
+#menu2 {width: 250px; height:100% auto; margin:12px 0 0 25px;}
+#menu2 li a {height: 18px; voice-family: "\"}\""; voice-family: inherit; height: 18px; text-decoration: none; font-family:"Times New Roman", Times, serif; font-size:12pt;}	
+#menu2 li a:link, #menu2 li a:visited {color: #155d89; display: block; background: url(images/menu2.gif); padding: 6px 0 0 30px;}	
+#menu2 li a:hover {color: #3688BA; background: url(images/menu2.gif) 0 -32px; padding: 6px 0 0 30px;}
+#banner {width:623px; height:240px; float:left; margin:0; padding:0; display:inline;}
+
+#content {width:900px; height:100% auto; float:left; margin:0; padding:0;}
+#column1 {width:313px; height:440px; float:left; margin:0; padding:0;} 
+#column1_top {width:313px; height:21px; float:left; margin:0; padding:0;}
+#column1_wrap {width:313px; height:419px; float:left; margin:0; padding:0;}
+#column1_left {width:26px; height:419px; float:left;}
+#column1_text {width:287px; height:419px; float:left; margin:0; padding:0; background-image:url(images/index_13.jpg); background-repeat:no-repeat;}
+#column1_info {width:287px; height:419px; float:left; margin:0; padding:0 0 0 2px; overflow:auto; visibility:visible;}
+
+#column2 {width:587px; height:440px; margin:0; padding:0; float:left;}
+#column2_menu {width:170px; height:440px; margin:0; padding:0; float:left; background-image:url(images/index_09.jpg); background-repeat:no-repeat;}
+#menu8 {width: 170px; height:440px; background-image:url(images/index_09.jpg); background-repeat:no-repeat;}
+#menu8 ul {list-style: none; margin: 0; padding: 0;}
+#menu8 li {border-bottom: 1px solid #ffffff;}
+#menu8 li a:link, #menu8 li a:visited {display: block; padding: 5px 5px 10px 5px; color: #000000; text-decoration: none; font-family:"Times New Roman", Times, serif; font-size:12pt;}
+#menu8 li a:hover {color: #8f0409;}
+#column2_text {width:394px; height:440px; margin:0; padding:0; float:left; background-image: url(images/index_10.jpg); background-repeat:no-repeat;}
+#column2_info {width:392px; height:420px; margin:0; padding:5px 0 0 5px; overflow:auto; visibility:visible;}
+#column2_right {width:23px; height:440px; float:right;}
+#spacer {width:900px; height:11px; float:left;}
+
+#ads_wrap {width:900px; height:117px; float:left; margin:0; padding:0;}
+#ads {width:505px; height:117px; float:left; margin:0; padding:0; display: block;}
+#ads2 {width:233px; height:117px; float:left; margin:0; padding:0; display:block;}
+
+#rotating_images {width:134px; height:117px; float:left; margin:0; padding:0; background-image:url(images/index_20.jpg); background-repeat:no-repeat;}
+#right_bar {width:28px; height:117px; float:right; margin:0; padding:0;}
+#bottom_bar {width:900px; height:100% auto; float:left; padding:10px 0 0 0; margin:0; display:inline; text-align:center;}
+

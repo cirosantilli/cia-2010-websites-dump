@@ -1,0 +1,98 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<link href="mainstyle.css" rel="stylesheet" type="text/css" />
+
+<base target="_blank" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>SubcontinentNews.com : The news you need.</title>
+
+</head>
+
+<body>
+
+<div id="content-wrap">
+
+<div id="links">
+
+<h3>Top News Links</h3>
+
+<ul>
+	<li><a href="http://english.aljazeera.net/news/asia/"> Al Jazeera Central/S. Asia</a></li>
+	<li><a href="http://www.asianews.com.pk/"> Asia News</a></li>
+	<li><a href="http://www.atimes.com/atimes/South_Asia.html"> Asia Times Online</a></li>
+	<li><a href="http://www.bbc.co.uk/news/world/south_asia/"> BBC News - South Asia</a></li>
+	<li><a href="http://www.himalmag.com/"> Himal South Asian Magazine</a></li>
+	<li><a href="http://in.reuters.com/news/south-asia"> Reuters South Asia</a></li>
+	<li><a href="http://www.southasianews.com/"> SouthAsiaNews.com</a></li>
+	<li><a href="http://www.southasianmedia.net/"> SouthAsianMedia.net</a></li>
+	<li><a href="http://southeast-asia-news.newslib.com/"> Southeast Asia News</a></li>
+	<li><a href="http://www.southeastasiantimes.com/"> The Southeast Asian Times</a></li>
+	<li><a href="http://www.thaindian.com/newsportal/category/south-asia"> ThaiIndian News - South Asia</a></li>
+	<li><a href="http://wn.com/southeastasia"> World News Network South East Asia</a></li>
+	<li><a href="http://news.yahoo.com/world/asia/afp-south-asia"> Yahoo! South Asia News</a></li>
+	<li><a href="http://www.zeenews.com/southasia/index.html"> ZeeNews.com </a></li>
+</ul>
+
+<div id="small_feed">
+
+<h3> More Headlines </h3>
+
+<ul></ul>
+
+</div> <!-- small_feed -->
+
+</div> <!-- links -->
+
+<div id="feed">
+
+<ul></ul>
+
+</div> <!-- feed -->
+
+</div> <!-- content-wrap -->
+
+
+
+<script type="text/javascript" src="http://yui.yahooapis.com/3.0.0/build/yui/yui-min.js"></script>
+<script type="text/javascript" src="http://www.google.com/jsapi"></script>
+<script type="text/javascript"src="http://www.google.com/uds/?file=feeds&v=1"></script>
+<script type="text/javascript">
+		YUI().use("node","substitute", function(Y) {
+
+
+			var feedHTML1 = '<li class="article_title"><a href="{link}" target="_blank">{title}</a><br />{contentSnippet}</li>'
+						var rssFeed1 = new google.feeds.Feed("http://timesofindia.indiatimes.com/rssfeeds/3907412.cms");
+						rssFeed1.setNumEntries(12);
+						rssFeed1.load(function(result){
+							if(!result.error) {
+								var str = "";
+								var entries = result.feed.entries;
+								for (var i=0; i<entries.length; i++) {
+									str += Y.substitute(feedHTML1,entries[i])
+								}
+								Y.one("#feed ul").set('innerHTML',str);
+							}
+			});
+
+			var feedHTML = '<li class="article_title"><a href="{link}" target="_blank">{title}</a><br /></li>'
+						var rssFeed2 = new google.feeds.Feed("http://feeds.bbci.co.uk/news/world/south_asia/rss.xml");
+						rssFeed2.setNumEntries(4);
+						rssFeed2.load(function(result){
+							if(!result.error) {
+								var str = "";
+								var entries = result.feed.entries;
+								for (var i=0; i<entries.length; i++) {
+									str += Y.substitute(feedHTML,entries[i])
+								}
+								Y.one("#small_feed ul").set('innerHTML',str);
+							}
+			});
+
+});
+
+</script>
+
+
+</body>
+</html>

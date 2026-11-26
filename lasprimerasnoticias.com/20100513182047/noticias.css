@@ -1,0 +1,75 @@
+@charset "utf-8";
+/* CSS Document */
+.scroll {filter:Chroma(Color=#123456); scrollbar-face-color:#123456; scrollbar-shadow-color:#123456; scrollbar-highlight-color:#123456;scrollbar-3dlight-color:#123456; scrollbar-darkshadow-color:#123456; scrollbar-track-color:#123456; scrollbar-arrow-color:#000000; }
+ul	{list-style: none; margin: 0; padding: 0;} /*whole list info*/
+li	{display: block;  padding: 0px; margin: 0px;} /*row & description of link*/
+li a {text-decoration: none; color: #087824; font-weight: normal; } /*link*/
+li a:hover {color:#087824;  text-decoration: underline;}
+
+h1 {font-size:18px;}
+
+#wrap {float:left; width:850px; height:900px;}
+
+#header-whole {float:left; width:850px; height:242px;}
+#header-top {float:left; width:850px; height:202px;}
+#header-bottom {float:left; width:850px; height:40px;}
+#header-bottom-left {float:left; width:142px; height:40px;}
+#header-bottom-mid1 {float:left; width:141px; height:40px; background:url(images/noticias_32.jpg) no-repeat;}
+#header-bottom-mid2 {float:left; width:142px; height:40px; background:url(images/noticias_33.jpg) no-repeat;}
+#header-bottom-right {float:left; width:425px; height:40px;}
+
+#nav {float:left; width:150px; height:658px; background:url(images/noticias_37.jpg) no-repeat;}
+
+#nav-seperate {float:left; width:10px; height:658px; background:url(images/noticias_38.jpg) repeat-y;}
+
+#col-1 {float:left; width:360px; height:658px; background:url(images/noticias_39.jpg) no-repeat;}
+
+#col-2-whole {float:left; width:160px; height:658px;}
+#col-2-top {float:left; width:160px; height:329px; background:url(images/noticias_40.jpg) no-repeat;}
+#col-2-bottom {float:left; width:160px; height:329px; background:url(images/noticias_43.jpg) no-repeat;}
+#col-2-text {float:left; width:136px; height:289px; overflow:auto; visibility:visible; margin:25px 0 0 21px; display:inline;}
+
+#col-3-whole {float:left; width:170px; height:658px;}
+#col-3-top {float:left; width:170px; height:329px; background:url(images/noticias_41.jpg) no-repeat;}
+#col-3-bottom {float:left; width:170px; height:329px; background:url(images/noticias_44.jpg) no-repeat;}
+
+#feed-body {width: 360px; height:658px; background:url(images/pharm-nation_26.jpg) no-repeat fixed;}
+.box-right {float:left; width:337px; height:625px; margin:25px 0 0 8px; padding:0; overflow:auto; visibility:visible; }
+
+#menu8 {
+	width: 140px;
+	margin-top: 10px;
+	margin-left:10px;
+
+	}
+#menu8 b{color:#e39b11; font-size:16px;}
+	
+#menu8 li a {
+	text-decoration: none;
+	height: 32px;
+  	voice-family: "\"}\""; 
+  	voice-family: inherit;
+  	height: 24px;
+	font-size:12px;
+
+	}
+	
+#menu8 li a:link, #menu8 li a:visited {
+	color: #087824;
+	display: block;
+	padding: 8px 0 0 10px; /*changes space between links*/
+	}
+	
+#menu8 li a:hover {
+	color: #087824;
+	text-decoration:underline;
+	}
+	
+#menu8 li a:active {
+	color: #087824; text-decoration:underline;
+
+	}
+
+
+
+

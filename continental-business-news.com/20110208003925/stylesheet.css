@@ -1,0 +1,63 @@
+
+html, body {background: url(img/bg_2.gif) repeat-x top;height:100%;margin-left: 0px; margin-top: 0px;/*background-color: #f1efef;*/}
+.clear {clear: both;}
+h1 {color: #666;font-family:Georgia, "Times New Roman", Times, serif;font-size: 13px;font-weight: bold;margin:0 0 5px 0;padding:0;}
+/*h1 a{color: #181818;text-decoration: none;}*/
+h2 {color: #181818;font-family:Georgia, "Times New Roman", Times, serif;font-size: 38px;font-weight: bold;}*/
+
+
+p {font-family:Georgia, "Times New Roman", Times, serif;font-size: 11px; line-height: 15px;}
+
+/*HEADER*/
+#wrapper {width:100%;/*min-height:100%;margin: 0 0 -211px;*/}
+#header {width:960px;height:138px;padding-top:10px;}
+#logo {width: 1000px;height:102px;background:url(img/header3.jpg) no-repeat;}
+#date {float:left;color:#CCC;padding:80px 0 0 550px;font-family:Georgia, "Times New Roman", Times, serif;font-size: 12px;font-weight:bold;letter-spacing:.5em;}
+#contentholder {width:100%;height:615px;float:left;background-color:transparent;visibility:visible;}
+
+#log {padding:5px 0 5px 0;text-transform:uppercase;margin-bottom:8px;}
+#log ul {margin:0;white-space:nowrap;text-align:center;}
+#log li {display: inline;list-style-type:none;margin:0;}
+#log li a:link,#topnav a:visited {font-size:11px;padding: 5px;color:#666;text-align:left;font-weight:bolder;text-decoration:none;border:1px solid #ccc;}
+#log li a:hover,#topnav a:active {padding: 5px;color:#FFF;text-decoration:none;border:1px solid #000;}
+
+#colone {float:left;width:170px;padding:10px;}
+#colone ul {margin:0; padding:0; display:block;font-family:"Times New Roman", Times, serif;font-size:12px;}
+#colone li {margin:0;list-style:none; padding-bottom:5px;}
+#colone li a {color: #0066CC;font-weight:bold;text-decoration: underline;}
+#colone li a:hover {color: #666;font-weight:bold;text-decoration: underline;}
+
+#coltwo {float:left;width:600px;height:575px;margin-top:10px;padding:0  9px 5px 9px;overflow-x:hidden;overflow-y:auto;visibility:visible;border-left:1px solid #ccc;border-right:1px solid #ccc;}
+
+#rightsidebar {float:left;width:190px;padding:10px 0 10px 15px;visibility:visible;text-align:justify;}
+#rightsidebar ul {margin:0; padding:0; display:block;font-family:"Times New Roman", Times, serif;font-size:12px;}
+#rightsidebar li {margin:0;list-style:none; ;padding-bottom:10px;}
+#rightsidebar li a {color: #0066CC;font-weight:bold;text-decoration: underline;}
+#rightsidebar li a:hover {color: #666;font-weight:bold;text-decoration: underline;}
+
+#navbar {float:left;width:960px;height:34px;background:url(img/navbar.jpg);}
+#navbar ul {margin:0;padding:0px 15px 0px 15px;white-space:nowrap;}
+#navbar li {display: inline;list-style-type:none;margin:0;padding:0 10px 0 10px;color:#FFF;}
+#navbar li a {font-family:Georgia, "Times New Roman", Times, serif;font-size:11px;color:#FFF;font-weight:bold;text-decoration:none;}
+#navbar li a:hover {color:#FFCC00;text-decoration:underline;}
+
+/*SIDEBAR*/
+#sidebar {width: 220px;float: left;border-left:1px solid #000;font-size: 14px;line-height: 19px;}
+#sidebar ul {list-style: none;margin: 0;padding: 0 15px 0 15px;text-align:justify;}
+#sidebar li {border-bottom: 1px dotted #999;text-transform: uppercase;font-size:10px;padding:6px;}
+#sidebar li a:link{font-size:12px;display: block;text-decoration:underline;line-height: 22px;color: #505050;}
+#sidebar li a:hover {color: #333;text-decoration:underline;color: #999;}
+
+
+/*FOOTER*/
+
+#footer {width:100%;height:211px;background:url(img/footer.gif) repeat-x;}
+#footer-content {width:1000px;margin-top: 15px;padding: 20px 10px 35px;text-align:center;}
+#divider {float:left;width:8px;/*background-image:url(img/footerdivider.gif) no-repeat center;*/padding:0 2px 0 2px;}
+#footerbox {width:150px; height:100px; float:left;/*border-right:1px solid #999;*/ }
+#footerbox a {color:#999;}
+#footerbox a:hover {text-decoration:underline;}
+.footerheader {width:150px; font-family:Georgia, "Times New Roman", Times, serif;font-weight:bold;font-size:12px;color: #CCC; padding:3px 0 6px 0; margin:0;}
+#smallstuff {float:left;width:1000px;font-size:.85em;text-align:center;margin:4px 0 0 0;padding:3px 0 3px 0;color: #CCC;}
+#smallstuff a {color:#CCC;}
+#smallstuff a:hover {color:#FFCC00;text-decoration:underline;}

@@ -1,0 +1,8 @@
+@charset "utf-8";
+/* CSS Document */
+body {color:#000; font-size:12px; background-color:#06C; padding:0px; margin:0px; font-family:Tahoma, Geneva, sans-serif;}
+#wrap {position:relative; width:800px; height:600px; margin:0px; padding:0px; left:50%; margin-left:-400px;}
+#banner {float:left; width:800px; height:64px; margin:0px; padding:0px;}
+#navigation {float:left; width:123px; height:600px; margin:0px; padding:0px;}
+#content {float:left; width:676px; height:536px; margin:0px; padding:0px; background-image:url(images/index_08.jpg);}
+#contenttext {margin-top:35px; margin-left:50px; overflow:auto; width:545px; height:465px;}

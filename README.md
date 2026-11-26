@@ -5,8 +5,7 @@ A dump of the CIA 2010 covert communication websites from the Wayback Machine ht
 Downloaded with: https://github.com/cirosantilli/cirosantilli.github.io/blob/dev/cia-2010-covert-communication-websites/download-websites.sh
 
 ```
-../cirosantilli.github.io/bin/wayback-machine-download.py \
-  --domains \
+../cirosantilli.github.io/bin/wayback-machine-download \
   --download-external-assets ../cia-2010-websites-dump-external \
   --from 2003 \
   --to 2013 \

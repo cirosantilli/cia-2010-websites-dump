@@ -1,0 +1,138 @@
+@charset "utf-8";
+/* CSS Document */
+body {margin:0; padding:0;}
+ul	{list-style: none; margin: 0; padding: 0; } /*whole list info*/
+li	{display: block;  padding: 0px; margin: 0px; color:#90b4a0} /*row & description of link*/
+li a {text-decoration: none; color: #124fda; font-weight: normal;} /*link*/
+li a:hover {color:#124fda; text-decoration: underline; }
+
+.scroll {filter:Chroma(Color=#123456); scrollbar-face-color:#123456; scrollbar-shadow-color:#123456; scrollbar-highlight-color:#123456;scrollbar-3dlight-color:#123456; scrollbar-darkshadow-color:#123456; scrollbar-track-color:#123456; scrollbar-arrow-color:#000000; }
+
+#wrap {position:relative; margin-left:-420px; left:50%; width:876px; height:auto;}
+
+#nav-whole {float:left; width:850px; height:50px;}
+#nav-left {float:left; width:306px; height:50px; background:url(images/poker_01.gif) no-repeat;}
+#nav-center {float:left; width:73px; height:50px;}
+#nav-right {float:left; width:471px; height:50px; background:url(images/poker_03.gif) no-repeat;}
+
+#header {float:left; width:850px; height:258px;}
+
+#column-left-whole {float:left; width:210px; height:822px;}
+#column-left-top {float:left; width:210px; height:88px;}
+#column-left-top-slots {float:left; width:210px; height:39px; background:url(images/poker_37.gif) no-repeat;}
+#column-left-top-guides {float:left; width:210px; height:39px; background:url(images/poker_37_guides.gif) no-repeat;}
+#column-left-top-equip {float:left; width:210px; height:39px; background:url(images/poker_37_equip.gif) no-repeat;}
+#column-left-top-consulting {float:left; width:210px; height:39px; background:url(images/poker_37_consulting.gif) no-repeat;}
+#column-left-top-forums {float:left; width:210px; height:39px; background:url(images/poker_37_forums.gif) no-repeat;}
+#column-left-top-text-box {float:left; width:210px; height:280px; background:url(images/poker_39.gif) no-repeat;}
+#column-left-top-text {float:left; width:193px; height:270px; display:inline; overflow:auto; visibility:visible; padding:0 0 0 15px;}
+
+#column-left-top-text ul	{list-style: none; margin: 0; padding: 0; } /*whole list info*/
+#column-left-top-text li	{display: block;  padding: 0px; margin: 0px; color:#FFF} /*row & description of link*/
+#column-left-top-text li a {text-decoration: none; color: #b93635; font-weight: normal;} /*link*/
+#column-left-top-text li a:hover {color:#b93635; text-decoration: underline; }
+
+#column-left-bottom {float:left; width:210px; height:97px;}
+#column-left-bottom-links {float:left; width:210px; height:42px; background:url(images/poker_43.gif) no-repeat;}
+#column-left-bottom-guides {float:left; width:210px; height:42px; background:url(images/poker_43_guides.gif) no-repeat;}
+#column-left-bottom-equip {float:left; width:210px; height:42px; background:url(images/poker_43_equip.gif) no-repeat;}
+#column-left-bottom-consulting {float:left; width:210px; height:42px; background:url(images/poker_43_consulting.gif) no-repeat;}
+#column-left-bottom-forums {float:left; width:210px; height:42px; background:url(images/poker_43_forums.gif) no-repeat;}
+#column-left-bottom-text-box {float:left; width:210px; height:276px; background:url(images/poker_45.gif) no-repeat;}
+#column-left-bottom-text {float:left; width:193px; height:261px; display:inline; overflow:auto; visibility:visible; padding:0 0 0 15px;}
+
+#column-left-bottom-text ul	{list-style: none; margin: 0; padding: 0; } /*whole list info*/
+#column-left-bottom-text li	{display: block;  padding: 0px; margin: 0px; color:#FFF} /*row & description of link*/
+#column-left-bottom-text li a {text-decoration: none; color: #4557ca; font-weight: normal;} /*link*/
+#column-left-bottom-text li a:hover {color:#4557ca; text-decoration: underline; }
+
+#column-center-whole {float:left; width:431px; height:822px;}
+#column-center-top {float:left; width:431px; height:593px; background:url(images/poker_35.gif) no-repeat;}
+#column-center-top-guides {float:left; width:431px; height:593px; background:url(images/poker_35_guides.gif) no-repeat;}
+#column-center-top-equip {float:left; width:431px; height:593px; background:url(images/poker_35_equip.gif) no-repeat;}
+#column-center-top-consulting {float:left; width:431px; height:593px; background:url(images/poker_35_consulting.gif) no-repeat;}
+#column-center-top-forums {float:left; width:431px; height:593px; background:url(images/poker_35_forums.gif) no-repeat;}
+#column-center-top-text {float:left; width:391px; height:528px; display:inline; overflow:auto; visibility:visible; padding:10px 0 0 20px; margin:48px 0 0 0;}
+#column-center-bottom {float:left; width:431px; height:229px;}
+
+
+#column-right-whole {float:left; width:209px; height:822px;}
+#column-right-top {float:left; width:209px; height:88px;}
+#column-right-top-nasa {float:left; width:209px; height:39px; background:url(images/poker_38.gif) no-repeat;}
+#column-right-top-guides {float:left; width:209px; height:39px; background:url(images/poker_38_guides.gif) no-repeat;}
+#column-right-top-equip {float:left; width:209px; height:39px; background:url(images/poker_38_equip.gif) no-repeat;}
+#column-right-top-consulting {float:left; width:209px; height:39px; background:url(images/poker_38_consulting.gif) no-repeat;}
+#column-right-top-forums {float:left; width:209px; height:39px; background:url(images/poker_38_forums.gif) no-repeat;}
+#column-right-top-text-box {float:left; width:209px; height:280px; background:url(images/poker_40.gif) no-repeat;}
+#column-right-top-text {float:left; width:192px; height:267px; display:inline; overflow:auto; visibility:visible; padding:0 0 0 5px;}
+
+#column-right-top-text ul	{list-style: none; margin: 0; padding: 0; } /*whole list info*/
+#column-right-top-text li	{display: block;  padding: 0px; margin: 0px; color:#FFF} /*row & description of link*/
+#column-right-top-text li a {text-decoration: none; color: #515056; font-weight: normal;} /*link*/
+#column-right-top-text li a:hover {color:#515056; text-decoration: underline; }
+
+
+#column-right-bottom {float:left; width:209px; height:97px;}
+#column-right-bottom-rooms {float:left; width:209px; height:42px; background:url(images/poker_44.gif) no-repeat;}
+#column-right-bottom-guides {float:left; width:209px; height:42px; background:url(images/poker_44_guides.gif) no-repeat;}
+#column-right-bottom-equip {float:left; width:209px; height:42px; background:url(images/poker_44_equip.gif) no-repeat;}
+#column-right-bottom-consulting {float:left; width:209px; height:42px; background:url(images/poker_44_consulting.gif) no-repeat;}
+#column-right-bottom-forums {float:left; width:209px; height:42px; background:url(images/poker_44_forums.gif) no-repeat;}
+#column-right-bottom-text-box {float:left; width:209px; height:276px; background:url(images/poker_46.gif) no-repeat;}
+#column-right-bottom-text {float:left; width:192px; height:260px; display:inline; overflow:auto; visibility:visible; padding:0 0 0 5px;}
+
+#column-right-bottom-text ul	{list-style: none; margin: 0; padding: 0; } /*whole list info*/
+#column-right-bottom-text li	{display: block;  padding: 0px; margin: 0px; color:#FFF} /*row & description of link*/
+#column-right-bottom-text li a {text-decoration: none; color: #6a38b0; font-weight: normal;} /*link*/
+#column-right-bottom-text li a:hover {color:#6a38b0; text-decoration: underline; }
+
+#footer {float:left; width:850px; height:26px; background:url(images/poker_50.gif) no-repeat;}
+
+#login {float:left; width:850px; height:822px; background:url(images/poker_login.gif) no-repeat;}
+
+    #tabs1 {
+      float:left;
+      width:100%;
+	 /* background:#F4F7FB;*/
+      font-size:16px;
+      line-height:normal;
+	        }
+    #tabs1 ul {
+	  margin:0;
+	  padding:10px 0px 0 8px;
+	  list-style:none;
+      }
+    #tabs1 li {
+      display:inline;
+      margin:0;
+      padding:0;
+      }
+    #tabs1 a {
+      float:left;
+      background:url("tableft1.gif") no-repeat left top;
+      margin:0;
+      padding:0 0 0 4px;
+      text-decoration:none;
+     }
+    #tabs1 a span {
+      float:left;
+      display:block;
+      background:url("tabright1.gif") no-repeat right top;
+      padding:5px 15px 4px 6px;
+       color:#FFF;
+      }
+    /* Commented Backslash Hack hides rule from IE5-Mac \*/
+    #tabs1 a span {float:none;}
+    /* End IE5-Mac hack */
+    #tabs a:hover span {
+      color:#FFF;
+	 text-decoration:underline;
+      }
+    #tabs1 a:hover {
+     color:#FFF;
+	 text-decoration:underline;
+      }
+    #tabs1 a:hover span {
+      color:#FFF;
+	 text-decoration:underline;
+      }

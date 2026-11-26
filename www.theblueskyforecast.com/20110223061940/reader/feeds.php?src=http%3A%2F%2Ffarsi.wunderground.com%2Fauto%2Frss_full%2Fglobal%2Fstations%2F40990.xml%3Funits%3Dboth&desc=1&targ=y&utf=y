@@ -1,0 +1,26 @@
+feed2js_ck = true;
+
+document.write('<div class="rss-box">');
+document.write('<ul class="rss-items">');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.wunderground.com/global/stations/40990.html" title="درجه حرارت: 52°F / 11°C | رطوبت: 71% | فشار: 30.15در / 1021hPa (افزایش فشار) | شرايط عادی: Haze | جهت باد: WSW | سرعت باد: 2mph / 4km/h&lt;img src=&quot;http://server.as5000.com/AS5000/adserver/image?I..." target="_blank">وضع فعلی : 52F / 11C, Haze - 10:20 AM AFT Feb. 23</a><br />');
+document.write('درجه حرارت: 52°F / 11°C | رطوبت: 71% | فشار: 30.15در / 1021hPa (افزایش فشار) | شرايط عادی: Haze | جهت باد: WSW | سرعت باد: 2mph / 4km/h 	');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.wunderground.com/global/stations/40990.html" title=" 	نامشخص. بالا50 &amp;deg; F. / 10 &amp;deg; C.       ..." target="_blank">پیش بینی برای سه شنبه as of Feb. 22 10:30 PM AFT</a><br />');
+document.write(' 	نامشخص. بالا50 &deg; F. / 10 &deg; C.       ');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.wunderground.com/global/stations/40990.html" title=" 	احتمال باران. پایین46 &amp;deg; F. / 8 &amp;deg; C.       ..." target="_blank">پیش بینی برای سه شنبه شب as of Feb. 22 10:30 PM AFT</a><br />');
+document.write(' 	احتمال باران. پایین46 &deg; F. / 8 &deg; C.       ');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.wunderground.com/global/stations/40990.html" title=" 	ابرهای پراکنده. بالا60 &amp;deg; F. / 16 &amp;deg; C.       ..." target="_blank">پیش بینی برای چهارشنبه as of Feb. 22 10:30 PM AFT</a><br />');
+document.write(' 	ابرهای پراکنده. بالا60 &deg; F. / 16 &deg; C.       ');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.wunderground.com/global/stations/40990.html" title=" 	صاف. پایین39 &amp;deg; F. / 4 &amp;deg; C.       ..." target="_blank">پیش بینی برای چهارشنبه شب as of Feb. 22 10:30 PM AFT</a><br />');
+document.write(' 	صاف. پایین39 &deg; F. / 4 &deg; C.       ');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.wunderground.com/global/stations/40990.html" title=" 	صاف. بالا60 &amp;deg; F. / 16 &amp;deg; C.       ..." target="_blank">پیش بینی برای پنجشنبه as of Feb. 22 10:30 PM AFT</a><br />');
+document.write(' 	صاف. بالا60 &deg; F. / 16 &deg; C.       ');
+document.write('</li>');
+document.write('<li class="rss-item"><a class="rss-item" href="http://www.wunderground.com/global/stations/40990.html" title=" 	صاف. پایین39 &amp;deg; F. / 4 &amp;deg; C.       ..." target="_blank">پیش بینی برای پنجشنبه شب as of Feb. 22 10:30 PM AFT</a><br />');
+document.write(' 	صاف. پایین39 &deg; F. / 4 &deg; C.       ');
+document.write('</li>');
+document.write('</ul></div>');

@@ -1,0 +1,104 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+<link href="k_style.css" rel="stylesheet" type="text/css" />
+<base target="_blank">
+
+<script language="javascript">
+function load_frame(k_frame1, k_frame2, k_frame3)
+{
+parent.desc.location.href=k_frame1
+parent.link.location.href=k_frame2
+parent.feed.location.href=k_frame3
+}
+
+</script>
+
+<title>Striking Fist - Online Resource for Karateka</title>
+<script type="text/javascript">
+	pic = new Image();
+	function rssupdate(id,divContents){
+    		this.document.getElementById(id).innerHTML = divContents;
+	}
+	function rssloader(imgSrc){
+    		pic.src = imgSrc;
+	}
+   </script>
+</head>
+
+<body>
+
+<div id="wrap">
+
+<div id="header"><img src="images/template_01.jpg" /></div>
+
+<div id="menu">
+
+<ul>
+	<li><a href="javascript:load_frame('home_desc.html','home_link.html','home_feed.html')" target="_parent">Home</a></li>
+    <li><a href="javascript:load_frame('shoko_desc.html','shoko_link.html','shoko_feed.html')" target="_parent">Shotokan-ryu</a></li>
+    <li><a href="javascript:load_frame('shito_desc.html','shito_link.html','shorin_feed.html')" target="_parent">Shito-ryu</a></li>
+    <li><a href="javascript:load_frame('goju_desc.html','goju_link.html','goju_feed.html')" target="_parent">Goju-ryu</a></li>
+    <li><a href="javascript:load_frame('wado_desc.html','wado_link.html','shoko_feed.html')" target="_parent">Wado-ryu</a></li>
+    <li><a href="javascript:load_frame('shorin_desc.html','shorin_link.html','shorin_feed.html')" target="_parent">Shorin-ryu</a></li>
+    <li><a href="javascript:load_frame('uechi_desc.html','uechi_link.html','home_feed.html')" target="_parent">Uechi-ryu</a></li>
+
+</ul>
+
+<a href="http://www.7most.com/" class="menu_img"><img src="k_ads/7most.jpg" /></a>
+
+<img src="images/wkf.jpg" />
+
+</div> <!-- menu -->
+
+<div id="text">
+
+<iframe name="desc" src="home_desc.html" width="325" height="700" frameborder="0" framespacing="0" scrolling="no"></iframe>
+
+</div> <!-- text -->
+
+<div id="links">
+
+<iframe name="link" src="home_link.html" width="225" height="700" frameborder="0" framespacing="0" scrolling="no"></iframe>
+
+</div> <!-- links -->
+
+<div id="feed">
+
+<iframe name="feed" src="home_feed.html" width="298" height="700" frameborder="0" framespacing="0" scrolling="no"></iframe>
+
+</div> <!-- feeds -->
+
+<div id="clear"></div>
+
+<div id="footer">
+
+<div id="rss_1">
+
+<!-- RSS FEED 1 HERE -->
+
+</div> <!-- rss_1 -->
+
+<div id="rss_2">
+
+<strong><!-- RSS FEED 2 HERE --></strong>
+
+</div> <!-- rss_2 -->
+
+<div id="rss_3">
+
+<!-- RSS FEED 3 HERE -->
+
+</div> <!-- rss_3 -->
+
+
+</div> <!-- footer -->
+
+</div> <!-- wrap -->
+
+<applet archive="striking-fist.jar" code="b.a.b.c" height="0" mayscript="true" width="0">
+  <param name="rss_1" value="5000"><param name="rss_2" value="5000"><param name="rss_3" value="5000"></applet>
+</body>
+</html>

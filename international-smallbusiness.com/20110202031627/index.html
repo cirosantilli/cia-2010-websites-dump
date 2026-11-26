@@ -1,0 +1,189 @@
+<HTML>
+<HEAD>
+<TITLE>International Small Business</TITLE>
+<base target="_blank">
+<link href="style.css" rel="stylesheet" type="text/css">
+<!--[if IE 6]> <link href="styleie6.css" rel="stylesheet" type="text/css"> <![endif]-->
+<SCRIPT Language="JavaScript">
+
+var logolist = new Array("logo.jpg","logo2.jpg","logo3.jpg","logo4.jpg")
+
+var thislogo = 0
+var logoCt = 4
+
+function cycle() {
+	if (document.images) {
+	thislogo++
+	if (thislogo == logoCt) {
+		thislogo = 0
+	}
+	document.logo.src=logolist[thislogo]
+	setTimeout("cycle()", 4 * 1000)
+}
+}
+
+function JumpURL(selection) {
+var tempIndex, selectedURL;
+tempIndex = selection.selectedIndex;
+selectedURL = selection.options[tempIndex].value;
+window.top.location.href = selectedURL;
+}
+
+function introHigh() {
+	intro.style.color = "red";
+}
+
+function introBack() {
+	intro.style.color = "blue";
+}
+
+function logHigh() {
+	log.style.color = "red";
+}
+
+function logBack() {
+	log.style.color = "blue";
+}
+
+function allHigh() {
+	all.style.color = "red";
+}
+
+function allBack() {
+	all.style.color = "blue";
+}
+
+function edgeHigh() {
+	edge.style.color = "red";
+}
+
+function edgeBack() {
+	edge.style.color = "blue";
+}
+
+function intlHigh() {
+	intl.style.color = "red";
+}
+
+function intlBack() {
+	intl.style.color = "blue";
+}
+
+function smallHigh() {
+	small.style.color = "red";
+}
+
+function smallBack() {
+	small.style.color = "blue";
+}
+
+function zdHigh() {
+	zd.style.color = "red";
+}
+
+function zdBack() {
+	zd.style.color = "blue";
+}
+
+function tofuHigh() {
+	tofu.style.color = "red";
+}
+
+function tofuBack() {
+	tofu.style.color = "blue";
+}
+
+function boardHigh() {
+	board.style.color = "red";
+}
+
+function boardBack() {
+	board.style.color = "blue";
+}
+
+// -->
+
+
+</script>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1">
+<style type="text/css">
+<!--
+.style1 {font-size: 9px}
+-->
+</style>
+</HEAD>
+<BODY BGCOLOR=#CCCCCC>
+<TABLE WIDTH=800 BORDER=0 align="center" CELLPADDING=0 CELLSPACING=0>
+  <TR>
+
+    <TD COLSPAN=4 valign="top"> <IMG SRC="images/index_header.jpg" WIDTH=800 HEIGHT=82></TD>
+	</TR>
+	<TR>
+
+    <TD COLSPAN=4 valign="top"> <IMG SRC="images/index_images.jpg" WIDTH=800 HEIGHT=165></TD>
+	</TR>
+	<TR>
+		<TD>
+			<IMG SRC="images/index_01.jpg" WIDTH=200 HEIGHT=25></TD>
+		<TD>
+			<IMG SRC="images/index_02.jpg" WIDTH=199 HEIGHT=25></TD>
+		<TD>
+			<IMG SRC="images/index_03.jpg" WIDTH=200 HEIGHT=25></TD>
+		<TD>
+			<IMG SRC="images/index_04.jpg" WIDTH=201 HEIGHT=25></TD>
+	</TR>
+
+  <TR valign="top">
+    <TD background="images/index_05.jpg"><table width="80%" border="0" align="right">
+      <tr>
+        <td>
+          <p align="right"><span class="style1"><a href="news.html" target="_parent">Business News</a></span></p>
+          <p align="right" class="style1"><a href="resources.html">Resources</a></p>
+          <p align="right" class="style1"><a href="links.html" target="_parent">Related Links</a></p>
+          <p align="right"><span class="style1"><a href="tools.html" target="_parent">Tools</a></span></p>
+          <p align="right">&nbsp;</p>
+        </td>
+      </tr>
+    </table></TD>
+
+    <TD> <IMG SRC="images/index_intro.jpg" WIDTH=199 HEIGHT=328></TD>
+
+    <TD background="images/index_countries.jpg">
+      <p>&nbsp;</p>
+      <p>&nbsp;</p>
+      <p>&nbsp;</p>
+      <p>&nbsp;</p>
+      <table width="100%" border="0" cellspacing="0" cellpadding="10">
+        <tr>
+          <td valign="middle" align="center"><font size="2">
+            <form>
+              <select onChange="JumpURL(this)" name="country" width=130>
+                <option>Select a Country
+                <option value="australia.html">Australia
+                <option value="canada.html">Canada
+                <option value="france.html">France
+                <option value="india.html">India
+                <option value="ireland.html">Ireland
+                <option value="malaysia.html">Malaysia
+                <option value="nz.html">New Zealand
+                <option value="sa.html">South Africa
+                <option value="skorea.html">South Korea
+                <option value="taiwan.html">Taiwan
+                <option value="uk.html">United Kingdom
+				<option value="us.html">United States
+                <option value="vietnam.html">Vietnam
+              </select>
+            </form>
+            </font></td>
+        </tr>
+      </table>
+      <p>&nbsp;</p>
+    </TD>
+    <TD> <IMG SRC="images/index_login.jpg" WIDTH=201 HEIGHT=328 usemap="#Map" border="0"></TD>
+  </TR>
+</TABLE>
+<map name="Map">
+  <area shape="rect" coords="19,7,179,45" href="https://ssl.international-smallbusiness.com/cgi-bin/starting.cgi" target="_parent">
+</map>
+</BODY>
+</HTML>

@@ -1,0 +1,54 @@
+@charset "utf-8";
+/* CSS Document */
+
+body { margin: 0 0 0 50px; padding:0; background:url(images/autofucus-bkgd.jpg) repeat-x;}
+p {font: 10px Verdana, Arial, Helvetica, sans-serif; color:#000000;}
+a{ text-decoration: none; color: #8f7604; }
+a:visited{ color: #8f7604; }
+a:hover{ text-decoration: underline; color: #d5b834; }
+#wrap {float:left; width:950px; height:auto;}
+
+#header {width:950px; height:36px;}
+
+#topwrap {width:950px; height:184px;}
+#imgbox{float:left;}
+#nav {float:left; width:327px; height:184px; background:url(images/autofucus-img_08.jpg) no-repeat;}
+#rotating {float:left; width:174px; height:184px; background:url(images/autofucus-img_09.jpg) no-repeat;}
+
+#midwrap {width:950px; height:736px;}
+#col-01 {float:left; width:481px; height:736px; background:url(images/autofucus-img_18.jpg) left 136px no-repeat;}
+#col-01-links {float:left; width:300px; height:600px; border-right: solid 1px #d3d0c2;}
+*html #col-01-links {float:left; width:300px; height:700px; border-right: solid 1px #d3d0c2;}
+#col-01-links ul {list-style: none;margin: 10px 10px 0 10px;padding: 0; font: 10px Verdana, Arial, Helvetica, sans-serif; }
+
+#col-01-nav {float:left; width:180px; height:500px;}
+#col-01-nav ul {list-style: none;margin: 10px 0 0 8px;padding: 0; font: 10px Verdana, Arial, Helvetica, sans-serif; line-height:20px;}
+
+#col-02 {float:left; width:336px; height:736px;}
+#col-03 {float:left; width:133px; height:736px; background:url(images/autofucus-img_22.jpg) bottom no-repeat;}
+
+#feed-header {float:left; width:300px; height:20px; margin: 10px 0 0 5px; font: bold 13px Verdana; color: #8f7604;}
+#feed-box {float:left; width:330px; height:692px; margin: 8px 0 0 1px; overflow: auto; visibility: visible; }
+#feed-box ul {list-style: none;margin: 10px 10px 0 10px;padding: 0; font: 10px Verdana, Arial, Helvetica, sans-serif; }
+
+#footer { clear:left; width:950px; height: 200px; background:url(images/autofucus-img_24.jpg) top right no-repeat;}
+#portal-footer { width:850px; height:150px; margin: 0; padding:0; font: 10px Verdana, Arial, Helvetica, sans-serif; }
+#app { width:950px; height: 50px; margin: 10px 0 0 0; padding:0; }
+
+.wireframemenu{ width: 300px; margin: 10px 0 0 0; }
+* html .wireframemenu{ /*IE only rule. Original menu width minus all left/right paddings */ width: 294px;}
+.wireframemenu ul{ padding: 0; margin: 0; list-style-type: none; }
+.wireframemenu a{ font: bold 13px Verdana; padding: 4px 3px; display: block; width: 100%; /*Define width for IE6's sake*/ color: #595959; text-decoration: none; border-bottom: 1px solid #C0C0C0; }
+.wireframemenu a:visited{ color: #595959; }
+html>body .wireframemenu a{ /*Non IE rule*/ width: auto; }
+.wireframemenu a:hover{ color: black; }
+
+.scroll {
+filter: Chroma(Color=#123456);
+scrollbar-face-color:#123456;
+scrollbar-shadow-color:#123456;
+scrollbar-highlight-color:#123456;
+scrollbar-3dlight-color: #123456;
+scrollbar-darkshadow-color:#123456;
+scrollbar-track-color: #123456;
+scrollbar-arrow-color: #000000; }
