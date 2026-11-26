@@ -1,96 +1,138 @@
 {
   "https://web.archive.org/cdx/search/cdx?url=affairesdumonde.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=all-futbol.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131216235959&limit=1000&showResumeKey=true": {
     "status": "failed"
   },
+  "https://web.archive.org/cdx/search/cdx?url=american-historyonline.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
   "https://web.archive.org/cdx/search/cdx?url=arborstribune.org&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=aviation-navigation.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=bosniakbusinessnews.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=classic-rocktopia.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=classicalmusic4arab.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=delacorne.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=dynamicworldnews.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=econfutures.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=etherealinspirations.net&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=foodwineandsuch.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=fuenteneta.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=garundipost.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=gazingvoyage.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=global-headlines.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=goldeportesnoticias.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=i7diver.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=ilat-news.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=internationalwhiskylounge.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=kioni-sailing.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=large-format-news.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=luxuryfive.net&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=news-unlimited.info&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=noticiasdenuestromundo.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=nrgconsultingandnews.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=ordenpolicial.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=pohandakhbar.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=prebitinvestment.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=premierstriker.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=rolling-in-rapids.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=romulusactualites.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=sportsman-elite.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=talkingpointnews.info&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=teclafinance.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=thearabicdailynews.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=theventurenews.info&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=todaysportscores.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=topfootballnewsonline.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=tussolucionesfinancieras.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=urbestbod.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=urouttahere.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=waronfilmonline.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=worldnewsandtravel.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+    "empty": true
   },
   "https://web.archive.org/web/20040605224946id_/http://www.news-navigator.com/robots.txt": {
     "status": "missing"
