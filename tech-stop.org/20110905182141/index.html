@@ -1,0 +1,78 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Tech-Stop</title>
+<link href="tech-style.css" rel="stylesheet" type="text/css" />
+
+<script language="javascript">
+function loadThree(iframe1URL, iframe2URL, iframe3URL)
+{
+parent.mags.location.href=iframe1URL
+parent.feeds.location.href=iframe2URL
+parent.content.location.href=iframe3URL
+
+}
+</script>
+</head>
+
+
+<body>
+<div id='wrap'>
+<div id='topbanner'><img src="images/top_01.jpg" width="225" height="43" align="top" /><img src="images/top_02.jpg" width="225" height="43" align="top" /><img src="images/top_03.jpg" width="225" height="43" align="top" /><img src="images/top_04.jpg" width="225" height="43" align="top" /></div>
+<div id='lcol'>
+<div class='tnav'><h1>NEWS</h1>
+	<ul> <li><a href="javascript:loadThree('techmags.html','newsfeed.html','techlinks.html')">::BBC Technolgy</a></li>
+     <li><a href="javascript:loadThree('techmags.html','techfeed1.html','techlinks.html')">::Technoworld</a></li>
+              <li><a href="javascript:loadThree('techmags.html','techfeed2.html','techlinks.html')">::CNNTechnology</a></li>
+              <li><a href="javascript:loadThree('techmags.html','techfeed3.html','techlinks.html')">::AustraliaIT</a></li>
+              <li><a href="javascript:loadThree('techmags.html','techfeed4.html','techlinks.html')">::Newspond</a></li>
+              <li><a href="javascript:loadThree('techmags.html','techfeed5.html','techlinks.html')">::ITP.net</a></li>
+    </ul></div>
+<div class='tnav margl'><h1>COMPUTERS</h1>
+	<ul>
+              <li><a href="javascript:loadThree('compmags.html','compfeed1.html','complinks.html')">::PCWorld</a></li>
+              <li><a href="javascript:loadThree('compmags.html','compfeed2.html','complinks.html')">::TOPIX-Computers</a></li>
+              <li><a href="javascript:loadThree('compmags.html','compfeed3.html','complinks.html')">::WIRED</a></li>
+              <li><a href="javascript:loadThree('compmags.html','compfeed4.html','complinks.html')">::APPLE</a></li>
+    </ul></div>
+
+
+<div id='maglist'>
+  <iframe name="mags" id="content2" src="techmags.html" width=250 height=4000 align=left frameborder="0" hspace="0" vspace="0" scrolling=no></iframe>
+</div>
+
+
+
+<!--end lcol--></div>
+<div id='mcol'>
+<div id='centerimg'><img src="images/centerimg_01.jpg" width="174" height="163" align="top" /><img src="images/centerimg_02.jpg" width="173" height="163" align="top" /><img src="images/centerimg_03.jpg" width="174" height="162" align="top" /><img src="images/centerimg_04.jpg" width="173" height="162" align="top" /></div>
+
+<div id='rssfeed'><iframe name="feeds" id="feeds" src="newsfeed.html" width=347 height=4000 align=left frameborder="0" hspace="0" vspace="0" scrolling=no></iframe></div>
+
+<!--end mcol--></div>
+
+<div id='rcol'>
+<div class='tnav'><h1>Handhelds</h1>
+	<ul>
+                           <li><a href="javascript:loadThree('handheldmags.html','handheldfeed1.html','handheldlinks1.html')">::Cameras</a></li>
+              <li><a href="javascript:loadThree('handheldmags.html','handheldfeed2.html','handheldlinks2.html')">::Mobile Phones</a></li>
+              <li><a href="javascript:loadThree('handheldmags.html','handheldfeed3.html','handheldlinks3.html')">::PDAs</a></li>
+              <li><a href="javascript:loadThree('handheldmags.html','handheldfeed4.html','handheldlinks4.html')">::MP3 Players</a></li>
+    </ul></div>
+
+<div class='tnav'><h1>Gadgets</h1>
+	<ul>
+             <li><a href="javascript:loadThree('gadgetmags.html','gadgetfeed3.html','gadgetlinks.html')">::Coolest Gadgets</a></li>
+              <li><a href="javascript:loadThree('gadgetmags.html','gadgetfeed2.html','gadgetlinks.html')">::PCWorld-Gadgets</a></li>
+               <li><a href="javascript:loadThree('gadgetmags.html','gadgetfeed1.html','gadgetlinks.html')">::Forever Geek</a></li>
+    </ul>
+
+    <h1><a href="members.html" target="_self">Forum</a></h1>
+    </div>
+
+    <div id='linkslist'><iframe name="content" id="content" src="techlinks.html" width=250 height=4000 align=left frameborder="0" hspace="0" vspace="0" scrolling=no></iframe> </div>
+<!--end rcol--></div>
+<!--end wrap--></div>
+</body>
+</html>

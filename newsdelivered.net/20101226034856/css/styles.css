@@ -1,0 +1,73 @@
+/* CSS Document */
+
+body {margin: 0px; padding: 0px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 11px; color: #333; 
+  background: url(../images/bg/light_body_bl.gif) repeat-y top center;  letter-spacing: .1em; line-height: 150%;}
+
+/* Headers */
+h1 {  padding: 0px 0px 0.2em 0px;  font: bold 1.4em Verdana, Arial, Helvetica, sans-serif; color: #39F; text-transform: uppercase;}
+h2 {  font-size: 1.1em;  color: #ff9933; padding: 0px 5px; margin: 5px 0px 0px 0px;}
+h3 {  font-size: .8em;  color: #000; font-weight: normal; padding: 0px 5px; margin: 0px; }
+h4 {  font-size: 0.9em; padding: 0px 5px;}
+h5 {  font-size: 0.8em; padding: 0px 5px;}
+
+/* Links */
+a {  text-decoration: none;  color: #0099FF;}
+a:hover { color: #FF9933;}
+a img { border: 0;}
+a:hover img.border {  
+  /* Fixes IE bug - IE doesn't correctly apply the style on a:hover so need to mask it */
+  border: 1px solid #333 !important;
+  border: 1px solid #333;
+}
+
+p{padding: 0px; margin: 0px;}
+/* Lists */
+ul {margin: 0px; padding: 0px;}
+li {list-style: none; padding: 5px 0px;}
+ol li {  font-weight: bold;  color: #0099FF;}
+ol li span {  font-weight: normal;  color: #444;}
+
+#wrap {  position: relative; float: left;  margin-left: -388px; left: 50%; padding: 0px; width: 776px; height: 100% auto;  background: #fff url(../images/linkbk.jpg) left repeat-y;}
+
+#header {float: left; height: 100% auto; width: 776px; margin: 0 auto; background: #000000 url(../images/bg/header.gif) repeat-x bottom left;}
+
+#header ul{float: left; margin: 0px; padding: 0px; width: 776px; height: 231px;}
+#header ul li{list-style: none; padding: 0px; margin: 0px; display: inline;}
+
+.hddate{float: left; width: 276px; height: 231px; background: url(../images/hd5.jpg) left no-repeat;}
+.hddate h2{margin-top: 190px; font-size: 11px; font-weight: normal; text-align: right; color: #FFFFFF; padding: 0px 2px 0px 0px; }
+
+#menu {float: left; width: 776px; height: 100% auto; background: #000;  margin: 0 auto;}
+#menu ul { width: 100%; float: left; margin: 0; padding: 0; text-align: left; background: #000; border-bottom: 2px solid #FF9933;}
+#menu ul li {  display: inline; margin: 0; padding: 0; list-style: none; }
+#menu ul li a {  float: left;  width: 25%;  height: 4em;  color: #fff; letter-spacing: .1em; border-top: 7px solid #000;  border-bottom: 15px solid #000;}
+
+#menu ul li a span {  display: block;  padding: 2px 7px;}
+#menu ul li a span.desc { font-weight: 400; color: #ff9933;}
+#menu ul li a:hover {  background: #000;  border-top: 7px solid #0099FF; }
+#menu ul li a:hover span.desc {  color: #3399FF;}
+#menu ul li a.here {  background: #000;  border-top: 7px solid #CCFF33; }
+#menu ul li a.here span.desc {  color:#CCFF33;}
+
+
+#content {  clear: both;  float: left; align: top; width: 776px;  margin: 0 auto; padding: 0px; height: 100% auto;  text-align: left;}
+#sidebar{ float: right; margin: 0 auto; padding: 0px; width: 176px; }
+#sidebar ul li.img{text-align: center;}
+#main{float: left;  margin: 0px; padding: 0px 10px; width: 380px; height: 100% auto;}
+#linklist{clear: both; float: left; margin: 0 auto; padding: 0px; height: 650px; width: 200px;}/*background-color: #E9EAEB;*/
+#linklist img{padding: 5px;}
+#msnsearch {float: left; padding: 10px 0px; text-align: center;}
+
+.box{border-bottom: 1px solid #CCFF33; margin: 10px 0px; padding:0px 0px 5px 0px;}
+
+#footer {float: left; height: 100% auto; width: 776px; margin: 0; background: #fff url(../images/linkbk.jpg) left repeat-y; text-align: center; font-size: 9px; color: #666; }
+
+ul.thumbs{margin: 0px; padding: 0px;}
+ul.thumbs li{list-style: none; list-style-image: none; padding: 5px 0px; text-align: center; margin-bottom: 15px;}
+
+ul.submenu1{  margin: 0 0 20px 0;  padding: 0;}
+ul.submenu1 li{  margin: 0;  text-align: left; padding: 5px 0px; list-style: none; }
+ul.submenu1 li a {  display: block;  height: auto !important;  /* Start hide from IE Mac \*/  height: 1%;  /* End hide from IE Mac */  padding: 1px 5px 1px 20px;}
+ul.submenu1 li a {  background: url(../images/bg/submenu1.gif) no-repeat 5px 50%;}
+ul.submenu1 a:hover {  color: #000;  background: #CCFF33 url(../images/bg/submenu1.gif) no-repeat 5px 50%;}
+
