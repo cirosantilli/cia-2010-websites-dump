@@ -95,6 +95,9 @@
   "https://web.archive.org/cdx/search/cdx?url=global-headlines.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=globaltourist.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20120401000000&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/cdx/search/cdx?url=goldeportesnoticias.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
@@ -112,6 +115,9 @@
   },
   "https://web.archive.org/cdx/search/cdx?url=ilat-news.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=inkfreenews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
   },
   "https://web.archive.org/cdx/search/cdx?url=inkfreenews.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "status": "failed-cdx-unavailable",
@@ -195,6 +201,9 @@
   "https://web.archive.org/cdx/search/cdx?url=romulusactualites.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=socialbuzzz.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/cdx/search/cdx?url=sportsman-elite.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
@@ -267,6 +276,9 @@
   "https://web.archive.org/cdx/search/cdx?url=waronfilmonline.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=wiredworldnews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/cdx/search/cdx?url=worldnewsandtravel.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "status": "failed"
   },
@@ -277,13 +289,45 @@
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20030116103402id_/http://e-commodities.net/robots.txt"
   },
+  "https://web.archive.org/web/20031119125738id_/http://abbozzo.net/": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20031119125738id_/http://abbozzo.net/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20031216130443id_/http://abbozzo.net/": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20031216130443id_/http://abbozzo.net/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
+  },
   "https://web.archive.org/web/20040215161125id_/http://easytraveleurope.com/robots.txt": {
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20040519092520id_/http://easytraveleurope.com/robots.txt"
   },
+  "https://web.archive.org/web/20040328220314id_/http://abbozzo.net/": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20040328220314id_/http://abbozzo.net/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
+  },
   "https://web.archive.org/web/20040425151823id_/http://lasthournews.com/robots.txt": {
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20040401140335id_/http://lasthournews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20040520041350id_/http://abbozzo.net/": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20040520041350id_/http://abbozzo.net/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
   },
   "https://web.archive.org/web/20040802124710id_/http://www.pakisports.com/robots.txt": {
     "status": "missing-other-timestamp",
@@ -292,6 +336,14 @@
   "https://web.archive.org/web/20040804022314id_/http://pakisports.com/robots.txt": {
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20040123223609id_/http://www.pakisports.com/robots.txt"
+  },
+  "https://web.archive.org/web/20040828160402id_/http://abbozzo.net/": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20040828160402id_/http://abbozzo.net/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
   },
   "https://web.archive.org/web/20041004153457id_/http://www.pakisports.com/robots.txt": {
     "status": "missing-other-timestamp",
@@ -312,6 +364,14 @@
   "https://web.archive.org/web/20041113172328id_/http://webworldsports.com/robots.txt": {
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20031205070813id_/http://www.webworldsports.com/robots.txt"
+  },
+  "https://web.archive.org/web/20041127140536id_/http://abbozzo.net/": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20041127140536id_/http://abbozzo.net/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
   },
   "https://web.archive.org/web/20041130081022id_/http://lasthournews.com/robots.txt": {
     "status": "missing-other-timestamp",
@@ -356,6 +416,14 @@
   "https://web.archive.org/web/20050127035528id_/http://everythingcricket.org/robots.txt": {
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20110704090103id_/http://www.everythingcricket.org/robots.txt"
+  },
+  "https://web.archive.org/web/20050206212006id_/http://abbozzo.net/": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20050206212006id_/http://abbozzo.net/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
   },
   "https://web.archive.org/web/20050225132217id_/http://shoppingadventure.net/robots.txt": {
     "status": "missing-other-timestamp",
@@ -947,6 +1015,11 @@
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20130107162129id_/http://securelifesolutions.com/robots.txt"
   },
+  "https://web.archive.org/web/20071028112828id_/http://techwatchtoday.com/robots.txt": {
+    "path": "techwatchtoday.com/20071028112828/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
   "https://web.archive.org/web/20071029091839id_/http://www.lasthournews.com/robots.txt": {
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20100513182619id_/http://lasthournews.com/robots.txt"
@@ -970,9 +1043,24 @@
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20070813042548id_/http://helpinghandssite.com/robots.txt"
   },
+  "https://web.archive.org/web/20071102185231id_/http://www.globalemergenceadvisorsbkserver.com/robots.txt": {
+    "path": "www.globalemergenceadvisorsbkserver.com/20071102185231/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20071106081100id_/http://www.bcenews.com/robots.txt": {
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20040910060056id_/http://www.bcenews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20071214200345id_/http://especialesmonedas.com/robots.txt": {
+    "path": "especialesmonedas.com/20071214200345/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20071215232717id_/http://especialesmonedas.com/robots.txt": {
+    "path": "especialesmonedas.com/20071215232717/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
   },
   "https://web.archive.org/web/20071222103847id_/http://sunrise-news.com/robots.txt": {
     "status": "missing-other-timestamp",
@@ -1018,6 +1106,11 @@
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20071114073916id_/http://the3pointer.com/robots.txt"
   },
+  "https://web.archive.org/web/20080103011100id_/http://www.globalemergenceadvisorsbkserver.com/robots.txt": {
+    "path": "www.globalemergenceadvisorsbkserver.com/20080103011100/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20080103081014id_/http://great-gadgets.net/robots.txt": {
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20080108054620id_/http://great-gadgets.net/robots.txt"
@@ -1029,6 +1122,11 @@
   "https://web.archive.org/web/20080109033745id_/http://mysportssource.com/robots.txt": {
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20080102233311id_/http://mysportssource.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080114140329id_/http://especialesmonedas.com/robots.txt": {
+    "path": "especialesmonedas.com/20080114140329/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
   },
   "https://web.archive.org/web/20080119162927id_/http://the3pointer.com/robots.txt": {
     "status": "missing-other-timestamp",
@@ -1054,9 +1152,29 @@
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20101222095254id_/http://adilnews.net/robots.txt"
   },
+  "https://web.archive.org/web/20080211111124id_/http://iraniangoalkicks.com/robots.txt": {
+    "path": "iraniangoalkicks.com/20080211111124/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20080212065617id_/http://iraniangoalkicks.com/robots.txt": {
+    "path": "iraniangoalkicks.com/20080212065617/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
   "https://web.archive.org/web/20080213144828id_/http://mysportssource.com/robots.txt": {
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20080215033755id_/http://mysportssource.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080214191939id_/http://especialesmonedas.com/robots.txt": {
+    "path": "especialesmonedas.com/20080214191939/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20080215175353id_/http://especialesmonedas.com/robots.txt": {
+    "path": "especialesmonedas.com/20080215175353/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
   },
   "https://web.archive.org/web/20080215180439id_/http://www.mynewscheck.com/robots.txt": {
     "status": "missing-other-timestamp",
@@ -1114,9 +1232,19 @@
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20040910060056id_/http://www.bcenews.com/robots.txt"
   },
+  "https://web.archive.org/web/20080312214303id_/http://iraniangoalkicks.com/robots.txt": {
+    "path": "iraniangoalkicks.com/20080312214303/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
   "https://web.archive.org/web/20080314204947id_/http://www.arabicnewstoday.com/robots.txt": {
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20160109055304id_/http://arabicnewstoday.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080317001559id_/http://especialesmonedas.com/robots.txt": {
+    "path": "especialesmonedas.com/20080317001559/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
   },
   "https://web.archive.org/web/20080401234357id_/http://sunrise-news.com/robots.txt": {
     "status": "missing-other-timestamp",
@@ -1162,6 +1290,11 @@
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20080530062539id_/http://rollinsnetwork.com/robots.txt"
   },
+  "https://web.archive.org/web/20080528082651id_/http://iraniangoals.com/robots.txt": {
+    "path": "iraniangoals.com/20080528082651/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20080529044749id_/http://techtopnews.com/robots.txt": {
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20110921060533id_/http://techtopnews.com/robots.txt"
@@ -1186,15 +1319,209 @@
     "status": "failed-invalid-gzip",
     "statusNotes": "HTTP 200 advertised gzip and returned 2,321 bytes of plain HTML ending mid-page. The bytes differ from the CDX digest."
   },
+  "https://web.archive.org/web/20100513190710id_/http://latinamericanewsbeat.com/robots.txt": {
+    "path": "latinamericanewsbeat.com/20100513190710/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20100513191049id_/http://latinamericanewsbeat.com/journal.Servlet.class": {
+    "path": "latinamericanewsbeat.com/20100513191049/journal.Servlet.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20100515102921id_/http://magneticfieldnews.com/robots.txt": {
+    "path": "magneticfieldnews.com/20100515102921/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20100515103306id_/http://magneticfieldnews.com/technology.Categories.class": {
+    "path": "magneticfieldnews.com/20100515103306/technology.Categories.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20100923090955id_/http://mideasttoday.net/news.feed.News.class": {
+    "path": "mideasttoday.net/20100923090955/news.feed.News.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20100928144748id_/http://mideasttoday.net/news.feed.News.class": {
+    "path": "mideasttoday.net/20100928144748/news.feed.News.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20101226010142id_/http://mideasttoday.net/news.feed.News.class": {
+    "path": "mideasttoday.net/20101226010142/news.feed.News.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20101226010154id_/http://mideasttoday.net/favicon.ico": {
+    "path": "mideasttoday.net/20101226010154/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20101226034628id_/http://newsdelivered.net/robots.txt": {
+    "path": "newsdelivered.net/20101226034628/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20101226034927id_/http://newsdelivered.net/readers.Baseline.class": {
+    "path": "newsdelivered.net/20101226034927/readers.Baseline.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20101228230638id_/http://abbozzo.net/robots.txt": {
+    "path": "abbozzo.net/20101228230638/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101228231021id_/http://abbozzo.net/favicon.ico": {
+    "path": "abbozzo.net/20101228231021/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101229062646id_/http://energywrap.net/robots.txt": {
+    "path": "energywrap.net/20101229062646/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101229084824id_/http://geo-strat.net/robots.txt": {
+    "path": "geo-strat.net/20101229084824/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101229084838id_/http://geo-strat.net/favicon.ico": {
+    "path": "geo-strat.net/20101229084838/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101229090453id_/http://guiadealtamar.net/robots.txt": {
+    "path": "guiadealtamar.net/20101229090453/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101229090534id_/http://guiadealtamar.net/favicon.ico": {
+    "path": "guiadealtamar.net/20101229090534/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101229101207id_/http://hassannews.net/": {
+    "http_status": 301,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20101230050031id_/http://todaysnewsreports.net/robots.txt": {
+    "path": "todaysnewsreports.net/20101230050031/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20101230050106id_/http://todaysnewsreports.net/nightly.Today.class": {
+    "path": "todaysnewsreports.net/20101230050106/nightly.Today.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20101230050110id_/http://todaysnewsreports.net/favicon.ico": {
+    "path": "todaysnewsreports.net/20101230050110/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20101230073652id_/http://worldnewscenter.net/robots.txt": {
+    "path": "worldnewscenter.net/20101230073652/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101230073732id_/http://worldnewscenter.net/favicon.ico": {
+    "path": "worldnewscenter.net/20101230073732/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20101230172215id_/http://www.geo-strat.com/robots.txt": {
     "path": "www.geo-strat.com/20101230172215/robots.txt",
     "http_status": 404,
     "content_type": "text/html; charset=iso-8859-1"
   },
+  "https://web.archive.org/web/20101230175147id_/http://www.hassannews.net/robots.txt": {
+    "path": "www.hassannews.net/20101230175147/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101230175406id_/http://www.hassannews.net/images/na_01.jpg": {
+    "path": "www.hassannews.net/20101230175406/images/na_01.jpg",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101231032206id_/http://www.geo-strat.net/robots.txt": {
+    "path": "www.geo-strat.net/20101231032206/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110106082149id_/http://hollywoodscreen.net/robots.txt": {
+    "path": "hollywoodscreen.net/20110106082149/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110106082207id_/http://hollywoodscreen.net/)": {
+    "path": "hollywoodscreen.net/20110106082207/)/index.html",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110106082220id_/http://hollywoodscreen.net/favicon.ico": {
+    "path": "hollywoodscreen.net/20110106082220/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110109051840id_/http://mideasttoday.net/news.feed.News.class": {
+    "path": "mideasttoday.net/20110109051840/news.feed.News.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110109051936id_/http://mideasttoday.net/favicon.ico": {
+    "path": "mideasttoday.net/20110109051936/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110109075024id_/http://newsdelivered.net/robots.txt": {
+    "path": "newsdelivered.net/20110109075024/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110109075154id_/http://newsdelivered.net/readers.Baseline.class": {
+    "path": "newsdelivered.net/20110109075154/readers.Baseline.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110113090018id_/http://mideasttoday.net/news.feed.News.class": {
+    "path": "mideasttoday.net/20110113090018/news.feed.News.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110113094721id_/http://newsdelivered.net/robots.txt": {
+    "path": "newsdelivered.net/20110113094721/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110113094724id_/http://newsdelivered.net/readers.Baseline.class": {
+    "path": "newsdelivered.net/20110113094724/readers.Baseline.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110128080824id_/http://court-masters.com/favicon.ico": {
+    "path": "court-masters.com/20110128080824/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128080856id_/http://court-masters.com/players.sports.golf.playersApplet.class": {
+    "path": "court-masters.com/20110128080856/players.sports.golf.playersApplet.class",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110128133323id_/http://geo-strat.com/favicon.ico": {
     "path": "geo-strat.com/20110128133323/favicon.ico",
     "http_status": 404,
     "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110128133325id_/http://www.geo-strat.net/favicon.ico": {
+    "path": "www.geo-strat.net/20110128133325/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110128180307id_/http://24hoursprimenews.com/favicon.ico": {
     "path": "24hoursprimenews.com/20110128180307/favicon.ico",
@@ -1206,17 +1533,487 @@
     "http_status": 404,
     "content_type": "text/html; charset=iso-8859-1"
   },
+  "https://web.archive.org/web/20110128181629id_/http://profile-news.com/favicon.ico": {
+    "path": "profile-news.com/20110128181629/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110128181722id_/http://profile-news.com/c.a.class": {
+    "path": "profile-news.com/20110128181722/c.a.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110128201723id_/http://nuestrasfinanzas.com/favicon.ico": {
+    "path": "nuestrasfinanzas.com/20110128201723/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128201808id_/http://nuestrasfinanzas.com/uher.jyn.tzx.xq.class": {
+    "path": "nuestrasfinanzas.com/20110128201808/uher.jyn.tzx.xq.class",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128201824id_/http://nuestrasfinanzas.com/images/arrow.jpg": {
+    "path": "nuestrasfinanzas.com/20110128201824/images/arrow.jpg",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128201828id_/http://nuestrasfinanzas.com/images/folder.jpg": {
+    "path": "nuestrasfinanzas.com/20110128201828/images/folder.jpg",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128201840id_/http://nuestrasfinanzas.com/images/main_bgd.gif": {
+    "path": "nuestrasfinanzas.com/20110128201840/images/main_bgd.gif",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128201847id_/http://nuestrasfinanzas.com/)": {
+    "path": "nuestrasfinanzas.com/20110128201847/)/index.html",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110129003236id_/http://court-masters.com/players.sports.golf.playersApplet.class": {
+    "path": "court-masters.com/20110129003236/players.sports.golf.playersApplet.class",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110129003247id_/http://court-masters.com/favicon.ico": {
+    "path": "court-masters.com/20110129003247/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110129010616id_/http://globalemergenceadvisorsbkserver.com/favicon.ico": {
+    "path": "globalemergenceadvisorsbkserver.com/20110129010616/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110129010617id_/http://www.globalemergenceadvisorsbkserver.com/ou.m.pp.ouApplet.class": {
+    "path": "www.globalemergenceadvisorsbkserver.com/20110129010617/ou.m.pp.ouApplet.class",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110129052407id_/http://www.cyhiraeth-intlnews.com/east.west.today.sd.class": {
+    "path": "www.cyhiraeth-intlnews.com/20110129052407/east.west.today.sd.class",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110129052438id_/http://www.cyhiraeth-intlnews.com/favicon.ico": {
+    "path": "www.cyhiraeth-intlnews.com/20110129052438/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110130162541id_/http://currentcommunique.com/favicon.ico": {
+    "path": "currentcommunique.com/20110130162541/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110131054200id_/http://segomonews.com/news.asia.tech.myjarApplet.class": {
+    "path": "segomonews.com/20110131054200/news.asia.tech.myjarApplet.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110131054234id_/http://segomonews.com/favicon.ico": {
+    "path": "segomonews.com/20110131054234/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110201100039id_/http://global-view-news.com/world.applet.Worldnews.class": {
+    "path": "global-view-news.com/20110201100039/world.applet.Worldnews.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110201100048id_/http://global-view-news.com/favicon.ico": {
+    "path": "global-view-news.com/20110201100048/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110201130921id_/http://especialesmonedas.com/favicon.ico": {
+    "path": "especialesmonedas.com/20110201130921/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110201130931id_/http://especialesmonedas.com/coins.save.lotto.InvestApplet.class": {
+    "path": "especialesmonedas.com/20110201130931/coins.save.lotto.InvestApplet.class",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110201184906id_/http://shadesofnews.com/favicon.ico": {
+    "path": "shadesofnews.com/20110201184906/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110201185020id_/http://shadesofnews.com/crime.Business.class": {
+    "path": "shadesofnews.com/20110201185020/crime.Business.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110201185343id_/http://shadesofnews.com/images/menu8.gif": {
+    "path": "shadesofnews.com/20110201185343/images/menu8.gif",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110201191937id_/http://europeannewsflash.com/favicon.ico": {
+    "path": "europeannewsflash.com/20110201191937/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110201192036id_/http://europeannewsflash.com/users.help.Members.class": {
+    "path": "europeannewsflash.com/20110201192036/users.help.Members.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110201192208id_/http://europeannewsflash.com/main_text.jpg": {
+    "path": "europeannewsflash.com/20110201192208/main_text.jpg",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110201202649id_/http://latinamericanewsbeat.com/journal.Servlet.class": {
+    "path": "latinamericanewsbeat.com/20110201202649/journal.Servlet.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110201202801id_/http://latinamericanewsbeat.com/favicon.ico": {
+    "path": "latinamericanewsbeat.com/20110201202801/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110201202935id_/http://latinamericanewsbeat.com/images/linkarrow.gif": {
+    "path": "latinamericanewsbeat.com/20110201202935/images/linkarrow.gif",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110201212641id_/http://inside-vc.com/favicon.ico": {
+    "path": "inside-vc.com/20110201212641/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110201213103id_/http://technologyreviewsonline.com/favicon.ico": {
+    "path": "technologyreviewsonline.com/20110201213103/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110201213215id_/http://insightnewsnow.com/files/images/05.jpg": {
     "status": "recovered-im_",
     "statusNotes": "id_ returned HTTP 404. The im_ replay for this timestamp matched CDX SHA-1 6KPV4T25I2SHKNHKBZ4MV74TJMH4S6QC."
+  },
+  "https://web.archive.org/web/20110201220028id_/http://techwatchtoday.com/a.a.class": {
+    "path": "techwatchtoday.com/20110201220028/a.a.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110201220117id_/http://techwatchtoday.com/favicon.ico": {
+    "path": "techwatchtoday.com/20110201220117/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110201234224id_/http://bailsnboots.com/favicon.ico": {
+    "path": "bailsnboots.com/20110201234224/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110202010954id_/http://telecom-headlines.com/favicon.ico": {
+    "path": "telecom-headlines.com/20110202010954/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110202031241id_/http://internationalnewsworthiness.com/favicon.ico": {
+    "path": "internationalnewsworthiness.com/20110202031241/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202031353id_/http://internationalnewsworthiness.com/nation.Story.class": {
+    "path": "internationalnewsworthiness.com/20110202031353/nation.Story.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20110202031706id_/http://international-smallbusiness.com/images/index_02.jpg": {
     "status": "recovered-im_",
     "statusNotes": "id_ returned HTTP 404. The im_ replay for this timestamp matched CDX SHA-1 LD77L26YQ5SBO5ZZEKS5HTJIDRTRITKX."
   },
+  "https://web.archive.org/web/20110202050333id_/http://opensourcenewstoday.com/middleeast.Story.class": {
+    "path": "opensourcenewstoday.com/20110202050333/middleeast.Story.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202050343id_/http://opensourcenewstoday.com/favicon.ico": {
+    "path": "opensourcenewstoday.com/20110202050343/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202053517id_/http://intlnewsdaily.com/finance.Coverage.class": {
+    "path": "intlnewsdaily.com/20110202053517/finance.Coverage.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202053607id_/http://intlnewsdaily.com/favicon.ico": {
+    "path": "intlnewsdaily.com/20110202053607/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202053621id_/http://intlnewsdaily.com/images/backgrounds/bg_branding.png": {
+    "path": "intlnewsdaily.com/20110202053621/images/backgrounds/bg_branding.png",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202053630id_/http://intlnewsdaily.com/images/backgrounds/bg_leadcontainer.jpg": {
+    "path": "intlnewsdaily.com/20110202053630/images/backgrounds/bg_leadcontainer.jpg",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202060514id_/http://terrain-news.com/ond.class": {
+    "path": "terrain-news.com/20110202060514/ond.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202060526id_/http://terrain-news.com/favicon.ico": {
+    "path": "terrain-news.com/20110202060526/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202091716id_/http://iranfootballsource.com/favicon.ico": {
+    "path": "iranfootballsource.com/20110202091716/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202091742id_/http://iraniangoalkicks.com/rolling.Huongxu.class": {
+    "path": "iraniangoalkicks.com/20110202091742/rolling.Huongxu.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110202091949id_/http://iraniangoalkicks.com/favicon.ico": {
+    "path": "iraniangoalkicks.com/20110202091949/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110202092041id_/http://iranfootballsource.com/images/menu8.gif": {
+    "path": "iranfootballsource.com/20110202092041/images/menu8.gif",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202092053id_/http://iraniangoals.com/favicon.ico": {
+    "path": "iraniangoals.com/20110202092053/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202093519id_/http://rc5sports.com/favicon.ico": {
+    "path": "rc5sports.com/20110202093519/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110202093647id_/http://rc5sports.com/news.sports.ap.newsApplet.class": {
+    "path": "rc5sports.com/20110202093647/news.sports.ap.newsApplet.class",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110202115744id_/http://outlooknewscast.com/user.applet.NewsLogin.class": {
+    "path": "outlooknewscast.com/20110202115744/user.applet.NewsLogin.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202115801id_/http://outlooknewscast.com/favicon.ico": {
+    "path": "outlooknewscast.com/20110202115801/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202122318id_/http://farsi-newsandweather.com/favicon.ico": {
+    "path": "farsi-newsandweather.com/20110202122318/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202122325id_/http://farsi-newsandweather.com/weather.applet.MyNews.class": {
+    "path": "farsi-newsandweather.com/20110202122325/weather.applet.MyNews.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202124420id_/http://the-cricketer-online.com/favicon.ico": {
+    "path": "the-cricketer-online.com/20110202124420/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110202124426id_/http://the-cricketer-online.com/SpryAssets/xpath.js": {
+    "path": "the-cricketer-online.com/20110202124426/SpryAssets/xpath.js",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110202124634id_/http://the-cricketer-online.com/players.sports.cricket.playersApplet.class": {
+    "path": "the-cricketer-online.com/20110202124634/players.sports.cricket.playersApplet.class",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110202124731id_/http://the-cricketer-online.com/SpryAssets/SpryData.js": {
+    "path": "the-cricketer-online.com/20110202124731/SpryAssets/SpryData.js",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110202144939id_/http://thefilmcentre.com/favicon.ico": {
+    "path": "thefilmcentre.com/20110202144939/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110203041332id_/http://financecentraltoday.com/favicon.ico": {
+    "path": "financecentraltoday.com/20110203041332/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110203041402id_/http://financecentraltoday.com/report.display.Finance.class": {
+    "path": "financecentraltoday.com/20110203041402/report.display.Finance.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110203072355id_/http://firstnewssource.com/favicon.ico": {
+    "path": "firstnewssource.com/20110203072355/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110203072501id_/http://firstnewssource.com/consulatation.Business.class": {
+    "path": "firstnewssource.com/20110203072501/consulatation.Business.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110203072638id_/http://firstnewssource.com/images/news_34.gif": {
+    "path": "firstnewssource.com/20110203072638/images/news_34.gif",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110203072642id_/http://firstnewssource.com/images/news_33.gif": {
+    "path": "firstnewssource.com/20110203072642/images/news_33.gif",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110203072645id_/http://firstnewssource.com/images/menu8.gif": {
+    "path": "firstnewssource.com/20110203072645/images/menu8.gif",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110204140238id_/http://pars-technews.com/phones.Tech.class": {
+    "path": "pars-technews.com/20110204140238/phones.Tech.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110204140353id_/http://pars-technews.com/images/titles.jpg": {
+    "path": "pars-technews.com/20110204140353/images/titles.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
   "https://web.archive.org/web/20110207095405id_/http://d-words.com/images/bckgnd.gif": {
     "status": "recovered-im_",
     "statusNotes": "id_ returned HTTP 404. The im_ replay for this timestamp matched CDX SHA-1 F5PPFDPVZ6QVHFLPUS3BS3IYXUSIOBHA."
+  },
+  "https://web.archive.org/web/20110207103049id_/http://soccerguidesite.com/favicon.ico": {
+    "path": "soccerguidesite.com/20110207103049/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207103100id_/http://soccerguidesite.com/soccer.guide.SoccerGu.class": {
+    "path": "soccerguidesite.com/20110207103100/soccer.guide.SoccerGu.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207103124id_/http://soccerguidesite.com/images/midbody.gif": {
+    "path": "soccerguidesite.com/20110207103124/images/midbody.gif",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207151756id_/http://allworldstatistics.com/favicon.ico": {
+    "path": "allworldstatistics.com/20110207151756/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110207204626id_/http://flyingtimeline.com/a.a.a.c.class": {
+    "path": "flyingtimeline.com/20110207204626/a.a.a.c.class",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110207204631id_/http://flyingtimeline.com/favicon.ico": {
+    "path": "flyingtimeline.com/20110207204631/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110207232321id_/http://health-men-today.com/aerobics.Weights.class": {
+    "path": "health-men-today.com/20110207232321/aerobics.Weights.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110207232339id_/http://health-men-today.com/favicon.ico": {
+    "path": "health-men-today.com/20110207232339/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110208031817id_/http://newdaynewsonline.com/update.applet.NewDayField.class": {
+    "path": "newdaynewsonline.com/20110208031817/update.applet.NewDayField.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110208032012id_/http://newdaynewsonline.com/favicon.ico": {
+    "path": "newdaynewsonline.com/20110208032012/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110208063239id_/http://magneticfieldnews.com/technology.Categories.class": {
+    "path": "magneticfieldnews.com/20110208063239/technology.Categories.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110208063441id_/http://magneticfieldnews.com/favicon.ico": {
+    "path": "magneticfieldnews.com/20110208063441/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110208063931id_/http://traveltimenews.com/favicon.ico": {
+    "path": "traveltimenews.com/20110208063931/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208065023id_/http://collectedmedias.com/favicon.ico": {
+    "path": "collectedmedias.com/20110208065023/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208065148id_/http://news-latina.com/favicon.ico": {
+    "path": "news-latina.com/20110208065148/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110208065223id_/http://news-latina.com/client.member.Login.class": {
+    "path": "news-latina.com/20110208065223/client.member.Login.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110208071118id_/http://newsperk.com/favicon.ico": {
+    "path": "newsperk.com/20110208071118/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20110208072001id_/http://newsupdatesite.com/favicon.ico": {
+    "path": "newsupdatesite.com/20110208072001/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208072018id_/http://newsworldsite.com/intl.applet.News.class": {
+    "path": "newsworldsite.com/20110208072018/intl.applet.News.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110208072038id_/http://newsworldsite.com/favicon.ico": {
+    "path": "newsworldsite.com/20110208072038/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110208072100id_/http://newsupdatesite.com/a.a.a.c.class": {
+    "path": "newsupdatesite.com/20110208072100/a.a.a.c.class",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208072212id_/http://newsupdatesite.com/images/index_10.gif": {
+    "path": "newsupdatesite.com/20110208072212/images/index_10.gif",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208085732id_/http://sandstormnews.com/favicon.ico": {
+    "path": "sandstormnews.com/20110208085732/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110208113041id_/http://subcontinentnews.com/images/top_all_02.jpg": {
     "status": "recovered-im_",
@@ -1230,6 +2027,481 @@
     "status": "recovered-im_",
     "statusNotes": "id_ returned HTTP 404. The im_ replay for this timestamp matched CDX SHA-1 Q4PVEWSAUKFBLGJCKCRQSUF4TP2VNSIN."
   },
+  "https://web.archive.org/web/20110208203103id_/http://mynepalnews.com/irf.gnh.aw.vycw.class": {
+    "path": "mynepalnews.com/20110208203103/irf.gnh.aw.vycw.class",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208203107id_/http://mynepalnews.com/favicon.ico": {
+    "path": "mynepalnews.com/20110208203107/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208203118id_/http://mynepalnews.com/Scripts/AC_RunActiveContent.js": {
+    "path": "mynepalnews.com/20110208203118/Scripts/AC_RunActiveContent.js",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208225513id_/http://the-tech-mind.com/favicon.ico": {
+    "path": "the-tech-mind.com/20110208225513/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110209084221id_/http://zerosandonesnews.com/favicon.ico": {
+    "path": "zerosandonesnews.com/20110209084221/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110210043842id_/http://worldnewsnetworking.com/favicon.ico": {
+    "path": "worldnewsnetworking.com/20110210043842/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110210044007id_/http://worldnewsnetworking.com/wnn.az.dr.wnnApplet.class": {
+    "path": "worldnewsnetworking.com/20110210044007/wnn.az.dr.wnnApplet.class",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110210133551id_/http://sportsnewsfinder.com/favicon.ico": {
+    "path": "sportsnewsfinder.com/20110210133551/favicon.ico",
+    "http_status": 403,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110210133613id_/http://sportsnewsfinder.com/Sports.LiveScores.class": {
+    "path": "sportsnewsfinder.com/20110210133613/Sports.LiveScores.class",
+    "http_status": 403,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110223090118id_/http://the-cricketer-online.com/SpryAssets/xpath.js": {
+    "path": "the-cricketer-online.com/20110223090118/SpryAssets/xpath.js",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110223090126id_/http://the-cricketer-online.com/players.sports.cricket.playersApplet.class": {
+    "path": "the-cricketer-online.com/20110223090126/players.sports.cricket.playersApplet.class",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110223090136id_/http://the-cricketer-online.com/SpryAssets/SpryData.js": {
+    "path": "the-cricketer-online.com/20110223090136/SpryAssets/SpryData.js",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110224103611id_/http://magneticfieldnews.com/technology.Categories.class": {
+    "path": "magneticfieldnews.com/20110224103611/technology.Categories.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110224103735id_/http://www.magneticfieldnews.com//magneticfeeds/feeds.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Findex.xml&chan=y&desc=1&targ=y&utf=y": {
+    "path": "www.magneticfieldnews.com/20110224103735/magneticfeeds/feeds.php?src=http%3A%2F%2Fwww.bbc.co.uk%2Fpashto%2Findex.xml&chan=y&desc=1&targ=y&utf=y",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110225123034id_/http://mideasttoday.net/news.feed.News.class": {
+    "path": "mideasttoday.net/20110225123034/news.feed.News.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110225123127id_/http://mideasttoday.net/favicon.ico": {
+    "path": "mideasttoday.net/20110225123127/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110228050834id_/http://todayoutdoors.com/hiking.CampTent.class": {
+    "path": "todayoutdoors.com/20110228050834/hiking.CampTent.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110228050843id_/http://todayoutdoors.com/favicon.ico": {
+    "path": "todayoutdoors.com/20110228050843/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110228050959id_/http://todayoutdoors.com/images/tabright10.gif": {
+    "path": "todayoutdoors.com/20110228050959/images/tabright10.gif",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110228051006id_/http://todayoutdoors.com/images/tableft10.gif": {
+    "path": "todayoutdoors.com/20110228051006/images/tableft10.gif",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110228235507id_/http://global-view-news.com/world.applet.Worldnews.class": {
+    "path": "global-view-news.com/20110228235507/world.applet.Worldnews.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110302082416id_/http://health-men-today.com/aerobics.Weights.class": {
+    "path": "health-men-today.com/20110302082416/aerobics.Weights.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110302224007id_/http://mynepalnews.com/Scripts/AC_RunActiveContent.js": {
+    "path": "mynepalnews.com/20110302224007/Scripts/AC_RunActiveContent.js",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110303163745id_/http://iraniangoalkicks.com/rolling.Huongxu.class": {
+    "path": "iraniangoalkicks.com/20110303163745/rolling.Huongxu.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110305054521id_/http://outlooknewscast.com/user.applet.NewsLogin.class": {
+    "path": "outlooknewscast.com/20110305054521/user.applet.NewsLogin.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110306025501id_/http://pars-technews.com/phones.Tech.class": {
+    "path": "pars-technews.com/20110306025501/phones.Tech.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110306103157id_/http://soccerguidesite.com/soccer.guide.SoccerGu.class": {
+    "path": "soccerguidesite.com/20110306103157/soccer.guide.SoccerGu.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110307083446id_/http://sportsnewsfinder.com/Sports.LiveScores.class": {
+    "path": "sportsnewsfinder.com/20110307083446/Sports.LiveScores.class",
+    "http_status": 403,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110405144246id_/http://www.globalemergenceadvisorsbkserver.com/robots.txt": {
+    "path": "www.globalemergenceadvisorsbkserver.com/20110405144246/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110405144247id_/http://globalemergenceadvisorsbkserver.com/robots.txt": {
+    "path": "globalemergenceadvisorsbkserver.com/20110405144247/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110411122603id_/http://globalemergenceadvisorsbkserver.com/robots.txt": {
+    "path": "globalemergenceadvisorsbkserver.com/20110411122603/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110411122603id_/http://www.globalemergenceadvisorsbkserver.com/robots.txt": {
+    "path": "www.globalemergenceadvisorsbkserver.com/20110411122603/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110624203530id_/http://awfaoi.org/robots.txt": {
+    "path": "awfaoi.org/20110624203530/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110624203540id_/http://awfaoi.org/favicon.ico": {
+    "path": "awfaoi.org/20110624203540/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110624203616id_/http://awfaoi.org/vhdd.hjrt.njup.vg.class": {
+    "path": "awfaoi.org/20110624203616/vhdd.hjrt.njup.vg.class",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110905091245id_/http://bailsnboots.com/robots.txt": {
+    "path": "bailsnboots.com/20110905091245/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110905091246id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20110905091246/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110921130428id_/http://worldnewsnetworking.com/robots.txt": {
+    "path": "worldnewsnetworking.com/20110921130428/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110921130429id_/http://www.worldnewsnetworking.com/robots.txt": {
+    "path": "www.worldnewsnetworking.com/20110921130429/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110923231154id_/http://abbozzo.net/robots.txt": {
+    "path": "abbozzo.net/20110923231154/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110923231155id_/http://www.abbozzo.net/robots.txt": {
+    "path": "www.abbozzo.net/20110923231155/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110925074107id_/http://euronewsonline.net/robots.txt": {
+    "path": "euronewsonline.net/20110925074107/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110925074107id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20110925074107/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110925115246id_/http://geo-strat.net/robots.txt": {
+    "path": "geo-strat.net/20110925115246/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110925115246id_/http://www.geo-strat.net/robots.txt": {
+    "path": "www.geo-strat.net/20110925115246/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110925154818id_/http://hollywoodscreen.net/robots.txt": {
+    "path": "hollywoodscreen.net/20110925154818/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110925154819id_/http://www.hollywoodscreen.net/robots.txt": {
+    "path": "www.hollywoodscreen.net/20110925154819/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110926081626id_/http://newsdelivered.net/robots.txt": {
+    "path": "newsdelivered.net/20110926081626/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110926081627id_/http://www.newsdelivered.net/robots.txt": {
+    "path": "www.newsdelivered.net/20110926081627/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110927082415id_/http://todaysnewsreports.net/robots.txt": {
+    "path": "todaysnewsreports.net/20110927082415/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110927082415id_/http://www.todaysnewsreports.net/robots.txt": {
+    "path": "www.todaysnewsreports.net/20110927082415/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110927144910id_/http://worldnewscenter.net/robots.txt": {
+    "path": "worldnewscenter.net/20110927144910/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111004230844id_/http://www.newsdelivered.net/robots.txt": {
+    "path": "www.newsdelivered.net/20111004230844/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111004230900id_/http://www.newsdelivered.net/readers.Baseline.class": {
+    "path": "www.newsdelivered.net/20111004230900/readers.Baseline.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111005174137id_/http://mideasttoday.net/favicon.ico": {
+    "path": "mideasttoday.net/20111005174137/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111005233014id_/http://mideasttoday.net/news.feed.News.class": {
+    "path": "mideasttoday.net/20111005233014/news.feed.News.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111012072304id_/http://bailsnboots.com/robots.txt": {
+    "path": "bailsnboots.com/20111012072304/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111012072304id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20111012072304/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111017203921id_/http://mideasttoday.net/news.feed.News.class": {
+    "path": "mideasttoday.net/20111017203921/news.feed.News.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111017203938id_/http://mideasttoday.net/favicon.ico": {
+    "path": "mideasttoday.net/20111017203938/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111018063019id_/http://euronewsonline.net/robots.txt": {
+    "path": "euronewsonline.net/20111018063019/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111024225231id_/http://court-masters.com/robots.txt": {
+    "path": "court-masters.com/20111024225231/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111024225231id_/http://www.court-masters.com/robots.txt": {
+    "path": "www.court-masters.com/20111024225231/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111031053226id_/http://euronewsonline.net/robots.txt": {
+    "path": "euronewsonline.net/20111031053226/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111031053227id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20111031053227/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120108001808id_/http://worldnewsnetworking.com/robots.txt": {
+    "path": "worldnewsnetworking.com/20120108001808/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120108001809id_/http://www.worldnewsnetworking.com/robots.txt": {
+    "path": "www.worldnewsnetworking.com/20120108001809/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120127180819id_/http://euronewsonline.net/robots.txt": {
+    "path": "euronewsonline.net/20120127180819/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120127180820id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20120127180820/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120129042506id_/http://hollywoodscreen.net/robots.txt": {
+    "path": "hollywoodscreen.net/20120129042506/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120129042506id_/http://www.hollywoodscreen.net/robots.txt": {
+    "path": "www.hollywoodscreen.net/20120129042506/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120201054034id_/http://newsdelivered.net/robots.txt": {
+    "path": "newsdelivered.net/20120201054034/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120201054035id_/http://www.newsdelivered.net/robots.txt": {
+    "path": "www.newsdelivered.net/20120201054035/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120204185827id_/http://todaysnewsreports.net/robots.txt": {
+    "path": "todaysnewsreports.net/20120204185827/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120204185827id_/http://www.todaysnewsreports.net/robots.txt": {
+    "path": "www.todaysnewsreports.net/20120204185827/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120205213804id_/http://worldnewscenter.net/robots.txt": {
+    "path": "worldnewscenter.net/20120205213804/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120205213805id_/http://www.worldnewscenter.net/robots.txt": {
+    "path": "www.worldnewscenter.net/20120205213805/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120213123327id_/http://newsperk.com/robots.txt": {
+    "path": "newsperk.com/20120213123327/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20120213123328id_/http://www.newsperk.com/robots.txt": {
+    "path": "www.newsperk.com/20120213123328/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20120228000045id_/http://bailsnboots.com/robots.txt": {
+    "path": "bailsnboots.com/20120228000045/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120228000045id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20120228000045/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120326154430id_/http://www.telecom-headlines.com/robots.txt": {
+    "path": "www.telecom-headlines.com/20120326154430/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120326154432id_/http://telecom-headlines.com/robots.txt": {
+    "path": "telecom-headlines.com/20120326154432/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120407174140id_/http://www.financecentraltoday.com/robots.txt": {
+    "path": "www.financecentraltoday.com/20120407174140/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120407174149id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20120407174149/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120414070850id_/http://www.financecentraltoday.com/robots.txt": {
+    "path": "www.financecentraltoday.com/20120414070850/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120414070851id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20120414070851/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120419001351id_/http://www.collectedmedias.com/robots.txt": {
+    "path": "www.collectedmedias.com/20120419001351/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120419001352id_/http://collectedmedias.com/robots.txt": {
+    "path": "collectedmedias.com/20120419001352/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120419121532id_/http://www.court-masters.com/robots.txt": {
+    "path": "www.court-masters.com/20120419121532/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120419121533id_/http://court-masters.com/robots.txt": {
+    "path": "court-masters.com/20120419121533/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120423053834id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20120423053834/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120423053834id_/http://www.financecentraltoday.com/robots.txt": {
+    "path": "www.financecentraltoday.com/20120423053834/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120423081242id_/http://firstnewssource.com/robots.txt": {
+    "path": "firstnewssource.com/20120423081242/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120423081242id_/http://www.firstnewssource.com/robots.txt": {
+    "path": "www.firstnewssource.com/20120423081242/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
   "https://web.archive.org/web/20120424113748id_/http://www.geo-strat.com/robots.txt": {
     "http_status": 302,
     "status": "missing"
@@ -1237,6 +2509,111 @@
   "https://web.archive.org/web/20120424113751id_/http://geo-strat.com/robots.txt": {
     "http_status": 302,
     "status": "missing"
+  },
+  "https://web.archive.org/web/20120426002436id_/http://health-men-today.com/robots.txt": {
+    "path": "health-men-today.com/20120426002436/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120426002436id_/http://www.health-men-today.com/robots.txt": {
+    "path": "www.health-men-today.com/20120426002436/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120429043823id_/http://intlnewsdaily.com/robots.txt": {
+    "path": "intlnewsdaily.com/20120429043823/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120429043823id_/http://www.intlnewsdaily.com/robots.txt": {
+    "path": "www.intlnewsdaily.com/20120429043823/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120429082354id_/http://www.iranfootballsource.com/robots.txt": {
+    "path": "www.iranfootballsource.com/20120429082354/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120429082355id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20120429082355/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120502165638id_/http://www.latinamericanewsbeat.com/robots.txt": {
+    "path": "www.latinamericanewsbeat.com/20120502165638/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120502165639id_/http://latinamericanewsbeat.com/robots.txt": {
+    "path": "latinamericanewsbeat.com/20120502165639/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120510170639id_/http://mynepalnews.com/robots.txt": {
+    "path": "mynepalnews.com/20120510170639/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120511131634id_/http://www.newdaynewsonline.com/robots.txt": {
+    "path": "www.newdaynewsonline.com/20120511131634/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120511131635id_/http://newdaynewsonline.com/robots.txt": {
+    "path": "newdaynewsonline.com/20120511131635/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120511155453id_/http://www.newsperk.com/robots.txt": {
+    "path": "www.newsperk.com/20120511155453/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20120511155454id_/http://newsperk.com/robots.txt": {
+    "path": "newsperk.com/20120511155454/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20120511160206id_/http://www.newsupdatesite.com/robots.txt": {
+    "path": "www.newsupdatesite.com/20120511160206/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120511160207id_/http://newsupdatesite.com/robots.txt": {
+    "path": "newsupdatesite.com/20120511160207/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120511160343id_/http://www.newsworldsite.com/robots.txt": {
+    "path": "www.newsworldsite.com/20120511160343/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120511160344id_/http://newsworldsite.com/robots.txt": {
+    "path": "newsworldsite.com/20120511160344/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120512084129id_/http://www.nuestrasfinanzas.com/robots.txt": {
+    "path": "www.nuestrasfinanzas.com/20120512084129/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120512084130id_/http://nuestrasfinanzas.com/robots.txt": {
+    "path": "nuestrasfinanzas.com/20120512084130/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120514002727id_/http://www.pars-technews.com/robots.txt": {
+    "path": "www.pars-technews.com/20120514002727/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120514002728id_/http://pars-technews.com/robots.txt": {
+    "path": "pars-technews.com/20120514002728/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
   },
   "https://web.archive.org/web/20120514025647id_/http://www.geo-strat.com/robots.txt": {
     "http_status": 302,
@@ -1246,9 +2623,619 @@
     "http_status": 302,
     "status": "missing"
   },
+  "https://web.archive.org/web/20120516050248id_/http://profile-news.com/robots.txt": {
+    "path": "profile-news.com/20120516050248/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120516050248id_/http://www.profile-news.com/robots.txt": {
+    "path": "www.profile-news.com/20120516050248/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120520145016id_/http://www.shadesofnews.com/robots.txt": {
+    "path": "www.shadesofnews.com/20120520145016/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120520145017id_/http://shadesofnews.com/robots.txt": {
+    "path": "shadesofnews.com/20120520145017/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120521182708id_/http://hassannews.net/robots.txt": {
+    "path": "hassannews.net/20120521182708/robots.txt",
+    "http_status": 302,
+    "location": "http://hassannews.net/robots.txt?2ccd2430"
+  },
+  "https://web.archive.org/web/20120522150738id_/http://www.sportsnewsfinder.com/robots.txt": {
+    "path": "www.sportsnewsfinder.com/20120522150738/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120522150739id_/http://sportsnewsfinder.com/robots.txt": {
+    "path": "sportsnewsfinder.com/20120522150739/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120523091259id_/http://todaysnewsreports.net/robots.txt": {
+    "path": "todaysnewsreports.net/20120523091259/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120523091259id_/http://www.todaysnewsreports.net/robots.txt": {
+    "path": "www.todaysnewsreports.net/20120523091259/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120524200040id_/http://techwatchtoday.com/robots.txt": {
+    "path": "techwatchtoday.com/20120524200040/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120524200040id_/http://www.techwatchtoday.com/robots.txt": {
+    "path": "www.techwatchtoday.com/20120524200040/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120524220957id_/http://www.telecom-headlines.com/robots.txt": {
+    "path": "www.telecom-headlines.com/20120524220957/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120524220959id_/http://telecom-headlines.com/robots.txt": {
+    "path": "telecom-headlines.com/20120524220959/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120525061100id_/http://www.the-cricketer-online.com/robots.txt": {
+    "path": "www.the-cricketer-online.com/20120525061100/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120525061102id_/http://the-cricketer-online.com/robots.txt": {
+    "path": "the-cricketer-online.com/20120525061102/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120525064451id_/http://www.the-tech-mind.com/robots.txt": {
+    "path": "www.the-tech-mind.com/20120525064451/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120525064452id_/http://the-tech-mind.com/robots.txt": {
+    "path": "the-tech-mind.com/20120525064452/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120601084322id_/http://www.worldnewscenter.net/robots.txt": {
+    "path": "www.worldnewscenter.net/20120601084322/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120601084323id_/http://worldnewscenter.net/robots.txt": {
+    "path": "worldnewscenter.net/20120601084323/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120601091038id_/http://www.telecom-headlines.com/robots.txt": {
+    "path": "www.telecom-headlines.com/20120601091038/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120601091039id_/http://telecom-headlines.com/robots.txt": {
+    "path": "telecom-headlines.com/20120601091039/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120602142250id_/http://www.hollywoodscreen.net/robots.txt": {
+    "path": "www.hollywoodscreen.net/20120602142250/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120602142252id_/http://hollywoodscreen.net/robots.txt": {
+    "path": "hollywoodscreen.net/20120602142252/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120712000503id_/http://www.telecom-headlines.com/robots.txt": {
+    "path": "www.telecom-headlines.com/20120712000503/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120712000505id_/http://telecom-headlines.com/robots.txt": {
+    "path": "telecom-headlines.com/20120712000505/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20120808073918id_/http://sumerjaseahora.com/buceo.html": {
     "status": "recovered-identical-capture",
     "statusNotes": "Copied from sumerjaseahora.com/20120607062812/buceo.html. Both captures have CDX SHA-1 NLSXQOYN223AAJ5ZBDDZLWN2ZGH33GF6."
+  },
+  "https://web.archive.org/web/20120912213711id_/http://www.hollywoodscreen.net/robots.txt": {
+    "path": "www.hollywoodscreen.net/20120912213711/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120912213715id_/http://hollywoodscreen.net/robots.txt": {
+    "path": "hollywoodscreen.net/20120912213715/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120912231233id_/http://www.worldnewscenter.net/robots.txt": {
+    "path": "www.worldnewscenter.net/20120912231233/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120912231239id_/http://worldnewscenter.net/robots.txt": {
+    "path": "worldnewscenter.net/20120912231239/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120918060939id_/http://www.technologyreviewsonline.com/robots.txt": {
+    "path": "www.technologyreviewsonline.com/20120918060939/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/www.technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=www.technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20120918060940id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20120918060940/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20120918222214id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20120918222214/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20121020030620id_/http://mynepalnews.com/robots.txt": {
+    "path": "mynepalnews.com/20121020030620/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121020030620id_/http://www.mynepalnews.com/robots.txt": {
+    "path": "www.mynepalnews.com/20121020030620/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121020164146id_/http://www.technologyreviewsonline.com/robots.txt": {
+    "path": "www.technologyreviewsonline.com/20121020164146/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/www.technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=www.technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20121020164147id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20121020164147/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20121027123623id_/http://www.technologyreviewsonline.com/robots.txt": {
+    "path": "www.technologyreviewsonline.com/20121027123623/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/www.technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=www.technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20121027123624id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20121027123624/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20121118173652id_/http://www.technologyreviewsonline.com/robots.txt": {
+    "path": "www.technologyreviewsonline.com/20121118173652/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/www.technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=www.technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20121118173653id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20121118173653/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20121128102149id_/http://www.newsdelivered.net/robots.txt": {
+    "path": "www.newsdelivered.net/20121128102149/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20121128102150id_/http://newsdelivered.net/robots.txt": {
+    "path": "newsdelivered.net/20121128102150/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20121128132837id_/http://euronewsonline.net/robots.txt": {
+    "path": "euronewsonline.net/20121128132837/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20121128132837id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20121128132837/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20121128193827id_/http://www.hollywoodscreen.net/robots.txt": {
+    "path": "www.hollywoodscreen.net/20121128193827/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121128193828id_/http://hollywoodscreen.net/robots.txt": {
+    "path": "hollywoodscreen.net/20121128193828/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121203055955id_/http://www.newsperk.com/robots.txt": {
+    "path": "www.newsperk.com/20121203055955/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20121203055956id_/http://newsperk.com/robots.txt": {
+    "path": "newsperk.com/20121203055956/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20121215011355id_/http://mynepalnews.com/robots.txt": {
+    "path": "mynepalnews.com/20121215011355/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121215011355id_/http://www.mynepalnews.com/robots.txt": {
+    "path": "www.mynepalnews.com/20121215011355/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121217040835id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20121217040835/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121217040837id_/http://bailsnboots.com/robots.txt": {
+    "path": "bailsnboots.com/20121217040837/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121218051500id_/http://mynepalnews.com/robots.txt": {
+    "path": "mynepalnews.com/20121218051500/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121218051500id_/http://www.mynepalnews.com/robots.txt": {
+    "path": "www.mynepalnews.com/20121218051500/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121220143012id_/http://www.shadesofnews.com/robots.txt": {
+    "path": "www.shadesofnews.com/20121220143012/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20121220143015id_/http://shadesofnews.com/robots.txt": {
+    "path": "shadesofnews.com/20121220143015/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20121221100502id_/http://newsdelivered.net/robots.txt": {
+    "path": "newsdelivered.net/20121221100502/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20121221100502id_/http://www.newsdelivered.net/robots.txt": {
+    "path": "www.newsdelivered.net/20121221100502/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20121222011604id_/http://www.newsworldsite.com/robots.txt": {
+    "path": "www.newsworldsite.com/20121222011604/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121222011606id_/http://newsworldsite.com/robots.txt": {
+    "path": "newsworldsite.com/20121222011606/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121224054350id_/http://www.collectedmedias.com/robots.txt": {
+    "path": "www.collectedmedias.com/20121224054350/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121224054351id_/http://collectedmedias.com/robots.txt": {
+    "path": "collectedmedias.com/20121224054351/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121227060013id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20121227060013/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121227060015id_/http://bailsnboots.com/robots.txt": {
+    "path": "bailsnboots.com/20121227060015/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121229232127id_/http://www.newdaynewsonline.com/robots.txt": {
+    "path": "www.newdaynewsonline.com/20121229232127/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20121229232128id_/http://newdaynewsonline.com/robots.txt": {
+    "path": "newdaynewsonline.com/20121229232128/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20121231012828id_/http://www.technologyreviewsonline.com/robots.txt": {
+    "path": "www.technologyreviewsonline.com/20121231012828/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/www.technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=www.technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20121231012829id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20121231012829/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20130104035253id_/http://latinamericanewsbeat.com/robots.txt": {
+    "path": "latinamericanewsbeat.com/20130104035253/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130104035253id_/http://www.latinamericanewsbeat.com/robots.txt": {
+    "path": "www.latinamericanewsbeat.com/20130104035253/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130105222652id_/http://www.iranfootballsource.com/robots.txt": {
+    "path": "www.iranfootballsource.com/20130105222652/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130105222653id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20130105222653/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130106165107id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130106165107/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130106165107id_/http://www.financecentraltoday.com/robots.txt": {
+    "path": "www.financecentraltoday.com/20130106165107/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130107162129id_/http://securelifesolutions.com/robots.txt": {
+    "path": "securelifesolutions.com/20130107162129/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130107162129id_/http://www.securelifesolutions.com/robots.txt": {
+    "path": "www.securelifesolutions.com/20130107162129/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130108055959id_/http://www.latinamericanewsbeat.com/robots.txt": {
+    "path": "www.latinamericanewsbeat.com/20130108055959/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130108060000id_/http://latinamericanewsbeat.com/robots.txt": {
+    "path": "latinamericanewsbeat.com/20130108060000/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130123025544id_/http://www.technologyreviewsonline.com/robots.txt": {
+    "path": "www.technologyreviewsonline.com/20130123025544/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/www.technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=www.technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20130123025545id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130123025545/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20130220010411id_/http://www.collectedmedias.com/robots.txt": {
+    "path": "www.collectedmedias.com/20130220010411/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130220010413id_/http://collectedmedias.com/robots.txt": {
+    "path": "collectedmedias.com/20130220010413/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130221011119id_/http://www.technologyreviewsonline.com/robots.txt": {
+    "path": "www.technologyreviewsonline.com/20130221011119/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/www.technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=www.technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20130221011120id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130221011120/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20130221163737id_/http://euronewsonline.net/robots.txt": {
+    "path": "euronewsonline.net/20130221163737/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130221163737id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20130221163737/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130222210117id_/http://www.financecentraltoday.com/robots.txt": {
+    "path": "www.financecentraltoday.com/20130222210117/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130222210118id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130222210118/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130222231657id_/http://www.the-tech-mind.com/robots.txt": {
+    "path": "www.the-tech-mind.com/20130222231657/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130222231658id_/http://the-tech-mind.com/robots.txt": {
+    "path": "the-tech-mind.com/20130222231658/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130226024810id_/http://www.technologyreviewsonline.com/robots.txt": {
+    "path": "www.technologyreviewsonline.com/20130226024810/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/www.technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=www.technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20130226024811id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130226024811/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20130306182841id_/http://www.telecom-headlines.com/robots.txt": {
+    "path": "www.telecom-headlines.com/20130306182841/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130306182842id_/http://telecom-headlines.com/robots.txt": {
+    "path": "telecom-headlines.com/20130306182842/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130309172344id_/http://www.technologyreviewsonline.com/robots.txt": {
+    "path": "www.technologyreviewsonline.com/20130309172344/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/www.technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=www.technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20130309172345id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130309172345/robots.txt",
+    "http_status": 301,
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic"
+  },
+  "https://web.archive.org/web/20130403203136id_/http://www.worldnewscenter.net/robots.txt": {
+    "path": "www.worldnewscenter.net/20130403203136/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130403203137id_/http://worldnewscenter.net/robots.txt": {
+    "path": "worldnewscenter.net/20130403203137/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130504120554id_/http://www.mynepalnews.com/robots.txt": {
+    "path": "www.mynepalnews.com/20130504120554/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130504120555id_/http://mynepalnews.com/robots.txt": {
+    "path": "mynepalnews.com/20130504120555/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130506060627id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20130506060627/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130506060628id_/http://bailsnboots.com/robots.txt": {
+    "path": "bailsnboots.com/20130506060628/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130514163012id_/http://collectedmedias.com/robots.txt": {
+    "path": "collectedmedias.com/20130514163012/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130514163012id_/http://www.collectedmedias.com/robots.txt": {
+    "path": "www.collectedmedias.com/20130514163012/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130515015127id_/http://euronewsonline.net/robots.txt": {
+    "path": "euronewsonline.net/20130515015127/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130515015127id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20130515015127/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130518100033id_/http://www.technologyreviewsonline.com/robots.txt": {
+    "path": "www.technologyreviewsonline.com/20130518100033/robots.txt",
+    "http_status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains"
+  },
+  "https://web.archive.org/web/20130518100034id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130518100034/robots.txt",
+    "http_status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains"
+  },
+  "https://web.archive.org/web/20130518101220id_/http://bailsnboots.com/robots.txt": {
+    "path": "bailsnboots.com/20130518101220/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130529145031id_/http://euronewsonline.net/robots.txt": {
+    "path": "euronewsonline.net/20130529145031/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130530055714id_/http://collectedmedias.com/robots.txt": {
+    "path": "collectedmedias.com/20130530055714/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130530201232id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130530201232/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130602152114id_/http://mideasttoday.net/xecrc/skfd.php?xj=507139": {
+    "path": "mideasttoday.net/20130602152114/xecrc/skfd.php?xj=507139",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130602173313id_/http://mideasttoday.net/xecrc/skfd.php?xj=544312": {
+    "path": "mideasttoday.net/20130602173313/xecrc/skfd.php?xj=544312",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130603082938id_/http://mideasttoday.net/xecrc/skfd.php?xj=301971": {
+    "path": "mideasttoday.net/20130603082938/xecrc/skfd.php?xj=301971",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130604032827id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20130604032827/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130604094830id_/http://hassannews.net/": {
+    "http_status": 301,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130606142739id_/http://hollywoodscreen.net/robots.txt": {
+    "path": "hollywoodscreen.net/20130606142739/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20130609023851id_/http://geo-strat.com/robots.txt": {
     "http_status": 302,
@@ -1263,6 +3250,101 @@
     "http_status": 302,
     "status": "missing"
   },
+  "https://web.archive.org/web/20130614122400id_/http://newsperk.com/robots.txt": {
+    "path": "newsperk.com/20130614122400/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20130615124744id_/http://mynepalnews.com/robots.txt": {
+    "path": "mynepalnews.com/20130615124744/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130617163352id_/http://shadesofnews.com/robots.txt": {
+    "path": "shadesofnews.com/20130617163352/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130618123611id_/http://mynepalnews.com/robots.txt": {
+    "path": "mynepalnews.com/20130618123611/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130618123612id_/http://www.mynepalnews.com/robots.txt": {
+    "path": "www.mynepalnews.com/20130618123612/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130624001150id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130624001150/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130624001150id_/http://www.financecentraltoday.com/robots.txt": {
+    "path": "www.financecentraltoday.com/20130624001150/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130625003458id_/http://the-cricketer-online.com/robots.txt": {
+    "path": "the-cricketer-online.com/20130625003458/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130628145410id_/http://collectedmedias.com/robots.txt": {
+    "path": "collectedmedias.com/20130628145410/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130628145410id_/http://www.collectedmedias.com/robots.txt": {
+    "path": "www.collectedmedias.com/20130628145410/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130628221302id_/http://bailsnboots.com/robots.txt": {
+    "path": "bailsnboots.com/20130628221302/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130628221303id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20130628221303/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130629222720id_/http://euronewsonline.net/robots.txt": {
+    "path": "euronewsonline.net/20130629222720/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130629222721id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20130629222721/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130711034632id_/http://worldnewscenter.net/robots.txt": {
+    "path": "worldnewscenter.net/20130711034632/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130711034635id_/http://www.worldnewscenter.net/robots.txt": {
+    "path": "www.worldnewscenter.net/20130711034635/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130712103045id_/http://bailsnboots.com/robots.txt": {
+    "path": "bailsnboots.com/20130712103045/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130712103046id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20130712103046/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130712200930id_/http://euronewsonline.net/robots.txt": {
+    "path": "euronewsonline.net/20130712200930/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
   "https://web.archive.org/web/20130713224951id_/http://screencentral.info/": {
     "status": "petabox"
   },
@@ -1272,6 +3354,11 @@
   "https://web.archive.org/web/20130714231117id_/http://greek-news.info/": {
     "status": "petabox"
   },
+  "https://web.archive.org/web/20130717182724id_/http://worldnewscenter.net/robots.txt": {
+    "path": "worldnewscenter.net/20130717182724/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20130717191358id_/http://geo-strat.com/robots.txt": {
     "http_status": 302,
     "status": "missing"
@@ -1280,6 +3367,16 @@
     "http_status": 302,
     "status": "missing"
   },
+  "https://web.archive.org/web/20130717191409id_/http://www.geo-strat.net/geo-strat.css": {
+    "path": "www.geo-strat.net/20130717191409/geo-strat.css",
+    "http_status": 404,
+    "content_type": "text/html; charset=UTF-8"
+  },
+  "https://web.archive.org/web/20130717191409id_/http://www.geo-strat.net/servlet/international": {
+    "path": "www.geo-strat.net/20130717191409/servlet/international/index.html",
+    "http_status": 404,
+    "content_type": "text/html; charset=UTF-8"
+  },
   "https://web.archive.org/web/20130717191415id_/http://geo-strat.com/news.php": {
     "http_status": 302,
     "status": "missing"
@@ -1287,6 +3384,107 @@
   "https://web.archive.org/web/20130717191806id_/http://www.geo-strat.com/news.php": {
     "http_status": 302,
     "status": "missing"
+  },
+  "https://web.archive.org/web/20130719184209id_/http://worldnewsnetworking.com/robots.txt": {
+    "path": "worldnewsnetworking.com/20130719184209/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130720193822id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130720193822/robots.txt",
+    "http_status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains"
+  },
+  "https://web.archive.org/web/20130720193826id_/http://technologyreviewsonline.com/": {
+    "path": "technologyreviewsonline.com/20130720193826/index.html",
+    "http_status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains"
+  },
+  "https://web.archive.org/web/20130721035659id_/http://telecom-headlines.com/robots.txt": {
+    "path": "telecom-headlines.com/20130721035659/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130721150056id_/http://euronewsonline.net/robots.txt": {
+    "path": "euronewsonline.net/20130721150056/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130721150056id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20130721150056/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130721230247id_/http://www.technologyreviewsonline.com/robots.txt": {
+    "path": "www.technologyreviewsonline.com/20130721230247/robots.txt",
+    "http_status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains"
+  },
+  "https://web.archive.org/web/20130721230248id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130721230248/robots.txt",
+    "http_status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains"
+  },
+  "https://web.archive.org/web/20130722024229id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130722024229/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130722024230id_/http://www.financecentraltoday.com/robots.txt": {
+    "path": "www.financecentraltoday.com/20130722024230/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130727185601id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130727185601/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130727193140id_/http://www.technologyreviewsonline.com/robots.txt": {
+    "path": "www.technologyreviewsonline.com/20130727193140/robots.txt",
+    "http_status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains"
+  },
+  "https://web.archive.org/web/20130727193141id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130727193141/robots.txt",
+    "http_status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains"
+  },
+  "https://web.archive.org/web/20130728185629id_/http://bailsnboots.com/robots.txt": {
+    "path": "bailsnboots.com/20130728185629/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130728191334id_/http://bailsnboots.com/robots.txt": {
+    "path": "bailsnboots.com/20130728191334/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130728193911id_/http://bailsnboots.com/robots.txt": {
+    "path": "bailsnboots.com/20130728193911/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130728193915id_/http://bailsnboots.com/favicon.ico": {
+    "path": "bailsnboots.com/20130728193915/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130731075512id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20130731075512/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130731075512id_/http://www.iranfootballsource.com/robots.txt": {
+    "path": "www.iranfootballsource.com/20130731075512/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20130801141836id_/http://geo-strat.com/robots.txt": {
     "http_status": 302,
@@ -1300,14 +3498,356 @@
     "status": "petabox",
     "statusNotes": "HTTP 200 replayed the page titled \u201cWelcome to the US Petabox\u201d."
   },
+  "https://web.archive.org/web/20130812083354id_/http://collectedmedias.com/robots.txt": {
+    "path": "collectedmedias.com/20130812083354/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130812083354id_/http://www.collectedmedias.com/robots.txt": {
+    "path": "www.collectedmedias.com/20130812083354/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130814202631id_/http://euronewsonline.net/robots.txt": {
+    "path": "euronewsonline.net/20130814202631/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130814202632id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20130814202632/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130818044706id_/http://bailsnboots.com/robots.txt": {
+    "path": "bailsnboots.com/20130818044706/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130818044707id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20130818044707/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130818135409id_/http://allworldstatistics.com/favicon.ico": {
+    "path": "allworldstatistics.com/20130818135409/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130820115455id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130820115455/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130820115456id_/http://www.financecentraltoday.com/robots.txt": {
+    "path": "www.financecentraltoday.com/20130820115456/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
   "https://web.archive.org/web/20130821121351id_/http://www.trip.round-trip-travel.com/robots.txt": {
     "status": "missing-http-404"
   },
   "https://web.archive.org/web/20130822184140id_/http://the-tech-mind.com/": {
     "status": "petabox"
   },
+  "https://web.archive.org/web/20130823153219id_/http://dailynewsandsports.com/a.a.class": {
+    "path": "dailynewsandsports.com/20130823153219/a.a.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130823225341id_/http://dailynewsandsports.com/favicon.ico": {
+    "path": "dailynewsandsports.com/20130823225341/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130825132110id_/http://the-cricketer-online.com/robots.txt": {
+    "path": "the-cricketer-online.com/20130825132110/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130825132111id_/http://www.the-cricketer-online.com/robots.txt": {
+    "path": "www.the-cricketer-online.com/20130825132111/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20130825201815id_/http://www.trip.round-trip-travel.com/robots.txt": {
     "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20130826003918id_/http://collectedmedias.com/robots.txt": {
+    "path": "collectedmedias.com/20130826003918/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130826003919id_/http://www.collectedmedias.com/robots.txt": {
+    "path": "www.collectedmedias.com/20130826003919/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130826010728id_/http://euronewsonline.net/robots.txt": {
+    "path": "euronewsonline.net/20130826010728/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130826010728id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20130826010728/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130826144300id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130826144300/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130826144302id_/http://www.financecentraltoday.com/robots.txt": {
+    "path": "www.financecentraltoday.com/20130826144302/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130828071409id_/http://euronewsonline.net/robots.txt": {
+    "path": "euronewsonline.net/20130828071409/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130828075202id_/http://euronewsonline.net/robots.txt": {
+    "path": "euronewsonline.net/20130828075202/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130828082101id_/http://euronewsonline.net/robots.txt": {
+    "path": "euronewsonline.net/20130828082101/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130828091905id_/http://euronewsonline.net/publication.applet.Media.class": {
+    "path": "euronewsonline.net/20130828091905/publication.applet.Media.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130830234503id_/http://collectedmedias.com/robots.txt": {
+    "path": "collectedmedias.com/20130830234503/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130830234504id_/http://www.collectedmedias.com/robots.txt": {
+    "path": "www.collectedmedias.com/20130830234504/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831213157id_/http://collectedmedias.com/robots.txt": {
+    "path": "collectedmedias.com/20130831213157/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831213202id_/http://collectedmedias.com/images/index_10.jpg": {
+    "path": "collectedmedias.com/20130831213202/images/index_10.jpg",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831213624id_/http://collectedmedias.com/latribune.php": {
+    "path": "collectedmedias.com/20130831213624/latribune.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831213723id_/http://collectedmedias.com/cyclisme.php": {
+    "path": "collectedmedias.com/20130831213723/cyclisme.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831214900id_/http://collectedmedias.com/robots.txt": {
+    "path": "collectedmedias.com/20130831214900/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831214904id_/http://collectedmedias.com/images/index_01.jpg": {
+    "path": "collectedmedias.com/20130831214904/images/index_01.jpg",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831215301id_/http://collectedmedias.com/international.php": {
+    "path": "collectedmedias.com/20130831215301/international.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831215443id_/http://collectedmedias.com/france.php": {
+    "path": "collectedmedias.com/20130831215443/france.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831220000id_/http://collectedmedias.com/style.css": {
+    "path": "collectedmedias.com/20130831220000/style.css",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831220710id_/http://collectedmedias.com/sports.php": {
+    "path": "collectedmedias.com/20130831220710/sports.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831220801id_/http://collectedmedias.com/economy.php": {
+    "path": "collectedmedias.com/20130831220801/economy.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831221510id_/http://collectedmedias.com/sante.php": {
+    "path": "collectedmedias.com/20130831221510/sante.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831221947id_/http://collectedmedias.com/robots.txt": {
+    "path": "collectedmedias.com/20130831221947/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831221951id_/http://collectedmedias.com/science.php": {
+    "path": "collectedmedias.com/20130831221951/science.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831222122id_/http://collectedmedias.com/auto_racing.php": {
+    "path": "collectedmedias.com/20130831222122/auto_racing.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831222852id_/http://collectedmedias.com/technology.php": {
+    "path": "collectedmedias.com/20130831222852/technology.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831223443id_/http://collectedmedias.com/images/index_03.jpg": {
+    "path": "collectedmedias.com/20130831223443/images/index_03.jpg",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831224317id_/http://collectedmedias.com/africa.php": {
+    "path": "collectedmedias.com/20130831224317/africa.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831224700id_/http://collectedmedias.com/favicon.ico": {
+    "path": "collectedmedias.com/20130831224700/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831225254id_/http://collectedmedias.com/europe.php": {
+    "path": "collectedmedias.com/20130831225254/europe.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831232127id_/http://collectedmedias.com/football.php": {
+    "path": "collectedmedias.com/20130831232127/football.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831232849id_/http://collectedmedias.com/rugby.php": {
+    "path": "collectedmedias.com/20130831232849/rugby.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130902184511id_/http://newsperk.com/robots.txt": {
+    "path": "newsperk.com/20130902184511/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20130902184513id_/http://www.newsperk.com/robots.txt": {
+    "path": "www.newsperk.com/20130902184513/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20130902210536id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130902210536/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130902222441id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130902222441/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130902224311id_/http://financecentraltoday.com/favicon.ico": {
+    "path": "financecentraltoday.com/20130902224311/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130902233615id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130902233615/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130902235125id_/http://financecentraltoday.com/report.display.Finance.class": {
+    "path": "financecentraltoday.com/20130902235125/report.display.Finance.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130904070332id_/http://shadesofnews.com/robots.txt": {
+    "path": "shadesofnews.com/20130904070332/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130910205301id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130910205301/robots.txt",
+    "http_status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains"
+  },
+  "https://web.archive.org/web/20130910205301id_/http://www.technologyreviewsonline.com/robots.txt": {
+    "path": "www.technologyreviewsonline.com/20130910205301/robots.txt",
+    "http_status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains"
+  },
+  "https://web.archive.org/web/20130918081859id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20130918081859/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130918082659id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20130918082659/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130918083313id_/http://iranfootballsource.com/favicon.ico": {
+    "path": "iranfootballsource.com/20130918083313/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130924182109id_/http://bailsnboots.com/robots.txt": {
+    "path": "bailsnboots.com/20130924182109/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130924182111id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20130924182111/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130927132750id_/http://collectedmedias.com/robots.txt": {
+    "path": "collectedmedias.com/20130927132750/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130927132751id_/http://www.collectedmedias.com/robots.txt": {
+    "path": "www.collectedmedias.com/20130927132751/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130930033821id_/http://hollywoodscreen.net/current.js": {
+    "path": "hollywoodscreen.net/20130930033821/current.js",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130930042910id_/http://hollywoodscreen.net/news.php": {
+    "path": "hollywoodscreen.net/20130930042910/news.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130930044049id_/http://hollywoodscreen.net/style.css": {
+    "path": "hollywoodscreen.net/20130930044049/style.css",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130930050053id_/http://hollywoodscreen.net/favicon.ico": {
+    "path": "hollywoodscreen.net/20130930050053/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20130930054635id_/https://geo-strat.com/robots.txt": {
     "path": "geo-strat.com/20130930054635/robots.txt",
@@ -1322,6 +3862,26 @@
     "http_status": 302,
     "status": "missing"
   },
+  "https://web.archive.org/web/20131008171005id_/http://collectedmedias.com/robots.txt": {
+    "path": "collectedmedias.com/20131008171005/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131008171006id_/http://www.collectedmedias.com/robots.txt": {
+    "path": "www.collectedmedias.com/20131008171006/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131013171206id_/http://collectedmedias.com/robots.txt": {
+    "path": "collectedmedias.com/20131013171206/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131013171207id_/http://www.collectedmedias.com/robots.txt": {
+    "path": "www.collectedmedias.com/20131013171207/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20131014071311id_/http://geo-strat.com/robots.txt": {
     "http_status": 302,
     "status": "missing"
@@ -1329,6 +3889,508 @@
   "https://web.archive.org/web/20131014071312id_/http://www.geo-strat.com/robots.txt": {
     "http_status": 302,
     "status": "missing"
+  },
+  "https://web.archive.org/web/20131016071551id_/http://newsperk.com/robots.txt": {
+    "path": "newsperk.com/20131016071551/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20131016080059id_/http://newsperk.com/robots.txt": {
+    "path": "newsperk.com/20131016080059/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20131016080447id_/http://mideasttoday.net/news.feed.News.class": {
+    "path": "mideasttoday.net/20131016080447/news.feed.News.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131016085828id_/http://mideasttoday.net/favicon.ico": {
+    "path": "mideasttoday.net/20131016085828/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131016091649id_/http://collectedmedias.com/robots.txt": {
+    "path": "collectedmedias.com/20131016091649/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131016091650id_/http://www.collectedmedias.com/robots.txt": {
+    "path": "www.collectedmedias.com/20131016091650/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131016135143id_/http://newsperk.com/robots.txt": {
+    "path": "newsperk.com/20131016135143/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20131016135144id_/http://www.newsperk.com/robots.txt": {
+    "path": "www.newsperk.com/20131016135144/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20131016163243id_/http://newsperk.com/favicon.ico": {
+    "path": "newsperk.com/20131016163243/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20131020033014id_/http://the-cricketer-online.com/robots.txt": {
+    "path": "the-cricketer-online.com/20131020033014/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131020033014id_/http://www.the-cricketer-online.com/robots.txt": {
+    "path": "www.the-cricketer-online.com/20131020033014/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131117064317id_/http://shadesofnews.com/images/arabic_21.jpg": {
+    "path": "shadesofnews.com/20131117064317/images/arabic_21.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117064423id_/http://shadesofnews.com/images/arabic_02.jpg": {
+    "path": "shadesofnews.com/20131117064423/images/arabic_02.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117064501id_/http://shadesofnews.com/images/arabic_05.jpg": {
+    "path": "shadesofnews.com/20131117064501/images/arabic_05.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117065515id_/http://shadesofnews.com/images/arabic_14.jpg": {
+    "path": "shadesofnews.com/20131117065515/images/arabic_14.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117065740id_/http://shadesofnews.com/images/arabic_13.jpg": {
+    "path": "shadesofnews.com/20131117065740/images/arabic_13.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117070232id_/http://shadesofnews.com/images/arabic_03.jpg": {
+    "path": "shadesofnews.com/20131117070232/images/arabic_03.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117070629id_/http://shadesofnews.com/images/arabic_04.jpg": {
+    "path": "shadesofnews.com/20131117070629/images/arabic_04.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117071248id_/http://shadesofnews.com/images/arabic_15.jpg": {
+    "path": "shadesofnews.com/20131117071248/images/arabic_15.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117071601id_/http://shadesofnews.com/news.css": {
+    "path": "shadesofnews.com/20131117071601/news.css",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117071726id_/http://shadesofnews.com/images/arabic_12.jpg": {
+    "path": "shadesofnews.com/20131117071726/images/arabic_12.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117094833id_/http://shadesofnews.com/images/arabic_18.jpg": {
+    "path": "shadesofnews.com/20131117094833/images/arabic_18.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117095654id_/http://shadesofnews.com/favicon.ico": {
+    "path": "shadesofnews.com/20131117095654/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117120940id_/http://shadesofnews.com/images/arabic_11.jpg": {
+    "path": "shadesofnews.com/20131117120940/images/arabic_11.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117131139id_/http://shadesofnews.com/images/arabic_16.jpg": {
+    "path": "shadesofnews.com/20131117131139/images/arabic_16.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117134600id_/http://shadesofnews.com/images/arabic_09.jpg": {
+    "path": "shadesofnews.com/20131117134600/images/arabic_09.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117165517id_/http://shadesofnews.com/crime.Business.class": {
+    "path": "shadesofnews.com/20131117165517/crime.Business.class",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117170419id_/http://shadesofnews.com/images/arabic_07.jpg": {
+    "path": "shadesofnews.com/20131117170419/images/arabic_07.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117174303id_/http://shadesofnews.com/sports.jar": {
+    "path": "shadesofnews.com/20131117174303/sports.jar",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117190738id_/http://shadesofnews.com/images/arabic_10.jpg": {
+    "path": "shadesofnews.com/20131117190738/images/arabic_10.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117202830id_/http://shadesofnews.com/images/arabic_17.jpg": {
+    "path": "shadesofnews.com/20131117202830/images/arabic_17.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131117232520id_/http://shadesofnews.com/images/arabic_06.jpg": {
+    "path": "shadesofnews.com/20131117232520/images/arabic_06.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131118011612id_/http://shadesofnews.com/images/arabic_22.jpg": {
+    "path": "shadesofnews.com/20131118011612/images/arabic_22.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131118024457id_/http://shadesofnews.com/images/arabic_08.jpg": {
+    "path": "shadesofnews.com/20131118024457/images/arabic_08.jpg",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131118091556id_/http://shadesofnews.com/rss-index8.php": {
+    "path": "shadesofnews.com/20131118091556/rss-index8.php",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131118105934id_/http://shadesofnews.com/rss-index6.php": {
+    "path": "shadesofnews.com/20131118105934/rss-index6.php",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131118113530id_/http://shadesofnews.com/rss-index1.php": {
+    "path": "shadesofnews.com/20131118113530/rss-index1.php",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131118122953id_/http://shadesofnews.com/business.php": {
+    "path": "shadesofnews.com/20131118122953/business.php",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131118164801id_/http://shadesofnews.com/rss-index7.php": {
+    "path": "shadesofnews.com/20131118164801/rss-index7.php",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131118185002id_/http://shadesofnews.com/rss-index9.php": {
+    "path": "shadesofnews.com/20131118185002/rss-index9.php",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131118211223id_/http://shadesofnews.com/rss-index11.php": {
+    "path": "shadesofnews.com/20131118211223/rss-index11.php",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131118232129id_/http://shadesofnews.com/rss-index3.php": {
+    "path": "shadesofnews.com/20131118232129/rss-index3.php",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131119064020id_/http://shadesofnews.com/rss-index5.php": {
+    "path": "shadesofnews.com/20131119064020/rss-index5.php",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131119081513id_/http://shadesofnews.com/tech.php": {
+    "path": "shadesofnews.com/20131119081513/tech.php",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131119100007id_/http://shadesofnews.com/sports.php": {
+    "path": "shadesofnews.com/20131119100007/sports.php",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131126100303id_/http://mideasttoday.net/xecrc/skfd.php?xj=507139": {
+    "path": "mideasttoday.net/20131126100303/xecrc/skfd.php?xj=507139",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131126100536id_/http://mideasttoday.net/xecrc/skfd.php?xj=544312": {
+    "path": "mideasttoday.net/20131126100536/xecrc/skfd.php?xj=544312",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131126100657id_/http://mideasttoday.net/xecrc/skfd.php?xj=233206": {
+    "path": "mideasttoday.net/20131126100657/xecrc/skfd.php?xj=233206",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131126100851id_/http://mideasttoday.net/xecrc/skfd.php?xj=301971": {
+    "path": "mideasttoday.net/20131126100851/xecrc/skfd.php?xj=301971",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131127031305id_/http://securelifesolutions.com/favicon.ico": {
+    "path": "securelifesolutions.com/20131127031305/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207070737id_/http://the-cricketer-online.com/rules.php": {
+    "path": "the-cricketer-online.com/20131207070737/rules.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207071020id_/http://the-cricketer-online.com/blog2.php": {
+    "path": "the-cricketer-online.com/20131207071020/blog2.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207071904id_/http://the-cricketer-online.com/content1.php": {
+    "path": "the-cricketer-online.com/20131207071904/content1.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207072935id_/http://the-cricketer-online.com/howtoplay.php": {
+    "path": "the-cricketer-online.com/20131207072935/howtoplay.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207073122id_/http://the-cricketer-online.com/intl_links.php": {
+    "path": "the-cricketer-online.com/20131207073122/intl_links.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207074656id_/http://the-cricketer-online.com/content4.php": {
+    "path": "the-cricketer-online.com/20131207074656/content4.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207074950id_/http://the-cricketer-online.com/content3.php": {
+    "path": "the-cricketer-online.com/20131207074950/content3.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207080042id_/http://the-cricketer-online.com/content2.php": {
+    "path": "the-cricketer-online.com/20131207080042/content2.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207080124id_/http://the-cricketer-online.com/forms.php": {
+    "path": "the-cricketer-online.com/20131207080124/forms.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207080936id_/http://the-cricketer-online.com/top_links.php": {
+    "path": "the-cricketer-online.com/20131207080936/top_links.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207081020id_/http://the-cricketer-online.com/blog1.php": {
+    "path": "the-cricketer-online.com/20131207081020/blog1.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207081111id_/http://the-cricketer-online.com/blogs.php": {
+    "path": "the-cricketer-online.com/20131207081111/blogs.php",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207081837id_/http://the-cricketer-online.com/cricket_ie6.css": {
+    "path": "the-cricketer-online.com/20131207081837/cricket_ie6.css",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207082024id_/http://the-cricketer-online.com/images/banner_03.jpg": {
+    "path": "the-cricketer-online.com/20131207082024/images/banner_03.jpg",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207082228id_/http://the-cricketer-online.com/images/banner_04.jpg": {
+    "path": "the-cricketer-online.com/20131207082228/images/banner_04.jpg",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207083017id_/http://the-cricketer-online.com/images/expresscricket.jpg": {
+    "path": "the-cricketer-online.com/20131207083017/images/expresscricket.jpg",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207083031id_/http://the-cricketer-online.com/cricket_styles.css": {
+    "path": "the-cricketer-online.com/20131207083031/cricket_styles.css",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207083409id_/http://the-cricketer-online.com/SpryAssets/xpath.js": {
+    "path": "the-cricketer-online.com/20131207083409/SpryAssets/xpath.js",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207083433id_/http://the-cricketer-online.com/images/y_india_cricket.gif": {
+    "path": "the-cricketer-online.com/20131207083433/images/y_india_cricket.gif",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207083959id_/http://the-cricketer-online.com/players.sports.cricket.playersApplet.class": {
+    "path": "the-cricketer-online.com/20131207083959/players.sports.cricket.playersApplet.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207084157id_/http://the-cricketer-online.com/SpryAssets/SpryData.js": {
+    "path": "the-cricketer-online.com/20131207084157/SpryAssets/SpryData.js",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207084231id_/http://the-cricketer-online.com/images/banner_02.jpg": {
+    "path": "the-cricketer-online.com/20131207084231/images/banner_02.jpg",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207084457id_/http://the-cricketer-online.com/images/banner_05.jpg": {
+    "path": "the-cricketer-online.com/20131207084457/images/banner_05.jpg",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207084626id_/http://the-cricketer-online.com/images/icc-logo-new_120.gif": {
+    "path": "the-cricketer-online.com/20131207084626/images/icc-logo-new_120.gif",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207084733id_/http://the-cricketer-online.com/images/aus_orgs_main.gif": {
+    "path": "the-cricketer-online.com/20131207084733/images/aus_orgs_main.gif",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207085347id_/http://the-cricketer-online.com/images/pr_facebook.jpg": {
+    "path": "the-cricketer-online.com/20131207085347/images/pr_facebook.jpg",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207085445id_/http://the-cricketer-online.com/images/logo.jpg": {
+    "path": "the-cricketer-online.com/20131207085445/images/logo.jpg",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207085636id_/http://the-cricketer-online.com/cricketer.jar": {
+    "path": "the-cricketer-online.com/20131207085636/cricketer.jar",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207090024id_/http://the-cricketer-online.com/favicon.ico": {
+    "path": "the-cricketer-online.com/20131207090024/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207090612id_/http://the-cricketer-online.com/images/banner_06.jpg": {
+    "path": "the-cricketer-online.com/20131207090612/images/banner_06.jpg",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207090626id_/http://the-cricketer-online.com/images/footer.jpg": {
+    "path": "the-cricketer-online.com/20131207090626/images/footer.jpg",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207090744id_/http://the-cricketer-online.com/images/banner_01.jpg": {
+    "path": "the-cricketer-online.com/20131207090744/images/banner_01.jpg",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207091753id_/http://the-cricketer-online.com/images/ECB_logo_04.gif": {
+    "path": "the-cricketer-online.com/20131207091753/images/ECB_logo_04.gif",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207092639id_/http://the-cricketer-online.com/js/ajaxtabs.js": {
+    "path": "the-cricketer-online.com/20131207092639/js/ajaxtabs.js",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131207190751id_/http://worldnewscenter.net/favicon.ico": {
+    "path": "worldnewscenter.net/20131207190751/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131209060002id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20131209060002/robots.txt",
+    "http_status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains"
+  },
+  "https://web.archive.org/web/20131209060005id_/http://technologyreviewsonline.com/favicon.ico": {
+    "path": "technologyreviewsonline.com/20131209060005/favicon.ico",
+    "http_status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains"
+  },
+  "https://web.archive.org/web/20131222222755id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20131222222755/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131222222854id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20131222222854/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131222222920id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20131222222920/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131222222924id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20131222222924/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131222223226id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20131222223226/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131222223259id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20131222223259/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131222223458id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20131222223458/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131222223636id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20131222223636/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131222223737id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20131222223737/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131222223756id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20131222223756/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131222223854id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20131222223854/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131222224017id_/http://iranfootballsource.com/robots.txt": {
+    "path": "iranfootballsource.com/20131222224017/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131222224020id_/http://iranfootballsource.com/images/menu8.gif": {
+    "path": "iranfootballsource.com/20131222224020/images/menu8.gif",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20131224091730id_/https://geo-strat.com/robots.txt": {
     "path": "geo-strat.com/20131224091730/robots.txt",

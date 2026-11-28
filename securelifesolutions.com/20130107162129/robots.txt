@@ -1,0 +1,214 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<title>Securelifesolutions</title>
+<link rel="stylesheet" type="text/css" href="/css/style.css" />
+<link rel="stylesheet" type="text/css" href="/css/main.css" />
+<link rel="stylesheet" type="text/css" href="/css/jquery-facebox/facebox.css" >
+<script src="/js/jquery.js"></script>
+<script src="http://code.jquery.com/jquery-1.7.1.min.js"></script>
+<script src="/js/js/bjqs-1.3.min.js"></script>
+<script type="text/javascript" src="/js/jquery.vticker-min.js"></script>
+
+<script src="/js/startstop-slider.js"></script>
+
+<script src="/js/common_function.js"></script>
+
+<script src="/js/function.js"></script>
+
+<script src="/js/script_tmt_validator.js"></script>
+
+<script charset="utf-8" id="jquery" src="/js/jquery-facebox/facebox.js"></script>
+
+
+<link rel="stylesheet" type="text/css" href="/css/bjqs.css" />
+
+<script>
+	var strRoot="/";
+	function displayError(formNode, validators){
+		 var errorHTML = "";
+		 for(var i=0;i<validators.length;i++){
+			errorHTML += "<li>" + validators[i].message + "</li>";
+		}
+		document.getElementById("tmterrorDisplay").style.display = "block";
+		document.getElementById("tmterrorDisplay").innerHTML = "<ul>" + errorHTML + "</ul>";
+	}
+</script>
+
+  <script class="secret-source">
+        jQuery(document).ready(function($) {
+
+          $('#banner-fade').bjqs({
+            height      : 285,
+            width       : 890,
+            responsive  : true
+          });
+
+        });
+   </script>
+</head>
+<body>
+<div class="topC3">
+ <div class="topC4">
+  <div class="container">
+    <div class="header">
+     
+           <div class="logo"><a href="/users/home"><img src="/images/logo1.png" /></a></div>
+      
+        <div class="TopMenu">
+          <ul>
+            <li class="contanct"><a href="/UserProfiles/contactUs">Contact</a></li>
+           
+	    		<li class="login"><a href="/users/login">Member Login</a></li>
+		 <li class="support"><a href="/UserProfiles/clientReg">Sign Up</a></li>
+	              </ul>
+        </div>
+     
+     
+<div id="dropdowncontainer">
+
+<div id="dropdown">
+
+<ul>
+
+<li  ><a href="/users/home">Home</a></li>
+<li ><a href="/Users/pages/about_us">About Us</a></li>
+<!--<li ><a href="/Users/pages/f.a.q">FAQ</a></li>-->
+<li ><a href="/UserProfiles/bussinessPlan">Business Plan</a></li>
+<!--<li><a href="">Earn with Us</a></li>-->
+	
+
+
+
+<li ><a href="/UserProfiles/clientReg">Sign Up</a></li>
+ 
+
+
+
+
+
+
+</ul>
+
+</div>
+
+</div>   
+      
+      
+    </div>
+	<div class="SubpageBanner">
+     
+		<div id="banner-fade">
+
+        <!-- start Basic Jquery Slider -->
+        <ul class="bjqs">
+          <li><img src="/img/slide3.jpg" title="Automatically generated caption"></li>
+          <li><img src="/img/slide2.jpg" title="Automatically generated caption"></li>
+          <li><img src="/img/slide1.jpg" title="Automatically generated caption"></li>
+        </ul>
+        <!-- end Basic jQuery Slider -->
+
+      </div>
+      <!-- End outer wrapper -->
+
+    </div>
+    <div class="services">
+      <div class="support2 small-features">Future Security</div>
+    </div>
+    <div class="services">
+      <div class="moneyback small-features">Time Freedom</div>
+    </div>
+    <div class="services">
+      <div class="uptime small-features">Money Freedom</div>
+    </div>
+    <div class="services">
+      <div class="builder small-features">Recognitions<br/>Marketing Training<!--<a href="/Users/pages/affiliate_marketing_training">Recognitions<br/>Marketing Training</a>--></div>
+    </div>
+    
+    <div class="clr"></div>
+
+    <div class="leftC">
+    
+      <h2>Not Found</h2>
+<p class="error">
+	<strong>Error: </strong>
+	The requested address <strong>'/robots.txt'</strong> was not found on this server.</p></div>
+	<div class="rightC">
+    
+        
+          <div class="RtSiderBox">
+        <div class="RtSiderBoxTop"></div>
+        <div class="RtSiderBoxC">
+          <div class="WhatsIncluded"><h1>Quick Navigation</h1>
+          <ul>
+
+	<!-- <p>You must login to access this page. These login details differ from your websites control panel username and password.</p> -->
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+	<tbody>
+			
+	</tbody></table>
+ <form id="frmUxserLogin" tmt:validate="true" method="post" action="/users/login"><fieldset style="display:none;"><input type="hidden" name="_method" value="POST" /></fieldset>    <table style="margin: 0 auto;" cellpadding="0" cellspacing="0" border="0" align="center" class="frame">
+    <tr>
+      <td><table border="0" align="center" cellpadding="10" cellspacing="0">
+          <tr>
+            <td width="150" align="right" class="fieldarea">Username:</td>
+            <td><div class="input text"><label for="UserUsername"></label><input name="data[User][username]" type="text" style="width:140px;" size="20" class="text_field textinput" maxlength="255" value="" id="UserUsername" /></div></td>
+          </tr>
+          <tr>
+            <td width="150" align="right" class="fieldarea">Password:</td>
+            <td><div class="input password"><label for="UserPassword"></label><input type="password" name="data[User][password]" style="width:140px;" size="20" class="text_field textinput" value="" id="UserPassword" /></div></td>
+          </tr>
+          <tr>
+            <td width="150" align="right" class="fieldarea"><input type="checkbox" name="rememberme" /></td>
+            <td>Remember Me</td>
+          </tr>
+          <tr>
+            <td width="150" align="right" class="fieldarea">&nbsp;</td>
+            <td><input type="submit" value="Login" /></td>
+          </tr>
+        </table></td>
+    </tr>
+  </table><br />
+</form><p align="center"><strong>Forgotten Your Password?</strong> <a href="/UserProfiles/forgotPassword">Request a Password Reset</a></p>	
+            </li>
+          </ul>
+          </div>
+        </div>
+      </div>
+    
+        
+    
+  <!--    <div class="RtSiderBox">
+        <div class="RtSiderBoxTop"></div>
+        <div class="RtSiderBoxC">
+          <div class="LiveSales">
+            <h2>Live Chat</h2>
+            <span class="SmallText">Speak with one of our live support reps!
+<a href="#" class="Style">Click Here &gt;&gt;</a></div>
+        </div>
+      </div> -->
+      
+      
+  
+      
+      
+      
+      <div class="RtSiderBox">
+        <div class="RtSiderBoxTop"></div>
+        <div class="RtSiderBoxC">
+          <div class="WhatsIncluded" style="text-align:justify;"><h1>Why Choose Us?</h1>								          </div>
+        </div>
+      </div>
+      
+            
+      
+    </div>    <div class="clr>"></div>
+    <div class="footer">	<!--<img src="/images/hs18-logo.png" style="padding-right: 30px;height: 42px;"/><img src="/images/inbeam.png" style="padding-right: 30px;height: 45px;"/><img src="/images/snapdeal-logo.png" style="padding-right: 30px;height: 45px;"/>--></div>
+    <div class="copyright">Copyright © 2012 Securelifesolutions -- All Rights Reserved. <a href="/Users/pages/privacy_policy">Privacy Policy</a> <a href="/Users/pages/terms_and_conditions">Terms Of Service</a> <a href="/Users/pages/acceptable_user_policy">Acceptable Usage Policy</a></div>
+  </div>
+ </div>
+</div>
+
+</body>
+</html>
