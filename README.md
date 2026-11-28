@@ -12,9 +12,9 @@ cd cia-2010-websites-dump
 ./download.sh
 ```
 
-`--tor 100` is optional and makes the downloads through 100 Tor exit nodes, which greatly speeds up the
-
-`--download-external-assets ../cia-2010-websites-dump-external` is optional. It parses downloaded files like HTML and then also downloads external resources used by the websites from the Wayback machine. One notable thing that this downloads are feed2js news feeds which many of the websites used and displayed prominently, and would look a bit broken without. We don't expect much insight to come from this, but it makes local reconstructions much nicer, just like the Wayback Machine is able to do itself. We maintain a download at: https://github.com/cirosantilli/cia-2010-websites-dump-external
+Inside [download.sh](download.sh):
+* `--tor 100` is optional and makes the downloads through 100 Tor exit nodes, which greatly speeds up the
+* `--download-external-assets ../cia-2010-websites-dump-external` is optional. It parses downloaded files like HTML and then also downloads external resources used by the websites from the Wayback machine. One notable thing that this downloads are feed2js news feeds which many of the websites used and displayed prominently, and would look a bit broken without. We don't expect much insight to come from this, but it makes local reconstructions much nicer, just like the Wayback Machine is able to do itself. We maintain a download at: https://github.com/cirosantilli/cia-2010-websites-dump-external
 
 The downloads can't be viewed nicely directly: viewing them requires a replay server which tries to pick the nearest timed archive of all dependencies of the page, e.g. .css, images, etc. This is exactly what the Wayback Machine does. A replay server compatible with this repo can be found at: https://github.com/cirosantilli/cirosantilli.github.io/blob/dev/bin/wayback-machine-replay-server and used as:
 

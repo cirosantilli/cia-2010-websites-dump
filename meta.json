@@ -129,6 +129,9 @@
   "https://web.archive.org/cdx/search/cdx?url=urouttahere.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=victoriafamanews.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20130823235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
   "https://web.archive.org/cdx/search/cdx?url=waronfilmonline.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
@@ -1013,6 +1016,16 @@
     "status": "failed-invalid-gzip",
     "statusNotes": "HTTP 200 advertised gzip and returned 2,321 bytes of plain HTML ending mid-page. The bytes differ from the CDX digest."
   },
+  "https://web.archive.org/web/20110128180307id_/http://24hoursprimenews.com/favicon.ico": {
+    "path": "24hoursprimenews.com/20110128180307/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110128180429id_/http://24hoursprimenews.com/latest.News.class": {
+    "path": "24hoursprimenews.com/20110128180429/latest.News.class",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110201213215id_/http://insightnewsnow.com/files/images/05.jpg": {
     "status": "recovered-im_",
     "statusNotes": "id_ returned HTTP 404. The im_ replay for this timestamp matched CDX SHA-1 6KPV4T25I2SHKNHKBZ4MV74TJMH4S6QC."
@@ -1041,12 +1054,24 @@
     "status": "recovered-identical-capture",
     "statusNotes": "Copied from sumerjaseahora.com/20120607062812/buceo.html. Both captures have CDX SHA-1 NLSXQOYN223AAJ5ZBDDZLWN2ZGH33GF6."
   },
+  "https://web.archive.org/web/20130713224951id_/http://screencentral.info/": {
+    "status": "petabox"
+  },
+  "https://web.archive.org/web/20130714030344id_/http://newsforthetech.com/": {
+    "status": "petabox"
+  },
+  "https://web.archive.org/web/20130714231117id_/http://greek-news.info/": {
+    "status": "petabox"
+  },
   "https://web.archive.org/web/20130810131440id_/http://www.vejaaeuropa.com/": {
     "status": "petabox",
     "statusNotes": "HTTP 200 replayed the page titled \u201cWelcome to the US Petabox\u201d."
   },
   "https://web.archive.org/web/20130821121351id_/http://www.trip.round-trip-travel.com/robots.txt": {
     "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20130822184140id_/http://the-tech-mind.com/": {
+    "status": "petabox"
   },
   "https://web.archive.org/web/20130825201815id_/http://www.trip.round-trip-travel.com/robots.txt": {
     "status": "missing-http-404"
