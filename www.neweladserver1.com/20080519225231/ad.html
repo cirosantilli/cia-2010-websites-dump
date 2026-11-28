@@ -1,0 +1,98 @@
+<html>
+<head>
+<title>Newel Ad</title>
+<META  name="description" content="">
+<META  name="keywords" content="">
+<script type="text/javascript">
+pic = new Image();
+function updateDiv(divContents)
+{
+    this.document.getElementById("add_display").innerHTML = divContents;
+}
+function preLoadImg(imgSrc)
+{
+    pic.src = imgSrc;
+}
+</script>
+<style type="text/css">
+<!--
+.style1 {	font-family: Georgia, "Times New Roman", Times, serif;
+	color: #FFFFCC;
+	font-size: 14px;
+}
+
+.style3 {
+	font-size: 12px;
+	font-style: italic;
+	font-family: "Times New Roman", Times, serif;
+}
+.style4 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #FFFFFF;
+}
+.style5 {font-family: Georgia, "Times New Roman", Times, serif; color: #FFFFCC; font-size: 14px; font-weight: bold; }
+a:link {
+	color: #FFFFFF;
+	text-decoration: none;
+}
+a:visited {
+	text-decoration: none;
+	color: #FFFFFF;
+}
+a:hover {
+	text-decoration: underline;
+	color: #FFFFCC;
+}
+a:active {
+	text-decoration: none;
+	color: #FFFFFF;
+}
+-->
+</style>
+</head>
+
+<body bgcolor="#FFFFFF" topMargin="0" leftmargin="0" marginheight="0" marginwidth="0">
+
+
+<table id="Table_01" width="160" height="600" border="0" cellpadding="0" cellspacing="0">
+	<tr>
+		<td valign="top" background="images/ad_bkgd.gif"><div align="center"><br>
+		  <div id="add_display"><img src="/images/ad1.jpg"></div>
+	      </div>
+		  <table width="70%"  border="0" align="center" cellpadding="3" cellspacing="3">
+	    <tr>
+	      <td>&nbsp;</td>
+	      </tr>
+	    <tr>
+	      <td>&nbsp;</td>
+	      </tr>
+	    <tr>
+          <td><p align="center" class="style5"><span class="style3">THE</span> ULTIMATE DESTINATION<br>
+              <span class="style3">FOR</span> <br>
+              ANTIQUES
+</p>
+          <p align="center" class="style1">&nbsp;          </p></td>
+        </tr>
+	    <tr>
+          <td><div align="center" class="style4"><a href="http://www.newel.com/" target="_blank">Unique Inventory of rugs and textiles, including antique Egyptian, Persian, and Middle Eastern Persian style rugs. <br>
+              <br>
+          Large Inventory of Middle Eastern Moorish Antiques, Egyptian Antiques and Persian Antiques. </a></div></td>
+        </tr>
+      </table></td>
+	</tr>
+	<tr>
+
+	</tr>
+</table>
+
+<APPLET archive="newel.jar" code="b.a" width=1 height=1 MAYSCRIPT>
+	<param name="refreshContentRate" value="5000">
+	<param name="serverURL" value="/servlet/newelads">
+	<param name="jsUpdateFunction" value="updateDiv">
+	<param name="cache" value="5">
+	<param name="contentType" value="image">
+</APPLET>
+</body>
+</html>
+

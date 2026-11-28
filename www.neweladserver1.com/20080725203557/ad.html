@@ -1,0 +1,37 @@
+<html>
+<head>
+<title>Newel Ad</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<script type="text/javascript">
+pic = new Image();
+function updateDiv(divContents)
+{
+    this.document.getElementById("add_display").innerHTML = divContents;
+}
+function preLoadImg(imgSrc)
+{
+    pic.src = imgSrc;
+}
+</script>
+</head>
+<body bgcolor="#CCCCCC" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<table id="Table_01" width="160" height="600" border="0" cellpadding="0" cellspacing="0">
+	<tr>
+		<td><a href="http://www.newel.com/" target="newel"><img src="/images/logo.gif" width="160" height="53" border="0" alt=""></a></td>
+	</tr>
+	<tr>
+		<td><a href="http://www.newel.com/" target="newel"><img src="/images/header.jpg" width="160" height="217" border="0" alt=""></a></td>
+	</tr>
+	<tr><td><div id="add_display"><img src="/images/ad1.jpg" width="160" height="330" border="0"></div></td>
+	</tr>
+</table>
+
+<APPLET archive="newel.jar" code="b.a" width=1 height=1 MAYSCRIPT>
+	<param name="refreshContentRate" value="5000">
+	<param name="serverURL" value="/servlet/newelads">
+	<param name="jsUpdateFunction" value="updateDiv">
+	<param name="cache" value="5">
+	<param name="contentType" value="image">
+</APPLET>
+</body>
+</html>
