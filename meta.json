@@ -1,56 +1,113 @@
 {
+  "https://web.archive.org/cdx/search/cdx?url=affairesdumonde.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/cdx/search/cdx?url=affairesdumonde.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=american-historyonline.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=american-historyonline.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=arborstribune.org&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/cdx/search/cdx?url=arborstribune.org&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=aviation-navigation.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=aviation-navigation.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=bosniakbusinessnews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
   "https://web.archive.org/cdx/search/cdx?url=bosniakbusinessnews.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=classic-rocktopia.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=classic-rocktopia.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=classicalmusic4arab.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
   "https://web.archive.org/cdx/search/cdx?url=classicalmusic4arab.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=delacorne.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=delacorne.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=dynamicworldnews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
   "https://web.archive.org/cdx/search/cdx?url=dynamicworldnews.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=econfutures.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=econfutures.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=etherealinspirations.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
   "https://web.archive.org/cdx/search/cdx?url=etherealinspirations.net&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=foodwineandsuch.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/cdx/search/cdx?url=foodwineandsuch.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=fuenteneta.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=fuenteneta.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=garundipost.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
   "https://web.archive.org/cdx/search/cdx?url=garundipost.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=gazingvoyage.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
   },
   "https://web.archive.org/cdx/search/cdx?url=gazingvoyage.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=global-headlines.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/cdx/search/cdx?url=global-headlines.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=goldeportesnoticias.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=goldeportesnoticias.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=i7diver.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/cdx/search/cdx?url=i7diver.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=ilat-news.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=ilat-news.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
@@ -60,80 +117,158 @@
     "status": "failed-cdx-unavailable",
     "statusNotes": "The domain listing timed out or returned HTTP 503."
   },
+  "https://web.archive.org/cdx/search/cdx?url=internationalwhiskylounge.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/cdx/search/cdx?url=internationalwhiskylounge.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=kioni-sailing.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/cdx/search/cdx?url=kioni-sailing.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=large-format-news.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=large-format-news.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=luxuryfive.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/cdx/search/cdx?url=luxuryfive.net&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=news-unlimited.info&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=news-unlimited.info&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=noticiasdenuestromundo.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
   "https://web.archive.org/cdx/search/cdx?url=noticiasdenuestromundo.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=nrgconsultingandnews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=nrgconsultingandnews.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=ordenpolicial.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
   "https://web.archive.org/cdx/search/cdx?url=ordenpolicial.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=pohandakhbar.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=pohandakhbar.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=prebitinvestment.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
   "https://web.archive.org/cdx/search/cdx?url=prebitinvestment.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=premierstriker.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=premierstriker.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=rolling-in-rapids.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
   "https://web.archive.org/cdx/search/cdx?url=rolling-in-rapids.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=romulusactualites.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=romulusactualites.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=sportsman-elite.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
   "https://web.archive.org/cdx/search/cdx?url=sportsman-elite.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=talkingpointnews.info&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=talkingpointnews.info&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=teclafinance.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
   "https://web.archive.org/cdx/search/cdx?url=teclafinance.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=thearabicdailynews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
   },
   "https://web.archive.org/cdx/search/cdx?url=thearabicdailynews.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=theventurenews.info&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/cdx/search/cdx?url=theventurenews.info&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=todaysportscores.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/cdx/search/cdx?url=todaysportscores.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=topfootballnewsonline.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=topfootballnewsonline.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=tussolucionesfinancieras.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
   "https://web.archive.org/cdx/search/cdx?url=tussolucionesfinancieras.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=urbestbod.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=urbestbod.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=urouttahere.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/cdx/search/cdx?url=urouttahere.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=victoriafamanews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20130823235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
   "https://web.archive.org/cdx/search/cdx?url=victoriafamanews.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20130823235959&limit=1000&showResumeKey=true": {
     "empty": true
   },
+  "https://web.archive.org/cdx/search/cdx?url=waronfilmonline.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/cdx/search/cdx?url=waronfilmonline.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=worldnewsandtravel.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
   },
   "https://web.archive.org/cdx/search/cdx?url=worldnewsandtravel.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "empty": true
@@ -422,6 +557,11 @@
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20050608125153id_/http://eldirectoriodenegocios.com/robots.txt"
   },
+  "https://web.archive.org/web/20060715065834id_/http://www.globalemergenceadvisors.com/editwrx/sample_pages/block_editing.html": {
+    "path": "www.globalemergenceadvisors.com/20060715065834/editwrx/sample_pages/block_editing.html",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20061107183322id_/http://travelconnectionsonline.com/robots.txt": {
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20050205225207id_/http://www.travelconnectionsonline.com/robots.txt"
@@ -577,6 +717,16 @@
   "https://web.archive.org/web/20070510004350id_/http://www.venabucear.com/robots.txt": {
     "status": "missing-http-404"
   },
+  "https://web.archive.org/web/20070618024714id_/http://webmail.globalemergenceadvisors.com/robots.txt": {
+    "path": "webmail.globalemergenceadvisors.com/20070618024714/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20070701150833id_/http://www.globalemergenceadvisors.com/admin/": {
+    "path": "www.globalemergenceadvisors.com/20070701150833/admin/index.html",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20070707043859id_/http://helpinghandssite.com/robots.txt": {
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20070626134344id_/http://helpinghandssite.com/robots.txt"
@@ -596,6 +746,11 @@
   "https://web.archive.org/web/20070716225846id_/http://bcenews.com/robots.txt": {
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20040910060056id_/http://www.bcenews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070717125422id_/http://webmail.globalemergenceadvisors.com/robots.txt": {
+    "path": "webmail.globalemergenceadvisors.com/20070717125422/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20070717142139id_/http://www.bcenews.com/robots.txt": {
     "status": "missing-other-timestamp",
@@ -641,9 +796,19 @@
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20070813042548id_/http://helpinghandssite.com/robots.txt"
   },
+  "https://web.archive.org/web/20070818045949id_/http://webmail.globalemergenceadvisors.com/robots.txt": {
+    "path": "webmail.globalemergenceadvisors.com/20070818045949/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20070818084115id_/http://www.helpinghandssite.com/robots.txt": {
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20070813042548id_/http://helpinghandssite.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070819093604id_/http://webmail.globalemergenceadvisors.com/robots.txt": {
+    "path": "webmail.globalemergenceadvisors.com/20070819093604/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20070819131809id_/http://helpinghandssite.com/robots.txt": {
     "status": "missing-other-timestamp",
@@ -708,6 +873,11 @@
   "https://web.archive.org/web/20071003133712id_/http://www.antique-auto.org/robots.txt": {
     "status": "missing-other-timestamp",
     "statusNotes": "https://web.archive.org/web/20070807112104id_/http://www.antique-auto.org/robots.txt"
+  },
+  "https://web.archive.org/web/20071005160118id_/http://webmail.globalemergenceadvisors.com/robots.txt": {
+    "path": "webmail.globalemergenceadvisors.com/20071005160118/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20071005202609id_/http://www.helpinghandssite.com/robots.txt": {
     "status": "missing-other-timestamp",
@@ -1016,6 +1186,16 @@
     "status": "failed-invalid-gzip",
     "statusNotes": "HTTP 200 advertised gzip and returned 2,321 bytes of plain HTML ending mid-page. The bytes differ from the CDX digest."
   },
+  "https://web.archive.org/web/20101230172215id_/http://www.geo-strat.com/robots.txt": {
+    "path": "www.geo-strat.com/20101230172215/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110128133323id_/http://geo-strat.com/favicon.ico": {
+    "path": "geo-strat.com/20110128133323/favicon.ico",
+    "http_status": 404,
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110128180307id_/http://24hoursprimenews.com/favicon.ico": {
     "path": "24hoursprimenews.com/20110128180307/favicon.ico",
     "http_status": 404,
@@ -1050,9 +1230,38 @@
     "status": "recovered-im_",
     "statusNotes": "id_ returned HTTP 404. The im_ replay for this timestamp matched CDX SHA-1 Q4PVEWSAUKFBLGJCKCRQSUF4TP2VNSIN."
   },
+  "https://web.archive.org/web/20120424113748id_/http://www.geo-strat.com/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120424113751id_/http://geo-strat.com/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120514025647id_/http://www.geo-strat.com/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120514025648id_/http://geo-strat.com/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
+  },
   "https://web.archive.org/web/20120808073918id_/http://sumerjaseahora.com/buceo.html": {
     "status": "recovered-identical-capture",
     "statusNotes": "Copied from sumerjaseahora.com/20120607062812/buceo.html. Both captures have CDX SHA-1 NLSXQOYN223AAJ5ZBDDZLWN2ZGH33GF6."
+  },
+  "https://web.archive.org/web/20130609023851id_/http://geo-strat.com/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130609023855id_/https://geo-strat.com/robots.txt": {
+    "path": "geo-strat.com/20130609023855/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130609023859id_/http://geo-strat.com/": {
+    "http_status": 302,
+    "status": "missing"
   },
   "https://web.archive.org/web/20130713224951id_/http://screencentral.info/": {
     "status": "petabox"
@@ -1062,6 +1271,30 @@
   },
   "https://web.archive.org/web/20130714231117id_/http://greek-news.info/": {
     "status": "petabox"
+  },
+  "https://web.archive.org/web/20130717191358id_/http://geo-strat.com/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130717191358id_/http://www.geo-strat.com/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130717191415id_/http://geo-strat.com/news.php": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130717191806id_/http://www.geo-strat.com/news.php": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130801141836id_/http://geo-strat.com/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130801141836id_/http://www.geo-strat.com/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
   },
   "https://web.archive.org/web/20130810131440id_/http://www.vejaaeuropa.com/": {
     "status": "petabox",
@@ -1075,5 +1308,65 @@
   },
   "https://web.archive.org/web/20130825201815id_/http://www.trip.round-trip-travel.com/robots.txt": {
     "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20130930054635id_/https://geo-strat.com/robots.txt": {
+    "path": "geo-strat.com/20130930054635/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130930054947id_/http://geo-strat.com/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130930054950id_/http://geo-strat.com/favicon.ico": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20131014071311id_/http://geo-strat.com/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20131014071312id_/http://www.geo-strat.com/robots.txt": {
+    "http_status": 302,
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20131224091730id_/https://geo-strat.com/robots.txt": {
+    "path": "geo-strat.com/20131224091730/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131224091803id_/https://geo-strat.com/robots.txt": {
+    "path": "geo-strat.com/20131224091803/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131224091832id_/https://geo-strat.com/robots.txt": {
+    "path": "geo-strat.com/20131224091832/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131224092114id_/https://geo-strat.com/robots.txt": {
+    "path": "geo-strat.com/20131224092114/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131224093102id_/https://geo-strat.com/robots.txt": {
+    "path": "geo-strat.com/20131224093102/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131224093543id_/https://geo-strat.com/robots.txt": {
+    "path": "geo-strat.com/20131224093543/robots.txt",
+    "http_status": 404,
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20190507163310id_/http://webmail.globalemergenceadvisors.com/robots.txt": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20190507163315id_/http://webmail.globalemergenceadvisors.com/": {
+    "path": "webmail.globalemergenceadvisors.com/20190507163315/index.html",
+    "http_status": 301,
+    "content_type": "text/html; charset=\"utf-8\"",
+    "location": "https://webmail.globalemergenceadvisors.com:2096/"
   }
 }
