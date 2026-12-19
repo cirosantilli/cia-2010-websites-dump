@@ -1,0 +1,79 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=businessexchangetoday.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20041231004532id_/http://businessexchangetoday.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20120304230551id_/http://businessexchangetoday.com/robots.txt"
+  },
+  "https://web.archive.org/web/20050626120825id_/http://businessexchangetoday.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20120304230551id_/http://businessexchangetoday.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110128095141id_/http://businessexchangetoday.com/": {
+    "path": "businessexchangetoday.com/20110128095141/index.html"
+  },
+  "https://web.archive.org/web/20110128095144id_/http://businessexchangetoday.com/textiles.html": {
+    "path": "businessexchangetoday.com/20110128095144/textiles.html"
+  },
+  "https://web.archive.org/web/20110128095147id_/http://businessexchangetoday.com/business_links.html": {
+    "path": "businessexchangetoday.com/20110128095147/business_links.html"
+  },
+  "https://web.archive.org/web/20110128095151id_/http://businessexchangetoday.com/feeds.html": {
+    "path": "businessexchangetoday.com/20110128095151/feeds.html"
+  },
+  "https://web.archive.org/web/20110128095157id_/http://businessexchangetoday.com/style.css": {
+    "path": "businessexchangetoday.com/20110128095157/style.css"
+  },
+  "https://web.archive.org/web/20110128095200id_/http://businessexchangetoday.com/images/title.jpg": {
+    "path": "businessexchangetoday.com/20110128095200/images/title.jpg"
+  },
+  "https://web.archive.org/web/20130530093306id_/http://businessexchangetoday.com/": {
+    "path": "businessexchangetoday.com/20130530093306/index.html"
+  },
+  "https://web.archive.org/web/20130904033549id_/http://businessexchangetoday.com/business.php": {
+    "path": "businessexchangetoday.com/20130904033549/business.php"
+  },
+  "https://web.archive.org/web/20130904034014id_/http://businessexchangetoday.com/textiles.php": {
+    "path": "businessexchangetoday.com/20130904034014/textiles.php"
+  },
+  "https://web.archive.org/web/20130904034404id_/http://businessexchangetoday.com/finance.php": {
+    "path": "businessexchangetoday.com/20130904034404/finance.php"
+  },
+  "https://web.archive.org/web/20130904034937id_/http://businessexchangetoday.com/africanews.php": {
+    "path": "businessexchangetoday.com/20130904034937/africanews.php"
+  },
+  "https://web.archive.org/web/20130904171917id_/http://businessexchangetoday.com/asianews.php": {
+    "path": "businessexchangetoday.com/20130904171917/asianews.php"
+  },
+  "https://web.archive.org/web/20130904174523id_/http://businessexchangetoday.com/ecommerce.php": {
+    "path": "businessexchangetoday.com/20130904174523/ecommerce.php"
+  },
+  "https://web.archive.org/web/20130904182739id_/http://businessexchangetoday.com/chemicals.php": {
+    "path": "businessexchangetoday.com/20130904182739/chemicals.php"
+  },
+  "https://web.archive.org/web/20130904182853id_/http://businessexchangetoday.com/em.php": {
+    "path": "businessexchangetoday.com/20130904182853/em.php"
+  },
+  "https://web.archive.org/web/20130904182857id_/http://businessexchangetoday.com/travel.php": {
+    "path": "businessexchangetoday.com/20130904182857/travel.php"
+  },
+  "https://web.archive.org/web/20130904183325id_/http://businessexchangetoday.com/global.php": {
+    "path": "businessexchangetoday.com/20130904183325/global.php"
+  },
+  "https://web.archive.org/web/20130904183550id_/http://businessexchangetoday.com/breakingnews.php": {
+    "path": "businessexchangetoday.com/20130904183550/breakingnews.php"
+  },
+  "https://web.archive.org/web/20130904203810id_/http://businessexchangetoday.com/food.php": {
+    "path": "businessexchangetoday.com/20130904203810/food.php"
+  },
+  "https://web.archive.org/web/20130904204952id_/http://businessexchangetoday.com/business_resources.php": {
+    "path": "businessexchangetoday.com/20130904204952/business_resources.php"
+  },
+  "https://web.archive.org/web/20130904222301id_/http://businessexchangetoday.com/intbus.php": {
+    "path": "businessexchangetoday.com/20130904222301/intbus.php"
+  },
+  "https://web.archive.org/web/20130905002621id_/http://businessexchangetoday.com/style.css": {
+    "path": "businessexchangetoday.com/20130905002621/style.css"
+  }
+}

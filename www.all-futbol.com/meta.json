@@ -1,0 +1,50 @@
+{
+  "https://web.archive.org/web/20111009035259id_/http://www.all-futbol.com/robots.txt": {
+    "path": "www.all-futbol.com/20111009035259/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Sun, 09 Oct 2011 03:53:10 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120223002937id_/http://www.all-futbol.com/robots.txt": {
+    "path": "www.all-futbol.com/20120223002937/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Thu, 23 Feb 2012 00:29:45 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131010203540id_/http://www.all-futbol.com/robots.txt": {
+    "path": "www.all-futbol.com/20131010203540/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Thu, 10 Oct 2013 20:35:40 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  }
+}

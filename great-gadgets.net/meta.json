@@ -1,0 +1,386 @@
+{
+  "https://web.archive.org/web/20080103081014id_/http://great-gadgets.net/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080108054620id_/http://great-gadgets.net/robots.txt"
+  },
+  "https://web.archive.org/web/20080103090857id_/http://great-gadgets.net/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080108054620id_/http://great-gadgets.net/robots.txt"
+  },
+  "https://web.archive.org/web/20080108054620id_/http://great-gadgets.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Tue, 08 Jan 2008 05:46:20 GMT",
+        "client-peer": "207.189.104.86:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-length": "343",
+        "date": "Tue, 08 Jan 2008 05:46:20 GMT",
+        "etag": "\"6bb5c-157-35903a00\"",
+        "last-modified": "Wed, 11 Apr 2007 03:53:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "great-gadgets.net/20080108054620/robots.txt"
+  },
+  "https://web.archive.org/web/20080108112749id_/http://great-gadgets.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Tue, 08 Jan 2008 11:27:49 GMT",
+        "client-peer": "207.189.104.86:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-length": "343",
+        "date": "Tue, 08 Jan 2008 11:27:49 GMT",
+        "etag": "\"6bb54-157-35903a00\"",
+        "last-modified": "Wed, 11 Apr 2007 03:53:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "great-gadgets.net/20080108112749/robots.txt"
+  },
+  "https://web.archive.org/web/20080109111050id_/http://great-gadgets.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Wed, 09 Jan 2008 11:10:50 GMT",
+        "client-peer": "207.189.104.86:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-length": "343",
+        "date": "Wed, 09 Jan 2008 11:10:50 GMT",
+        "etag": "\"6bb5c-157-35903a00\"",
+        "last-modified": "Wed, 11 Apr 2007 03:53:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "great-gadgets.net/20080109111050/robots.txt"
+  },
+  "https://web.archive.org/web/20080110110322id_/http://great-gadgets.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Thu, 10 Jan 2008 11:03:22 GMT",
+        "client-peer": "207.189.104.86:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-length": "343",
+        "date": "Thu, 10 Jan 2008 11:03:22 GMT",
+        "etag": "\"6bb70-157-35903a00\"",
+        "last-modified": "Wed, 11 Apr 2007 03:53:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "great-gadgets.net/20080110110322/robots.txt"
+  },
+  "https://web.archive.org/web/20101229093222id_/http://great-gadgets.net/robots.txt": {
+    "path": "great-gadgets.net/20101229093222/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Wed, 29 Dec 2010 09:32:23 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101229093241id_/http://great-gadgets.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8411",
+        "date": "Wed, 29 Dec 2010 09:32:41 GMT",
+        "etag": "W/\"8411-1210349954000\"",
+        "last-modified": "Fri, 09 May 2008 16:19:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093241/index.html"
+  },
+  "https://web.archive.org/web/20101229093248id_/http://great-gadgets.net/news.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4527",
+        "date": "Wed, 29 Dec 2010 09:32:49 GMT",
+        "etag": "W/\"4527-1209392426000\"",
+        "last-modified": "Mon, 28 Apr 2008 14:20:26 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093248/news.html"
+  },
+  "https://web.archive.org/web/20101229093253id_/http://great-gadgets.net/images/ipod.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8594",
+        "date": "Wed, 29 Dec 2010 09:32:54 GMT",
+        "etag": "W/\"8594-1208799916000\"",
+        "last-modified": "Mon, 21 Apr 2008 17:45:16 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093253/images/ipod.jpg"
+  },
+  "https://web.archive.org/web/20101229093302id_/http://great-gadgets.net/style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9018",
+        "date": "Wed, 29 Dec 2010 09:33:03 GMT",
+        "etag": "W/\"9018-1209558972000\"",
+        "last-modified": "Wed, 30 Apr 2008 12:36:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093302/style.css"
+  },
+  "https://web.archive.org/web/20101229093312id_/http://great-gadgets.net/images/title.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11837",
+        "date": "Wed, 29 Dec 2010 09:33:12 GMT",
+        "etag": "W/\"11837-1208800012000\"",
+        "last-modified": "Mon, 21 Apr 2008 17:46:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093312/images/title.jpg"
+  },
+  "https://web.archive.org/web/20101229093320id_/http://great-gadgets.net/images/gadget.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11867",
+        "date": "Wed, 29 Dec 2010 09:33:20 GMT",
+        "etag": "W/\"11867-1208799226000\"",
+        "last-modified": "Mon, 21 Apr 2008 17:33:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093320/images/gadget.jpg"
+  },
+  "https://web.archive.org/web/20101229093344id_/http://great-gadgets.net/technews.js": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7709",
+        "date": "Wed, 29 Dec 2010 09:33:45 GMT",
+        "etag": "W/\"7709-1210349592000\"",
+        "last-modified": "Fri, 09 May 2008 16:13:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093344/technews.js"
+  },
+  "https://web.archive.org/web/20101229093359id_/http://great-gadgets.net/favicon.ico": {
+    "path": "great-gadgets.net/20101229093359/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Wed, 29 Dec 2010 09:34:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101229093405id_/http://great-gadgets.net/images/robot.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11521",
+        "date": "Wed, 29 Dec 2010 09:34:05 GMT",
+        "etag": "W/\"11521-1208870248000\"",
+        "last-modified": "Tue, 22 Apr 2008 13:17:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093405/images/robot.jpg"
+  },
+  "https://web.archive.org/web/20101229093420id_/http://great-gadgets.net/images/ipod_2.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11836",
+        "date": "Wed, 29 Dec 2010 09:34:20 GMT",
+        "etag": "W/\"11836-1208870062000\"",
+        "last-modified": "Tue, 22 Apr 2008 13:14:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093420/images/ipod_2.jpg"
+  },
+  "https://web.archive.org/web/20101229093434id_/http://great-gadgets.net/images/watch.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11695",
+        "date": "Wed, 29 Dec 2010 09:34:37 GMT",
+        "etag": "W/\"11695-1208870738000\"",
+        "last-modified": "Tue, 22 Apr 2008 13:25:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093434/images/watch.jpg"
+  },
+  "https://web.archive.org/web/20101229093508id_/http://great-gadgets.net/images/main_content.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4702",
+        "date": "Wed, 29 Dec 2010 09:35:08 GMT",
+        "etag": "W/\"4702-1209120300000\"",
+        "last-modified": "Fri, 25 Apr 2008 10:45:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093508/images/main_content.jpg"
+  },
+  "https://web.archive.org/web/20101229093513id_/http://great-gadgets.net/images/sony-tv-walkman.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9323",
+        "date": "Wed, 29 Dec 2010 09:35:13 GMT",
+        "etag": "W/\"9323-1208871108000\"",
+        "last-modified": "Tue, 22 Apr 2008 13:31:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093513/images/sony-tv-walkman.jpg"
+  },
+  "https://web.archive.org/web/20101229093539id_/http://great-gadgets.net/images/keyboard.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6934",
+        "date": "Wed, 29 Dec 2010 09:35:40 GMT",
+        "etag": "W/\"6934-1208870866000\"",
+        "last-modified": "Tue, 22 Apr 2008 13:27:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093539/images/keyboard.jpg"
+  },
+  "https://web.archive.org/web/20101229093546id_/http://great-gadgets.net/images/index_09.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1503",
+        "date": "Wed, 29 Dec 2010 09:35:47 GMT",
+        "etag": "W/\"1503-1209121316000\"",
+        "last-modified": "Fri, 25 Apr 2008 11:01:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093546/images/index_09.jpg"
+  },
+  "https://web.archive.org/web/20101229093556id_/http://great-gadgets.net/images/index_07.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5873",
+        "date": "Wed, 29 Dec 2010 09:35:57 GMT",
+        "etag": "W/\"5873-1209120310000\"",
+        "last-modified": "Fri, 25 Apr 2008 10:45:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093556/images/index_07.jpg"
+  },
+  "https://web.archive.org/web/20101229093613id_/http://great-gadgets.net/images/index_08.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5822",
+        "date": "Wed, 29 Dec 2010 09:36:14 GMT",
+        "etag": "W/\"5822-1209120316000\"",
+        "last-modified": "Fri, 25 Apr 2008 10:45:16 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093613/images/index_08.jpg"
+  },
+  "https://web.archive.org/web/20101229093620id_/http://great-gadgets.net/images/index_10.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6541",
+        "date": "Wed, 29 Dec 2010 09:36:21 GMT",
+        "etag": "W/\"6541-1209120340000\"",
+        "last-modified": "Fri, 25 Apr 2008 10:45:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093620/images/index_10.jpg"
+  },
+  "https://web.archive.org/web/20101229093634id_/http://great-gadgets.net/images/left_nav_2.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11293",
+        "date": "Wed, 29 Dec 2010 09:36:35 GMT",
+        "etag": "W/\"11293-1209386280000\"",
+        "last-modified": "Mon, 28 Apr 2008 12:38:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "great-gadgets.net/20101229093634/images/left_nav_2.jpg"
+  },
+  "https://web.archive.org/web/20110925132439id_/http://great-gadgets.net/robots.txt": {
+    "path": "great-gadgets.net/20110925132439/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 25 Sep 2011 13:24:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111026063008id_/http://great-gadgets.net/robots.txt": {
+    "path": "great-gadgets.net/20111026063008/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 26 Oct 2011 06:30:08 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120128175732id_/http://great-gadgets.net/robots.txt": {
+    "path": "great-gadgets.net/20120128175732/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 28 Jan 2012 17:57:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120605174059id_/http://great-gadgets.net/robots.txt": {
+    "path": "great-gadgets.net/20120605174059/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 05 Jun 2012 17:40:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

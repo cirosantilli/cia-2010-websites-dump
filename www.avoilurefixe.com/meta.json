@@ -1,0 +1,40 @@
+{
+  "https://web.archive.org/web/20120119045617id_/http://www.avoilurefixe.com/feed.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1268",
+        "date": "Thu, 19 Jan 2012 04:56:16 GMT",
+        "etag": "W/\"1268-1280425774000\"",
+        "last-modified": "Thu, 29 Jul 2010 17:49:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.avoilurefixe.com/20120119045617/feed.html"
+  },
+  "https://web.archive.org/web/20120227080436id_/http://www.avoilurefixe.com/robots.txt": {
+    "path": "www.avoilurefixe.com/20120227080436/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 27 Feb 2012 08:04:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121219000458id_/http://www.avoilurefixe.com/robots.txt": {
+    "path": "www.avoilurefixe.com/20121219000458/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 19 Dec 2012 00:04:58 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

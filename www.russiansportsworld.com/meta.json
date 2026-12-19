@@ -1,0 +1,59 @@
+{
+  "https://web.archive.org/web/20100331193337id_/http://www.russiansportsworld.com/": {
+    "path": "www.russiansportsworld.com/20100331193337/index.html"
+  },
+  "https://web.archive.org/web/20100402044101id_/http://www.russiansportsworld.com/rss-index1.html": {
+    "path": "www.russiansportsworld.com/20100402044101/rss-index1.html"
+  },
+  "https://web.archive.org/web/20100403060548id_/http://www.russiansportsworld.com/rss-index1.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "725",
+        "date": "Sat, 03 Apr 2010 06:04:38 GMT",
+        "etag": "\"1670050-2d5-4b27a46f\"",
+        "last-modified": "Tue, 15 Dec 2009 14:59:59 GMT",
+        "server": "Apache/1.3.41 (Unix) mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.8e-fips-rhel5"
+      }
+    },
+    "path": "www.russiansportsworld.com/20100403060548/rss-index1.html"
+  },
+  "https://web.archive.org/web/20100404040102id_/http://www.russiansportsworld.com/rss-index2.html": {
+    "path": "www.russiansportsworld.com/20100404040102/rss-index2.html"
+  },
+  "https://web.archive.org/web/20100404040153id_/http://www.russiansportsworld.com/rss-index4.html": {
+    "path": "www.russiansportsworld.com/20100404040153/rss-index4.html"
+  },
+  "https://web.archive.org/web/20100404041112id_/http://www.russiansportsworld.com/rss-index5.html": {
+    "path": "www.russiansportsworld.com/20100404041112/rss-index5.html"
+  },
+  "https://web.archive.org/web/20100404041149id_/http://www.russiansportsworld.com/rss-index6.html": {
+    "path": "www.russiansportsworld.com/20100404041149/rss-index6.html"
+  },
+  "https://web.archive.org/web/20100404041446id_/http://www.russiansportsworld.com/rss-index3.html": {
+    "path": "www.russiansportsworld.com/20100404041446/rss-index3.html"
+  },
+  "https://web.archive.org/web/20100404041503id_/http://www.russiansportsworld.com/rss-index8.html": {
+    "path": "www.russiansportsworld.com/20100404041503/rss-index8.html"
+  },
+  "https://web.archive.org/web/20100404041508id_/http://www.russiansportsworld.com/rss-index9.html": {
+    "path": "www.russiansportsworld.com/20100404041508/rss-index9.html"
+  },
+  "https://web.archive.org/web/20100408122123id_/http://www.russiansportsworld.com/rss-index7.html": {
+    "path": "www.russiansportsworld.com/20100408122123/rss-index7.html"
+  },
+  "https://web.archive.org/web/20120221131741id_/http://www.russiansportsworld.com/robots.txt": {
+    "path": "www.russiansportsworld.com/20120221131741/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Tue, 21 Feb 2012 13:17:42 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "https://web.archive.org/web/20120307073141id_/http://www.todaysnewsupdate.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "167",
+        "date": "Wed, 07 Mar 2012 07:31:40 GMT",
+        "etag": "\"df9b2d1f24f7cc1:316\"",
+        "last-modified": "Wed, 29 Feb 2012 20:53:00 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.todaysnewsupdate.com/20120307073141/robots.txt"
+  },
+  "https://web.archive.org/web/20120526190057id_/http://www.todaysnewsupdate.com/robots.txt": {
+    "path": "www.todaysnewsupdate.com/20120526190057/robots.txt"
+  },
+  "https://web.archive.org/web/20120914205848id_/http://www.todaysnewsupdate.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "167",
+        "date": "Fri, 14 Sep 2012 20:58:48 GMT",
+        "etag": "\"df9b2d1f24f7cc1:30d\"",
+        "last-modified": "Wed, 29 Feb 2012 20:53:00 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.todaysnewsupdate.com/20120914205848/robots.txt"
+  },
+  "https://web.archive.org/web/20130318064812id_/http://www.todaysnewsupdate.com/robots.txt": {
+    "path": "www.todaysnewsupdate.com/20130318064812/robots.txt"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "https://web.archive.org/web/20080415191517id_/http://www.rollinsnetwork.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Tue, 15 Apr 2008 19:15:17 GMT",
+        "client-peer": "68.178.232.99:80",
+        "client-response-num": "1",
+        "content-length": "126",
+        "date": "Tue, 15 Apr 2008 19:15:17 GMT",
+        "etag": "\"02cde133952c81:31d\"",
+        "last-modified": "Tue, 08 Jan 2008 20:57:28 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.rollinsnetwork.com/20080415191517/robots.txt"
+  }
+}

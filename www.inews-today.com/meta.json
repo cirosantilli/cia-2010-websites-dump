@@ -1,0 +1,15 @@
+{
+  "https://web.archive.org/web/20130104084237id_/http://www.inews-today.com/robots.txt": {
+    "path": "www.inews-today.com/20130104084237/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 04 Jan 2013 08:42:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

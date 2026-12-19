@@ -1,0 +1,92 @@
+{
+  "https://web.archive.org/web/20050127035528id_/http://everythingcricket.org/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20110704090103id_/http://www.everythingcricket.org/robots.txt"
+  },
+  "https://web.archive.org/web/20091030071001id_/http://everythingcricket.org/jsptest.jsp": {
+    "path": "everythingcricket.org/20091030071001/jsptest.jsp",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Fri, 30 Oct 2009 07:10:01 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20091129080755id_/http://everythingcricket.org/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5493",
+        "date": "Sun, 29 Nov 2009 08:07:54 GMT",
+        "etag": "W/\"5493-1256827693000\"",
+        "last-modified": "Thu, 29 Oct 2009 14:48:13 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "everythingcricket.org/20091129080755/index.html"
+  },
+  "https://web.archive.org/web/20091130113604id_/http://everythingcricket.org/jsptest.jsp": {
+    "path": "everythingcricket.org/20091130113604/jsptest.jsp",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Mon, 30 Nov 2009 11:36:03 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20091230000137id_/http://everythingcricket.org/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5493",
+        "date": "Wed, 30 Dec 2009 00:01:37 GMT",
+        "etag": "W/\"5493-1256827693000\"",
+        "last-modified": "Thu, 29 Oct 2009 14:48:13 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "everythingcricket.org/20091230000137/index.html"
+  },
+  "https://web.archive.org/web/20091231014313id_/http://everythingcricket.org/jsptest.jsp": {
+    "path": "everythingcricket.org/20091231014313/jsptest.jsp",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Thu, 31 Dec 2009 01:43:12 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110704090104id_/http://everythingcricket.org/robots.txt": {
+    "path": "everythingcricket.org/20110704090104/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Mon, 04 Jul 2011 09:01:51 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110704090110id_/http://everythingcricket.org/": {
+    "path": "everythingcricket.org/20110704090110/index.html"
+  }
+}

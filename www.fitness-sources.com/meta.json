@@ -1,0 +1,41 @@
+{
+  "https://web.archive.org/web/20111001061329id_/http://www.fitness-sources.com/robots.txt": {
+    "path": "www.fitness-sources.com/20111001061329/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Sat, 01 Oct 2011 06:13:29 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20120423085939id_/http://www.fitness-sources.com/robots.txt": {
+    "path": "www.fitness-sources.com/20120423085939/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Mon, 23 Apr 2012 08:59:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20120602185153id_/http://www.fitness-sources.com/robots.txt": {
+    "path": "www.fitness-sources.com/20120602185153/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Sat, 02 Jun 2012 18:51:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  }
+}

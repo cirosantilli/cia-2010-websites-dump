@@ -1,0 +1,32 @@
+{
+  "https://web.archive.org/web/20130521064536id_/http://www.uaeshoppingspree.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 21 May 2013 06:45:34 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "www.uaeshoppingspree.com/20130521064536/index.html"
+  },
+  "https://web.archive.org/web/20130625053749id_/http://www.uaeshoppingspree.com/": {
+    "path": "www.uaeshoppingspree.com/20130625053749/index.html"
+  },
+  "https://web.archive.org/web/20130626205234id_/http://www.uaeshoppingspree.com/robots.txt": {
+    "path": "www.uaeshoppingspree.com/20130626205234/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 26 Jun 2013 20:52:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130825103913id_/http://www.uaeshoppingspree.com/robots.txt": {
+    "path": "www.uaeshoppingspree.com/20130825103913/robots.txt"
+  }
+}

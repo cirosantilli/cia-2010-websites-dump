@@ -1,0 +1,107 @@
+{
+  "https://web.archive.org/web/20070829140446id_/http://worldwidetraveltoday.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20110921132245id_/http://worldwidetraveltoday.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070829221217id_/http://worldwidetraveltoday.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20110921132245id_/http://worldwidetraveltoday.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110210091854id_/http://worldwidetraveltoday.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9054",
+        "date": "Thu, 10 Feb 2011 09:18:45 GMT",
+        "etag": "\"1a87e3-235e-eeed51c0\"",
+        "last-modified": "Fri, 06 Jun 2008 14:03:59 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "worldwidetraveltoday.com/20110210091854/index.html"
+  },
+  "https://web.archive.org/web/20110210091858id_/http://worldwidetraveltoday.com/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6178",
+        "date": "Thu, 10 Feb 2011 09:18:48 GMT",
+        "etag": "\"1a87e6-1822-e21cae00\"",
+        "last-modified": "Fri, 06 Jun 2008 14:00:24 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "worldwidetraveltoday.com/20110210091858/style.css"
+  },
+  "https://web.archive.org/web/20110210091909id_/http://worldwidetraveltoday.com/favicon.ico": {
+    "path": "worldwidetraveltoday.com/20110210091909/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "298",
+        "date": "Thu, 10 Feb 2011 09:18:59 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110210091917id_/http://worldwidetraveltoday.com/images/worldwide_travel.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2879",
+        "date": "Thu, 10 Feb 2011 09:19:07 GMT",
+        "etag": "\"258159-b3f-e9253780\"",
+        "last-modified": "Fri, 06 Jun 2008 14:02:22 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "worldwidetraveltoday.com/20110210091917/images/worldwide_travel.gif"
+  },
+  "https://web.archive.org/web/20110210091921id_/http://worldwidetraveltoday.com/images/spacer.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 10 Feb 2011 09:19:11 GMT",
+        "etag": "\"258158-2b-e8f770c0\"",
+        "last-modified": "Fri, 06 Jun 2008 14:02:19 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "worldwidetraveltoday.com/20110210091921/images/spacer.gif"
+  },
+  "https://web.archive.org/web/20110210091931id_/http://worldwidetraveltoday.com/images/headerIII.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "25649",
+        "date": "Thu, 10 Feb 2011 09:19:21 GMT",
+        "etag": "\"258157-6431-e8e82e80\"",
+        "last-modified": "Fri, 06 Jun 2008 14:02:18 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "worldwidetraveltoday.com/20110210091931/images/headerIII.jpg"
+  },
+  "https://web.archive.org/web/20110921132245id_/http://worldwidetraveltoday.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "126",
+        "date": "Wed, 21 Sep 2011 13:22:44 GMT",
+        "etag": "\"0bf955dd51ca1:319\"",
+        "last-modified": "Mon, 19 Oct 2009 22:41:58 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "worldwidetraveltoday.com/20110921132245/robots.txt"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "https://web.archive.org/web/20111014003638id_/http://www.crossovernews.net/robots.txt": {
+    "path": "www.crossovernews.net/20111014003638/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Fri, 14 Oct 2011 00:36:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111014003640id_/http://www.crossovernews.net/": {
+    "path": "www.crossovernews.net/20111014003640/index.html"
+  },
+  "https://web.archive.org/web/20111014003641id_/http://www.crossovernews.net/favicon.ico": {
+    "path": "www.crossovernews.net/20111014003641/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Fri, 14 Oct 2011 00:36:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111014003642id_/http://www.crossovernews.net/jquery-1.4.2.min.js": {
+    "path": "www.crossovernews.net/20111014003642/jquery-1.4.2.min.js"
+  },
+  "https://web.archive.org/web/20111014003643id_/http://www.crossovernews.net/style.css": {
+    "path": "www.crossovernews.net/20111014003643/style.css"
+  },
+  "https://web.archive.org/web/20111014003645id_/http://www.crossovernews.net/a.a.b.c.class": {
+    "path": "www.crossovernews.net/20111014003645/a.a.b.c.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "994",
+        "date": "Fri, 14 Oct 2011 00:36:47 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111014003646id_/http://www.crossovernews.net/basketball.jar": {
+    "path": "www.crossovernews.net/20111014003646/basketball.jar"
+  },
+  "https://web.archive.org/web/20111014003647id_/http://www.crossovernews.net/images/image02.jpg": {
+    "path": "www.crossovernews.net/20111014003647/images/image02.jpg"
+  },
+  "https://web.archive.org/web/20111014003648id_/http://www.crossovernews.net/images/cross-img_02.jpg": {
+    "path": "www.crossovernews.net/20111014003648/images/cross-img_02.jpg"
+  },
+  "https://web.archive.org/web/20111014003649id_/http://www.crossovernews.net/images/cross-img-sidebkgd.jpg": {
+    "path": "www.crossovernews.net/20111014003649/images/cross-img-sidebkgd.jpg"
+  },
+  "https://web.archive.org/web/20111014003651id_/http://www.crossovernews.net/images/cross-img_01.jpg": {
+    "path": "www.crossovernews.net/20111014003651/images/cross-img_01.jpg"
+  },
+  "https://web.archive.org/web/20111014003652id_/http://www.crossovernews.net/images/cross-img_03.jpg": {
+    "path": "www.crossovernews.net/20111014003652/images/cross-img_03.jpg"
+  },
+  "https://web.archive.org/web/20111014003653id_/http://www.crossovernews.net/images/menu_023_h.jpg": {
+    "path": "www.crossovernews.net/20111014003653/images/menu_023_h.jpg"
+  },
+  "https://web.archive.org/web/20111014003654id_/http://www.crossovernews.net/images/cross-img-feedbkgd.jpg": {
+    "path": "www.crossovernews.net/20111014003654/images/cross-img-feedbkgd.jpg"
+  },
+  "https://web.archive.org/web/20111014003655id_/http://www.crossovernews.net/images/cross-img-bkgd.jpg": {
+    "path": "www.crossovernews.net/20111014003655/images/cross-img-bkgd.jpg"
+  }
+}

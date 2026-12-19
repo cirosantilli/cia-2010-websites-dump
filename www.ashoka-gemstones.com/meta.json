@@ -1,0 +1,62 @@
+{
+  "https://web.archive.org/web/20111011100133id_/http://www.ashoka-gemstones.com/robots.txt": {
+    "path": "www.ashoka-gemstones.com/20111011100133/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 11 Oct 2011 10:01:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120123200733id_/http://www.ashoka-gemstones.com/robots.txt": {
+    "path": "www.ashoka-gemstones.com/20120123200733/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 23 Jan 2012 20:07:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120226060048id_/http://www.ashoka-gemstones.com/robots.txt": {
+    "path": "www.ashoka-gemstones.com/20120226060048/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 26 Feb 2012 06:00:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120727123244id_/http://www.ashoka-gemstones.com/robots.txt": {
+    "path": "www.ashoka-gemstones.com/20120727123244/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 27 Jul 2012 12:32:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120901101225id_/http://www.ashoka-gemstones.com/robots.txt": {
+    "path": "www.ashoka-gemstones.com/20120901101225/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 01 Sep 2012 10:12:25 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

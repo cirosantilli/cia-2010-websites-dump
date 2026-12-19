@@ -1,0 +1,166 @@
+{
+  "https://web.archive.org/web/20080405114518id_/http://rollinsnetwork.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Sat, 05 Apr 2008 11:45:18 GMT",
+        "client-peer": "68.178.232.99:80",
+        "client-response-num": "1",
+        "content-length": "126",
+        "date": "Sat, 05 Apr 2008 11:45:18 GMT",
+        "etag": "\"0432c1dbb57c81:319\"",
+        "last-modified": "Tue, 15 Jan 2008 21:10:54 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "rollinsnetwork.com/20080405114518/robots.txt"
+  },
+  "https://web.archive.org/web/20080405210109id_/http://rollinsnetwork.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Sat, 05 Apr 2008 21:01:09 GMT",
+        "client-peer": "68.178.232.99:80",
+        "client-response-num": "1",
+        "content-length": "126",
+        "date": "Sat, 05 Apr 2008 21:01:09 GMT",
+        "etag": "\"0432c1dbb57c81:313\"",
+        "last-modified": "Tue, 15 Jan 2008 21:10:54 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "rollinsnetwork.com/20080405210109/robots.txt"
+  },
+  "https://web.archive.org/web/20080419010650id_/http://rollinsnetwork.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Sat, 19 Apr 2008 01:06:50 GMT",
+        "client-peer": "68.178.232.99:80",
+        "client-response-num": "1",
+        "content-length": "126",
+        "date": "Sat, 19 Apr 2008 01:06:50 GMT",
+        "etag": "\"02cde133952c81:2af\"",
+        "last-modified": "Tue, 08 Jan 2008 20:57:28 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "rollinsnetwork.com/20080419010650/robots.txt"
+  },
+  "https://web.archive.org/web/20080420012925id_/http://rollinsnetwork.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Sun, 20 Apr 2008 01:29:25 GMT",
+        "client-peer": "68.178.232.99:80",
+        "client-response-num": "1",
+        "content-length": "126",
+        "date": "Sun, 20 Apr 2008 01:29:24 GMT",
+        "etag": "\"02cde133952c81:379\"",
+        "last-modified": "Tue, 08 Jan 2008 20:57:28 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "rollinsnetwork.com/20080420012925/robots.txt"
+  },
+  "https://web.archive.org/web/20080425134751id_/http://rollinsnetwork.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080420012925id_/http://rollinsnetwork.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080525043711id_/http://rollinsnetwork.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080530062539id_/http://rollinsnetwork.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080525075421id_/http://rollinsnetwork.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080530062539id_/http://rollinsnetwork.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080525151902id_/http://rollinsnetwork.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080530062539id_/http://rollinsnetwork.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080526102513id_/http://rollinsnetwork.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080530062539id_/http://rollinsnetwork.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080530062539id_/http://rollinsnetwork.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Fri, 30 May 2008 06:25:39 GMT",
+        "client-peer": "207.189.104.86:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-length": "343",
+        "date": "Fri, 30 May 2008 06:25:39 GMT",
+        "etag": "\"6bb70-157-35903a00\"",
+        "last-modified": "Wed, 11 Apr 2007 03:53:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "rollinsnetwork.com/20080530062539/robots.txt"
+  },
+  "https://web.archive.org/web/20111129013633id_/http://rollinsnetwork.com/": {
+    "path": "rollinsnetwork.com/20111129013633/index.html"
+  },
+  "https://web.archive.org/web/20111130040601id_/http://rollinsnetwork.com/rss_it_networking_desc.html": {
+    "path": "rollinsnetwork.com/20111130040601/rss_it_networking_desc.html"
+  },
+  "https://web.archive.org/web/20111130063241id_/http://rollinsnetwork.com/rss_it_datamanagement_desc.html": {
+    "path": "rollinsnetwork.com/20111130063241/rss_it_datamanagement_desc.html"
+  },
+  "https://web.archive.org/web/20111130063247id_/http://rollinsnetwork.com/rss_it_netdevelopment_desc.html": {
+    "path": "rollinsnetwork.com/20111130063247/rss_it_netdevelopment_desc.html"
+  },
+  "https://web.archive.org/web/20111130063252id_/http://rollinsnetwork.com/rss_it_tech_cn_businesstech.html": {
+    "path": "rollinsnetwork.com/20111130063252/rss_it_tech_cn_businesstech.html"
+  },
+  "https://web.archive.org/web/20111130063257id_/http://rollinsnetwork.com/rss_it_tech_cn_personaltech.html": {
+    "path": "rollinsnetwork.com/20111130063257/rss_it_tech_cn_personaltech.html"
+  },
+  "https://web.archive.org/web/20111130063302id_/http://rollinsnetwork.com/rss_it_tech_cn_securitytech.html": {
+    "path": "rollinsnetwork.com/20111130063302/rss_it_tech_cn_securitytech.html"
+  },
+  "https://web.archive.org/web/20111130063307id_/http://rollinsnetwork.com/rss_it_tech_malware_4wphotos.html": {
+    "path": "rollinsnetwork.com/20111130063307/rss_it_tech_malware_4wphotos.html"
+  },
+  "https://web.archive.org/web/20111130063312id_/http://rollinsnetwork.com/rss_it_tech_pandalabs_security.html": {
+    "path": "rollinsnetwork.com/20111130063312/rss_it_tech_pandalabs_security.html"
+  },
+  "https://web.archive.org/web/20111130063318id_/http://rollinsnetwork.com/rss_it_tech_software_reviews_desc.html": {
+    "path": "rollinsnetwork.com/20111130063318/rss_it_tech_software_reviews_desc.html"
+  },
+  "https://web.archive.org/web/20111130063323id_/http://rollinsnetwork.com/rss_it_tech_softwarepiracy_titles_al.html": {
+    "path": "rollinsnetwork.com/20111130063323/rss_it_tech_softwarepiracy_titles_al.html"
+  },
+  "https://web.archive.org/web/20111130063328id_/http://rollinsnetwork.com/rss_it_tech_virus_alerts_al.html": {
+    "path": "rollinsnetwork.com/20111130063328/rss_it_tech_virus_alerts_al.html"
+  },
+  "https://web.archive.org/web/20111130063333id_/http://rollinsnetwork.com/rss_it_virtualization_desc.html": {
+    "path": "rollinsnetwork.com/20111130063333/rss_it_virtualization_desc.html"
+  },
+  "https://web.archive.org/web/20111130063541id_/http://rollinsnetwork.com/rss_it_tech_yh_internetnews.html": {
+    "path": "rollinsnetwork.com/20111130063541/rss_it_tech_yh_internetnews.html"
+  },
+  "https://web.archive.org/web/20111130063621id_/http://rollinsnetwork.com/rss_it_tech_yh_softwarenews.html": {
+    "path": "rollinsnetwork.com/20111130063621/rss_it_tech_yh_softwarenews.html"
+  },
+  "https://web.archive.org/web/20111230030720id_/http://rollinsnetwork.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6442",
+        "date": "Fri, 30 Dec 2011 03:07:20 GMT",
+        "etag": "\"13810-192a-b4d133c0\"",
+        "last-modified": "Wed, 11 Nov 2009 13:50:15 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "rollinsnetwork.com/20111230030720/index.html"
+  }
+}

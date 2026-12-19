@@ -1,0 +1,54 @@
+{
+  "https://web.archive.org/web/20110927074655id_/http://www.theworld-news.net/robots.txt": {
+    "path": "www.theworld-news.net/20110927074655/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Tue, 27 Sep 2011 07:46:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120204162033id_/http://www.theworld-news.net/robots.txt": {
+    "path": "www.theworld-news.net/20120204162033/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Sat, 04 Feb 2012 16:20:33 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120602072212id_/http://www.theworld-news.net/robots.txt": {
+    "path": "www.theworld-news.net/20120602072212/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Sat, 02 Jun 2012 07:22:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120913041112id_/http://www.theworld-news.net/robots.txt": {
+    "path": "www.theworld-news.net/20120913041112/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Thu, 13 Sep 2012 04:11:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

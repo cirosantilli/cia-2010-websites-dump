@@ -1,0 +1,82 @@
+{
+  "https://web.archive.org/web/20110429045033id_/http://www.latinosportplay.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12862",
+        "date": "Fri, 29 Apr 2011 04:50:32 GMT",
+        "etag": "\"9a9025-323e-4878b06bb8880\"",
+        "last-modified": "Thu, 27 May 2010 03:31:30 GMT",
+        "server": "Apache/2.2.17 (Unix) mod_ssl/2.2.17 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "www.latinosportplay.com/20110429045033/index.html"
+  },
+  "https://web.archive.org/web/20110430071632id_/http://www.latinosportplay.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12862",
+        "date": "Sat, 30 Apr 2011 07:16:32 GMT",
+        "etag": "\"9a9025-323e-4878b06bb8880\"",
+        "last-modified": "Thu, 27 May 2010 03:31:30 GMT",
+        "server": "Apache/2.2.17 (Unix) mod_ssl/2.2.17 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "www.latinosportplay.com/20110430071632/index.html"
+  },
+  "https://web.archive.org/web/20120502170753id_/http://www.latinosportplay.com/robots.txt": {
+    "path": "www.latinosportplay.com/20120502170753/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Wed, 02 May 2012 17:07:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121226231332id_/http://www.latinosportplay.com/robots.txt": {
+    "path": "www.latinosportplay.com/20121226231332/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Wed, 26 Dec 2012 23:13:30 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130327120957id_/http://www.latinosportplay.com/robots.txt": {
+    "path": "www.latinosportplay.com/20130327120957/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Wed, 27 Mar 2013 12:09:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130327121022id_/http://www.latinosportplay.com/css/images/bb.jpg": {
+    "path": "www.latinosportplay.com/20130327121022/css/images/bb.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "334",
+        "date": "Wed, 27 Mar 2013 12:10:21 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

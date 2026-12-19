@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20120525142939id_/http://www.thefairwaysaregreen.com/robots.txt": {
+    "path": "www.thefairwaysaregreen.com/20120525142939/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 25 May 2012 14:29:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120709060827id_/http://www.thefairwaysaregreen.com/robots.txt": {
+    "path": "www.thefairwaysaregreen.com/20120709060827/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 09 Jul 2012 06:08:26 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

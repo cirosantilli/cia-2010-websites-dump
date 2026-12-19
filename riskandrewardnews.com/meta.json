@@ -1,0 +1,46 @@
+{
+  "https://web.archive.org/web/20130517005958id_/http://riskandrewardnews.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 17 May 2013 00:59:52 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "riskandrewardnews.com/20130517005958/index.html"
+  },
+  "https://web.archive.org/web/20130807131621id_/http://riskandrewardnews.com/robots.txt": {
+    "path": "riskandrewardnews.com/20130807131621/robots.txt"
+  },
+  "https://web.archive.org/web/20130814202258id_/http://riskandrewardnews.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Wed, 14 Aug 2013 20:22:58 GMT",
+        "expires": "Thu, 15 Aug 2013 02:22:58 GMT",
+        "last-modified": "Wed, 13 Feb 2013 16:33:31 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "riskandrewardnews.com/20130814202258/robots.txt"
+  },
+  "https://web.archive.org/web/20130822202259id_/http://riskandrewardnews.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Thu, 22 Aug 2013 20:22:59 GMT",
+        "expires": "Fri, 23 Aug 2013 02:22:59 GMT",
+        "last-modified": "Mon, 11 Feb 2013 17:00:09 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "riskandrewardnews.com/20130822202259/robots.txt"
+  }
+}

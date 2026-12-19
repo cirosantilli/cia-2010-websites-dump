@@ -1,0 +1,68 @@
+{
+  "https://web.archive.org/web/20110106142522id_/http://marketflows.net/robots.txt": {
+    "path": "marketflows.net/20110106142522/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Thu, 06 Jan 2011 14:25:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110106142526id_/http://marketflows.net/": {
+    "path": "marketflows.net/20110106142526/index.html"
+  },
+  "https://web.archive.org/web/20110106142544id_/http://marketflows.net/forecast.jar": {
+    "path": "marketflows.net/20110106142544/forecast.jar"
+  },
+  "https://web.archive.org/web/20110106142551id_/http://marketflows.net/images/shape.jpg": {
+    "path": "marketflows.net/20110106142551/images/shape.jpg"
+  },
+  "https://web.archive.org/web/20110106142617id_/http://marketflows.net/business_news.html": {
+    "path": "marketflows.net/20110106142617/business_news.html"
+  },
+  "https://web.archive.org/web/20110106142621id_/http://marketflows.net/images/business_arrow.jpg": {
+    "path": "marketflows.net/20110106142621/images/business_arrow.jpg"
+  },
+  "https://web.archive.org/web/20110112061220id_/http://marketflows.net/robots.txt": {
+    "path": "marketflows.net/20110112061220/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Wed, 12 Jan 2011 06:12:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110112061223id_/http://marketflows.net/broker.energy.tech.brokerApplet.class": {
+    "path": "marketflows.net/20110112061223/broker.energy.tech.brokerApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1066",
+        "date": "Wed, 12 Jan 2011 06:12:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110926024713id_/http://marketflows.net/robots.txt": {
+    "path": "marketflows.net/20110926024713/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 26 Sep 2011 02:47:13 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

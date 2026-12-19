@@ -1,0 +1,15 @@
+{
+  "https://web.archive.org/web/20121216170310id_/http://www.playonnews.com/robots.txt": {
+    "path": "www.playonnews.com/20121216170310/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Sun, 16 Dec 2012 17:03:09 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

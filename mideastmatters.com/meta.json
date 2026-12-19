@@ -1,0 +1,159 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=mideastmatters.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20100517071417id_/http://mideastmatters.com/ne-stylesheet2.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2817",
+        "date": "Mon, 17 May 2010 07:14:10 GMT",
+        "etag": "\"338855-b01-3706b300\"",
+        "last-modified": "Wed, 18 Mar 2009 18:54:36 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "mideastmatters.com/20100517071417/ne-stylesheet2.css"
+  },
+  "https://web.archive.org/web/20100517071426id_/http://mideastmatters.com/images/header-image.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "13432",
+        "date": "Mon, 17 May 2010 07:14:16 GMT",
+        "etag": "\"468940-3478-2b85c0c0\"",
+        "last-modified": "Wed, 18 Mar 2009 18:51:23 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "mideastmatters.com/20100517071426/images/header-image.jpg"
+  },
+  "https://web.archive.org/web/20100517071432id_/http://mideastmatters.com/images/ajl.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2089",
+        "date": "Mon, 17 May 2010 07:14:24 GMT",
+        "etag": "\"46893f-829-2a178ac0\"",
+        "last-modified": "Wed, 18 Mar 2009 18:50:59 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "mideastmatters.com/20100517071432/images/ajl.jpg"
+  },
+  "https://web.archive.org/web/20100517071440id_/http://mideastmatters.com/new-feeds.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1670",
+        "date": "Mon, 17 May 2010 07:14:31 GMT",
+        "etag": "\"338857-686-10396f00\"",
+        "last-modified": "Tue, 28 Apr 2009 20:11:08 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "mideastmatters.com/20100517071440/new-feeds.html"
+  },
+  "https://web.archive.org/web/20100517071445id_/http://mideastmatters.com/images/bbcarabictv.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3009",
+        "date": "Mon, 17 May 2010 07:14:38 GMT",
+        "etag": "\"468941-bc1-2acea5c0\"",
+        "last-modified": "Wed, 18 Mar 2009 18:51:11 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "mideastmatters.com/20100517071445/images/bbcarabictv.jpg"
+  },
+  "https://web.archive.org/web/20110201133426id_/http://mideastmatters.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8593",
+        "date": "Tue, 01 Feb 2011 13:34:24 GMT",
+        "etag": "\"33885b-2191-c2e6c6c0\"",
+        "last-modified": "Mon, 30 Mar 2009 13:07:15 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "mideastmatters.com/20110201133426/index.html"
+  },
+  "https://web.archive.org/web/20110201133509id_/http://mideastmatters.com/ne-stylesheet2.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2817",
+        "date": "Tue, 01 Feb 2011 13:35:07 GMT",
+        "etag": "\"338855-b01-3706b300\"",
+        "last-modified": "Wed, 18 Mar 2009 18:54:36 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "mideastmatters.com/20110201133509/ne-stylesheet2.css"
+  },
+  "https://web.archive.org/web/20110201133517id_/http://mideastmatters.com/images/header-image.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "13432",
+        "date": "Tue, 01 Feb 2011 13:35:16 GMT",
+        "etag": "\"468940-3478-2b85c0c0\"",
+        "last-modified": "Wed, 18 Mar 2009 18:51:23 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "mideastmatters.com/20110201133517/images/header-image.jpg"
+  },
+  "https://web.archive.org/web/20110201133527id_/http://mideastmatters.com/new-feeds.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1670",
+        "date": "Tue, 01 Feb 2011 13:35:26 GMT",
+        "etag": "\"338857-686-10396f00\"",
+        "last-modified": "Tue, 28 Apr 2009 20:11:08 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "mideastmatters.com/20110201133527/new-feeds.html"
+  },
+  "https://web.archive.org/web/20110201133538id_/http://mideastmatters.com/images/bbcarabictv.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3009",
+        "date": "Tue, 01 Feb 2011 13:35:37 GMT",
+        "etag": "\"468941-bc1-2acea5c0\"",
+        "last-modified": "Wed, 18 Mar 2009 18:51:11 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "mideastmatters.com/20110201133538/images/bbcarabictv.jpg"
+  },
+  "https://web.archive.org/web/20110201133548id_/http://mideastmatters.com/images/ajl.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2089",
+        "date": "Tue, 01 Feb 2011 13:35:46 GMT",
+        "etag": "\"46893f-829-2a178ac0\"",
+        "last-modified": "Wed, 18 Mar 2009 18:50:59 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "mideastmatters.com/20110201133548/images/ajl.jpg"
+  }
+}

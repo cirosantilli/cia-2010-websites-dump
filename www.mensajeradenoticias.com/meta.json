@@ -1,0 +1,15 @@
+{
+  "https://web.archive.org/web/20120508070852id_/http://www.mensajeradenoticias.com/robots.txt": {
+    "path": "www.mensajeradenoticias.com/20120508070852/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "301",
+        "date": "Tue, 08 May 2012 07:08:53 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

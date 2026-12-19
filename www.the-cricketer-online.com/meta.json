@@ -1,0 +1,34 @@
+{
+  "https://web.archive.org/web/20120525061100id_/http://www.the-cricketer-online.com/robots.txt": {
+    "path": "www.the-cricketer-online.com/20120525061100/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 25 May 2012 06:11:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130825132111id_/http://www.the-cricketer-online.com/robots.txt": {
+    "path": "www.the-cricketer-online.com/20130825132111/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 25 Aug 2013 13:21:11 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131020033014id_/http://www.the-cricketer-online.com/robots.txt": {
+    "path": "www.the-cricketer-online.com/20131020033014/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404
+    }
+  }
+}

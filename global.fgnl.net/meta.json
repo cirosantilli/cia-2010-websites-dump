@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20130831231256id_/https://global.fgnl.net/robots.txt": {
+    "path": "global.fgnl.net/20130831231256/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 31 Aug 2013 23:12:58 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130831231302id_/https://global.fgnl.net/cgi-bin/index.cgi": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache, must-revalidate",
+        "connection": "close",
+        "date": "Sat, 31 Aug 2013 23:13:04 GMT",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "pragma": "nocache",
+        "server": "Apache"
+      }
+    },
+    "path": "global.fgnl.net/20130831231302/cgi-bin/index.cgi"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "https://web.archive.org/web/20131019160647id_/http://www.pressdelafriques.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sat, 19 Oct 2013 16:06:47 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.pressdelafriques.com/20131019160647/robots.txt"
+  },
+  "https://web.archive.org/web/20131021220847id_/http://www.pressdelafriques.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Mon, 21 Oct 2013 22:08:47 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.pressdelafriques.com/20131021220847/robots.txt"
+  },
+  "https://web.archive.org/web/20131022040626id_/http://www.pressdelafriques.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Tue, 22 Oct 2013 04:06:26 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.pressdelafriques.com/20131022040626/robots.txt"
+  },
+  "https://web.archive.org/web/20131022144801id_/http://www.pressdelafriques.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Tue, 22 Oct 2013 14:48:01 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.pressdelafriques.com/20131022144801/robots.txt"
+  }
+}

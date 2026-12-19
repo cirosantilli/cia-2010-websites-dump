@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20111013145659id_/http://www.bleachersfootballnews.com/robots.txt": {
+    "path": "www.bleachersfootballnews.com/20111013145659/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 13 Oct 2011 14:56:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120302133535id_/http://www.bleachersfootballnews.com/robots.txt": {
+    "path": "www.bleachersfootballnews.com/20120302133535/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 02 Mar 2012 13:35:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

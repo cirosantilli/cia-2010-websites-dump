@@ -1,0 +1,30 @@
+{
+  "https://web.archive.org/web/20100523063500id_/http://www.d-words.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "16360",
+        "date": "Sun, 23 May 2010 06:27:20 GMT",
+        "etag": "W/\"16360-1274226869000\"",
+        "last-modified": "Tue, 18 May 2010 23:54:29 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.d-words.com/20100523063500/index.html"
+  },
+  "https://web.archive.org/web/20130717064030id_/http://www.d-words.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Wed, 17 Jul 2013 06:40:30 GMT",
+        "expires": "Wed, 17 Jul 2013 12:40:30 GMT",
+        "last-modified": "Fri, 28 Jun 2013 14:55:36 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "www.d-words.com/20130717064030/robots.txt"
+  }
+}

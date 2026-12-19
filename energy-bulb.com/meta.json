@@ -1,0 +1,889 @@
+{
+  "https://web.archive.org/web/20050602100614id_/http://energy-bulb.com/robots.txt": {
+    "http": {
+      "headers": {
+        "client-date": "Thu, 02 Jun 2005 17:06:14 GMT",
+        "client-peer": "67.15.35.53:80",
+        "connection": "close",
+        "date": "Thu, 02 Jun 2005 17:06:13 GMT",
+        "server": "Apache/1.3.33 (Unix) PHP/4.3.11-dev",
+        "x-powered-by": "PHP/4.3.11-dev"
+      }
+    },
+    "path": "energy-bulb.com/20050602100614/robots.txt"
+  },
+  "https://web.archive.org/web/20050610131705id_/http://energy-bulb.com/robots.txt": {
+    "http": {
+      "headers": {
+        "client-date": "Fri, 10 Jun 2005 20:17:05 GMT",
+        "client-peer": "67.15.35.53:80",
+        "connection": "close",
+        "date": "Fri, 10 Jun 2005 20:17:04 GMT",
+        "server": "Apache/1.3.33 (Unix) PHP/4.3.11-dev",
+        "x-powered-by": "PHP/4.3.11-dev"
+      }
+    },
+    "path": "energy-bulb.com/20050610131705/robots.txt"
+  },
+  "https://web.archive.org/web/20110128182345id_/http://energy-bulb.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "14572",
+        "date": "Fri, 28 Jan 2011 18:23:46 GMT",
+        "etag": "W/\"14572-1245262433000\"",
+        "last-modified": "Wed, 17 Jun 2009 18:13:53 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182345/index.html"
+  },
+  "https://web.archive.org/web/20110128182354id_/http://energy-bulb.com/images/energy_30.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2027",
+        "date": "Fri, 28 Jan 2011 18:23:55 GMT",
+        "etag": "W/\"2027-1245190482000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182354/images/energy_30.gif"
+  },
+  "https://web.archive.org/web/20110128182400id_/http://energy-bulb.com/images/energy_09.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4461",
+        "date": "Fri, 28 Jan 2011 18:24:01 GMT",
+        "etag": "W/\"4461-1245190481000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182400/images/energy_09.gif"
+  },
+  "https://web.archive.org/web/20110128182405id_/http://energy-bulb.com/images/energy_32.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2237",
+        "date": "Fri, 28 Jan 2011 18:24:06 GMT",
+        "etag": "W/\"2237-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182405/images/energy_32.gif"
+  },
+  "https://web.archive.org/web/20110128182412id_/http://energy-bulb.com/images/energy_45.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1416",
+        "date": "Fri, 28 Jan 2011 18:24:13 GMT",
+        "etag": "W/\"1416-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182412/images/energy_45.gif"
+  },
+  "https://web.archive.org/web/20110128182419id_/http://energy-bulb.com/images/01_01.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "241",
+        "date": "Fri, 28 Jan 2011 18:24:20 GMT",
+        "etag": "W/\"241-1245190481000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182419/images/01_01.gif"
+  },
+  "https://web.archive.org/web/20110128182425id_/http://energy-bulb.com/images/energy_28.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4699",
+        "date": "Fri, 28 Jan 2011 18:24:25 GMT",
+        "etag": "W/\"4699-1245190482000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182425/images/energy_28.gif"
+  },
+  "https://web.archive.org/web/20110128182430id_/http://energy-bulb.com/images/energy_17.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3346",
+        "date": "Fri, 28 Jan 2011 18:24:31 GMT",
+        "etag": "W/\"3346-1245190482000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182430/images/energy_17.gif"
+  },
+  "https://web.archive.org/web/20110128182436id_/http://energy-bulb.com/energy.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3789",
+        "date": "Fri, 28 Jan 2011 18:24:37 GMT",
+        "etag": "W/\"3789-1245190475000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182436/energy.css"
+  },
+  "https://web.archive.org/web/20110128182442id_/http://energy-bulb.com/images/energy_56.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2274",
+        "date": "Fri, 28 Jan 2011 18:24:43 GMT",
+        "etag": "W/\"2274-1245190484000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182442/images/energy_56.gif"
+  },
+  "https://web.archive.org/web/20110128182458id_/http://energy-bulb.com/images/energy_36.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "405",
+        "date": "Fri, 28 Jan 2011 18:24:59 GMT",
+        "etag": "W/\"405-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182458/images/energy_36.gif"
+  },
+  "https://web.archive.org/web/20110128182506id_/http://energy-bulb.com/images/energy_52.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1901",
+        "date": "Fri, 28 Jan 2011 18:25:07 GMT",
+        "etag": "W/\"1901-1245190484000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182506/images/energy_52.gif"
+  },
+  "https://web.archive.org/web/20110128182512id_/http://energy-bulb.com/images/energy_14.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5559",
+        "date": "Fri, 28 Jan 2011 18:25:13 GMT",
+        "etag": "W/\"5559-1245190481000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182512/images/energy_14.gif"
+  },
+  "https://web.archive.org/web/20110128182520id_/http://energy-bulb.com/images/energy_18.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3434",
+        "date": "Fri, 28 Jan 2011 18:25:21 GMT",
+        "etag": "W/\"3434-1245190482000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182520/images/energy_18.gif"
+  },
+  "https://web.archive.org/web/20110128182525id_/http://energy-bulb.com/images/energy_26.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6229",
+        "date": "Fri, 28 Jan 2011 18:25:26 GMT",
+        "etag": "W/\"6229-1245190482000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182525/images/energy_26.gif"
+  },
+  "https://web.archive.org/web/20110128182533id_/http://energy-bulb.com/images/energy_08.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3094",
+        "date": "Fri, 28 Jan 2011 18:25:33 GMT",
+        "etag": "W/\"3094-1245190481000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182533/images/energy_08.gif"
+  },
+  "https://web.archive.org/web/20110128182539id_/http://energy-bulb.com/images/energy_11.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "872",
+        "date": "Fri, 28 Jan 2011 18:25:40 GMT",
+        "etag": "W/\"872-1245190481000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182539/images/energy_11.gif"
+  },
+  "https://web.archive.org/web/20110128182544id_/http://energy-bulb.com/images/energy_03.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2712",
+        "date": "Fri, 28 Jan 2011 18:25:45 GMT",
+        "etag": "W/\"2712-1245190481000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182544/images/energy_03.gif"
+  },
+  "https://web.archive.org/web/20110128182550id_/http://energy-bulb.com/images/energy_38.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "15302",
+        "date": "Fri, 28 Jan 2011 18:25:51 GMT",
+        "etag": "W/\"15302-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182550/images/energy_38.gif"
+  },
+  "https://web.archive.org/web/20110128182559id_/http://energy-bulb.com/images/energy_04.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1688",
+        "date": "Fri, 28 Jan 2011 18:26:00 GMT",
+        "etag": "W/\"1688-1245190481000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182559/images/energy_04.gif"
+  },
+  "https://web.archive.org/web/20110128182605id_/http://energy-bulb.com/images/energy_34.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6830",
+        "date": "Fri, 28 Jan 2011 18:26:06 GMT",
+        "etag": "W/\"6830-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182605/images/energy_34.gif"
+  },
+  "https://web.archive.org/web/20110128182613id_/http://energy-bulb.com/images/energy_40_roll.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2284",
+        "date": "Fri, 28 Jan 2011 18:26:14 GMT",
+        "etag": "W/\"2284-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182613/images/energy_40_roll.gif"
+  },
+  "https://web.archive.org/web/20110128182619id_/http://energy-bulb.com/images/energy_46.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "255",
+        "date": "Fri, 28 Jan 2011 18:26:20 GMT",
+        "etag": "W/\"255-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182619/images/energy_46.gif"
+  },
+  "https://web.archive.org/web/20110128182625id_/http://energy-bulb.com/images/energy_33.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6847",
+        "date": "Fri, 28 Jan 2011 18:26:25 GMT",
+        "etag": "W/\"6847-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182625/images/energy_33.gif"
+  },
+  "https://web.archive.org/web/20110128182632id_/http://energy-bulb.com/images/energy_44.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1596",
+        "date": "Fri, 28 Jan 2011 18:26:32 GMT",
+        "etag": "W/\"1596-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182632/images/energy_44.gif"
+  },
+  "https://web.archive.org/web/20110128182637id_/http://energy-bulb.com/images/energy_01.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1716",
+        "date": "Fri, 28 Jan 2011 18:26:38 GMT",
+        "etag": "W/\"1716-1245190481000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182637/images/energy_01.gif"
+  },
+  "https://web.archive.org/web/20110128182643id_/http://energy-bulb.com/images/energy_16.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3961",
+        "date": "Fri, 28 Jan 2011 18:26:44 GMT",
+        "etag": "W/\"3961-1245190482000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182643/images/energy_16.gif"
+  },
+  "https://web.archive.org/web/20110128182651id_/http://energy-bulb.com/images/energy_21.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5086",
+        "date": "Fri, 28 Jan 2011 18:26:52 GMT",
+        "etag": "W/\"5086-1245190482000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182651/images/energy_21.gif"
+  },
+  "https://web.archive.org/web/20110128182702id_/http://energy-bulb.com/rss-index.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "704",
+        "date": "Fri, 28 Jan 2011 18:27:02 GMT",
+        "etag": "W/\"704-1280105328000\"",
+        "last-modified": "Mon, 26 Jul 2010 00:48:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182702/rss-index.html"
+  },
+  "https://web.archive.org/web/20110128182707id_/http://energy-bulb.com/images/energy_02.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3255",
+        "date": "Fri, 28 Jan 2011 18:27:08 GMT",
+        "etag": "W/\"3255-1245190481000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182707/images/energy_02.gif"
+  },
+  "https://web.archive.org/web/20110128182713id_/http://energy-bulb.com/images/energy_54.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4111",
+        "date": "Fri, 28 Jan 2011 18:27:14 GMT",
+        "etag": "W/\"4111-1245190484000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182713/images/energy_54.gif"
+  },
+  "https://web.archive.org/web/20110128182720id_/http://energy-bulb.com/images/energy_42.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1378",
+        "date": "Fri, 28 Jan 2011 18:27:20 GMT",
+        "etag": "W/\"1378-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182720/images/energy_42.gif"
+  },
+  "https://web.archive.org/web/20110128182725id_/http://energy-bulb.com/images/energy_10.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1545",
+        "date": "Fri, 28 Jan 2011 18:27:26 GMT",
+        "etag": "W/\"1545-1245190481000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182725/images/energy_10.gif"
+  },
+  "https://web.archive.org/web/20110128182730id_/http://energy-bulb.com/images/energy_51.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4813",
+        "date": "Fri, 28 Jan 2011 18:27:31 GMT",
+        "etag": "W/\"4813-1245190484000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182730/images/energy_51.gif"
+  },
+  "https://web.archive.org/web/20110128182736id_/http://energy-bulb.com/images/energy_19.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6268",
+        "date": "Fri, 28 Jan 2011 18:27:37 GMT",
+        "etag": "W/\"6268-1245190482000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182736/images/energy_19.gif"
+  },
+  "https://web.archive.org/web/20110128182744id_/http://energy-bulb.com/images/energy_31.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "198",
+        "date": "Fri, 28 Jan 2011 18:27:45 GMT",
+        "etag": "W/\"198-1245190482000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182744/images/energy_31.gif"
+  },
+  "https://web.archive.org/web/20110128182750id_/http://energy-bulb.com/images/energy_07.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4726",
+        "date": "Fri, 28 Jan 2011 18:27:50 GMT",
+        "etag": "W/\"4726-1245190481000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182750/images/energy_07.gif"
+  },
+  "https://web.archive.org/web/20110128182755id_/http://energy-bulb.com/images/energy_47.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "14458",
+        "date": "Fri, 28 Jan 2011 18:27:56 GMT",
+        "etag": "W/\"14458-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182755/images/energy_47.gif"
+  },
+  "https://web.archive.org/web/20110128182804id_/http://energy-bulb.com/images/energy_35.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4392",
+        "date": "Fri, 28 Jan 2011 18:28:05 GMT",
+        "etag": "W/\"4392-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182804/images/energy_35.gif"
+  },
+  "https://web.archive.org/web/20110128182810id_/http://energy-bulb.com/images/energy_49.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12813",
+        "date": "Fri, 28 Jan 2011 18:28:11 GMT",
+        "etag": "W/\"12813-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182810/images/energy_49.gif"
+  },
+  "https://web.archive.org/web/20110128182819id_/http://energy-bulb.com/images/energy_29.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1701",
+        "date": "Fri, 28 Jan 2011 18:28:19 GMT",
+        "etag": "W/\"1701-1245190482000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182819/images/energy_29.gif"
+  },
+  "https://web.archive.org/web/20110128182825id_/http://energy-bulb.com/images/energy_20.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6498",
+        "date": "Fri, 28 Jan 2011 18:28:25 GMT",
+        "etag": "W/\"6498-1245190482000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182825/images/energy_20.gif"
+  },
+  "https://web.archive.org/web/20110128182833id_/http://energy-bulb.com/images/energy_12.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6235",
+        "date": "Fri, 28 Jan 2011 18:28:34 GMT",
+        "etag": "W/\"6235-1245190481000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182833/images/energy_12.gif"
+  },
+  "https://web.archive.org/web/20110128182842id_/http://energy-bulb.com/images/energy_05.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7114",
+        "date": "Fri, 28 Jan 2011 18:28:42 GMT",
+        "etag": "W/\"7114-1245190481000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182842/images/energy_05.gif"
+  },
+  "https://web.archive.org/web/20110128182850id_/http://energy-bulb.com/images/energy_23.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4264",
+        "date": "Fri, 28 Jan 2011 18:28:50 GMT",
+        "etag": "W/\"4264-1245190482000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182850/images/energy_23.gif"
+  },
+  "https://web.archive.org/web/20110128182900id_/http://energy-bulb.com/images/energy_53.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1809",
+        "date": "Fri, 28 Jan 2011 18:29:01 GMT",
+        "etag": "W/\"1809-1245190484000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182900/images/energy_53.gif"
+  },
+  "https://web.archive.org/web/20110128182907id_/http://energy-bulb.com/favicon.ico": {
+    "path": "energy-bulb.com/20110128182907/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Fri, 28 Jan 2011 18:29:07 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128182916id_/http://energy-bulb.com/images/energy_22.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3416",
+        "date": "Fri, 28 Jan 2011 18:29:16 GMT",
+        "etag": "W/\"3416-1245190482000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182916/images/energy_22.gif"
+  },
+  "https://web.archive.org/web/20110128182922id_/http://energy-bulb.com/images/energy_24.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2030",
+        "date": "Fri, 28 Jan 2011 18:29:23 GMT",
+        "etag": "W/\"2030-1245190482000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182922/images/energy_24.gif"
+  },
+  "https://web.archive.org/web/20110128182930id_/http://energy-bulb.com/images/energy_41.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1363",
+        "date": "Fri, 28 Jan 2011 18:29:31 GMT",
+        "etag": "W/\"1363-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182930/images/energy_41.gif"
+  },
+  "https://web.archive.org/web/20110128182939id_/http://energy-bulb.com/images/energy_55.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3490",
+        "date": "Fri, 28 Jan 2011 18:29:40 GMT",
+        "etag": "W/\"3490-1245190484000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182939/images/energy_55.gif"
+  },
+  "https://web.archive.org/web/20110128182945id_/http://energy-bulb.com/images/energy_25.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4524",
+        "date": "Fri, 28 Jan 2011 18:29:46 GMT",
+        "etag": "W/\"4524-1245190482000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182945/images/energy_25.gif"
+  },
+  "https://web.archive.org/web/20110128182952id_/http://energy-bulb.com/images/energy_06.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6537",
+        "date": "Fri, 28 Jan 2011 18:29:53 GMT",
+        "etag": "W/\"6537-1245190481000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128182952/images/energy_06.gif"
+  },
+  "https://web.archive.org/web/20110128183000id_/http://energy-bulb.com/images/energy_15.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4521",
+        "date": "Fri, 28 Jan 2011 18:30:01 GMT",
+        "etag": "W/\"4521-1245190482000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128183000/images/energy_15.gif"
+  },
+  "https://web.archive.org/web/20110128183011id_/http://energy-bulb.com/images/energy_27.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6214",
+        "date": "Fri, 28 Jan 2011 18:30:11 GMT",
+        "etag": "W/\"6214-1245190482000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128183011/images/energy_27.gif"
+  },
+  "https://web.archive.org/web/20110128183022id_/http://energy-bulb.com/images/energy_13.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6805",
+        "date": "Fri, 28 Jan 2011 18:30:22 GMT",
+        "etag": "W/\"6805-1245190481000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128183022/images/energy_13.gif"
+  },
+  "https://web.archive.org/web/20110128183029id_/http://energy-bulb.com/images/menu8.gif": {
+    "path": "energy-bulb.com/20110128183029/images/menu8.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1003",
+        "date": "Fri, 28 Jan 2011 18:30:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128183036id_/http://energy-bulb.com/images/energy_39.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "14903",
+        "date": "Fri, 28 Jan 2011 18:30:37 GMT",
+        "etag": "W/\"14903-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128183036/images/energy_39.gif"
+  },
+  "https://web.archive.org/web/20110128183047id_/http://energy-bulb.com/images/energy_48.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "592",
+        "date": "Fri, 28 Jan 2011 18:30:47 GMT",
+        "etag": "W/\"592-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128183047/images/energy_48.gif"
+  },
+  "https://web.archive.org/web/20110128183054id_/http://energy-bulb.com/images/login_1.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7119",
+        "date": "Fri, 28 Jan 2011 18:30:54 GMT",
+        "etag": "W/\"7119-1245190484000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128183054/images/login_1.gif"
+  },
+  "https://web.archive.org/web/20110128183105id_/http://energy-bulb.com/images/energy_43.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1390",
+        "date": "Fri, 28 Jan 2011 18:31:06 GMT",
+        "etag": "W/\"1390-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128183105/images/energy_43.gif"
+  },
+  "https://web.archive.org/web/20110128183118id_/http://energy-bulb.com/images/energy_37.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1328",
+        "date": "Fri, 28 Jan 2011 18:31:19 GMT",
+        "etag": "W/\"1328-1245190483000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128183118/images/energy_37.gif"
+  },
+  "https://web.archive.org/web/20110128183128id_/http://energy-bulb.com/images/energy_50.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1550",
+        "date": "Fri, 28 Jan 2011 18:31:29 GMT",
+        "etag": "W/\"1550-1245190484000\"",
+        "last-modified": "Tue, 16 Jun 2009 22:14:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energy-bulb.com/20110128183128/images/energy_50.gif"
+  },
+  "https://web.archive.org/web/20120422050013id_/http://energy-bulb.com/robots.txt": {
+    "path": "energy-bulb.com/20120422050013/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 22 Apr 2012 05:00:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130721051653id_/http://energy-bulb.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Sun, 21 Jul 2013 05:16:53 GMT",
+        "expires": "Sun, 21 Jul 2013 11:16:53 GMT",
+        "last-modified": "Mon, 04 Feb 2013 21:49:25 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "energy-bulb.com/20130721051653/robots.txt"
+  },
+  "https://web.archive.org/web/20130826031127id_/http://energy-bulb.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Mon, 26 Aug 2013 03:11:27 GMT",
+        "expires": "Mon, 26 Aug 2013 09:11:27 GMT",
+        "last-modified": "Mon, 11 Feb 2013 17:33:29 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "energy-bulb.com/20130826031127/robots.txt"
+  }
+}

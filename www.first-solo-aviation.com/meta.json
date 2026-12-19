@@ -1,0 +1,118 @@
+{
+  "https://web.archive.org/web/20091017045324id_/http://www.first-solo-aviation.com/training.htm": {
+    "path": "www.first-solo-aviation.com/20091017045324/training.htm"
+  },
+  "https://web.archive.org/web/20091202005023id_/http://www.first-solo-aviation.com/training.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "45426",
+        "date": "Wed, 02 Dec 2009 00:50:21 GMT",
+        "etag": "W/\"45426-1218583525000\"",
+        "last-modified": "Tue, 12 Aug 2008 23:25:25 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.first-solo-aviation.com/20091202005023/training.htm"
+  },
+  "https://web.archive.org/web/20100110031156id_/http://www.first-solo-aviation.com/training.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "45426",
+        "date": "Sun, 10 Jan 2010 03:11:55 GMT",
+        "etag": "W/\"45426-1218583525000\"",
+        "last-modified": "Tue, 12 Aug 2008 23:25:25 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.first-solo-aviation.com/20100110031156/training.htm"
+  },
+  "https://web.archive.org/web/20100408194930id_/http://www.first-solo-aviation.com/": {
+    "path": "www.first-solo-aviation.com/20100408194930/index.html"
+  },
+  "https://web.archive.org/web/20100408195005id_/http://www.first-solo-aviation.com/charter-n-rentals.htm": {
+    "path": "www.first-solo-aviation.com/20100408195005/charter-n-rentals.htm"
+  },
+  "https://web.archive.org/web/20100410023211id_/http://www.first-solo-aviation.com/adventures-touring.htm": {
+    "path": "www.first-solo-aviation.com/20100410023211/adventures-touring.htm"
+  },
+  "https://web.archive.org/web/20100410023215id_/http://www.first-solo-aviation.com/blog-list.htm": {
+    "path": "www.first-solo-aviation.com/20100410023215/blog-list.htm"
+  },
+  "https://web.archive.org/web/20100410023221id_/http://www.first-solo-aviation.com/feed-avweb.htm": {
+    "path": "www.first-solo-aviation.com/20100410023221/feed-avweb.htm"
+  },
+  "https://web.archive.org/web/20100410023226id_/http://www.first-solo-aviation.com/menu.htm": {
+    "path": "www.first-solo-aviation.com/20100410023226/menu.htm"
+  },
+  "https://web.archive.org/web/20100619080202id_/http://www.first-solo-aviation.com/airparks.htm": {
+    "path": "www.first-solo-aviation.com/20100619080202/airparks.htm"
+  },
+  "https://web.archive.org/web/20100619080323id_/http://www.first-solo-aviation.com/airport-info.htm": {
+    "path": "www.first-solo-aviation.com/20100619080323/airport-info.htm"
+  },
+  "https://web.archive.org/web/20100619080409id_/http://www.first-solo-aviation.com/forums.htm": {
+    "path": "www.first-solo-aviation.com/20100619080409/forums.htm"
+  },
+  "https://web.archive.org/web/20110926085211id_/http://www.first-solo-aviation.com/robots.txt": {
+    "path": "www.first-solo-aviation.com/20110926085211/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 26 Sep 2011 08:52:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111018161827id_/http://www.first-solo-aviation.com/robots.txt": {
+    "path": "www.first-solo-aviation.com/20111018161827/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 18 Oct 2011 16:18:27 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120113101602id_/http://www.first-solo-aviation.com/robots.txt": {
+    "path": "www.first-solo-aviation.com/20120113101602/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 13 Jan 2012 10:16:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120203115051id_/http://www.first-solo-aviation.com/robots.txt": {
+    "path": "www.first-solo-aviation.com/20120203115051/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 03 Feb 2012 11:50:51 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120423075041id_/http://www.first-solo-aviation.com/robots.txt": {
+    "path": "www.first-solo-aviation.com/20120423075041/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 23 Apr 2012 07:50:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

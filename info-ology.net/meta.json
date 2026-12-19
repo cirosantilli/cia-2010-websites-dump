@@ -1,0 +1,883 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=info-ology.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20101225180538id_/http://info-ology.net/": {
+    "path": "info-ology.net/20101225180538/index.html"
+  },
+  "https://web.archive.org/web/20101225180545id_/http://info-ology.net/images/bbc.gif": {
+    "path": "info-ology.net/20101225180545/images/bbc.gif"
+  },
+  "https://web.archive.org/web/20101225180551id_/http://info-ology.net/images/msnbc_logo.gif": {
+    "path": "info-ology.net/20101225180551/images/msnbc_logo.gif"
+  },
+  "https://web.archive.org/web/20101225180555id_/http://info-ology.net/images/wn_logo.gif": {
+    "path": "info-ology.net/20101225180555/images/wn_logo.gif"
+  },
+  "https://web.archive.org/web/20101225180558id_/http://info-ology.net/images/espn.gif": {
+    "path": "info-ology.net/20101225180558/images/espn.gif"
+  },
+  "https://web.archive.org/web/20101225180601id_/http://info-ology.net/images/reuters120.gif": {
+    "path": "info-ology.net/20101225180601/images/reuters120.gif"
+  },
+  "https://web.archive.org/web/20101225180605id_/http://info-ology.net/images/header.jpg": {
+    "path": "info-ology.net/20101225180605/images/header.jpg"
+  },
+  "https://web.archive.org/web/20101225180611id_/http://info-ology.net/images/atimeslogo.gif": {
+    "path": "info-ology.net/20101225180611/images/atimeslogo.gif"
+  },
+  "https://web.archive.org/web/20101225180616id_/http://info-ology.net/images/bbcmundo_120x60.gif": {
+    "path": "info-ology.net/20101225180616/images/bbcmundo_120x60.gif"
+  },
+  "https://web.archive.org/web/20101225180619id_/http://info-ology.net/images/lightbulb.jpg": {
+    "path": "info-ology.net/20101225180619/images/lightbulb.jpg"
+  },
+  "https://web.archive.org/web/20101225180622id_/http://info-ology.net/images/euobserver.gif": {
+    "path": "info-ology.net/20101225180622/images/euobserver.gif"
+  },
+  "https://web.archive.org/web/20101225180625id_/http://info-ology.net/images/feer_logo.jpg": {
+    "path": "info-ology.net/20101225180625/images/feer_logo.jpg"
+  },
+  "https://web.archive.org/web/20101225180629id_/http://info-ology.net/images/times_india.gif": {
+    "path": "info-ology.net/20101225180629/images/times_india.gif"
+  },
+  "https://web.archive.org/web/20101225180638id_/http://info-ology.net/images/cnet.gif": {
+    "path": "info-ology.net/20101225180638/images/cnet.gif"
+  },
+  "https://web.archive.org/web/20101225180646id_/http://info-ology.net/images/google_news.gif": {
+    "path": "info-ology.net/20101225180646/images/google_news.gif"
+  },
+  "https://web.archive.org/web/20101225180651id_/http://info-ology.net/images/cnn_intl.gif": {
+    "path": "info-ology.net/20101225180651/images/cnn_intl.gif"
+  },
+  "https://web.archive.org/web/20101225180654id_/http://info-ology.net/dynamic.jar": {
+    "path": "info-ology.net/20101225180654/dynamic.jar"
+  },
+  "https://web.archive.org/web/20101225180658id_/http://info-ology.net/news_styles.css": {
+    "path": "info-ology.net/20101225180658/news_styles.css"
+  },
+  "https://web.archive.org/web/20101225180701id_/http://info-ology.net/images/newstrust.gif": {
+    "path": "info-ology.net/20101225180701/images/newstrust.gif"
+  },
+  "https://web.archive.org/web/20101225180707id_/http://info-ology.net/images/tech_logo.gif": {
+    "path": "info-ology.net/20101225180707/images/tech_logo.gif"
+  },
+  "https://web.archive.org/web/20101225180719id_/http://info-ology.net/world.html": {
+    "path": "info-ology.net/20101225180719/world.html"
+  },
+  "https://web.archive.org/web/20101225180722id_/http://info-ology.net/images/bbc_sport.gif": {
+    "path": "info-ology.net/20101225180722/images/bbc_sport.gif"
+  },
+  "https://web.archive.org/web/20101225180725id_/http://info-ology.net/images/dw_logo.gif": {
+    "path": "info-ology.net/20101225180725/images/dw_logo.gif"
+  },
+  "https://web.archive.org/web/20101225180738id_/http://info-ology.net/images/sky_news.gif": {
+    "path": "info-ology.net/20101225180738/images/sky_news.gif"
+  },
+  "https://web.archive.org/web/20101225180746id_/http://info-ology.net/images/hindustantimes.gif": {
+    "path": "info-ology.net/20101225180746/images/hindustantimes.gif"
+  },
+  "https://web.archive.org/web/20101225180750id_/http://info-ology.net/images/cnnmoney.gif": {
+    "path": "info-ology.net/20101225180750/images/cnnmoney.gif"
+  },
+  "https://web.archive.org/web/20101225180753id_/http://info-ology.net/images/yahoo_news.gif": {
+    "path": "info-ology.net/20101225180753/images/yahoo_news.gif"
+  },
+  "https://web.archive.org/web/20101225180757id_/http://info-ology.net/images/pcworld.gif": {
+    "path": "info-ology.net/20101225180757/images/pcworld.gif"
+  },
+  "https://web.archive.org/web/20101225180804id_/http://info-ology.net/images/ajilogo.jpg": {
+    "path": "info-ology.net/20101225180804/images/ajilogo.jpg"
+  },
+  "https://web.archive.org/web/20101225180811id_/http://info-ology.net/images/footer.jpg": {
+    "path": "info-ology.net/20101225180811/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20110108221717id_/http://info-ology.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9142",
+        "date": "Sat, 08 Jan 2011 22:17:18 GMT",
+        "etag": "W/\"9142-1262189831000\"",
+        "last-modified": "Wed, 30 Dec 2009 16:17:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108221717/index.html"
+  },
+  "https://web.archive.org/web/20110108221724id_/http://info-ology.net/images/times_india.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1982",
+        "date": "Sat, 08 Jan 2011 22:17:25 GMT",
+        "etag": "W/\"1982-1234385052000\"",
+        "last-modified": "Wed, 11 Feb 2009 20:44:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108221724/images/times_india.gif"
+  },
+  "https://web.archive.org/web/20110108221729id_/http://info-ology.net/images/cnet.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2551",
+        "date": "Sat, 08 Jan 2011 22:17:30 GMT",
+        "etag": "W/\"2551-1234211164000\"",
+        "last-modified": "Mon, 09 Feb 2009 20:26:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108221729/images/cnet.gif"
+  },
+  "https://web.archive.org/web/20110108221733id_/http://info-ology.net/images/google_news.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3611",
+        "date": "Sat, 08 Jan 2011 22:17:33 GMT",
+        "etag": "W/\"3611-1234385204000\"",
+        "last-modified": "Wed, 11 Feb 2009 20:46:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108221733/images/google_news.gif"
+  },
+  "https://web.archive.org/web/20110108221803id_/http://info-ology.net/images/cnn_intl.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2232",
+        "date": "Sat, 08 Jan 2011 22:18:03 GMT",
+        "etag": "W/\"2232-1234384958000\"",
+        "last-modified": "Wed, 11 Feb 2009 20:42:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108221803/images/cnn_intl.gif"
+  },
+  "https://web.archive.org/web/20110108221819id_/http://info-ology.net/images/atimeslogo.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1918",
+        "date": "Sat, 08 Jan 2011 22:18:20 GMT",
+        "etag": "W/\"1918-1234381278000\"",
+        "last-modified": "Wed, 11 Feb 2009 19:41:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108221819/images/atimeslogo.gif"
+  },
+  "https://web.archive.org/web/20110108221826id_/http://info-ology.net/images/bbcmundo_120x60.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2407",
+        "date": "Sat, 08 Jan 2011 22:18:26 GMT",
+        "etag": "W/\"2407-1234381096000\"",
+        "last-modified": "Wed, 11 Feb 2009 19:38:16 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108221826/images/bbcmundo_120x60.gif"
+  },
+  "https://web.archive.org/web/20110108221831id_/http://info-ology.net/images/lightbulb.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "18950",
+        "date": "Sat, 08 Jan 2011 22:18:32 GMT",
+        "etag": "W/\"18950-1253891193000\"",
+        "last-modified": "Fri, 25 Sep 2009 15:06:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108221831/images/lightbulb.jpg"
+  },
+  "https://web.archive.org/web/20110108221842id_/http://info-ology.net/images/euobserver.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1321",
+        "date": "Sat, 08 Jan 2011 22:18:42 GMT",
+        "etag": "W/\"1321-1234373002000\"",
+        "last-modified": "Wed, 11 Feb 2009 17:23:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108221842/images/euobserver.gif"
+  },
+  "https://web.archive.org/web/20110108221847id_/http://info-ology.net/images/feer_logo.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5474",
+        "date": "Sat, 08 Jan 2011 22:18:48 GMT",
+        "etag": "W/\"5474-1234450928000\"",
+        "last-modified": "Thu, 12 Feb 2009 15:02:08 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108221847/images/feer_logo.jpg"
+  },
+  "https://web.archive.org/web/20110108221905id_/http://info-ology.net/images/wn_logo.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3133",
+        "date": "Sat, 08 Jan 2011 22:19:05 GMT",
+        "etag": "W/\"3133-1234380874000\"",
+        "last-modified": "Wed, 11 Feb 2009 19:34:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108221905/images/wn_logo.gif"
+  },
+  "https://web.archive.org/web/20110108221935id_/http://info-ology.net/images/espn.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "487",
+        "date": "Sat, 08 Jan 2011 22:19:35 GMT",
+        "etag": "W/\"487-1234210930000\"",
+        "last-modified": "Mon, 09 Feb 2009 20:22:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108221935/images/espn.gif"
+  },
+  "https://web.archive.org/web/20110108221938id_/http://info-ology.net/images/reuters120.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2553",
+        "date": "Sat, 08 Jan 2011 22:19:39 GMT",
+        "etag": "W/\"2553-1234210568000\"",
+        "last-modified": "Mon, 09 Feb 2009 20:16:08 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108221938/images/reuters120.gif"
+  },
+  "https://web.archive.org/web/20110108221943id_/http://info-ology.net/images/header.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "35280",
+        "date": "Sat, 08 Jan 2011 22:19:43 GMT",
+        "etag": "W/\"35280-1254147254000\"",
+        "last-modified": "Mon, 28 Sep 2009 14:14:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108221943/images/header.jpg"
+  },
+  "https://web.archive.org/web/20110108221950id_/http://info-ology.net/images/bbc.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "785",
+        "date": "Sat, 08 Jan 2011 22:19:50 GMT",
+        "etag": "W/\"785-1234384252000\"",
+        "last-modified": "Wed, 11 Feb 2009 20:30:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108221950/images/bbc.gif"
+  },
+  "https://web.archive.org/web/20110108221958id_/http://info-ology.net/images/msnbc_logo.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3181",
+        "date": "Sat, 08 Jan 2011 22:19:59 GMT",
+        "etag": "W/\"3181-1245855383000\"",
+        "last-modified": "Wed, 24 Jun 2009 14:56:23 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108221958/images/msnbc_logo.gif"
+  },
+  "https://web.archive.org/web/20110108222004id_/http://info-ology.net/images/cnnmoney.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2433",
+        "date": "Sat, 08 Jan 2011 22:20:04 GMT",
+        "etag": "W/\"2433-1234368160000\"",
+        "last-modified": "Wed, 11 Feb 2009 16:02:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108222004/images/cnnmoney.gif"
+  },
+  "https://web.archive.org/web/20110108222041id_/http://info-ology.net/images/yahoo_news.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2554",
+        "date": "Sat, 08 Jan 2011 22:20:42 GMT",
+        "etag": "W/\"2554-1234211430000\"",
+        "last-modified": "Mon, 09 Feb 2009 20:30:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108222041/images/yahoo_news.gif"
+  },
+  "https://web.archive.org/web/20110108222044id_/http://info-ology.net/images/pcworld.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2413",
+        "date": "Sat, 08 Jan 2011 22:20:45 GMT",
+        "etag": "W/\"2413-1234373956000\"",
+        "last-modified": "Wed, 11 Feb 2009 17:39:16 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108222044/images/pcworld.gif"
+  },
+  "https://web.archive.org/web/20110108222048id_/http://info-ology.net/images/ajilogo.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1869",
+        "date": "Sat, 08 Jan 2011 22:20:48 GMT",
+        "etag": "W/\"1869-1245855412000\"",
+        "last-modified": "Wed, 24 Jun 2009 14:56:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108222048/images/ajilogo.jpg"
+  },
+  "https://web.archive.org/web/20110108222106id_/http://info-ology.net/images/bbc_sport.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "466",
+        "date": "Sat, 08 Jan 2011 22:21:07 GMT",
+        "etag": "W/\"466-1234368114000\"",
+        "last-modified": "Wed, 11 Feb 2009 16:01:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108222106/images/bbc_sport.gif"
+  },
+  "https://web.archive.org/web/20110108222116id_/http://info-ology.net/images/dw_logo.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1718",
+        "date": "Sat, 08 Jan 2011 22:21:17 GMT",
+        "etag": "W/\"1718-1233950300000\"",
+        "last-modified": "Fri, 06 Feb 2009 19:58:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108222116/images/dw_logo.gif"
+  },
+  "https://web.archive.org/web/20110108222123id_/http://info-ology.net/images/sky_news.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1769",
+        "date": "Sat, 08 Jan 2011 22:21:24 GMT",
+        "etag": "W/\"1769-1234449802000\"",
+        "last-modified": "Thu, 12 Feb 2009 14:43:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108222123/images/sky_news.gif"
+  },
+  "https://web.archive.org/web/20110108222127id_/http://info-ology.net/images/hindustantimes.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1657",
+        "date": "Sat, 08 Jan 2011 22:21:27 GMT",
+        "etag": "W/\"1657-1234385100000\"",
+        "last-modified": "Wed, 11 Feb 2009 20:45:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108222127/images/hindustantimes.gif"
+  },
+  "https://web.archive.org/web/20110108222132id_/http://info-ology.net/world.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1776",
+        "date": "Sat, 08 Jan 2011 22:21:33 GMT",
+        "etag": "W/\"1776-1254723064000\"",
+        "last-modified": "Mon, 05 Oct 2009 06:11:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108222132/world.html"
+  },
+  "https://web.archive.org/web/20110108222137id_/http://info-ology.net/dynamic.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "31929",
+        "date": "Sat, 08 Jan 2011 22:21:38 GMT",
+        "etag": "W/\"31929-1262182119000\"",
+        "last-modified": "Wed, 30 Dec 2009 14:08:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108222137/dynamic.jar"
+  },
+  "https://web.archive.org/web/20110108222143id_/http://info-ology.net/news_styles.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2806",
+        "date": "Sat, 08 Jan 2011 22:21:44 GMT",
+        "etag": "W/\"2806-1260212891000\"",
+        "last-modified": "Mon, 07 Dec 2009 19:08:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108222143/news_styles.css"
+  },
+  "https://web.archive.org/web/20110108222146id_/http://info-ology.net/images/newstrust.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2057",
+        "date": "Sat, 08 Jan 2011 22:21:47 GMT",
+        "etag": "W/\"2057-1254126932000\"",
+        "last-modified": "Mon, 28 Sep 2009 08:35:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108222146/images/newstrust.gif"
+  },
+  "https://web.archive.org/web/20110108222150id_/http://info-ology.net/images/tech_logo.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1598",
+        "date": "Sat, 08 Jan 2011 22:21:51 GMT",
+        "etag": "W/\"1598-1234449542000\"",
+        "last-modified": "Thu, 12 Feb 2009 14:39:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108222150/images/tech_logo.gif"
+  },
+  "https://web.archive.org/web/20110108222156id_/http://info-ology.net/images/footer.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4721",
+        "date": "Sat, 08 Jan 2011 22:21:56 GMT",
+        "etag": "W/\"4721-1253891193000\"",
+        "last-modified": "Fri, 25 Sep 2009 15:06:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "info-ology.net/20110108222156/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20130609222752id_/http://info-ology.net/": {
+    "path": "info-ology.net/20130609222752/index.html"
+  },
+  "https://web.archive.org/web/20130623083104id_/http://info-ology.net/infostyles.css": {
+    "path": "info-ology.net/20130623083104/infostyles.css"
+  },
+  "https://web.archive.org/web/20130623102926id_/http://info-ology.net/infostyles.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2708",
+        "date": "Sun, 23 Jun 2013 09:54:57 GMT",
+        "etag": "\"36dd5-a94-e2eb1e00\"",
+        "last-modified": "Mon, 08 Apr 2013 15:14:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20130623102926/infostyles.css"
+  },
+  "https://web.archive.org/web/20131005040343id_/http://info-ology.net/images/google_news.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3611",
+        "date": "Sat, 05 Oct 2013 03:04:33 GMT",
+        "etag": "\"36c00-e1b-b399b500\"",
+        "last-modified": "Wed, 11 Feb 2009 20:46:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005040343/images/google_news.gif"
+  },
+  "https://web.archive.org/web/20131005040816id_/http://info-ology.net/images/reuters120.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2553",
+        "date": "Sat, 05 Oct 2013 03:09:07 GMT",
+        "etag": "\"36c17-9f9-a7bd200\"",
+        "last-modified": "Mon, 09 Feb 2009 20:16:08 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005040816/images/reuters120.gif"
+  },
+  "https://web.archive.org/web/20131005041200id_/http://info-ology.net/images/sky_news.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1769",
+        "date": "Sat, 05 Oct 2013 03:12:51 GMT",
+        "etag": "\"36c16-6e9-bdf0f680\"",
+        "last-modified": "Thu, 12 Feb 2009 14:43:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005041200/images/sky_news.gif"
+  },
+  "https://web.archive.org/web/20131005041415id_/http://info-ology.net/images/yahoo_news.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2554",
+        "date": "Sat, 05 Oct 2013 03:15:05 GMT",
+        "etag": "\"36c0c-9fa-3ddce580\"",
+        "last-modified": "Mon, 09 Feb 2009 20:30:30 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005041415/images/yahoo_news.gif"
+  },
+  "https://web.archive.org/web/20131005041419id_/http://info-ology.net/images/bbc_sport.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "466",
+        "date": "Sat, 05 Oct 2013 03:15:09 GMT",
+        "etag": "\"36c02-1d2-b8f50080\"",
+        "last-modified": "Wed, 11 Feb 2009 16:01:54 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005041419/images/bbc_sport.gif"
+  },
+  "https://web.archive.org/web/20131005042454id_/http://info-ology.net/images/ajilogo.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1869",
+        "date": "Sat, 05 Oct 2013 03:25:44 GMT",
+        "etag": "\"36bf8-74d-51461500\"",
+        "last-modified": "Wed, 24 Jun 2009 14:56:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005042454/images/ajilogo.jpg"
+  },
+  "https://web.archive.org/web/20131005043538id_/http://info-ology.net/images/header.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "35280",
+        "date": "Sat, 05 Oct 2013 03:36:28 GMT",
+        "etag": "\"36c0e-89d0-e9921980\"",
+        "last-modified": "Mon, 28 Sep 2009 14:14:14 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005043538/images/header.jpg"
+  },
+  "https://web.archive.org/web/20131005043719id_/http://info-ology.net/images/feer_logo.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5474",
+        "date": "Sat, 05 Oct 2013 03:38:09 GMT",
+        "etag": "\"36bf3-1562-10e5c00\"",
+        "last-modified": "Thu, 12 Feb 2009 15:02:08 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005043719/images/feer_logo.jpg"
+  },
+  "https://web.archive.org/web/20131005044330id_/http://info-ology.net/images/pcworld.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2413",
+        "date": "Sat, 05 Oct 2013 03:44:20 GMT",
+        "etag": "\"36bf6-96d-152ad900\"",
+        "last-modified": "Wed, 11 Feb 2009 17:39:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005044330/images/pcworld.gif"
+  },
+  "https://web.archive.org/web/20131005044333id_/http://info-ology.net/dynamic.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "31929",
+        "date": "Sat, 05 Oct 2013 03:44:23 GMT",
+        "etag": "\"36c37-7cb9-acd847c0\"",
+        "last-modified": "Wed, 30 Dec 2009 14:08:39 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005044333/dynamic.jar"
+  },
+  "https://web.archive.org/web/20131005044337id_/http://info-ology.net/images/cnn_intl.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2232",
+        "date": "Sat, 05 Oct 2013 03:44:27 GMT",
+        "etag": "\"36c10-8b8-a4f00b80\"",
+        "last-modified": "Wed, 11 Feb 2009 20:42:38 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005044337/images/cnn_intl.gif"
+  },
+  "https://web.archive.org/web/20131005044432id_/http://info-ology.net/images/wn_logo.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3133",
+        "date": "Sat, 05 Oct 2013 03:45:22 GMT",
+        "etag": "\"36c01-c3d-b1832680\"",
+        "last-modified": "Wed, 11 Feb 2009 19:34:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005044432/images/wn_logo.gif"
+  },
+  "https://web.archive.org/web/20131005044436id_/http://info-ology.net/images/atimeslogo.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1918",
+        "date": "Sat, 05 Oct 2013 03:45:26 GMT",
+        "etag": "\"36bfa-77e-c997b380\"",
+        "last-modified": "Wed, 11 Feb 2009 19:41:18 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005044436/images/atimeslogo.gif"
+  },
+  "https://web.archive.org/web/20131005044630id_/http://info-ology.net/images/newstrust.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2057",
+        "date": "Sat, 05 Oct 2013 03:47:20 GMT",
+        "etag": "\"36c0f-809-2e48fd00\"",
+        "last-modified": "Mon, 28 Sep 2009 08:35:32 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005044630/images/newstrust.gif"
+  },
+  "https://web.archive.org/web/20131005045502id_/http://info-ology.net/images/bbcmundo_120x60.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2407",
+        "date": "Sat, 05 Oct 2013 03:55:51 GMT",
+        "etag": "\"36c13-967-bebe9a00\"",
+        "last-modified": "Wed, 11 Feb 2009 19:38:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005045502/images/bbcmundo_120x60.gif"
+  },
+  "https://web.archive.org/web/20131005045505id_/http://info-ology.net/images/msnbc_logo.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3181",
+        "date": "Sat, 05 Oct 2013 03:55:55 GMT",
+        "etag": "\"36c15-c6d-4f8b93c0\"",
+        "last-modified": "Wed, 24 Jun 2009 14:56:23 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005045505/images/msnbc_logo.gif"
+  },
+  "https://web.archive.org/web/20131005045625id_/http://info-ology.net/images/bbc.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "785",
+        "date": "Sat, 05 Oct 2013 03:57:15 GMT",
+        "etag": "\"36c03-311-7adb5700\"",
+        "last-modified": "Wed, 11 Feb 2009 20:30:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005045625/images/bbc.gif"
+  },
+  "https://web.archive.org/web/20131005045752id_/http://info-ology.net/images/dw_logo.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1718",
+        "date": "Sat, 05 Oct 2013 03:58:41 GMT",
+        "etag": "\"36c09-6b6-714d4f00\"",
+        "last-modified": "Fri, 06 Feb 2009 19:58:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005045752/images/dw_logo.gif"
+  },
+  "https://web.archive.org/web/20131005045843id_/http://info-ology.net/images/cnet.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2551",
+        "date": "Sat, 05 Oct 2013 03:59:33 GMT",
+        "etag": "\"36bf7-9f7-2e020f00\"",
+        "last-modified": "Mon, 09 Feb 2009 20:26:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005045843/images/cnet.gif"
+  },
+  "https://web.archive.org/web/20131005045847id_/http://info-ology.net/images/times_india.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1982",
+        "date": "Sat, 05 Oct 2013 03:59:36 GMT",
+        "etag": "\"36bff-7be-aa8a5f00\"",
+        "last-modified": "Wed, 11 Feb 2009 20:44:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005045847/images/times_india.gif"
+  },
+  "https://web.archive.org/web/20131005045943id_/http://info-ology.net/images/cnnmoney.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2433",
+        "date": "Sat, 05 Oct 2013 04:00:33 GMT",
+        "etag": "\"36bfc-981-bbb2e800\"",
+        "last-modified": "Wed, 11 Feb 2009 16:02:40 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005045943/images/cnnmoney.gif"
+  },
+  "https://web.archive.org/web/20131005051353id_/http://info-ology.net/images/lightbulb.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "18950",
+        "date": "Sat, 05 Oct 2013 04:14:43 GMT",
+        "etag": "\"36c07-4a06-4b255040\"",
+        "last-modified": "Fri, 25 Sep 2009 15:06:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005051353/images/lightbulb.jpg"
+  },
+  "https://web.archive.org/web/20131005051359id_/http://info-ology.net/images/tech_logo.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1598",
+        "date": "Sat, 05 Oct 2013 04:14:48 GMT",
+        "etag": "\"36c0a-63e-ae71ad80\"",
+        "last-modified": "Thu, 12 Feb 2009 14:39:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005051359/images/tech_logo.gif"
+  },
+  "https://web.archive.org/web/20131005051403id_/http://info-ology.net/images/hindustantimes.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1657",
+        "date": "Sat, 05 Oct 2013 04:14:52 GMT",
+        "etag": "\"36c0b-679-ad66cb00\"",
+        "last-modified": "Wed, 11 Feb 2009 20:45:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005051403/images/hindustantimes.gif"
+  },
+  "https://web.archive.org/web/20131005051407id_/http://info-ology.net/infostyles.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2708",
+        "date": "Sat, 05 Oct 2013 04:14:56 GMT",
+        "etag": "\"36dd5-a94-e2eb1e00\"",
+        "last-modified": "Mon, 08 Apr 2013 15:14:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005051407/infostyles.css"
+  },
+  "https://web.archive.org/web/20131005051742id_/http://info-ology.net/images/euobserver.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1321",
+        "date": "Sat, 05 Oct 2013 04:18:31 GMT",
+        "etag": "\"36c08-529-dc4df680\"",
+        "last-modified": "Wed, 11 Feb 2009 17:23:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005051742/images/euobserver.gif"
+  },
+  "https://web.archive.org/web/20131005052958id_/http://info-ology.net/images/espn.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "487",
+        "date": "Sat, 05 Oct 2013 04:30:47 GMT",
+        "etag": "\"36c0d-1e7-200f8080\"",
+        "last-modified": "Mon, 09 Feb 2009 20:22:10 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "info-ology.net/20131005052958/images/espn.gif"
+  }
+}

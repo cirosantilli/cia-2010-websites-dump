@@ -1,0 +1,107 @@
+{
+  "https://web.archive.org/web/20081014081412id_/http://www.profile-news.com/health.htm": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16642",
+        "date": "Tue, 14 Oct 2008 08:14:10 GMT",
+        "etag": "\"109c39a-4102-47e2becc\"",
+        "last-modified": "Thu, 20 Mar 2008 19:45:16 GMT",
+        "server": "nix"
+      }
+    },
+    "path": "www.profile-news.com/20081014081412/health.htm"
+  },
+  "https://web.archive.org/web/20081015232213id_/http://www.profile-news.com/business.htm": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "20082",
+        "date": "Wed, 15 Oct 2008 23:22:06 GMT",
+        "etag": "\"109c3a7-4e72-48779ed7\"",
+        "last-modified": "Fri, 11 Jul 2008 17:56:39 GMT",
+        "server": "nix"
+      }
+    },
+    "path": "www.profile-news.com/20081015232213/business.htm"
+  },
+  "https://web.archive.org/web/20081015232218id_/http://www.profile-news.com/education.htm": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "21405",
+        "date": "Wed, 15 Oct 2008 23:22:11 GMT",
+        "etag": "\"109c3a1-539d-48779e60\"",
+        "last-modified": "Fri, 11 Jul 2008 17:54:40 GMT",
+        "server": "nix"
+      }
+    },
+    "path": "www.profile-news.com/20081015232218/education.htm"
+  },
+  "https://web.archive.org/web/20081015232223id_/http://www.profile-news.com/index.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14286",
+        "date": "Wed, 15 Oct 2008 23:22:16 GMT",
+        "etag": "\"109c226-37ce-463891f8\"",
+        "last-modified": "Wed, 02 May 2007 13:28:24 GMT",
+        "server": "nix"
+      }
+    },
+    "path": "www.profile-news.com/20081015232223/index.html"
+  },
+  "https://web.archive.org/web/20081015232228id_/http://www.profile-news.com/leisure.htm": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "19360",
+        "date": "Wed, 15 Oct 2008 23:22:21 GMT",
+        "etag": "\"109f683-4ba0-46c082ce\"",
+        "last-modified": "Mon, 13 Aug 2007 16:11:58 GMT",
+        "server": "nix"
+      }
+    },
+    "path": "www.profile-news.com/20081015232228/leisure.htm"
+  },
+  "https://web.archive.org/web/20081015232233id_/http://www.profile-news.com/politics.htm": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "38277",
+        "date": "Wed, 15 Oct 2008 23:22:26 GMT",
+        "etag": "\"109c3a5-9585-48779e76\"",
+        "last-modified": "Fri, 11 Jul 2008 17:55:02 GMT",
+        "server": "nix"
+      }
+    },
+    "path": "www.profile-news.com/20081015232233/politics.htm"
+  },
+  "https://web.archive.org/web/20081015232238id_/http://www.profile-news.com/sports.htm": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "18764",
+        "date": "Wed, 15 Oct 2008 23:22:31 GMT",
+        "etag": "\"109c3a6-494c-48779ec4\"",
+        "last-modified": "Fri, 11 Jul 2008 17:56:20 GMT",
+        "server": "nix"
+      }
+    },
+    "path": "www.profile-news.com/20081015232238/sports.htm"
+  },
+  "https://web.archive.org/web/20120516050248id_/http://www.profile-news.com/robots.txt": {
+    "path": "www.profile-news.com/20120516050248/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404
+    }
+  }
+}

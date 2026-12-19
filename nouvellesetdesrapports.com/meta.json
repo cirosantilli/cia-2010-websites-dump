@@ -1,0 +1,55 @@
+{
+  "https://web.archive.org/web/20110128173433id_/http://nouvellesetdesrapports.com/": {
+    "path": "nouvellesetdesrapports.com/20110128173433/index.html"
+  },
+  "https://web.archive.org/web/20110128173436id_/http://nouvellesetdesrapports.com/favicon.ico": {
+    "path": "nouvellesetdesrapports.com/20110128173436/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Fri, 28 Jan 2011 17:34:36 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128173441id_/http://nouvellesetdesrapports.com/yg.zzn.yio.mrpf.class": {
+    "path": "nouvellesetdesrapports.com/20110128173441/yg.zzn.yio.mrpf.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1018",
+        "date": "Fri, 28 Jan 2011 17:34:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128173444id_/http://nouvellesetdesrapports.com/style.css": {
+    "path": "nouvellesetdesrapports.com/20110128173444/style.css"
+  },
+  "https://web.archive.org/web/20110128173448id_/http://nouvellesetdesrapports.com/nouvelles.jar": {
+    "path": "nouvellesetdesrapports.com/20110128173448/nouvelles.jar"
+  },
+  "https://web.archive.org/web/20110128173503id_/http://nouvellesetdesrapports.com/images/banner.jpg": {
+    "path": "nouvellesetdesrapports.com/20110128173503/images/banner.jpg"
+  },
+  "https://web.archive.org/web/20110128173509id_/http://nouvellesetdesrapports.com/news.html": {
+    "path": "nouvellesetdesrapports.com/20110128173509/news.html"
+  },
+  "https://web.archive.org/web/20110128173514id_/http://nouvellesetdesrapports.com/n1.html": {
+    "path": "nouvellesetdesrapports.com/20110128173514/n1.html"
+  },
+  "https://web.archive.org/web/20110128173520id_/http://nouvellesetdesrapports.com/images/france_24.jpg": {
+    "path": "nouvellesetdesrapports.com/20110128173520/images/france_24.jpg"
+  },
+  "https://web.archive.org/web/20110128173526id_/http://nouvellesetdesrapports.com/n3.html": {
+    "path": "nouvellesetdesrapports.com/20110128173526/n3.html"
+  },
+  "https://web.archive.org/web/20110128173531id_/http://nouvellesetdesrapports.com/images/all_africa.jpg": {
+    "path": "nouvellesetdesrapports.com/20110128173531/images/all_africa.jpg"
+  }
+}

@@ -1,0 +1,626 @@
+{
+  "https://web.archive.org/web/20100517123758id_/http://mimundodenoticias.com/robots.txt": {
+    "path": "mimundodenoticias.com/20100517123758/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Mon, 17 May 2010 12:01:31 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20100517123806id_/http://mimundodenoticias.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3803",
+        "date": "Mon, 17 May 2010 12:01:37 GMT",
+        "etag": "W/\"3803-1248200017000\"",
+        "last-modified": "Tue, 21 Jul 2009 18:13:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20100517123806/index.html"
+  },
+  "https://web.archive.org/web/20100517123812id_/http://mimundodenoticias.com/noticias.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3666",
+        "date": "Mon, 17 May 2010 12:01:45 GMT",
+        "etag": "W/\"3666-1248186458000\"",
+        "last-modified": "Tue, 21 Jul 2009 14:27:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20100517123812/noticias.css"
+  },
+  "https://web.archive.org/web/20100517123820id_/http://mimundodenoticias.com/mimundo.js": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8482",
+        "date": "Mon, 17 May 2010 12:01:54 GMT",
+        "etag": "W/\"8482-1248195439000\"",
+        "last-modified": "Tue, 21 Jul 2009 16:57:19 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20100517123820/mimundo.js"
+  },
+  "https://web.archive.org/web/20100517123829id_/http://mimundodenoticias.com/images/spanish_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8808",
+        "date": "Mon, 17 May 2010 12:01:59 GMT",
+        "etag": "W/\"8808-1248097371000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:51 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20100517123829/images/spanish_02.jpg"
+  },
+  "https://web.archive.org/web/20100517123835id_/http://mimundodenoticias.com/images/spanish_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6315",
+        "date": "Mon, 17 May 2010 12:02:10 GMT",
+        "etag": "W/\"6315-1248097371000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:51 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20100517123835/images/spanish_03.jpg"
+  },
+  "https://web.archive.org/web/20100517123845id_/http://mimundodenoticias.com/images/spanish_04.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6268",
+        "date": "Mon, 17 May 2010 12:02:17 GMT",
+        "etag": "W/\"6268-1248101765000\"",
+        "last-modified": "Mon, 20 Jul 2009 14:56:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20100517123845/images/spanish_04.jpg"
+  },
+  "https://web.archive.org/web/20100517123852id_/http://mimundodenoticias.com/images/spanish_05.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6619",
+        "date": "Mon, 17 May 2010 12:02:24 GMT",
+        "etag": "W/\"6619-1248101766000\"",
+        "last-modified": "Mon, 20 Jul 2009 14:56:06 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20100517123852/images/spanish_05.jpg"
+  },
+  "https://web.archive.org/web/20100517123859id_/http://mimundodenoticias.com/images/spanish_06.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "400",
+        "date": "Mon, 17 May 2010 12:02:30 GMT",
+        "etag": "W/\"400-1248097371000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:51 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20100517123859/images/spanish_06.jpg"
+  },
+  "https://web.archive.org/web/20100517123905id_/http://mimundodenoticias.com/images/spanish_07.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "400",
+        "date": "Mon, 17 May 2010 12:02:38 GMT",
+        "etag": "W/\"400-1248097372000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20100517123905/images/spanish_07.jpg"
+  },
+  "https://web.archive.org/web/20100517123913id_/http://mimundodenoticias.com/images/spanish_08.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6296",
+        "date": "Mon, 17 May 2010 12:02:48 GMT",
+        "etag": "W/\"6296-1248097372000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20100517123913/images/spanish_08.jpg"
+  },
+  "https://web.archive.org/web/20100517123923id_/http://mimundodenoticias.com/images/spanish_09.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3068",
+        "date": "Mon, 17 May 2010 12:02:53 GMT",
+        "etag": "W/\"3068-1248097372000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20100517123923/images/spanish_09.jpg"
+  },
+  "https://web.archive.org/web/20100517123928id_/http://mimundodenoticias.com/images/spanish_10.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "510",
+        "date": "Mon, 17 May 2010 12:02:59 GMT",
+        "etag": "W/\"510-1248097372000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20100517123928/images/spanish_10.jpg"
+  },
+  "https://web.archive.org/web/20100517123942id_/http://mimundodenoticias.com/images/spanish_11.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6291",
+        "date": "Mon, 17 May 2010 12:03:16 GMT",
+        "etag": "W/\"6291-1248097372000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20100517123942/images/spanish_11.jpg"
+  },
+  "https://web.archive.org/web/20100517123952id_/http://mimundodenoticias.com/images/spanish_12.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7089",
+        "date": "Mon, 17 May 2010 12:03:24 GMT",
+        "etag": "W/\"7089-1248097372000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20100517123952/images/spanish_12.jpg"
+  },
+  "https://web.archive.org/web/20100517123959id_/http://mimundodenoticias.com/images/spanish_13.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5519",
+        "date": "Mon, 17 May 2010 12:03:34 GMT",
+        "etag": "W/\"5519-1248097372000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20100517123959/images/spanish_13.jpg"
+  },
+  "https://web.archive.org/web/20100517124010id_/http://mimundodenoticias.com/rss-index8.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "702",
+        "date": "Mon, 17 May 2010 12:03:40 GMT",
+        "etag": "W/\"702-1248107469000\"",
+        "last-modified": "Mon, 20 Jul 2009 16:31:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20100517124010/rss-index8.html"
+  },
+  "https://web.archive.org/web/20100517124015id_/http://mimundodenoticias.com/noticias-links.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4540",
+        "date": "Mon, 17 May 2010 12:03:46 GMT",
+        "etag": "W/\"4540-1248712745000\"",
+        "last-modified": "Mon, 27 Jul 2009 16:39:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20100517124015/noticias-links.html"
+  },
+  "https://web.archive.org/web/20110201193819id_/http://mimundodenoticias.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3795",
+        "date": "Tue, 01 Feb 2011 19:38:19 GMT",
+        "etag": "W/\"3795-1283779359000\"",
+        "last-modified": "Mon, 06 Sep 2010 13:22:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201193819/index.html"
+  },
+  "https://web.archive.org/web/20110201193828id_/http://mimundodenoticias.com/favicon.ico": {
+    "path": "mimundodenoticias.com/20110201193828/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Tue, 01 Feb 2011 19:38:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110201193840id_/http://mimundodenoticias.com/noticias.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3666",
+        "date": "Tue, 01 Feb 2011 19:38:40 GMT",
+        "etag": "W/\"3666-1248186458000\"",
+        "last-modified": "Tue, 21 Jul 2009 14:27:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201193840/noticias.css"
+  },
+  "https://web.archive.org/web/20110201193844id_/http://mimundodenoticias.com/images/spanish_09.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3068",
+        "date": "Tue, 01 Feb 2011 19:38:44 GMT",
+        "etag": "W/\"3068-1248097372000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201193844/images/spanish_09.jpg"
+  },
+  "https://web.archive.org/web/20110201193854id_/http://mimundodenoticias.com/images/spanish_10.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "510",
+        "date": "Tue, 01 Feb 2011 19:38:54 GMT",
+        "etag": "W/\"510-1248097372000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201193854/images/spanish_10.jpg"
+  },
+  "https://web.archive.org/web/20110201193911id_/http://mimundodenoticias.com/images/spanish_11.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6291",
+        "date": "Tue, 01 Feb 2011 19:39:12 GMT",
+        "etag": "W/\"6291-1248097372000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201193911/images/spanish_11.jpg"
+  },
+  "https://web.archive.org/web/20110201193915id_/http://mimundodenoticias.com/images/spanish_13.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5519",
+        "date": "Tue, 01 Feb 2011 19:39:16 GMT",
+        "etag": "W/\"5519-1248097372000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201193915/images/spanish_13.jpg"
+  },
+  "https://web.archive.org/web/20110201193926id_/http://mimundodenoticias.com/images/spanish_04.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6268",
+        "date": "Tue, 01 Feb 2011 19:39:27 GMT",
+        "etag": "W/\"6268-1248101765000\"",
+        "last-modified": "Mon, 20 Jul 2009 14:56:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201193926/images/spanish_04.jpg"
+  },
+  "https://web.archive.org/web/20110201193933id_/http://mimundodenoticias.com/images/spanish_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6315",
+        "date": "Tue, 01 Feb 2011 19:39:33 GMT",
+        "etag": "W/\"6315-1248097371000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:51 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201193933/images/spanish_03.jpg"
+  },
+  "https://web.archive.org/web/20110201193936id_/http://mimundodenoticias.com/images/spanish_07.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "400",
+        "date": "Tue, 01 Feb 2011 19:39:37 GMT",
+        "etag": "W/\"400-1248097372000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201193936/images/spanish_07.jpg"
+  },
+  "https://web.archive.org/web/20110201193946id_/http://mimundodenoticias.com/images/spanish_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8808",
+        "date": "Tue, 01 Feb 2011 19:39:46 GMT",
+        "etag": "W/\"8808-1248097371000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:51 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201193946/images/spanish_02.jpg"
+  },
+  "https://web.archive.org/web/20110201193956id_/http://mimundodenoticias.com/mimundo.js": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8482",
+        "date": "Tue, 01 Feb 2011 19:39:56 GMT",
+        "etag": "W/\"8482-1248195439000\"",
+        "last-modified": "Tue, 21 Jul 2009 16:57:19 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201193956/mimundo.js"
+  },
+  "https://web.archive.org/web/20110201193959id_/http://mimundodenoticias.com/images/spanish_08.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6296",
+        "date": "Tue, 01 Feb 2011 19:40:00 GMT",
+        "etag": "W/\"6296-1248097372000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201193959/images/spanish_08.jpg"
+  },
+  "https://web.archive.org/web/20110201194008id_/http://mimundodenoticias.com/images/spanish_12.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7089",
+        "date": "Tue, 01 Feb 2011 19:40:09 GMT",
+        "etag": "W/\"7089-1248097372000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201194008/images/spanish_12.jpg"
+  },
+  "https://web.archive.org/web/20110201194012id_/http://mimundodenoticias.com/noticias-links.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3875",
+        "date": "Tue, 01 Feb 2011 19:40:12 GMT",
+        "etag": "W/\"3875-1283779363000\"",
+        "last-modified": "Mon, 06 Sep 2010 13:22:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201194012/noticias-links.html"
+  },
+  "https://web.archive.org/web/20110201194022id_/http://mimundodenoticias.com/images/spanish_05.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6619",
+        "date": "Tue, 01 Feb 2011 19:40:22 GMT",
+        "etag": "W/\"6619-1248101766000\"",
+        "last-modified": "Mon, 20 Jul 2009 14:56:06 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201194022/images/spanish_05.jpg"
+  },
+  "https://web.archive.org/web/20110201194026id_/http://mimundodenoticias.com/images/spanish_06.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "400",
+        "date": "Tue, 01 Feb 2011 19:40:26 GMT",
+        "etag": "W/\"400-1248097371000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:51 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201194026/images/spanish_06.jpg"
+  },
+  "https://web.archive.org/web/20110201194035id_/http://mimundodenoticias.com/rss-index8.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "702",
+        "date": "Tue, 01 Feb 2011 19:40:36 GMT",
+        "etag": "W/\"702-1248107469000\"",
+        "last-modified": "Mon, 20 Jul 2009 16:31:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201194035/rss-index8.html"
+  },
+  "https://web.archive.org/web/20110201194043id_/http://mimundodenoticias.com/images/tableft11.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "125",
+        "date": "Tue, 01 Feb 2011 19:40:43 GMT",
+        "etag": "W/\"125-1135115252000\"",
+        "last-modified": "Tue, 20 Dec 2005 21:47:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201194043/images/tableft11.gif"
+  },
+  "https://web.archive.org/web/20110201194052id_/http://mimundodenoticias.com/images/spanish_19.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11126",
+        "date": "Tue, 01 Feb 2011 19:40:52 GMT",
+        "etag": "W/\"11126-1248118643000\"",
+        "last-modified": "Mon, 20 Jul 2009 19:37:23 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201194052/images/spanish_19.jpg"
+  },
+  "https://web.archive.org/web/20110201194056id_/http://mimundodenoticias.com/images/spanish_17.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "14659",
+        "date": "Tue, 01 Feb 2011 19:40:56 GMT",
+        "etag": "W/\"14659-1248097373000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:53 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201194056/images/spanish_17.jpg"
+  },
+  "https://web.archive.org/web/20110201194105id_/http://mimundodenoticias.com/images/spanish_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3647",
+        "date": "Tue, 01 Feb 2011 19:41:05 GMT",
+        "etag": "W/\"3647-1248097371000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:51 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201194105/images/spanish_01.jpg"
+  },
+  "https://web.archive.org/web/20110201194115id_/http://mimundodenoticias.com/images/spanish_14.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6641",
+        "date": "Tue, 01 Feb 2011 19:41:15 GMT",
+        "etag": "W/\"6641-1248118643000\"",
+        "last-modified": "Mon, 20 Jul 2009 19:37:23 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201194115/images/spanish_14.jpg"
+  },
+  "https://web.archive.org/web/20110201194118id_/http://mimundodenoticias.com/images/menu8.gif": {
+    "path": "mimundodenoticias.com/20110201194118/images/menu8.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1003",
+        "date": "Tue, 01 Feb 2011 19:41:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110201194126id_/http://mimundodenoticias.com/images/spanish_15.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7456",
+        "date": "Tue, 01 Feb 2011 19:41:26 GMT",
+        "etag": "W/\"7456-1248097372000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201194126/images/spanish_15.jpg"
+  },
+  "https://web.archive.org/web/20110201194135id_/http://mimundodenoticias.com/images/tabright11.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "530",
+        "date": "Tue, 01 Feb 2011 19:41:36 GMT",
+        "etag": "W/\"530-1135115186000\"",
+        "last-modified": "Tue, 20 Dec 2005 21:46:26 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201194135/images/tabright11.gif"
+  },
+  "https://web.archive.org/web/20110201194146id_/http://mimundodenoticias.com/images/footer.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8662",
+        "date": "Tue, 01 Feb 2011 19:41:46 GMT",
+        "etag": "W/\"8662-1248114415000\"",
+        "last-modified": "Mon, 20 Jul 2009 18:26:55 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201194146/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20110201194157id_/http://mimundodenoticias.com/images/spanish_16.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "798",
+        "date": "Tue, 01 Feb 2011 19:41:57 GMT",
+        "etag": "W/\"798-1248097372000\"",
+        "last-modified": "Mon, 20 Jul 2009 13:42:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mimundodenoticias.com/20110201194157/images/spanish_16.jpg"
+  },
+  "https://web.archive.org/web/20110201194207id_/http://mimundodenoticias.com/images/spanish_18.gif": {
+    "path": "mimundodenoticias.com/20110201194207/images/spanish_18.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1018",
+        "date": "Tue, 01 Feb 2011 19:42:07 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110201194211id_/http://mimundodenoticias.com/images/spanish_15.gif": {
+    "path": "mimundodenoticias.com/20110201194211/images/spanish_15.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1018",
+        "date": "Tue, 01 Feb 2011 19:42:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

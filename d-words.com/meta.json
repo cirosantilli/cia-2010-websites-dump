@@ -1,0 +1,535 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=d-words.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20050111191510id_/http://d-words.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20120419233818id_/http://www.d-words.com/robots.txt"
+  },
+  "https://web.archive.org/web/20050708110431id_/http://d-words.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20120419233818id_/http://www.d-words.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110203211100id_/http://d-words.com/filmmaking.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "15103",
+        "date": "Thu, 03 Feb 2011 21:10:59 GMT",
+        "etag": "W/\"15103-1284065577000\"",
+        "last-modified": "Thu, 09 Sep 2010 20:52:57 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110203211100/filmmaking.html"
+  },
+  "https://web.archive.org/web/20110205220519id_/http://d-words.com/distributors.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "16955",
+        "date": "Sat, 05 Feb 2011 22:05:19 GMT",
+        "etag": "W/\"16955-1284065574000\"",
+        "last-modified": "Thu, 09 Sep 2010 20:52:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110205220519/distributors.html"
+  },
+  "https://web.archive.org/web/20110205220551id_/http://d-words.com/documentaries.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "16148",
+        "date": "Sat, 05 Feb 2011 22:05:51 GMT",
+        "etag": "W/\"16148-1294214322000\"",
+        "last-modified": "Wed, 05 Jan 2011 07:58:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110205220551/documentaries.html"
+  },
+  "https://web.archive.org/web/20110205220803id_/http://d-words.com/festivals.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "18330",
+        "date": "Sat, 05 Feb 2011 22:08:02 GMT",
+        "etag": "W/\"18330-1294214323000\"",
+        "last-modified": "Wed, 05 Jan 2011 07:58:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110205220803/festivals.html"
+  },
+  "https://web.archive.org/web/20110205221039id_/http://d-words.com/index.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "16339",
+        "date": "Sat, 05 Feb 2011 22:10:39 GMT",
+        "etag": "W/\"16339-1284065578000\"",
+        "last-modified": "Thu, 09 Sep 2010 20:52:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110205221039/index.html"
+  },
+  "https://web.archive.org/web/20110205221100id_/http://d-words.com/news.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12145",
+        "date": "Sat, 05 Feb 2011 22:11:00 GMT",
+        "etag": "W/\"12145-1284065579000\"",
+        "last-modified": "Thu, 09 Sep 2010 20:52:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110205221100/news.html"
+  },
+  "https://web.archive.org/web/20110207095153id_/http://d-words.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "16339",
+        "date": "Mon, 07 Feb 2011 09:51:53 GMT",
+        "etag": "W/\"16339-1284065578000\"",
+        "last-modified": "Thu, 09 Sep 2010 20:52:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095153/index.html"
+  },
+  "https://web.archive.org/web/20110207095210id_/http://d-words.com/images/banner_bottom1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5564",
+        "date": "Mon, 07 Feb 2011 09:52:10 GMT",
+        "etag": "W/\"5564-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095210/images/banner_bottom1.jpg"
+  },
+  "https://web.archive.org/web/20110207095214id_/http://d-words.com/images/picture_top.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8813",
+        "date": "Mon, 07 Feb 2011 09:52:14 GMT",
+        "etag": "W/\"8813-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095214/images/picture_top.jpg"
+  },
+  "https://web.archive.org/web/20110207095218id_/http://d-words.com/images/director.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7690",
+        "date": "Mon, 07 Feb 2011 09:52:18 GMT",
+        "etag": "W/\"7690-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095218/images/director.jpg"
+  },
+  "https://web.archive.org/web/20110207095221id_/http://d-words.com/images/logo_dfg.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3180",
+        "date": "Mon, 07 Feb 2011 09:52:21 GMT",
+        "etag": "W/\"3180-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095221/images/logo_dfg.jpg"
+  },
+  "https://web.archive.org/web/20110207095225id_/http://d-words.com/images/picture_bottom.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8437",
+        "date": "Mon, 07 Feb 2011 09:52:25 GMT",
+        "etag": "W/\"8437-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095225/images/picture_bottom.jpg"
+  },
+  "https://web.archive.org/web/20110207095228id_/http://d-words.com/images/definition.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1548",
+        "date": "Mon, 07 Feb 2011 09:52:28 GMT",
+        "etag": "W/\"1548-1263903794000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095228/images/definition.gif"
+  },
+  "https://web.archive.org/web/20110207095231id_/http://d-words.com/images/banner_top1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3423",
+        "date": "Mon, 07 Feb 2011 09:52:31 GMT",
+        "etag": "W/\"3423-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095231/images/banner_top1.jpg"
+  },
+  "https://web.archive.org/web/20110207095235id_/http://d-words.com/images/banner_top4.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6901",
+        "date": "Mon, 07 Feb 2011 09:52:35 GMT",
+        "etag": "W/\"6901-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095235/images/banner_top4.jpg"
+  },
+  "https://web.archive.org/web/20110207095238id_/http://d-words.com/images/home_btn.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "356",
+        "date": "Mon, 07 Feb 2011 09:52:38 GMT",
+        "etag": "W/\"356-1263903794000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095238/images/home_btn.gif"
+  },
+  "https://web.archive.org/web/20110207095241id_/http://d-words.com/images/banner_top3.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5934",
+        "date": "Mon, 07 Feb 2011 09:52:42 GMT",
+        "etag": "W/\"5934-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095241/images/banner_top3.jpg"
+  },
+  "https://web.archive.org/web/20110207095245id_/http://d-words.com/images/banner_top5.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5948",
+        "date": "Mon, 07 Feb 2011 09:52:45 GMT",
+        "etag": "W/\"5948-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095245/images/banner_top5.jpg"
+  },
+  "https://web.archive.org/web/20110207095248id_/http://d-words.com/images/festivals_btn.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "508",
+        "date": "Mon, 07 Feb 2011 09:52:48 GMT",
+        "etag": "W/\"508-1263903794000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095248/images/festivals_btn.gif"
+  },
+  "https://web.archive.org/web/20110207095252id_/http://d-words.com/images/film_btn.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "587",
+        "date": "Mon, 07 Feb 2011 09:52:52 GMT",
+        "etag": "W/\"587-1263903794000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095252/images/film_btn.gif"
+  },
+  "https://web.archive.org/web/20110207095255id_/http://d-words.com/images/film_strip.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "13836",
+        "date": "Mon, 07 Feb 2011 09:52:55 GMT",
+        "etag": "W/\"13836-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095255/images/film_strip.jpg"
+  },
+  "https://web.archive.org/web/20110207095258id_/http://d-words.com/images/banner_top2.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6111",
+        "date": "Mon, 07 Feb 2011 09:52:59 GMT",
+        "etag": "W/\"6111-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095258/images/banner_top2.jpg"
+  },
+  "https://web.archive.org/web/20110207095302id_/http://d-words.com/images/distributors_btn.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "621",
+        "date": "Mon, 07 Feb 2011 09:53:02 GMT",
+        "etag": "W/\"621-1263903794000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095302/images/distributors_btn.gif"
+  },
+  "https://web.archive.org/web/20110207095308id_/http://d-words.com/docnews.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6455",
+        "date": "Mon, 07 Feb 2011 09:53:09 GMT",
+        "etag": "W/\"6455-1263903740000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:22:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095308/docnews.css"
+  },
+  "https://web.archive.org/web/20110207095312id_/http://d-words.com/images/left_edge.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "138",
+        "date": "Mon, 07 Feb 2011 09:53:12 GMT",
+        "etag": "W/\"138-1263903794000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095312/images/left_edge.gif"
+  },
+  "https://web.archive.org/web/20110207095315id_/http://d-words.com/images/banner_bottom3.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8273",
+        "date": "Mon, 07 Feb 2011 09:53:15 GMT",
+        "etag": "W/\"8273-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095315/images/banner_bottom3.jpg"
+  },
+  "https://web.archive.org/web/20110207095331id_/http://d-words.com/images/tv.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4525",
+        "date": "Mon, 07 Feb 2011 09:53:31 GMT",
+        "etag": "W/\"4525-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095331/images/tv.jpg"
+  },
+  "https://web.archive.org/web/20110207095335id_/http://d-words.com/images/doc_btn.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "751",
+        "date": "Mon, 07 Feb 2011 09:53:35 GMT",
+        "etag": "W/\"751-1263903794000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095335/images/doc_btn.gif"
+  },
+  "https://web.archive.org/web/20110207095338id_/http://d-words.com/images/director_chair.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5835",
+        "date": "Mon, 07 Feb 2011 09:53:38 GMT",
+        "etag": "W/\"5835-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095338/images/director_chair.jpg"
+  },
+  "https://web.archive.org/web/20110207095341id_/http://d-words.com/images/news_btn.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "379",
+        "date": "Mon, 07 Feb 2011 09:53:42 GMT",
+        "etag": "W/\"379-1263903794000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095341/images/news_btn.gif"
+  },
+  "https://web.archive.org/web/20110207095345id_/http://d-words.com/images/banner_bottom4.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5792",
+        "date": "Mon, 07 Feb 2011 09:53:45 GMT",
+        "etag": "W/\"5792-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095345/images/banner_bottom4.jpg"
+  },
+  "https://web.archive.org/web/20110207095348id_/http://d-words.com/images/heading_index.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1260",
+        "date": "Mon, 07 Feb 2011 09:53:49 GMT",
+        "etag": "W/\"1260-1263903794000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095348/images/heading_index.gif"
+  },
+  "https://web.archive.org/web/20110207095352id_/http://d-words.com/images/banner_bottom5.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3385",
+        "date": "Mon, 07 Feb 2011 09:53:52 GMT",
+        "etag": "W/\"3385-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095352/images/banner_bottom5.jpg"
+  },
+  "https://web.archive.org/web/20110207095355id_/http://d-words.com/images/logo_blue_eyes.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1410",
+        "date": "Mon, 07 Feb 2011 09:53:55 GMT",
+        "etag": "W/\"1410-1263903794000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095355/images/logo_blue_eyes.gif"
+  },
+  "https://web.archive.org/web/20110207095358id_/http://d-words.com/images/banner_bottom2.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6300",
+        "date": "Mon, 07 Feb 2011 09:53:58 GMT",
+        "etag": "W/\"6300-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095358/images/banner_bottom2.jpg"
+  },
+  "https://web.archive.org/web/20110207095402id_/http://d-words.com/images/critics_box.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5439",
+        "date": "Mon, 07 Feb 2011 09:54:02 GMT",
+        "etag": "W/\"5439-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095402/images/critics_box.jpg"
+  },
+  "https://web.archive.org/web/20110207095405id_/http://d-words.com/images/bckgnd.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "105",
+        "date": "Mon, 07 Feb 2011 09:54:05 GMT",
+        "etag": "W/\"105-1263903794000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095405/images/bckgnd.gif",
+    "status": "recovered-im_",
+    "statusNotes": "id_ returned HTTP 404. The im_ replay for this timestamp matched CDX SHA-1 F5PPFDPVZ6QVHFLPUS3BS3IYXUSIOBHA."
+  },
+  "https://web.archive.org/web/20110207095422id_/http://d-words.com/images/doc_box.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6956",
+        "date": "Mon, 07 Feb 2011 09:54:22 GMT",
+        "etag": "W/\"6956-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095422/images/doc_box.jpg"
+  },
+  "https://web.archive.org/web/20110207095426id_/http://d-words.com/images/girl_box.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "15928",
+        "date": "Mon, 07 Feb 2011 09:54:26 GMT",
+        "etag": "W/\"15928-1263903780000\"",
+        "last-modified": "Tue, 19 Jan 2010 12:23:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110207095426/images/girl_box.jpg"
+  },
+  "https://web.archive.org/web/20110308070531id_/http://d-words.com/filmmaking.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "15103",
+        "date": "Tue, 08 Mar 2011 07:05:31 GMT",
+        "etag": "W/\"15103-1284065577000\"",
+        "last-modified": "Thu, 09 Sep 2010 20:52:57 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "d-words.com/20110308070531/filmmaking.html"
+  }
+}

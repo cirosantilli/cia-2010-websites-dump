@@ -1,0 +1,67 @@
+{
+  "https://web.archive.org/web/20130818045943id_/http://www.tech-topix.com/robots.txt": {
+    "path": "www.tech-topix.com/20130818045943/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "288",
+        "date": "Sun, 18 Aug 2013 05:07:35 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130829224901id_/http://www.tech-topix.com/robots.txt": {
+    "path": "www.tech-topix.com/20130829224901/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "288",
+        "date": "Thu, 29 Aug 2013 22:57:06 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130924220548id_/http://www.tech-topix.com/robots.txt": {
+    "path": "www.tech-topix.com/20130924220548/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Tue, 24 Sep 2013 22:14:19 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130925004946id_/http://www.tech-topix.com/robots.txt": {
+    "path": "www.tech-topix.com/20130925004946/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Wed, 25 Sep 2013 00:58:17 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131021193542id_/http://www.tech-topix.com/robots.txt": {
+    "path": "www.tech-topix.com/20131021193542/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Mon, 21 Oct 2013 19:44:41 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

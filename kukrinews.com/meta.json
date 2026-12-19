@@ -1,0 +1,207 @@
+{
+  "https://web.archive.org/web/20100513094858id_/http://kukrinews.com/robots.txt": {
+    "path": "kukrinews.com/20100513094858/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "542",
+        "date": "Thu, 13 May 2010 09:48:58 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20100513094901id_/http://kukrinews.com/": {
+    "path": "kukrinews.com/20100513094901/index.html"
+  },
+  "https://web.archive.org/web/20100513094905id_/http://kukrinews.com/style.css": {
+    "path": "kukrinews.com/20100513094905/style.css"
+  },
+  "https://web.archive.org/web/20100513094909id_/http://kukrinews.com/news.js": {
+    "path": "kukrinews.com/20100513094909/news.js"
+  },
+  "https://web.archive.org/web/20100513094913id_/http://kukrinews.com/images/template_01.jpg": {
+    "path": "kukrinews.com/20100513094913/images/template_01.jpg"
+  },
+  "https://web.archive.org/web/20100513094916id_/http://kukrinews.com/images/template_02.jpg": {
+    "path": "kukrinews.com/20100513094916/images/template_02.jpg"
+  },
+  "https://web.archive.org/web/20100513094921id_/http://kukrinews.com/images/template_03.jpg": {
+    "path": "kukrinews.com/20100513094921/images/template_03.jpg"
+  },
+  "https://web.archive.org/web/20100513094937id_/http://kukrinews.com/images/vignette.php.jpg": {
+    "path": "kukrinews.com/20100513094937/images/vignette.php.jpg"
+  },
+  "https://web.archive.org/web/20100513094943id_/http://kukrinews.com/images/gnepal.jpg": {
+    "path": "kukrinews.com/20100513094943/images/gnepal.jpg"
+  },
+  "https://web.archive.org/web/20100513094947id_/http://kukrinews.com/images/ime.gif": {
+    "path": "kukrinews.com/20100513094947/images/ime.gif"
+  },
+  "https://web.archive.org/web/20100513094951id_/http://kukrinews.com/images/ntv.gif": {
+    "path": "kukrinews.com/20100513094951/images/ntv.gif"
+  },
+  "https://web.archive.org/web/20110130172557id_/http://kukrinews.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4237",
+        "date": "Sun, 30 Jan 2011 17:25:57 GMT",
+        "etag": "\"1f0804b-108d-4720cbe328ac0\"",
+        "last-modified": "Wed, 26 Aug 2009 15:02:43 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "kukrinews.com/20110130172557/index.html"
+  },
+  "https://web.archive.org/web/20110130172600id_/http://kukrinews.com/images/ime.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "56079",
+        "date": "Sun, 30 Jan 2011 17:26:00 GMT",
+        "etag": "\"9a05d1-db0f-471e90b13ac80\"",
+        "last-modified": "Mon, 24 Aug 2009 20:27:14 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "kukrinews.com/20110130172600/images/ime.gif"
+  },
+  "https://web.archive.org/web/20110130172604id_/http://kukrinews.com/favicon.ico": {
+    "path": "kukrinews.com/20110130172604/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "543",
+        "date": "Sun, 30 Jan 2011 17:26:04 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110130172607id_/http://kukrinews.com/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1095",
+        "date": "Sun, 30 Jan 2011 17:26:07 GMT",
+        "etag": "\"9a05cc-447-471e905e428c0\"",
+        "last-modified": "Mon, 24 Aug 2009 20:25:47 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "kukrinews.com/20110130172607/style.css"
+  },
+  "https://web.archive.org/web/20110130172614id_/http://kukrinews.com/images/template_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8690",
+        "date": "Sun, 30 Jan 2011 17:26:14 GMT",
+        "etag": "\"9a05d4-21f2-471e90bbb8540\"",
+        "last-modified": "Mon, 24 Aug 2009 20:27:25 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "kukrinews.com/20110130172614/images/template_01.jpg"
+  },
+  "https://web.archive.org/web/20110130172618id_/http://kukrinews.com/images/template_03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5451",
+        "date": "Sun, 30 Jan 2011 17:26:18 GMT",
+        "etag": "\"9a05d7-154b-471e90f8c1540\"",
+        "last-modified": "Mon, 24 Aug 2009 20:28:29 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "kukrinews.com/20110130172618/images/template_03.jpg"
+  },
+  "https://web.archive.org/web/20110130172622id_/http://kukrinews.com/news.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "41590",
+        "date": "Sun, 30 Jan 2011 17:26:22 GMT",
+        "etag": "\"9a05d2-a276-471e9251fc3c0\"",
+        "last-modified": "Mon, 24 Aug 2009 20:34:31 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "kukrinews.com/20110130172622/news.js"
+  },
+  "https://web.archive.org/web/20110130172626id_/http://kukrinews.com/images/virgin_mobile.jpg": {
+    "path": "kukrinews.com/20110130172626/images/virgin_mobile.jpg"
+  },
+  "https://web.archive.org/web/20110130172629id_/http://kukrinews.com/index_rss.html": {
+    "path": "kukrinews.com/20110130172629/index_rss.html"
+  },
+  "https://web.archive.org/web/20110130172633id_/http://kukrinews.com/images/vignette.php.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4721",
+        "date": "Sun, 30 Jan 2011 17:26:32 GMT",
+        "etag": "\"9a05da-1271-471e90fd86080\"",
+        "last-modified": "Mon, 24 Aug 2009 20:28:34 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "kukrinews.com/20110130172633/images/vignette.php.jpg"
+  },
+  "https://web.archive.org/web/20110130172636id_/http://kukrinews.com/images/gnepal.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "32540",
+        "date": "Sun, 30 Jan 2011 17:26:36 GMT",
+        "etag": "\"9a05cf-7f1c-471e907fa3780\"",
+        "last-modified": "Mon, 24 Aug 2009 20:26:22 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "kukrinews.com/20110130172636/images/gnepal.jpg"
+  },
+  "https://web.archive.org/web/20110130172640id_/http://kukrinews.com/images/template_02.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9608",
+        "date": "Sun, 30 Jan 2011 17:26:40 GMT",
+        "etag": "\"9a05d5-2588-471e90c265500\"",
+        "last-modified": "Mon, 24 Aug 2009 20:27:32 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "kukrinews.com/20110130172640/images/template_02.jpg"
+  },
+  "https://web.archive.org/web/20110130172645id_/http://kukrinews.com/images/ntv.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3743",
+        "date": "Sun, 30 Jan 2011 17:26:45 GMT",
+        "etag": "\"9a05d3-e9f-471e90b417340\"",
+        "last-modified": "Mon, 24 Aug 2009 20:27:17 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "kukrinews.com/20110130172645/images/ntv.gif"
+  },
+  "https://web.archive.org/web/20110130172649id_/http://kukrinews.com/js/js_scripts.js": {
+    "path": "kukrinews.com/20110130172649/js/js_scripts.js"
+  }
+}

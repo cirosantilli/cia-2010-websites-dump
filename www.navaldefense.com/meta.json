@@ -1,0 +1,44 @@
+{
+  "https://web.archive.org/web/20120420015107id_/http://www.navaldefense.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "71",
+        "date": "Fri, 20 Apr 2012 01:51:02 GMT",
+        "etag": "\"328f67245154ca1:af6\"",
+        "last-modified": "Sat, 24 Oct 2009 02:24:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.navaldefense.com/20120420015107/robots.txt"
+  },
+  "https://web.archive.org/web/20120511052658id_/http://www.navaldefense.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "71",
+        "date": "Fri, 11 May 2012 05:26:54 GMT",
+        "etag": "\"328f67245154ca1:af9\"",
+        "last-modified": "Sat, 24 Oct 2009 02:24:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.navaldefense.com/20120511052658/robots.txt"
+  },
+  "https://web.archive.org/web/20120621020921id_/http://www.navaldefense.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "71",
+        "date": "Thu, 21 Jun 2012 02:09:19 GMT",
+        "etag": "\"328f67245154ca1:af9\"",
+        "last-modified": "Sat, 24 Oct 2009 02:24:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.navaldefense.com/20120621020921/robots.txt"
+  }
+}

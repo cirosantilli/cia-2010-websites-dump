@@ -1,0 +1,41 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=kickofffootballnews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20100512232600id_/http://kickofffootballnews.com/": {
+    "path": "kickofffootballnews.com/20100512232600/index.html"
+  },
+  "https://web.archive.org/web/20100512232604id_/http://kickofffootballnews.com/style.css": {
+    "path": "kickofffootballnews.com/20100512232604/style.css"
+  },
+  "https://web.archive.org/web/20100512232609id_/http://kickofffootballnews.com/images/left_footballscoop.gif": {
+    "path": "kickofffootballnews.com/20100512232609/images/left_footballscoop.gif"
+  },
+  "https://web.archive.org/web/20100512232612id_/http://kickofffootballnews.com/images/left_uefa.gif": {
+    "path": "kickofffootballnews.com/20100512232612/images/left_uefa.gif"
+  },
+  "https://web.archive.org/web/20100512232618id_/http://kickofffootballnews.com/images/left_euro.gif": {
+    "path": "kickofffootballnews.com/20100512232618/images/left_euro.gif"
+  },
+  "https://web.archive.org/web/20100512232622id_/http://kickofffootballnews.com/images/left_asia.gif": {
+    "path": "kickofffootballnews.com/20100512232622/images/left_asia.gif"
+  },
+  "https://web.archive.org/web/20100512232625id_/http://kickofffootballnews.com/rss_football.html": {
+    "path": "kickofffootballnews.com/20100512232625/rss_football.html"
+  },
+  "https://web.archive.org/web/20100512232629id_/http://kickofffootballnews.com/rss_uefacup_side.html": {
+    "path": "kickofffootballnews.com/20100512232629/rss_uefacup_side.html"
+  },
+  "https://web.archive.org/web/20100512232633id_/http://kickofffootballnews.com/rss_uefafootballeurope_side.html": {
+    "path": "kickofffootballnews.com/20100512232633/rss_uefafootballeurope_side.html"
+  },
+  "https://web.archive.org/web/20100512232637id_/http://kickofffootballnews.com/rss_fifaworldcup_side.html": {
+    "path": "kickofffootballnews.com/20100512232637/rss_fifaworldcup_side.html"
+  },
+  "https://web.archive.org/web/20100512232640id_/http://kickofffootballnews.com/rss_rugby_side.html": {
+    "path": "kickofffootballnews.com/20100512232640/rss_rugby_side.html"
+  },
+  "https://web.archive.org/web/20100512232644id_/http://kickofffootballnews.com/rss_worldsports_side.html": {
+    "path": "kickofffootballnews.com/20100512232644/rss_worldsports_side.html"
+  }
+}

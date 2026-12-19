@@ -1,0 +1,113 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=topbillingsite.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110207155424id_/http://topbillingsite.com/": {
+    "path": "topbillingsite.com/20110207155424/index.html"
+  },
+  "https://web.archive.org/web/20110207155446id_/http://topbillingsite.com/images/logo_hollywood.gif": {
+    "path": "topbillingsite.com/20110207155446/images/logo_hollywood.gif"
+  },
+  "https://web.archive.org/web/20110207155456id_/http://topbillingsite.com/images/sidebarbottom.jpg": {
+    "path": "topbillingsite.com/20110207155456/images/sidebarbottom.jpg"
+  },
+  "https://web.archive.org/web/20110207155511id_/http://topbillingsite.com/images/header_03.jpg": {
+    "path": "topbillingsite.com/20110207155511/images/header_03.jpg"
+  },
+  "https://web.archive.org/web/20110207155520id_/http://topbillingsite.com/cinema.css": {
+    "path": "topbillingsite.com/20110207155520/cinema.css"
+  },
+  "https://web.archive.org/web/20110207155530id_/http://topbillingsite.com/images/logo_imdb.gif": {
+    "path": "topbillingsite.com/20110207155530/images/logo_imdb.gif"
+  },
+  "https://web.archive.org/web/20110207155540id_/http://topbillingsite.com/images/tomato_banner.gif": {
+    "path": "topbillingsite.com/20110207155540/images/tomato_banner.gif"
+  },
+  "https://web.archive.org/web/20110207155553id_/http://topbillingsite.com/images/header_02.jpg": {
+    "path": "topbillingsite.com/20110207155553/images/header_02.jpg"
+  },
+  "https://web.archive.org/web/20110207155603id_/http://topbillingsite.com/images/logo_rogerebert.gif": {
+    "path": "topbillingsite.com/20110207155603/images/logo_rogerebert.gif"
+  },
+  "https://web.archive.org/web/20110207155613id_/http://topbillingsite.com/images/header_01.jpg": {
+    "path": "topbillingsite.com/20110207155613/images/header_01.jpg"
+  },
+  "https://web.archive.org/web/20110207155624id_/http://topbillingsite.com/images/logo_filmcom.jpg": {
+    "path": "topbillingsite.com/20110207155624/images/logo_filmcom.jpg"
+  },
+  "https://web.archive.org/web/20110207155634id_/http://topbillingsite.com/images/logoEW.gif": {
+    "path": "topbillingsite.com/20110207155634/images/logoEW.gif"
+  },
+  "https://web.archive.org/web/20110207155645id_/http://topbillingsite.com/images/sidebartop.jpg": {
+    "path": "topbillingsite.com/20110207155645/images/sidebartop.jpg"
+  },
+  "https://web.archive.org/web/20110207155658id_/http://topbillingsite.com/images/header_04.jpg": {
+    "path": "topbillingsite.com/20110207155658/images/header_04.jpg"
+  },
+  "https://web.archive.org/web/20110207155710id_/http://topbillingsite.com/news.htm": {
+    "path": "topbillingsite.com/20110207155710/news.htm"
+  },
+  "https://web.archive.org/web/20110207155752id_/http://topbillingsite.com/images/logo_yahoomovies.gif": {
+    "path": "topbillingsite.com/20110207155752/images/logo_yahoomovies.gif"
+  },
+  "https://web.archive.org/web/20110207155837id_/http://topbillingsite.com/images/logo_dailymotion.gif": {
+    "path": "topbillingsite.com/20110207155837/images/logo_dailymotion.gif"
+  },
+  "https://web.archive.org/web/20110207155847id_/http://topbillingsite.com/images/bkgrnd.jpg": {
+    "path": "topbillingsite.com/20110207155847/images/bkgrnd.jpg"
+  },
+  "https://web.archive.org/web/20110207155857id_/http://topbillingsite.com/images/leftside.jpg": {
+    "path": "topbillingsite.com/20110207155857/images/leftside.jpg"
+  },
+  "https://web.archive.org/web/20110207155948id_/http://topbillingsite.com/images/footer.jpg": {
+    "path": "topbillingsite.com/20110207155948/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20130713202418id_/http://topbillingsite.com/robots.txt": {
+    "path": "topbillingsite.com/20130713202418/robots.txt"
+  },
+  "https://web.archive.org/web/20130817151915id_/http://topbillingsite.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Sat, 17 Aug 2013 15:19:15 GMT",
+        "expires": "Sat, 17 Aug 2013 21:19:15 GMT",
+        "last-modified": "Mon, 04 Feb 2013 21:49:25 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "topbillingsite.com/20130817151915/robots.txt"
+  },
+  "https://web.archive.org/web/20130822164153id_/http://topbillingsite.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Thu, 22 Aug 2013 16:41:53 GMT",
+        "expires": "Thu, 22 Aug 2013 22:41:53 GMT",
+        "last-modified": "Wed, 13 Feb 2013 20:00:54 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "topbillingsite.com/20130822164153/robots.txt"
+  },
+  "https://web.archive.org/web/20130826220143id_/http://topbillingsite.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Mon, 26 Aug 2013 22:01:43 GMT",
+        "expires": "Tue, 27 Aug 2013 04:01:43 GMT",
+        "last-modified": "Mon, 11 Feb 2013 17:33:29 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "topbillingsite.com/20130826220143/robots.txt"
+  }
+}

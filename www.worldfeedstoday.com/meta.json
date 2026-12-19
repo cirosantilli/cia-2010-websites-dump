@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20110921125845id_/http://www.worldfeedstoday.com/robots.txt": {
+    "path": "www.worldfeedstoday.com/20110921125845/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 21 Sep 2011 12:58:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120107234811id_/http://www.worldfeedstoday.com/robots.txt": {
+    "path": "www.worldfeedstoday.com/20120107234811/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 07 Jan 2012 23:48:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

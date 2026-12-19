@@ -1,0 +1,67 @@
+{
+  "https://web.archive.org/web/20120213123328id_/http://www.newsperk.com/robots.txt": {
+    "path": "www.newsperk.com/20120213123328/robots.txt",
+    "content_type": "text/html;charset=ISO-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Mon, 13 Feb 2012 12:33:27 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120511155453id_/http://www.newsperk.com/robots.txt": {
+    "path": "www.newsperk.com/20120511155453/robots.txt",
+    "content_type": "text/html;charset=ISO-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Fri, 11 May 2012 15:54:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121203055955id_/http://www.newsperk.com/robots.txt": {
+    "path": "www.newsperk.com/20121203055955/robots.txt",
+    "content_type": "text/html;charset=ISO-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Mon, 03 Dec 2012 05:59:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130902184513id_/http://www.newsperk.com/robots.txt": {
+    "path": "www.newsperk.com/20130902184513/robots.txt",
+    "content_type": "text/html;charset=ISO-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Mon, 02 Sep 2013 18:45:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131016135144id_/http://www.newsperk.com/robots.txt": {
+    "path": "www.newsperk.com/20131016135144/robots.txt",
+    "content_type": "text/html;charset=ISO-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Wed, 16 Oct 2013 13:51:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  }
+}

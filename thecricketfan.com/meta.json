@@ -1,0 +1,242 @@
+{
+  "https://web.archive.org/web/20080414232849id_/http://thecricketfan.com/robots.txt": {
+    "path": "thecricketfan.com/20080414232849/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "client-date": "Mon, 14 Apr 2008 23:28:49 GMT",
+        "client-peer": "66.175.106.143:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Mon, 14 Apr 2008 23:28:49 GMT",
+        "server": "Apache-Coyote/1.1",
+        "title": "Apache Tomcat/5.0.27 - Error report"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20110202124357id_/http://thecricketfan.com/": {
+    "path": "thecricketfan.com/20110202124357/index.html"
+  },
+  "https://web.archive.org/web/20110202124401id_/http://thecricketfan.com/images/index_03.jpg": {
+    "path": "thecricketfan.com/20110202124401/images/index_03.jpg"
+  },
+  "https://web.archive.org/web/20110202124404id_/http://thecricketfan.com/favicon.ico": {
+    "path": "thecricketfan.com/20110202124404/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Wed, 02 Feb 2011 12:44:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110202124408id_/http://thecricketfan.com/images/index_05.jpg": {
+    "path": "thecricketfan.com/20110202124408/images/index_05.jpg"
+  },
+  "https://web.archive.org/web/20110202124411id_/http://thecricketfan.com/home.html": {
+    "path": "thecricketfan.com/20110202124411/home.html"
+  },
+  "https://web.archive.org/web/20110202124415id_/http://thecricketfan.com/images/logos.jpg": {
+    "path": "thecricketfan.com/20110202124415/images/logos.jpg"
+  },
+  "https://web.archive.org/web/20110202124419id_/http://thecricketfan.com/images/logo_icc.gif": {
+    "path": "thecricketfan.com/20110202124419/images/logo_icc.gif"
+  },
+  "https://web.archive.org/web/20110202124422id_/http://thecricketfan.com/crickstyle.css": {
+    "path": "thecricketfan.com/20110202124422/crickstyle.css"
+  },
+  "https://web.archive.org/web/20110202124425id_/http://thecricketfan.com/images/logo_orange.gif": {
+    "path": "thecricketfan.com/20110202124425/images/logo_orange.gif"
+  },
+  "https://web.archive.org/web/20110202124429id_/http://thecricketfan.com/wicket.catch.fielder.fsvj.class": {
+    "path": "thecricketfan.com/20110202124429/wicket.catch.fielder.fsvj.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1048",
+        "date": "Wed, 02 Feb 2011 12:44:29 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110202124433id_/http://thecricketfan.com/images/index_01.jpg": {
+    "path": "thecricketfan.com/20110202124433/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20110202124437id_/http://thecricketfan.com/Sports.jar": {
+    "path": "thecricketfan.com/20110202124437/Sports.jar"
+  },
+  "https://web.archive.org/web/20110202124507id_/http://thecricketfan.com/images/icon_rss.gif": {
+    "path": "thecricketfan.com/20110202124507/images/icon_rss.gif"
+  },
+  "https://web.archive.org/web/20110202124512id_/http://thecricketfan.com/images/ad_worldcup.gif": {
+    "path": "thecricketfan.com/20110202124512/images/ad_worldcup.gif"
+  },
+  "https://web.archive.org/web/20110202124516id_/http://thecricketfan.com/images/logo_cricinfo.jpg": {
+    "path": "thecricketfan.com/20110202124516/images/logo_cricinfo.jpg"
+  },
+  "https://web.archive.org/web/20110202124519id_/http://thecricketfan.com/images/cover_wisden.jpg": {
+    "path": "thecricketfan.com/20110202124519/images/cover_wisden.jpg"
+  },
+  "https://web.archive.org/web/20110202124523id_/http://thecricketfan.com/images/cover_playfair.jpg": {
+    "path": "thecricketfan.com/20110202124523/images/cover_playfair.jpg"
+  },
+  "https://web.archive.org/web/20110202124526id_/http://thecricketfan.com/images/index_02.jpg": {
+    "path": "thecricketfan.com/20110202124526/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20110223090108id_/http://thecricketfan.com/Sports.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "330957",
+        "date": "Wed, 23 Feb 2011 09:01:08 GMT",
+        "etag": "W/\"330957-1187718228000\"",
+        "last-modified": "Tue, 21 Aug 2007 17:43:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "thecricketfan.com/20110223090108/Sports.jar"
+  },
+  "https://web.archive.org/web/20120525122809id_/http://thecricketfan.com/robots.txt": {
+    "path": "thecricketfan.com/20120525122809/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 25 May 2012 12:28:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121222121139id_/http://thecricketfan.com/robots.txt": {
+    "path": "thecricketfan.com/20121222121139/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 22 Dec 2012 12:09:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130620232931id_/http://thecricketfan.com/robots.txt": {
+    "path": "thecricketfan.com/20130620232931/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 20 Jun 2013 23:29:29 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130703163549id_/http://thecricketfan.com/robots.txt": {
+    "path": "thecricketfan.com/20130703163549/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 03 Jul 2013 16:35:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130722113853id_/http://thecricketfan.com/robots.txt": {
+    "path": "thecricketfan.com/20130722113853/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 22 Jul 2013 11:38:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130722113857id_/http://thecricketfan.com/": {
+    "path": "thecricketfan.com/20130722113857/index.html"
+  },
+  "https://web.archive.org/web/20130815135635id_/http://thecricketfan.com/robots.txt": {
+    "path": "thecricketfan.com/20130815135635/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 15 Aug 2013 13:56:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130821224708id_/http://thecricketfan.com/robots.txt": {
+    "path": "thecricketfan.com/20130821224708/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 21 Aug 2013 22:47:06 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130825131747id_/http://thecricketfan.com/robots.txt": {
+    "path": "thecricketfan.com/20130825131747/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 25 Aug 2013 13:17:46 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130829000535id_/http://thecricketfan.com/robots.txt": {
+    "path": "thecricketfan.com/20130829000535/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 29 Aug 2013 00:05:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130927022701id_/http://thecricketfan.com/robots.txt": {
+    "path": "thecricketfan.com/20130927022701/robots.txt"
+  },
+  "https://web.archive.org/web/20131021074719id_/http://thecricketfan.com/robots.txt": {
+    "path": "thecricketfan.com/20131021074719/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 21 Oct 2013 07:47:19 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

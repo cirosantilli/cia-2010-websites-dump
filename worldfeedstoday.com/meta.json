@@ -1,0 +1,130 @@
+{
+  "https://web.archive.org/web/20110210024157id_/http://worldfeedstoday.com/images/btn_english1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2469",
+        "date": "Thu, 10 Feb 2011 02:41:57 GMT",
+        "etag": "W/\"2469-1107811074000\"",
+        "last-modified": "Mon, 07 Feb 2005 21:17:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldfeedstoday.com/20110210024157/images/btn_english1.jpg"
+  },
+  "https://web.archive.org/web/20110210024208id_/http://worldfeedstoday.com/images/btn_german1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2321",
+        "date": "Thu, 10 Feb 2011 02:42:08 GMT",
+        "etag": "W/\"2321-1107811036000\"",
+        "last-modified": "Mon, 07 Feb 2005 21:17:16 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldfeedstoday.com/20110210024208/images/btn_german1.jpg"
+  },
+  "https://web.archive.org/web/20110210024211id_/http://worldfeedstoday.com/images/btn_dutch1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2206",
+        "date": "Thu, 10 Feb 2011 02:42:11 GMT",
+        "etag": "W/\"2206-1107810684000\"",
+        "last-modified": "Mon, 07 Feb 2005 21:11:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldfeedstoday.com/20110210024211/images/btn_dutch1.jpg"
+  },
+  "https://web.archive.org/web/20110210024234id_/http://worldfeedstoday.com/favicon.ico": {
+    "path": "worldfeedstoday.com/20110210024234/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Thu, 10 Feb 2011 02:42:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110210024325id_/http://worldfeedstoday.com/sports.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1065",
+        "date": "Thu, 10 Feb 2011 02:43:25 GMT",
+        "etag": "W/\"1065-1247144766000\"",
+        "last-modified": "Thu, 09 Jul 2009 13:06:06 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldfeedstoday.com/20110210024325/sports.htm"
+  },
+  "https://web.archive.org/web/20110210024348id_/http://worldfeedstoday.com/images/btn_french1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2305",
+        "date": "Thu, 10 Feb 2011 02:43:48 GMT",
+        "etag": "W/\"2305-1107811058000\"",
+        "last-modified": "Mon, 07 Feb 2005 21:17:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldfeedstoday.com/20110210024348/images/btn_french1.jpg"
+  },
+  "https://web.archive.org/web/20110210024509id_/http://worldfeedstoday.com/images/top1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "36671",
+        "date": "Thu, 10 Feb 2011 02:45:09 GMT",
+        "etag": "W/\"36671-1050853652000\"",
+        "last-modified": "Sun, 20 Apr 2003 15:47:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldfeedstoday.com/20110210024509/images/top1.jpg"
+  },
+  "https://web.archive.org/web/20110210024518id_/http://worldfeedstoday.com/images/btn_portuguese1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2562",
+        "date": "Thu, 10 Feb 2011 02:45:18 GMT",
+        "etag": "W/\"2562-1107811016000\"",
+        "last-modified": "Mon, 07 Feb 2005 21:16:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldfeedstoday.com/20110210024518/images/btn_portuguese1.jpg"
+  },
+  "https://web.archive.org/web/20110921125844id_/http://worldfeedstoday.com/robots.txt": {
+    "path": "worldfeedstoday.com/20110921125844/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 21 Sep 2011 12:58:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120107234811id_/http://worldfeedstoday.com/robots.txt": {
+    "path": "worldfeedstoday.com/20120107234811/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 07 Jan 2012 23:48:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

@@ -1,0 +1,412 @@
+{
+  "https://web.archive.org/web/20110207130519id_/http://all-futbol.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4735",
+        "date": "Mon, 07 Feb 2011 13:05:12 GMT",
+        "last-modified": "Fri, 17 Oct 2008 18:05:13 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "all-futbol.com/20110207130519/index.html"
+  },
+  "https://web.archive.org/web/20110207130522id_/http://all-futbol.com/images/ad_ahram_rbar.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5788",
+        "date": "Mon, 07 Feb 2011 13:05:16 GMT",
+        "last-modified": "Thu, 16 Oct 2008 20:50:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "all-futbol.com/20110207130522/images/ad_ahram_rbar.jpg"
+  },
+  "https://web.archive.org/web/20110207130525id_/http://all-futbol.com/favicon.ico": {
+    "path": "all-futbol.com/20110207130525/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "328",
+        "date": "Mon, 07 Feb 2011 13:05:19 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207130529id_/http://all-futbol.com/images/ad_maktoob.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5640",
+        "date": "Mon, 07 Feb 2011 13:05:23 GMT",
+        "last-modified": "Thu, 16 Oct 2008 20:50:49 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "all-futbol.com/20110207130529/images/ad_maktoob.jpg"
+  },
+  "https://web.archive.org/web/20110207130532id_/http://all-futbol.com/current.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1080",
+        "date": "Mon, 07 Feb 2011 13:05:26 GMT",
+        "last-modified": "Thu, 16 Oct 2008 20:52:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "all-futbol.com/20110207130532/current.html"
+  },
+  "https://web.archive.org/web/20110207130536id_/http://all-futbol.com/images/cnnarabic.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2756",
+        "date": "Mon, 07 Feb 2011 13:05:30 GMT",
+        "last-modified": "Thu, 16 Oct 2008 20:50:54 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "all-futbol.com/20110207130536/images/cnnarabic.gif"
+  },
+  "https://web.archive.org/web/20110207130539id_/http://all-futbol.com/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3071",
+        "date": "Mon, 07 Feb 2011 13:05:33 GMT",
+        "last-modified": "Thu, 16 Oct 2008 20:53:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "all-futbol.com/20110207130539/style.css"
+  },
+  "https://web.archive.org/web/20110207130543id_/http://all-futbol.com/images/feeds.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "24503",
+        "date": "Mon, 07 Feb 2011 13:05:37 GMT",
+        "last-modified": "Thu, 16 Oct 2008 20:52:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "all-futbol.com/20110207130543/images/feeds.jpg"
+  },
+  "https://web.archive.org/web/20110207130638id_/http://all-futbol.com/images/heading_only.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "19798",
+        "date": "Mon, 07 Feb 2011 13:06:32 GMT",
+        "last-modified": "Thu, 16 Oct 2008 20:51:58 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "all-futbol.com/20110207130638/images/heading_only.jpg"
+  },
+  "https://web.archive.org/web/20110207130642id_/http://all-futbol.com/images/heading.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "19806",
+        "date": "Mon, 07 Feb 2011 13:06:35 GMT",
+        "last-modified": "Thu, 16 Oct 2008 20:51:40 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "all-futbol.com/20110207130642/images/heading.jpg"
+  },
+  "https://web.archive.org/web/20110207130645id_/http://all-futbol.com/images/right_sidebar.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "20923",
+        "date": "Mon, 07 Feb 2011 13:06:39 GMT",
+        "last-modified": "Thu, 16 Oct 2008 20:52:24 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "all-futbol.com/20110207130645/images/right_sidebar.jpg"
+  },
+  "https://web.archive.org/web/20110207130649id_/http://all-futbol.com/images/body.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15223",
+        "date": "Mon, 07 Feb 2011 13:06:43 GMT",
+        "last-modified": "Thu, 16 Oct 2008 20:51:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "all-futbol.com/20110207130649/images/body.jpg"
+  },
+  "https://web.archive.org/web/20110207130652id_/http://all-futbol.com/images/left_sidebar.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2856",
+        "date": "Mon, 07 Feb 2011 13:06:46 GMT",
+        "last-modified": "Thu, 16 Oct 2008 20:51:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "all-futbol.com/20110207130652/images/left_sidebar.jpg"
+  },
+  "https://web.archive.org/web/20110207130656id_/http://all-futbol.com/images/footer.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "13094",
+        "date": "Mon, 07 Feb 2011 13:06:49 GMT",
+        "last-modified": "Thu, 16 Oct 2008 20:51:18 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "all-futbol.com/20110207130656/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20110207130659id_/http://all-futbol.com/images/title.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6193",
+        "date": "Mon, 07 Feb 2011 13:06:53 GMT",
+        "last-modified": "Thu, 16 Oct 2008 20:52:30 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "all-futbol.com/20110207130659/images/title.jpg"
+  },
+  "https://web.archive.org/web/20111009035259id_/http://all-futbol.com/robots.txt": {
+    "path": "all-futbol.com/20111009035259/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Sun, 09 Oct 2011 03:53:10 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120223002936id_/http://all-futbol.com/robots.txt": {
+    "path": "all-futbol.com/20120223002936/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Thu, 23 Feb 2012 00:29:45 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130522120609id_/http://all-futbol.com/robots.txt": {
+    "path": "all-futbol.com/20130522120609/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Wed, 22 May 2013 12:06:09 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130522120613id_/http://all-futbol.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 22 May 2013 12:06:13 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "all-futbol.com/20130522120613/index.html"
+  },
+  "https://web.archive.org/web/20130815060606id_/http://all-futbol.com/robots.txt": {
+    "path": "all-futbol.com/20130815060606/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "close",
+        "content-length": "389",
+        "date": "Thu, 15 Aug 2013 06:06:06 GMT",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130815060611id_/http://all-futbol.com/images/ad_ahram_rbar.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "5788",
+        "date": "Thu, 15 Aug 2013 06:06:11 GMT",
+        "etag": "\"169c-48f7a927-0\"",
+        "expires": "Thu, 22 Aug 2013 06:06:11 GMT",
+        "last-modified": "Thu, 16 Oct 2008 20:50:47 GMT",
+        "server": "LiteSpeed"
+      }
+    },
+    "path": "all-futbol.com/20130815060611/images/ad_ahram_rbar.jpg"
+  },
+  "https://web.archive.org/web/20130815061215id_/http://all-futbol.com/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "3071",
+        "date": "Thu, 15 Aug 2013 06:12:14 GMT",
+        "etag": "\"bff-48f7a9ae-0\"",
+        "expires": "Thu, 22 Aug 2013 06:12:14 GMT",
+        "last-modified": "Thu, 16 Oct 2008 20:53:02 GMT",
+        "server": "LiteSpeed"
+      }
+    },
+    "path": "all-futbol.com/20130815061215/style.css"
+  },
+  "https://web.archive.org/web/20130815063157id_/http://all-futbol.com/robots.txt": {
+    "path": "all-futbol.com/20130815063157/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "close",
+        "content-length": "389",
+        "date": "Thu, 15 Aug 2013 06:31:56 GMT",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130815063201id_/http://all-futbol.com/images/cnnarabic.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "2756",
+        "date": "Thu, 15 Aug 2013 06:32:00 GMT",
+        "etag": "\"ac4-48f7a92e-0\"",
+        "expires": "Thu, 22 Aug 2013 06:32:00 GMT",
+        "last-modified": "Thu, 16 Oct 2008 20:50:54 GMT",
+        "server": "LiteSpeed"
+      }
+    },
+    "path": "all-futbol.com/20130815063201/images/cnnarabic.gif"
+  },
+  "https://web.archive.org/web/20130815070113id_/http://all-futbol.com/current.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Thu, 15 Aug 2013 07:01:13 GMT",
+        "server": "LiteSpeed",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "all-futbol.com/20130815070113/current.php"
+  },
+  "https://web.archive.org/web/20130815070257id_/http://all-futbol.com/favicon.ico": {
+    "path": "all-futbol.com/20130815070257/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "close",
+        "content-length": "389",
+        "date": "Thu, 15 Aug 2013 07:02:56 GMT",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130815082040id_/http://all-futbol.com/images/ad_maktoob.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=604800",
+        "connection": "close",
+        "content-length": "5640",
+        "date": "Thu, 15 Aug 2013 08:20:39 GMT",
+        "etag": "\"1608-48f7a929-0\"",
+        "expires": "Thu, 22 Aug 2013 08:20:39 GMT",
+        "last-modified": "Thu, 16 Oct 2008 20:50:49 GMT",
+        "server": "LiteSpeed"
+      }
+    },
+    "path": "all-futbol.com/20130815082040/images/ad_maktoob.jpg"
+  },
+  "https://web.archive.org/web/20130815082413id_/http://all-futbol.com/login.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2413",
+        "date": "Thu, 15 Aug 2013 08:24:12 GMT",
+        "server": "LiteSpeed",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "all-futbol.com/20130815082413/login.php"
+  },
+  "https://web.archive.org/web/20130815082815id_/http://all-futbol.com/syria.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Thu, 15 Aug 2013 08:28:16 GMT",
+        "server": "LiteSpeed",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "all-futbol.com/20130815082815/syria.php"
+  },
+  "https://web.archive.org/web/20131010203539id_/http://all-futbol.com/robots.txt": {
+    "path": "all-futbol.com/20131010203539/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Thu, 10 Oct 2013 20:35:39 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  }
+}

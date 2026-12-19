@@ -1,0 +1,45 @@
+{
+  "https://web.archive.org/web/20110927002550id_/http://www.shoppingadventure.net/robots.txt": {
+    "path": "www.shoppingadventure.net/20110927002550/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 27 Sep 2011 00:25:49 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120203110520id_/http://www.shoppingadventure.net/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20120203110519id_/http://shoppingadventure.net/robots.txt"
+  },
+  "https://web.archive.org/web/20120523060016id_/http://www.shoppingadventure.net/robots.txt": {
+    "path": "www.shoppingadventure.net/20120523060016/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 23 May 2012 06:00:15 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120913100514id_/http://www.shoppingadventure.net/robots.txt": {
+    "path": "www.shoppingadventure.net/20120913100514/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 13 Sep 2012 10:05:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

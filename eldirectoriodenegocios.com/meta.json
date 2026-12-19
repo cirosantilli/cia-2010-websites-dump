@@ -1,0 +1,158 @@
+{
+  "https://web.archive.org/web/20050608125153id_/http://eldirectoriodenegocios.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Wed, 08 Jun 2005 19:51:53 GMT",
+        "client-peer": "65.39.170.204:80",
+        "connection": "close",
+        "content-length": "25",
+        "date": "Wed, 08 Jun 2005 19:51:53 GMT",
+        "etag": "\"1e00fc-19-ec809fc0\"",
+        "last-modified": "Wed, 13 Nov 2002 19:51:35 GMT",
+        "server": "Apache/2"
+      }
+    },
+    "path": "eldirectoriodenegocios.com/20050608125153/robots.txt",
+    "status": "recovered-short-read",
+    "statusNotes": "Received 24 of 25 advertised bytes. The 24 bytes match CDX SHA-1 YR6M6GSJYJGMLBBEGCVHLRZO6SISSJAS."
+  },
+  "https://web.archive.org/web/20060505051543id_/http://eldirectoriodenegocios.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20050608125153id_/http://eldirectoriodenegocios.com/robots.txt"
+  },
+  "https://web.archive.org/web/20100418044825id_/http://eldirectoriodenegocios.com/pymes.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14417",
+        "date": "Sun, 18 Apr 2010 04:44:35 GMT",
+        "etag": "\"cbc00d-3851-4ab12f7d\"",
+        "last-modified": "Wed, 16 Sep 2009 18:33:33 GMT",
+        "server": "Apache/1.3.29 (Unix) mod_ssl/2.8.16 OpenSSL/0.9.6c FrontPage/5.0.2.2623 PHP-CGI/0.1b"
+      }
+    },
+    "path": "eldirectoriodenegocios.com/20100418044825/pymes.html"
+  },
+  "https://web.archive.org/web/20110128085943id_/http://eldirectoriodenegocios.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16930",
+        "date": "Fri, 28 Jan 2011 08:59:44 GMT",
+        "etag": "\"1183a6-4222-4c475a94\"",
+        "last-modified": "Wed, 21 Jul 2010 20:37:40 GMT",
+        "server": "Apache/1.3.29 (Unix) mod_ssl/2.8.16 OpenSSL/0.9.6c FrontPage/5.0.2.2623 PHP-CGI/0.1b"
+      }
+    },
+    "path": "eldirectoriodenegocios.com/20110128085943/index.html"
+  },
+  "https://web.archive.org/web/20110128085951id_/http://eldirectoriodenegocios.com/images/flagsweden.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "94",
+        "date": "Fri, 28 Jan 2011 08:59:51 GMT",
+        "etag": "\"6208f6-5e-4ab130e7\"",
+        "last-modified": "Wed, 16 Sep 2009 18:39:35 GMT",
+        "server": "Apache/1.3.29 (Unix) mod_ssl/2.8.16 OpenSSL/0.9.6c FrontPage/5.0.2.2623 PHP-CGI/0.1b"
+      }
+    },
+    "path": "eldirectoriodenegocios.com/20110128085951/images/flagsweden.gif"
+  },
+  "https://web.archive.org/web/20110128085955id_/http://eldirectoriodenegocios.com/images/index_08.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10445",
+        "date": "Fri, 28 Jan 2011 08:59:57 GMT",
+        "etag": "\"620908-28cd-4ab1319e\"",
+        "last-modified": "Wed, 16 Sep 2009 18:42:38 GMT",
+        "server": "Apache/1.3.29 (Unix) mod_ssl/2.8.16 OpenSSL/0.9.6c FrontPage/5.0.2.2623 PHP-CGI/0.1b"
+      }
+    },
+    "path": "eldirectoriodenegocios.com/20110128085955/images/index_08.jpg"
+  },
+  "https://web.archive.org/web/20110128090010id_/http://eldirectoriodenegocios.com/images/flaghongkong.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "288",
+        "date": "Fri, 28 Jan 2011 09:00:11 GMT",
+        "etag": "\"6208f1-120-4ab130b2\"",
+        "last-modified": "Wed, 16 Sep 2009 18:38:42 GMT",
+        "server": "Apache/1.3.29 (Unix) mod_ssl/2.8.16 OpenSSL/0.9.6c FrontPage/5.0.2.2623 PHP-CGI/0.1b"
+      }
+    },
+    "path": "eldirectoriodenegocios.com/20110128090010/images/flaghongkong.gif"
+  },
+  "https://web.archive.org/web/20110128090020id_/http://eldirectoriodenegocios.com/images/flagindia.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "182",
+        "date": "Fri, 28 Jan 2011 09:00:22 GMT",
+        "etag": "\"6208f2-b6-4ab130b3\"",
+        "last-modified": "Wed, 16 Sep 2009 18:38:43 GMT",
+        "server": "Apache/1.3.29 (Unix) mod_ssl/2.8.16 OpenSSL/0.9.6c FrontPage/5.0.2.2623 PHP-CGI/0.1b"
+      }
+    },
+    "path": "eldirectoriodenegocios.com/20110128090020/images/flagindia.gif"
+  },
+  "https://web.archive.org/web/20120421224839id_/http://eldirectoriodenegocios.com/robots.txt": {
+    "path": "eldirectoriodenegocios.com/20120421224839/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Sat, 21 Apr 2012 22:48:39 GMT",
+        "server": "Apache/1.3.29 (Unix) mod_ssl/2.8.16 OpenSSL/0.9.6c FrontPage/5.0.2.2623 PHP-CGI/0.1b",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130526074924id_/http://eldirectoriodenegocios.com/robots.txt": {
+    "path": "eldirectoriodenegocios.com/20130526074924/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 26 May 2013 07:49:24 GMT",
+        "server": "Apache/1.3.29 (Unix) mod_ssl/2.8.16 OpenSSL/0.9.7m PHP-CGI/0.1b"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130526074928id_/http://eldirectoriodenegocios.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 26 May 2013 07:49:28 GMT",
+        "server": "Apache/1.3.29 (Unix) mod_ssl/2.8.16 OpenSSL/0.9.7m PHP-CGI/0.1b",
+        "x-powered-by": "PHP/5.3.8"
+      }
+    },
+    "path": "eldirectoriodenegocios.com/20130526074928/index.html"
+  },
+  "https://web.archive.org/web/20130817011133id_/http://eldirectoriodenegocios.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Sat, 17 Aug 2013 01:11:33 GMT",
+        "expires": "Sat, 17 Aug 2013 07:11:33 GMT",
+        "last-modified": "Thu, 21 Mar 2013 19:16:02 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "eldirectoriodenegocios.com/20130817011133/robots.txt"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "https://web.archive.org/web/20130713224951id_/http://screencentral.info/": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "date": "Sat, 13 Jul 2013 22:49:51 GMT",
+        "server": "nginx/1.1.19",
+        "set-cookie": "PHPSESSID=p4j2cce4spgah14v90qksbrsa0; path=/; domain=.archive.org",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/5.3.10-1ubuntu3.2"
+      }
+    },
+    "path": "screencentral.info/20130713224951/index.html",
+    "status": "petabox"
+  },
+  "https://web.archive.org/web/20130811195438id_/http://screencentral.info/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Sun, 11 Aug 2013 19:54:38 GMT",
+        "expires": "Mon, 12 Aug 2013 01:54:38 GMT",
+        "last-modified": "Mon, 11 Feb 2013 17:33:29 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "screencentral.info/20130811195438/robots.txt"
+  },
+  "https://web.archive.org/web/20130824185713id_/http://screencentral.info/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Sat, 24 Aug 2013 18:57:13 GMT",
+        "expires": "Sun, 25 Aug 2013 00:57:13 GMT",
+        "last-modified": "Mon, 11 Feb 2013 17:33:29 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "screencentral.info/20130824185713/robots.txt"
+  }
+}

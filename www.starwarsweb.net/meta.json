@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20110927030704id_/http://www.starwarsweb.net/robots.txt": {
+    "path": "www.starwarsweb.net/20110927030704/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 27 Sep 2011 03:07:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120203230114id_/http://www.starwarsweb.net/robots.txt": {
+    "path": "www.starwarsweb.net/20120203230114/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 03 Feb 2012 23:01:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

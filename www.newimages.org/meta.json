@@ -1,0 +1,94 @@
+{
+  "https://web.archive.org/web/20110921014632id_/http://www.newimages.org/robots.txt": {
+    "path": "www.newimages.org/20110921014632/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "291",
+        "date": "Wed, 21 Sep 2011 01:46:31 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110921014639id_/http://www.newimages.org/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "13510",
+        "date": "Wed, 21 Sep 2011 01:46:38 GMT",
+        "etag": "\"15007-34c6-2fa69e00\"",
+        "last-modified": "Thu, 02 Jun 2011 18:55:52 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.newimages.org/20110921014639/index.html"
+  },
+  "https://web.archive.org/web/20111001124803id_/http://www.newimages.org/robots.txt": {
+    "path": "www.newimages.org/20111001124803/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "287",
+        "date": "Sat, 01 Oct 2011 12:48:02 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120212114338id_/http://www.newimages.org/robots.txt": {
+    "path": "www.newimages.org/20120212114338/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "291",
+        "date": "Sun, 12 Feb 2012 11:43:38 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120905060016id_/http://www.newimages.org/robots.txt": {
+    "path": "www.newimages.org/20120905060016/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "287",
+        "date": "Wed, 05 Sep 2012 06:00:14 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130113224355id_/http://www.newimages.org/robots.txt": {
+    "path": "www.newimages.org/20130113224355/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 13 Jan 2013 22:43:54 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130517051147id_/http://www.newimages.org/robots.txt": {
+    "path": "www.newimages.org/20130517051147/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 17 May 2013 05:11:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

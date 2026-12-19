@@ -1,0 +1,71 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=freshtechonline.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110207161832id_/http://freshtechonline.com/": {
+    "path": "freshtechonline.com/20110207161832/index.html"
+  },
+  "https://web.archive.org/web/20110207161911id_/http://freshtechonline.com/images/logo.jpg": {
+    "path": "freshtechonline.com/20110207161911/images/logo.jpg"
+  },
+  "https://web.archive.org/web/20110207162004id_/http://freshtechonline.com/images/ads_05.gif": {
+    "path": "freshtechonline.com/20110207162004/images/ads_05.gif"
+  },
+  "https://web.archive.org/web/20110207162014id_/http://freshtechonline.com/images/ads_03.gif": {
+    "path": "freshtechonline.com/20110207162014/images/ads_03.gif"
+  },
+  "https://web.archive.org/web/20110207162024id_/http://freshtechonline.com/images/ads_02.gif": {
+    "path": "freshtechonline.com/20110207162024/images/ads_02.gif"
+  },
+  "https://web.archive.org/web/20110207162047id_/http://freshtechonline.com/images/banner.jpg": {
+    "path": "freshtechonline.com/20110207162047/images/banner.jpg"
+  },
+  "https://web.archive.org/web/20110207162104id_/http://freshtechonline.com/images/ads_08.gif": {
+    "path": "freshtechonline.com/20110207162104/images/ads_08.gif"
+  },
+  "https://web.archive.org/web/20110207162113id_/http://freshtechonline.com/js/feeds.js": {
+    "path": "freshtechonline.com/20110207162113/js/feeds.js"
+  },
+  "https://web.archive.org/web/20110207162122id_/http://freshtechonline.com/images/skynews.gif": {
+    "path": "freshtechonline.com/20110207162122/images/skynews.gif"
+  },
+  "https://web.archive.org/web/20110207162134id_/http://freshtechonline.com/technews.html": {
+    "path": "freshtechonline.com/20110207162134/technews.html"
+  },
+  "https://web.archive.org/web/20110207162145id_/http://freshtechonline.com/images/ibuypower.jpg": {
+    "path": "freshtechonline.com/20110207162145/images/ibuypower.jpg"
+  },
+  "https://web.archive.org/web/20110207162317id_/http://freshtechonline.com/images/ads_01.gif": {
+    "path": "freshtechonline.com/20110207162317/images/ads_01.gif"
+  },
+  "https://web.archive.org/web/20110207162353id_/http://freshtechonline.com/images/ads_07.gif": {
+    "path": "freshtechonline.com/20110207162353/images/ads_07.gif"
+  },
+  "https://web.archive.org/web/20110207162432id_/http://freshtechonline.com/images/reflection.jpg": {
+    "path": "freshtechonline.com/20110207162432/images/reflection.jpg"
+  },
+  "https://web.archive.org/web/20110207162510id_/http://freshtechonline.com/images/nav_bk.jpg": {
+    "path": "freshtechonline.com/20110207162510/images/nav_bk.jpg"
+  },
+  "https://web.archive.org/web/20110207162548id_/http://freshtechonline.com/images/footer.jpg": {
+    "path": "freshtechonline.com/20110207162548/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20130713183506id_/http://freshtechonline.com/robots.txt": {
+    "path": "freshtechonline.com/20130713183506/robots.txt"
+  },
+  "https://web.archive.org/web/20130818020207id_/http://freshtechonline.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Sun, 18 Aug 2013 02:02:07 GMT",
+        "expires": "Sun, 18 Aug 2013 08:02:07 GMT",
+        "last-modified": "Mon, 04 Feb 2013 21:49:25 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "freshtechonline.com/20130818020207/robots.txt"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "https://web.archive.org/web/20091114082104id_/http://www.mediocampodefutbol.com/countries.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "22015",
+        "date": "Sat, 14 Nov 2009 08:17:59 GMT",
+        "etag": "W/\"22015-1251482470000\"",
+        "last-modified": "Fri, 28 Aug 2009 18:01:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.mediocampodefutbol.com/20091114082104/countries.html"
+  },
+  "https://web.archive.org/web/20100104153433id_/http://www.mediocampodefutbol.com/countries.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "22015",
+        "date": "Mon, 04 Jan 2010 15:34:32 GMT",
+        "etag": "W/\"22015-1251482470000\"",
+        "last-modified": "Fri, 28 Aug 2009 18:01:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.mediocampodefutbol.com/20100104153433/countries.html"
+  },
+  "https://web.archive.org/web/20100105204755id_/http://www.mediocampodefutbol.com/countries.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "22015",
+        "date": "Tue, 05 Jan 2010 20:47:54 GMT",
+        "etag": "W/\"22015-1251482470000\"",
+        "last-modified": "Fri, 28 Aug 2009 18:01:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.mediocampodefutbol.com/20100105204755/countries.html"
+  },
+  "https://web.archive.org/web/20120508023416id_/http://www.mediocampodefutbol.com/robots.txt": {
+    "path": "www.mediocampodefutbol.com/20120508023416/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 08 May 2012 02:34:16 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

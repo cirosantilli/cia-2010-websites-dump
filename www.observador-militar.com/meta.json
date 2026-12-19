@@ -1,0 +1,39 @@
+{
+  "https://web.archive.org/web/20130328032752id_/http://www.observador-militar.com/": {
+    "http": {
+      "headers": {
+        "content-length": "271",
+        "date": "Thu, 28 Mar 2013 03:27:52 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.21"
+      }
+    },
+    "path": "www.observador-militar.com/20130328032752/index.html"
+  },
+  "https://web.archive.org/web/20130328032844id_/http://www.observador-militar.com/": {
+    "http": {
+      "headers": {
+        "content-length": "271",
+        "date": "Thu, 28 Mar 2013 03:28:44 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.21"
+      }
+    },
+    "path": "www.observador-militar.com/20130328032844/index.html"
+  },
+  "https://web.archive.org/web/20130412015538id_/http://www.observador-militar.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Fri, 12 Apr 2013 01:55:38 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.observador-militar.com/20130412015538/robots.txt"
+  }
+}

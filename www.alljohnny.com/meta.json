@@ -1,0 +1,811 @@
+{
+  "https://web.archive.org/web/20050328143550id_/http://www.alljohnny.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3874",
+        "date": "Mon, 28 Mar 2005 14:35:52 GMT",
+        "etag": "\"3400e9-f22-41a23254\"",
+        "last-modified": "Mon, 22 Nov 2004 18:39:16 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050328143550/index.html"
+  },
+  "https://web.archive.org/web/20050328143550id_/http://www.alljohnny.com/robots.txt": {
+    "path": "www.alljohnny.com/20050328143550/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 28 Mar 2005 14:35:52 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20050328174349id_/http://www.alljohnny.com/gallery.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7155",
+        "date": "Mon, 28 Mar 2005 17:43:52 GMT",
+        "etag": "\"340083-1bf3-3f79aa71\"",
+        "last-modified": "Tue, 30 Sep 2003 16:08:17 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050328174349/gallery.html"
+  },
+  "https://web.archive.org/web/20050328174357id_/http://www.alljohnny.com/history.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14176",
+        "date": "Mon, 28 Mar 2005 17:44:00 GMT",
+        "etag": "\"340529-3760-3ebbcf58\"",
+        "last-modified": "Fri, 09 May 2003 15:55:04 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050328174357/history.html"
+  },
+  "https://web.archive.org/web/20050328174419id_/http://www.alljohnny.com/links.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10455",
+        "date": "Mon, 28 Mar 2005 17:44:22 GMT",
+        "etag": "\"34009d-28d7-42249490\"",
+        "last-modified": "Tue, 01 Mar 2005 16:13:04 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050328174419/links.html"
+  },
+  "https://web.archive.org/web/20050328224840id_/http://www.alljohnny.com/index.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3874",
+        "date": "Mon, 28 Mar 2005 22:48:45 GMT",
+        "etag": "\"3400e9-f22-41a23254\"",
+        "last-modified": "Mon, 22 Nov 2004 18:39:16 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050328224840/index.html"
+  },
+  "https://web.archive.org/web/20050328224840id_/http://www.alljohnny.com/robots.txt": {
+    "path": "www.alljohnny.com/20050328224840/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 28 Mar 2005 22:48:45 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20050329160325id_/http://www.alljohnny.com/robots.txt": {
+    "path": "www.alljohnny.com/20050329160325/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 29 Mar 2005 16:03:30 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20050329160326id_/http://www.alljohnny.com/images/gallery_10.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6886",
+        "date": "Tue, 29 Mar 2005 16:03:30 GMT",
+        "etag": "\"e0115-1ae6-3eba7eb1\"",
+        "last-modified": "Thu, 08 May 2003 15:58:41 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329160326/images/gallery_10.jpg"
+  },
+  "https://web.archive.org/web/20050329163715id_/http://www.alljohnny.com/images/index_08.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2844",
+        "date": "Tue, 29 Mar 2005 16:37:19 GMT",
+        "etag": "\"e0132-b1c-3eba7f01\"",
+        "last-modified": "Thu, 08 May 2003 16:00:01 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329163715/images/index_08.jpg"
+  },
+  "https://web.archive.org/web/20050329164044id_/http://www.alljohnny.com/images/gallery/car7.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "34761",
+        "date": "Tue, 29 Mar 2005 16:40:49 GMT",
+        "etag": "\"3882bd-87c9-3f79ac2f\"",
+        "last-modified": "Tue, 30 Sep 2003 16:15:43 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329164044/images/gallery/car7.jpg"
+  },
+  "https://web.archive.org/web/20050329164552id_/http://www.alljohnny.com/images/submitroll.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3503",
+        "date": "Tue, 29 Mar 2005 16:45:57 GMT",
+        "etag": "\"e01ab-daf-3eba7f56\"",
+        "last-modified": "Thu, 08 May 2003 16:01:26 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329164552/images/submitroll.jpg"
+  },
+  "https://web.archive.org/web/20050329165417id_/http://www.alljohnny.com/images/gallery_home.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "766",
+        "date": "Tue, 29 Mar 2005 16:54:22 GMT",
+        "etag": "\"e0124-2fe-3eba7eca\"",
+        "last-modified": "Thu, 08 May 2003 15:59:06 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329165417/images/gallery_home.jpg"
+  },
+  "https://web.archive.org/web/20050329170230id_/http://www.alljohnny.com/images/links1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "924",
+        "date": "Tue, 29 Mar 2005 17:02:34 GMT",
+        "etag": "\"e0176-39c-3eba7f0f\"",
+        "last-modified": "Thu, 08 May 2003 16:00:15 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329170230/images/links1.jpg"
+  },
+  "https://web.archive.org/web/20050329170441id_/http://www.alljohnny.com/images/history.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "843",
+        "date": "Tue, 29 Mar 2005 17:04:46 GMT",
+        "etag": "\"e0129-34b-3eba7ed3\"",
+        "last-modified": "Thu, 08 May 2003 15:59:15 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329170441/images/history.jpg"
+  },
+  "https://web.archive.org/web/20050329171606id_/http://www.alljohnny.com/images/gallery_21.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "558",
+        "date": "Tue, 29 Mar 2005 17:16:11 GMT",
+        "etag": "\"e011d-22e-3eba7ebe\"",
+        "last-modified": "Thu, 08 May 2003 15:58:54 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329171606/images/gallery_21.jpg"
+  },
+  "https://web.archive.org/web/20050329172656id_/http://www.alljohnny.com/images/gallery_03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1046",
+        "date": "Tue, 29 Mar 2005 17:27:00 GMT",
+        "etag": "\"e010f-416-3eba7e7f\"",
+        "last-modified": "Thu, 08 May 2003 15:57:51 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329172656/images/gallery_03.jpg"
+  },
+  "https://web.archive.org/web/20050329174227id_/http://www.alljohnny.com/images/history1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "969",
+        "date": "Tue, 29 Mar 2005 17:42:32 GMT",
+        "etag": "\"e012a-3c9-3eba7ed4\"",
+        "last-modified": "Thu, 08 May 2003 15:59:16 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329174227/images/history1.jpg"
+  },
+  "https://web.archive.org/web/20050329174401id_/http://www.alljohnny.com/images/gallery_22.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "464",
+        "date": "Tue, 29 Mar 2005 17:44:06 GMT",
+        "etag": "\"e011e-1d0-3eba7ebf\"",
+        "last-modified": "Thu, 08 May 2003 15:58:55 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329174401/images/gallery_22.jpg"
+  },
+  "https://web.archive.org/web/20050329175655id_/http://www.alljohnny.com/images/gallery_homeroll.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "923",
+        "date": "Tue, 29 Mar 2005 17:57:00 GMT",
+        "etag": "\"e0125-39b-3eba7ecb\"",
+        "last-modified": "Thu, 08 May 2003 15:59:07 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329175655/images/gallery_homeroll.jpg"
+  },
+  "https://web.archive.org/web/20050329175955id_/http://www.alljohnny.com/images/gallery.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "855",
+        "date": "Tue, 29 Mar 2005 17:59:59 GMT",
+        "etag": "\"e010b-357-3eba7e77\"",
+        "last-modified": "Thu, 08 May 2003 15:57:43 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329175955/images/gallery.jpg"
+  },
+  "https://web.archive.org/web/20050329180729id_/http://www.alljohnny.com/images/gallery_04.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "17368",
+        "date": "Tue, 29 Mar 2005 18:07:34 GMT",
+        "etag": "\"e0110-43d8-3eba7e87\"",
+        "last-modified": "Thu, 08 May 2003 15:57:59 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329180729/images/gallery_04.jpg"
+  },
+  "https://web.archive.org/web/20050329180820id_/http://www.alljohnny.com/images/links2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9594",
+        "date": "Tue, 29 Mar 2005 18:08:25 GMT",
+        "etag": "\"e0177-257a-3eba7f15\"",
+        "last-modified": "Thu, 08 May 2003 16:00:21 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329180820/images/links2.jpg"
+  },
+  "https://web.archive.org/web/20050329181044id_/http://www.alljohnny.com/images/gallery_11.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "330",
+        "date": "Tue, 29 Mar 2005 18:10:49 GMT",
+        "etag": "\"e0116-14a-3eba7eb3\"",
+        "last-modified": "Thu, 08 May 2003 15:58:43 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329181044/images/gallery_11.jpg"
+  },
+  "https://web.archive.org/web/20050329181156id_/http://www.alljohnny.com/images/index_10.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15633",
+        "date": "Tue, 29 Mar 2005 18:12:01 GMT",
+        "etag": "\"e0133-3d11-3eba7f08\"",
+        "last-modified": "Thu, 08 May 2003 16:00:08 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329181156/images/index_10.jpg"
+  },
+  "https://web.archive.org/web/20050329183733id_/http://www.alljohnny.com/images/gallery/jcl.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10702",
+        "date": "Tue, 29 Mar 2005 18:37:38 GMT",
+        "etag": "\"3882c4-29ce-3f79ac3a\"",
+        "last-modified": "Tue, 30 Sep 2003 16:15:54 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329183733/images/gallery/jcl.jpg"
+  },
+  "https://web.archive.org/web/20050329184220id_/http://www.alljohnny.com/images/index_12.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "417",
+        "date": "Tue, 29 Mar 2005 18:42:25 GMT",
+        "etag": "\"e0134-1a1-3eba7f0a\"",
+        "last-modified": "Thu, 08 May 2003 16:00:10 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329184220/images/index_12.jpg"
+  },
+  "https://web.archive.org/web/20050329184734id_/http://www.alljohnny.com/images/linksroll.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "826",
+        "date": "Tue, 29 Mar 2005 18:47:39 GMT",
+        "etag": "\"e0178-33a-3eba7f16\"",
+        "last-modified": "Thu, 08 May 2003 16:00:22 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329184734/images/linksroll.jpg"
+  },
+  "https://web.archive.org/web/20050329185326id_/http://www.alljohnny.com/images/gallery_links.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "681",
+        "date": "Tue, 29 Mar 2005 18:53:32 GMT",
+        "etag": "\"e0126-2a9-3eba7ecd\"",
+        "last-modified": "Thu, 08 May 2003 15:59:09 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329185326/images/gallery_links.jpg"
+  },
+  "https://web.archive.org/web/20050329185724id_/http://www.alljohnny.com/images/gallery/car1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "26355",
+        "date": "Tue, 29 Mar 2005 18:57:30 GMT",
+        "etag": "\"3881cf-66f3-3f79ac12\"",
+        "last-modified": "Tue, 30 Sep 2003 16:15:14 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329185724/images/gallery/car1.jpg"
+  },
+  "https://web.archive.org/web/20050329190221id_/http://www.alljohnny.com/images/history2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9774",
+        "date": "Tue, 29 Mar 2005 19:02:27 GMT",
+        "etag": "\"e012b-262e-3eba7eda\"",
+        "last-modified": "Thu, 08 May 2003 15:59:22 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329190221/images/history2.jpg"
+  },
+  "https://web.archive.org/web/20050329191058id_/http://www.alljohnny.com/images/gallery_05.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1358",
+        "date": "Tue, 29 Mar 2005 19:11:03 GMT",
+        "etag": "\"e0111-54e-3eba7e89\"",
+        "last-modified": "Thu, 08 May 2003 15:58:01 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329191058/images/gallery_05.jpg"
+  },
+  "https://web.archive.org/web/20050329191237id_/http://www.alljohnny.com/images/gallery_23.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "332",
+        "date": "Tue, 29 Mar 2005 19:12:41 GMT",
+        "etag": "\"e011f-14c-3eba7ec1\"",
+        "last-modified": "Thu, 08 May 2003 15:58:57 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329191237/images/gallery_23.jpg"
+  },
+  "https://web.archive.org/web/20050329192420id_/http://www.alljohnny.com/images/gallery_13.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "330",
+        "date": "Tue, 29 Mar 2005 19:24:25 GMT",
+        "etag": "\"e0117-14a-3eba7eb4\"",
+        "last-modified": "Thu, 08 May 2003 15:58:44 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329192420/images/gallery_13.jpg"
+  },
+  "https://web.archive.org/web/20050329193731id_/http://www.alljohnny.com/images/historyroll.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1068",
+        "date": "Tue, 29 Mar 2005 19:37:36 GMT",
+        "etag": "\"e012c-42c-3eba7edc\"",
+        "last-modified": "Thu, 08 May 2003 15:59:24 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329193731/images/historyroll.jpg"
+  },
+  "https://web.archive.org/web/20050329194831id_/http://www.alljohnny.com/images/spacer.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "43",
+        "date": "Tue, 29 Mar 2005 19:48:36 GMT",
+        "etag": "\"e0179-2b-3eba7f18\"",
+        "last-modified": "Thu, 08 May 2003 16:00:24 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329194831/images/spacer.gif"
+  },
+  "https://web.archive.org/web/20050329195000id_/http://www.alljohnny.com/images/gallery/car2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "20270",
+        "date": "Tue, 29 Mar 2005 19:50:05 GMT",
+        "etag": "\"388280-4f2e-3f79ac1a\"",
+        "last-modified": "Tue, 30 Sep 2003 16:15:22 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329195000/images/gallery/car2.jpg"
+  },
+  "https://web.archive.org/web/20050329195713id_/http://www.alljohnny.com/images/gallery_linksroll.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "817",
+        "date": "Tue, 29 Mar 2005 19:57:19 GMT",
+        "etag": "\"e0127-331-3eba7ecf\"",
+        "last-modified": "Thu, 08 May 2003 15:59:11 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329195713/images/gallery_linksroll.jpg"
+  },
+  "https://web.archive.org/web/20050329195801id_/http://www.alljohnny.com/images/index_13.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1443",
+        "date": "Tue, 29 Mar 2005 19:58:07 GMT",
+        "etag": "\"e0135-5a3-3eba7f0c\"",
+        "last-modified": "Thu, 08 May 2003 16:00:12 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329195801/images/index_13.jpg"
+  },
+  "https://web.archive.org/web/20050329200120id_/http://www.alljohnny.com/images/gallery_gallery.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "847",
+        "date": "Tue, 29 Mar 2005 20:01:25 GMT",
+        "etag": "\"e0120-34f-3eba7ec3\"",
+        "last-modified": "Thu, 08 May 2003 15:58:59 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329200120/images/gallery_gallery.jpg"
+  },
+  "https://web.archive.org/web/20050329200828id_/http://www.alljohnny.com/images/gallery_15.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "330",
+        "date": "Tue, 29 Mar 2005 20:08:34 GMT",
+        "etag": "\"e0118-14a-3eba7eb6\"",
+        "last-modified": "Thu, 08 May 2003 15:58:46 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329200828/images/gallery_15.jpg"
+  },
+  "https://web.archive.org/web/20050329202355id_/http://www.alljohnny.com/images/gallery_07.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9815",
+        "date": "Tue, 29 Mar 2005 20:24:00 GMT",
+        "etag": "\"e0113-2657-3eba7eab\"",
+        "last-modified": "Thu, 08 May 2003 15:58:35 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329202355/images/gallery_07.jpg"
+  },
+  "https://web.archive.org/web/20050329202611id_/http://www.alljohnny.com/images/gallery_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1694",
+        "date": "Tue, 29 Mar 2005 20:26:17 GMT",
+        "etag": "\"e010c-69e-3eba7e7a\"",
+        "last-modified": "Thu, 08 May 2003 15:57:46 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329202611/images/gallery_01.jpg"
+  },
+  "https://web.archive.org/web/20050329230006id_/http://www.alljohnny.com/images/galleryroll.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1073",
+        "date": "Tue, 29 Mar 2005 23:00:14 GMT",
+        "etag": "\"e0128-431-3eba7ed1\"",
+        "last-modified": "Thu, 08 May 2003 15:59:13 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329230006/images/galleryroll.jpg"
+  },
+  "https://web.archive.org/web/20050329230918id_/http://www.alljohnny.com/images/gallery_02.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3986",
+        "date": "Tue, 29 Mar 2005 23:09:24 GMT",
+        "etag": "\"e010e-f92-3eba7e7d\"",
+        "last-modified": "Thu, 08 May 2003 15:57:49 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329230918/images/gallery_02.jpg"
+  },
+  "https://web.archive.org/web/20050329232101id_/http://www.alljohnny.com/images/gallery_17.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "390",
+        "date": "Tue, 29 Mar 2005 23:21:07 GMT",
+        "etag": "\"e0119-186-3eba7eb7\"",
+        "last-modified": "Thu, 08 May 2003 15:58:47 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329232101/images/gallery_17.jpg"
+  },
+  "https://web.archive.org/web/20050329233355id_/http://www.alljohnny.com/images/links.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "678",
+        "date": "Tue, 29 Mar 2005 23:34:02 GMT",
+        "etag": "\"e013f-2a6-3eba7f0d\"",
+        "last-modified": "Thu, 08 May 2003 16:00:13 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329233355/images/links.jpg"
+  },
+  "https://web.archive.org/web/20050329233436id_/http://www.alljohnny.com/images/gallery_08.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "438",
+        "date": "Tue, 29 Mar 2005 23:34:42 GMT",
+        "etag": "\"e0114-1b6-3eba7ead\"",
+        "last-modified": "Thu, 08 May 2003 15:58:37 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329233436/images/gallery_08.jpg"
+  },
+  "https://web.archive.org/web/20050329233744id_/http://www.alljohnny.com/images/index_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "51096",
+        "date": "Tue, 29 Mar 2005 23:37:50 GMT",
+        "etag": "\"e012d-c798-3eba7ef1\"",
+        "last-modified": "Thu, 08 May 2003 15:59:45 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329233744/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20050329234409id_/http://www.alljohnny.com/images/submit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3047",
+        "date": "Tue, 29 Mar 2005 23:44:16 GMT",
+        "etag": "\"e017a-be7-3eba7f1b\"",
+        "last-modified": "Thu, 08 May 2003 16:00:27 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329234409/images/submit.jpg"
+  },
+  "https://web.archive.org/web/20050329235003id_/http://www.alljohnny.com/images/gallery_history.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "831",
+        "date": "Tue, 29 Mar 2005 23:50:10 GMT",
+        "etag": "\"e0122-33f-3eba7ec6\"",
+        "last-modified": "Thu, 08 May 2003 15:59:02 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329235003/images/gallery_history.jpg"
+  },
+  "https://web.archive.org/web/20050329235835id_/http://www.alljohnny.com/images/gallery/car6.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "20840",
+        "date": "Tue, 29 Mar 2005 23:58:43 GMT",
+        "etag": "\"3882b3-5168-3f79ac22\"",
+        "last-modified": "Tue, 30 Sep 2003 16:15:30 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050329235835/images/gallery/car6.jpg"
+  },
+  "https://web.archive.org/web/20050330081643id_/http://www.alljohnny.com/images/gallery_historyroll.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1023",
+        "date": "Wed, 30 Mar 2005 08:16:53 GMT",
+        "etag": "\"e0123-3ff-3eba7ec8\"",
+        "last-modified": "Thu, 08 May 2003 15:59:04 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050330081643/images/gallery_historyroll.jpg"
+  },
+  "https://web.archive.org/web/20050330081643id_/http://www.alljohnny.com/robots.txt": {
+    "path": "www.alljohnny.com/20050330081643/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 30 Mar 2005 08:16:52 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20050330120715id_/http://www.alljohnny.com/images/gallery_galleryroll.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1030",
+        "date": "Wed, 30 Mar 2005 12:07:18 GMT",
+        "etag": "\"e0121-406-3eba7ec4\"",
+        "last-modified": "Thu, 08 May 2003 15:59:00 GMT",
+        "server": "Apache/1.3.33 (Unix) mod_auth_passthrough/1.8 mod_jk/1.2.0 mod_gzip/1.3.26.1a mod_log_bytes/1.2 mod_bwlimited/1.4 PHP/4.3.10 FrontPage/5.0.2.2634a mod_ssl/2.8.22 OpenSSL/0.9.6b"
+      }
+    },
+    "path": "www.alljohnny.com/20050330120715/images/gallery_galleryroll.jpg"
+  },
+  "https://web.archive.org/web/20070202151324id_/http://www.alljohnny.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20050330081643id_/http://www.alljohnny.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070219204125id_/http://www.alljohnny.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20050330081643id_/http://www.alljohnny.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110526024514id_/http://www.alljohnny.com/robots.txt": {
+    "path": "www.alljohnny.com/20110526024514/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "290",
+        "date": "Thu, 26 May 2011 02:45:14 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20111009101056id_/http://www.alljohnny.com/robots.txt": {
+    "path": "www.alljohnny.com/20111009101056/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "290",
+        "date": "Sun, 09 Oct 2011 10:10:53 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120223055552id_/http://www.alljohnny.com/robots.txt": {
+    "path": "www.alljohnny.com/20120223055552/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "294",
+        "date": "Thu, 23 Feb 2012 05:55:45 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

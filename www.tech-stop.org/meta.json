@@ -1,0 +1,136 @@
+{
+  "https://web.archive.org/web/20110925195431id_/http://www.tech-stop.org/robots.txt": {
+    "path": "www.tech-stop.org/20110925195431/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Sun, 25 Sep 2011 19:54:31 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110925195439id_/http://www.tech-stop.org/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4327",
+        "date": "Sun, 25 Sep 2011 19:54:39 GMT",
+        "etag": "W/\"4327-1256741524000\"",
+        "last-modified": "Wed, 28 Oct 2009 14:52:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.tech-stop.org/20110925195439/index.html"
+  },
+  "https://web.archive.org/web/20130212020924id_/http://www.tech-stop.org/robots.txt": {
+    "path": "www.tech-stop.org/20130212020924/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 12 Feb 2013 02:09:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130422115017id_/http://www.tech-stop.org/robots.txt": {
+    "path": "www.tech-stop.org/20130422115017/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 22 Apr 2013 11:50:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130514063457id_/http://www.tech-stop.org/robots.txt": {
+    "path": "www.tech-stop.org/20130514063457/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 14 May 2013 06:34:57 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130701163249id_/http://www.tech-stop.org/robots.txt": {
+    "path": "www.tech-stop.org/20130701163249/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 01 Jul 2013 16:32:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130814011431id_/http://www.tech-stop.org/robots.txt": {
+    "path": "www.tech-stop.org/20130814011431/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 14 Aug 2013 01:14:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130822211728id_/http://www.tech-stop.org/robots.txt": {
+    "path": "www.tech-stop.org/20130822211728/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 22 Aug 2013 21:17:27 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130825110711id_/http://www.tech-stop.org/robots.txt": {
+    "path": "www.tech-stop.org/20130825110711/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 25 Aug 2013 11:07:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130828115204id_/http://www.tech-stop.org/robots.txt": {
+    "path": "www.tech-stop.org/20130828115204/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 28 Aug 2013 11:52:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130904104220id_/http://www.tech-stop.org/robots.txt": {
+    "path": "www.tech-stop.org/20130904104220/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 04 Sep 2013 10:42:19 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=iran-newslink-today.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110202092016id_/http://iran-newslink-today.com/": {
+    "path": "iran-newslink-today.com/20110202092016/index.html"
+  },
+  "https://web.archive.org/web/20110202092029id_/http://iran-newslink-today.com/images/khameni.jpg": {
+    "path": "iran-newslink-today.com/20110202092029/images/khameni.jpg"
+  },
+  "https://web.archive.org/web/20110202092042id_/http://iran-newslink-today.com/images/banner_ads.gif": {
+    "path": "iran-newslink-today.com/20110202092042/images/banner_ads.gif"
+  },
+  "https://web.archive.org/web/20110202092053id_/http://iran-newslink-today.com/today.jar": {
+    "path": "iran-newslink-today.com/20110202092053/today.jar"
+  },
+  "https://web.archive.org/web/20110202092106id_/http://iran-newslink-today.com/images/irna.gif": {
+    "path": "iran-newslink-today.com/20110202092106/images/irna.gif"
+  },
+  "https://web.archive.org/web/20110202092116id_/http://iran-newslink-today.com/images/rotating_one/A.jpg": {
+    "path": "iran-newslink-today.com/20110202092116/images/rotating_one/A.jpg"
+  },
+  "https://web.archive.org/web/20110202092124id_/http://iran-newslink-today.com/images/ads.gif": {
+    "path": "iran-newslink-today.com/20110202092124/images/ads.gif"
+  },
+  "https://web.archive.org/web/20110202092135id_/http://iran-newslink-today.com/index_rss.html": {
+    "path": "iran-newslink-today.com/20110202092135/index_rss.html"
+  },
+  "https://web.archive.org/web/20110202092141id_/http://iran-newslink-today.com/images/rotating_two/pres_1.jpg": {
+    "path": "iran-newslink-today.com/20110202092141/images/rotating_two/pres_1.jpg"
+  },
+  "https://web.archive.org/web/20110202092149id_/http://iran-newslink-today.com/styles.css": {
+    "path": "iran-newslink-today.com/20110202092149/styles.css"
+  },
+  "https://web.archive.org/web/20110202092200id_/http://iran-newslink-today.com/images/pttrn.gif": {
+    "path": "iran-newslink-today.com/20110202092200/images/pttrn.gif"
+  },
+  "https://web.archive.org/web/20110202092206id_/http://iran-newslink-today.com/images/head3.gif": {
+    "path": "iran-newslink-today.com/20110202092206/images/head3.gif"
+  },
+  "https://web.archive.org/web/20110303164218id_/http://iran-newslink-today.com/images/rotating_one/A.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6274",
+        "date": "Thu, 03 Mar 2011 16:42:18 GMT",
+        "etag": "W/\"6274-1276529997000\"",
+        "last-modified": "Mon, 14 Jun 2010 15:39:57 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "iran-newslink-today.com/20110303164218/images/rotating_one/A.jpg"
+  }
+}

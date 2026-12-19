@@ -1,0 +1,214 @@
+{
+  "https://web.archive.org/web/20110107055823id_/http://thewicket.net/robots.txt": {
+    "path": "thewicket.net/20110107055823/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Fri, 07 Jan 2011 05:58:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110107055837id_/http://thewicket.net/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3907",
+        "date": "Fri, 07 Jan 2011 05:58:36 GMT",
+        "last-modified": "Wed, 17 Sep 2008 17:04:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thewicket.net/20110107055837/index.html"
+  },
+  "https://web.archive.org/web/20110107055845id_/http://thewicket.net/favicon.ico": {
+    "path": "thewicket.net/20110107055845/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "328",
+        "date": "Fri, 07 Jan 2011 05:58:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110107055849id_/http://thewicket.net/images/right2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9617",
+        "date": "Fri, 07 Jan 2011 05:58:48 GMT",
+        "last-modified": "Fri, 31 Aug 2007 17:43:32 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thewicket.net/20110107055849/images/right2.jpg"
+  },
+  "https://web.archive.org/web/20110107055853id_/http://thewicket.net/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3152",
+        "date": "Fri, 07 Jan 2011 05:58:51 GMT",
+        "last-modified": "Tue, 28 Aug 2007 21:30:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thewicket.net/20110107055853/style.css"
+  },
+  "https://web.archive.org/web/20110107055857id_/http://thewicket.net/news.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "714",
+        "date": "Fri, 07 Jan 2011 05:58:56 GMT",
+        "last-modified": "Wed, 21 Jan 2009 14:11:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thewicket.net/20110107055857/news.html"
+  },
+  "https://web.archive.org/web/20110107055915id_/http://thewicket.net/images/right1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9069",
+        "date": "Fri, 07 Jan 2011 05:59:14 GMT",
+        "last-modified": "Fri, 31 Aug 2007 17:43:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thewicket.net/20110107055915/images/right1.jpg"
+  },
+  "https://web.archive.org/web/20110107055919id_/http://thewicket.net/images/tableft.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "241",
+        "date": "Fri, 07 Jan 2011 05:59:18 GMT",
+        "last-modified": "Fri, 31 Aug 2007 17:43:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thewicket.net/20110107055919/images/tableft.gif"
+  },
+  "https://web.archive.org/web/20110107055923id_/http://thewicket.net/images/grass.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8246",
+        "date": "Fri, 07 Jan 2011 05:59:21 GMT",
+        "last-modified": "Fri, 31 Aug 2007 17:39:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thewicket.net/20110107055923/images/grass.jpg"
+  },
+  "https://web.archive.org/web/20110107055930id_/http://thewicket.net/images/title.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10852",
+        "date": "Fri, 07 Jan 2011 05:59:29 GMT",
+        "last-modified": "Fri, 31 Aug 2007 17:44:42 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thewicket.net/20110107055930/images/title.jpg"
+  },
+  "https://web.archive.org/web/20110107055948id_/http://thewicket.net/images/wicket.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10333",
+        "date": "Fri, 07 Jan 2011 05:59:46 GMT",
+        "last-modified": "Fri, 31 Aug 2007 17:44:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thewicket.net/20110107055948/images/wicket.jpg"
+  },
+  "https://web.archive.org/web/20110107055953id_/http://thewicket.net/images/tabright.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "886",
+        "date": "Fri, 07 Jan 2011 05:59:52 GMT",
+        "last-modified": "Fri, 31 Aug 2007 17:43:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thewicket.net/20110107055953/images/tabright.gif"
+  },
+  "https://web.archive.org/web/20120204161642id_/http://thewicket.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "148",
+        "date": "Sat, 04 Feb 2012 16:16:41 GMT",
+        "etag": "\"86fc838e627ccc1:325\"",
+        "last-modified": "Mon, 26 Sep 2011 15:40:02 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "thewicket.net/20120204161642/robots.txt"
+  },
+  "https://web.archive.org/web/20120509133837id_/http://thewicket.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "167",
+        "date": "Wed, 09 May 2012 13:38:37 GMT",
+        "etag": "\"df9b2d1f24f7cc1:316\"",
+        "last-modified": "Wed, 29 Feb 2012 20:53:00 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "thewicket.net/20120509133837/robots.txt"
+  },
+  "https://web.archive.org/web/20121005052112id_/http://thewicket.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "167",
+        "date": "Fri, 05 Oct 2012 05:21:12 GMT",
+        "etag": "\"df9b2d1f24f7cc1:5f3\"",
+        "last-modified": "Wed, 29 Feb 2012 20:53:00 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "thewicket.net/20121005052112/robots.txt"
+  },
+  "https://web.archive.org/web/20121005200722id_/http://thewicket.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "167",
+        "date": "Fri, 05 Oct 2012 20:07:21 GMT",
+        "etag": "\"df9b2d1f24f7cc1:319\"",
+        "last-modified": "Wed, 29 Feb 2012 20:53:00 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "thewicket.net/20121005200722/robots.txt"
+  }
+}

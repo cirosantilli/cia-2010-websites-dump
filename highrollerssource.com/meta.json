@@ -1,0 +1,1507 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=highrollerssource.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20110624235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20091001205729id_/http://highrollerssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Thu, 01 Oct 2009 20:57:23 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20091001205729/index.html"
+  },
+  "https://web.archive.org/web/20091206180810id_/http://highrollerssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Sun, 06 Dec 2009 18:08:05 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20091206180810/index.html"
+  },
+  "https://web.archive.org/web/20100107020009id_/http://highrollerssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Thu, 07 Jan 2010 02:00:02 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20100107020009/index.html"
+  },
+  "https://web.archive.org/web/20100109140330id_/http://highrollerssource.com/forums.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "18804",
+        "date": "Sat, 09 Jan 2010 14:03:28 GMT",
+        "etag": "\"4c4d97-4974-9a2a3280\"",
+        "last-modified": "Thu, 09 Jul 2009 16:46:50 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20100109140330/forums.html"
+  },
+  "https://web.archive.org/web/20100425131003id_/http://highrollerssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Sun, 25 Apr 2010 13:10:01 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20100425131003/index.html"
+  },
+  "https://web.archive.org/web/20100430202357id_/http://highrollerssource.com/login.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2405",
+        "date": "Fri, 30 Apr 2010 20:23:52 GMT",
+        "etag": "\"4c4d79-965-abab00c0\"",
+        "last-modified": "Fri, 10 Jul 2009 16:43:23 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20100430202357/login.html"
+  },
+  "https://web.archive.org/web/20100430202402id_/http://highrollerssource.com/guides.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "30450",
+        "date": "Fri, 30 Apr 2010 20:23:56 GMT",
+        "etag": "\"4c4d33-76f2-76464180\"",
+        "last-modified": "Wed, 15 Jul 2009 13:23:34 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20100430202402/guides.html"
+  },
+  "https://web.archive.org/web/20100502045321id_/http://highrollerssource.com/index.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Sun, 02 May 2010 04:53:11 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20100502045321/index.html"
+  },
+  "https://web.archive.org/web/20100502060727id_/http://highrollerssource.com/equipment.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "21023",
+        "date": "Sun, 02 May 2010 06:07:17 GMT",
+        "etag": "\"4c4d96-521f-9035fac0\"",
+        "last-modified": "Thu, 09 Jul 2009 16:44:03 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20100502060727/equipment.html"
+  },
+  "https://web.archive.org/web/20100502060732id_/http://highrollerssource.com/consulting.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "22776",
+        "date": "Sun, 02 May 2010 06:07:22 GMT",
+        "etag": "\"4c4d2a-58f8-747c7e00\"",
+        "last-modified": "Wed, 15 Jul 2009 13:23:04 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20100502060732/consulting.html"
+  },
+  "https://web.archive.org/web/20100612202530id_/http://highrollerssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Sat, 12 Jun 2010 20:25:24 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20100612202530/index.html"
+  },
+  "https://web.archive.org/web/20100615070645id_/http://highrollerssource.com/forums.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "18804",
+        "date": "Tue, 15 Jun 2010 07:06:35 GMT",
+        "etag": "\"4c4d97-4974-9a2a3280\"",
+        "last-modified": "Thu, 09 Jul 2009 16:46:50 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20100615070645/forums.html"
+  },
+  "https://web.archive.org/web/20100714051151id_/http://highrollerssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Wed, 14 Jul 2010 05:11:41 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20100714051151/index.html"
+  },
+  "https://web.archive.org/web/20100913000551id_/http://highrollerssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Mon, 13 Sep 2010 00:05:44 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20100913000551/index.html"
+  },
+  "https://web.archive.org/web/20101014034242id_/http://highrollerssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Thu, 14 Oct 2010 03:42:34 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20101014034242/index.html"
+  },
+  "https://web.archive.org/web/20101114181238id_/http://highrollerssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Sun, 14 Nov 2010 18:12:34 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20101114181238/index.html"
+  },
+  "https://web.archive.org/web/20101206161131id_/http://highrollerssource.com/guides.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "30450",
+        "date": "Mon, 06 Dec 2010 16:11:29 GMT",
+        "etag": "\"4c4d33-76f2-76464180\"",
+        "last-modified": "Wed, 15 Jul 2009 13:23:34 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20101206161131/guides.html"
+  },
+  "https://web.archive.org/web/20101207163055id_/http://highrollerssource.com/guides.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "30450",
+        "date": "Tue, 07 Dec 2010 16:30:52 GMT",
+        "etag": "\"4c4d33-76f2-76464180\"",
+        "last-modified": "Wed, 15 Jul 2009 13:23:34 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20101207163055/guides.html"
+  },
+  "https://web.archive.org/web/20101208200854id_/http://highrollerssource.com/consulting.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "22776",
+        "date": "Wed, 08 Dec 2010 20:08:49 GMT",
+        "etag": "\"4c4d2a-58f8-747c7e00\"",
+        "last-modified": "Wed, 15 Jul 2009 13:23:04 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20101208200854/consulting.html"
+  },
+  "https://web.archive.org/web/20101209034154id_/http://highrollerssource.com/equipment.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "21023",
+        "date": "Thu, 09 Dec 2010 03:41:46 GMT",
+        "etag": "\"4c4d96-521f-9035fac0\"",
+        "last-modified": "Thu, 09 Jul 2009 16:44:03 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20101209034154/equipment.html"
+  },
+  "https://web.archive.org/web/20101209034949id_/http://highrollerssource.com/forums.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "18804",
+        "date": "Thu, 09 Dec 2010 03:49:41 GMT",
+        "etag": "\"4c4d97-4974-9a2a3280\"",
+        "last-modified": "Thu, 09 Jul 2009 16:46:50 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20101209034949/forums.html"
+  },
+  "https://web.archive.org/web/20101209035748id_/http://highrollerssource.com/index.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Thu, 09 Dec 2010 03:57:40 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20101209035748/index.html"
+  },
+  "https://web.archive.org/web/20101209050411id_/http://highrollerssource.com/login.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2405",
+        "date": "Thu, 09 Dec 2010 05:04:03 GMT",
+        "etag": "\"4c4d79-965-abab00c0\"",
+        "last-modified": "Fri, 10 Jul 2009 16:43:23 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20101209050411/login.html"
+  },
+  "https://web.archive.org/web/20101217015637id_/http://highrollerssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Fri, 17 Dec 2010 01:56:30 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20101217015637/index.html"
+  },
+  "https://web.archive.org/web/20110108050243id_/http://highrollerssource.com/guides.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "30450",
+        "date": "Sat, 08 Jan 2011 05:02:34 GMT",
+        "etag": "\"4c4d33-76f2-76464180\"",
+        "last-modified": "Wed, 15 Jul 2009 13:23:34 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110108050243/guides.html"
+  },
+  "https://web.archive.org/web/20110109105833id_/http://highrollerssource.com/guides.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "30450",
+        "date": "Sun, 09 Jan 2011 10:58:32 GMT",
+        "etag": "\"4c4d33-76f2-76464180\"",
+        "last-modified": "Wed, 15 Jul 2009 13:23:34 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110109105833/guides.html"
+  },
+  "https://web.archive.org/web/20110117184954id_/http://highrollerssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Mon, 17 Jan 2011 18:49:50 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110117184954/index.html"
+  },
+  "https://web.archive.org/web/20110208112816id_/http://highrollerssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Tue, 08 Feb 2011 11:28:15 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208112816/index.html"
+  },
+  "https://web.archive.org/web/20110208112820id_/http://highrollerssource.com/images/poker_25.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5617",
+        "date": "Tue, 08 Feb 2011 11:28:20 GMT",
+        "etag": "\"4c4db3-15f1-a88790c0\"",
+        "last-modified": "Thu, 09 Jul 2009 16:50:51 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208112820/images/poker_25.gif"
+  },
+  "https://web.archive.org/web/20110208112824id_/http://highrollerssource.com/images/poker_12.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5378",
+        "date": "Tue, 08 Feb 2011 11:28:24 GMT",
+        "etag": "\"4c4da6-1502-a3e16140\"",
+        "last-modified": "Thu, 09 Jul 2009 16:49:33 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208112824/images/poker_12.gif"
+  },
+  "https://web.archive.org/web/20110208112827id_/http://highrollerssource.com/images/poker_41.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15325",
+        "date": "Tue, 08 Feb 2011 11:28:27 GMT",
+        "etag": "\"4c4dd3-3bdd-b9568b40\"",
+        "last-modified": "Thu, 09 Jul 2009 16:55:33 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208112827/images/poker_41.gif"
+  },
+  "https://web.archive.org/web/20110208112834id_/http://highrollerssource.com/images/poker_07.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5529",
+        "date": "Tue, 08 Feb 2011 11:28:34 GMT",
+        "etag": "\"4c4da1-1599-a1bc1040\"",
+        "last-modified": "Thu, 09 Jul 2009 16:48:57 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208112834/images/poker_07.gif"
+  },
+  "https://web.archive.org/web/20110208112928id_/http://highrollerssource.com/images/poker_26.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3111",
+        "date": "Tue, 08 Feb 2011 11:29:27 GMT",
+        "etag": "\"4c4db4-c27-a8c499c0\"",
+        "last-modified": "Thu, 09 Jul 2009 16:50:55 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208112928/images/poker_26.gif"
+  },
+  "https://web.archive.org/web/20110208112949id_/http://highrollerssource.com/images/poker_28.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1982",
+        "date": "Tue, 08 Feb 2011 11:29:48 GMT",
+        "etag": "\"4c4db6-7be-a9a97b80\"",
+        "last-modified": "Thu, 09 Jul 2009 16:51:10 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208112949/images/poker_28.gif"
+  },
+  "https://web.archive.org/web/20110208112956id_/http://highrollerssource.com/images/poker_04.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6481",
+        "date": "Tue, 08 Feb 2011 11:29:55 GMT",
+        "etag": "\"4c4d9e-1951-a07ba100\"",
+        "last-modified": "Thu, 09 Jul 2009 16:48:36 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208112956/images/poker_04.gif"
+  },
+  "https://web.archive.org/web/20110208113011id_/http://highrollerssource.com/images/poker_49.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9701",
+        "date": "Tue, 08 Feb 2011 11:30:11 GMT",
+        "etag": "\"4c4deb-25e5-cabe1c40\"",
+        "last-modified": "Thu, 09 Jul 2009 17:00:25 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113011/images/poker_49.gif"
+  },
+  "https://web.archive.org/web/20110208113014id_/http://highrollerssource.com/images/poker_36.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15042",
+        "date": "Tue, 08 Feb 2011 11:30:14 GMT",
+        "etag": "\"4c4dc6-3ac2-b074fc00\"",
+        "last-modified": "Thu, 09 Jul 2009 16:53:04 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113014/images/poker_36.gif"
+  },
+  "https://web.archive.org/web/20110208113022id_/http://highrollerssource.com/images/poker_05.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5683",
+        "date": "Tue, 08 Feb 2011 11:30:21 GMT",
+        "etag": "\"4c4d9f-1633-a0e670c0\"",
+        "last-modified": "Thu, 09 Jul 2009 16:48:43 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113022/images/poker_05.gif"
+  },
+  "https://web.archive.org/web/20110208113026id_/http://highrollerssource.com/images/poker_34.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15001",
+        "date": "Tue, 08 Feb 2011 11:30:25 GMT",
+        "etag": "\"4c4dc0-3a99-adf41d80\"",
+        "last-modified": "Thu, 09 Jul 2009 16:52:22 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113026/images/poker_34.gif"
+  },
+  "https://web.archive.org/web/20110208113032id_/http://highrollerssource.com/images/poker_15.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6089",
+        "date": "Tue, 08 Feb 2011 11:30:32 GMT",
+        "etag": "\"4c4da9-17c9-a4e4c780\"",
+        "last-modified": "Thu, 09 Jul 2009 16:49:50 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113032/images/poker_15.gif"
+  },
+  "https://web.archive.org/web/20110208113036id_/http://highrollerssource.com/images/poker_06.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5756",
+        "date": "Tue, 08 Feb 2011 11:30:35 GMT",
+        "etag": "\"4c4da0-167c-a1514080\"",
+        "last-modified": "Thu, 09 Jul 2009 16:48:50 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113036/images/poker_06.gif"
+  },
+  "https://web.archive.org/web/20110208113039id_/http://highrollerssource.com/images/poker_21.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7486",
+        "date": "Tue, 08 Feb 2011 11:30:38 GMT",
+        "etag": "\"4c4daf-1d3e-a7472180\"",
+        "last-modified": "Thu, 09 Jul 2009 16:50:30 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113039/images/poker_21.gif"
+  },
+  "https://web.archive.org/web/20110208113042id_/http://highrollerssource.com/images/poker_14.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4848",
+        "date": "Tue, 08 Feb 2011 11:30:42 GMT",
+        "etag": "\"4c4d4b-12f0-a4893a00\"",
+        "last-modified": "Thu, 09 Jul 2009 16:49:44 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113042/images/poker_14.gif",
+    "status": "recovered-im_",
+    "statusNotes": "id_ returned HTTP 404. The im_ replay for this timestamp matched CDX SHA-1 2OWS5CFKJRMQXRNBJEKR4QDWBKRAW3HC."
+  },
+  "https://web.archive.org/web/20110208113045id_/http://highrollerssource.com/images/poker_48.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8997",
+        "date": "Tue, 08 Feb 2011 11:30:45 GMT",
+        "etag": "\"4c4da4-2325-c7d26e00\"",
+        "last-modified": "Thu, 09 Jul 2009 16:59:36 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113045/images/poker_48.gif"
+  },
+  "https://web.archive.org/web/20110208113049id_/http://highrollerssource.com/images/poker_13.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4644",
+        "date": "Tue, 08 Feb 2011 11:30:48 GMT",
+        "etag": "\"4c4da7-1224-a43ceec0\"",
+        "last-modified": "Thu, 09 Jul 2009 16:49:39 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113049/images/poker_13.gif",
+    "status": "recovered-im_",
+    "statusNotes": "id_ returned HTTP 404. The im_ replay for this timestamp matched CDX SHA-1 Q4PVEWSAUKFBLGJCKCRQSUF4TP2VNSIN."
+  },
+  "https://web.archive.org/web/20110208113052id_/http://highrollerssource.com/images/poker_24.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3922",
+        "date": "Tue, 08 Feb 2011 11:30:51 GMT",
+        "etag": "\"4c4db2-f52-a82c0340\"",
+        "last-modified": "Thu, 09 Jul 2009 16:50:45 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113052/images/poker_24.gif"
+  },
+  "https://web.archive.org/web/20110208113055id_/http://highrollerssource.com/images/poker_29.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3515",
+        "date": "Tue, 08 Feb 2011 11:30:55 GMT",
+        "etag": "\"4c4db7-dbb-aa238d80\"",
+        "last-modified": "Thu, 09 Jul 2009 16:51:18 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113055/images/poker_29.gif"
+  },
+  "https://web.archive.org/web/20110208113058id_/http://highrollerssource.com/images/poker_20.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4556",
+        "date": "Tue, 08 Feb 2011 11:30:58 GMT",
+        "etag": "\"4c4dae-11cc-a6eb9400\"",
+        "last-modified": "Thu, 09 Jul 2009 16:50:24 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113058/images/poker_20.gif"
+  },
+  "https://web.archive.org/web/20110208113102id_/http://highrollerssource.com/images/poker_19.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5152",
+        "date": "Tue, 08 Feb 2011 11:31:01 GMT",
+        "etag": "\"4c4dad-1420-a6900680\"",
+        "last-modified": "Thu, 09 Jul 2009 16:50:18 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113102/images/poker_19.gif"
+  },
+  "https://web.archive.org/web/20110208113105id_/http://highrollerssource.com/casino.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8576",
+        "date": "Tue, 08 Feb 2011 11:31:04 GMT",
+        "etag": "\"4c4d94-2180-8dd3a0c0\"",
+        "last-modified": "Thu, 09 Jul 2009 16:43:23 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113105/casino.css"
+  },
+  "https://web.archive.org/web/20110208113108id_/http://highrollerssource.com/images/poker_31.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1957",
+        "date": "Tue, 08 Feb 2011 11:31:08 GMT",
+        "etag": "\"4c4dbb-7a5-aba105c0\"",
+        "last-modified": "Thu, 09 Jul 2009 16:51:43 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113108/images/poker_31.gif"
+  },
+  "https://web.archive.org/web/20110208113113id_/http://highrollerssource.com/images/poker_32.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "283",
+        "date": "Tue, 08 Feb 2011 11:31:13 GMT",
+        "etag": "\"4c4dbd-11b-acc2f080\"",
+        "last-modified": "Thu, 09 Jul 2009 16:52:02 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113113/images/poker_32.gif"
+  },
+  "https://web.archive.org/web/20110208113121id_/http://highrollerssource.com/images/poker_22.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4635",
+        "date": "Tue, 08 Feb 2011 11:31:20 GMT",
+        "etag": "\"4c4db0-121b-a7a2af00\"",
+        "last-modified": "Thu, 09 Jul 2009 16:50:36 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113121/images/poker_22.gif"
+  },
+  "https://web.archive.org/web/20110208113128id_/http://highrollerssource.com/images/poker_23.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5021",
+        "date": "Tue, 08 Feb 2011 11:31:27 GMT",
+        "etag": "\"4c4db1-139d-a7eefa40\"",
+        "last-modified": "Thu, 09 Jul 2009 16:50:41 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113128/images/poker_23.gif"
+  },
+  "https://web.archive.org/web/20110208113131id_/http://highrollerssource.com/images/poker_33.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2134",
+        "date": "Tue, 08 Feb 2011 11:31:31 GMT",
+        "etag": "\"4c4dbf-856-ad2dc040\"",
+        "last-modified": "Thu, 09 Jul 2009 16:52:09 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113131/images/poker_33.gif"
+  },
+  "https://web.archive.org/web/20110208113138id_/http://highrollerssource.com/images/poker_02.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3683",
+        "date": "Tue, 08 Feb 2011 11:31:37 GMT",
+        "etag": "\"4c4d69-e63-9f2bef80\"",
+        "last-modified": "Thu, 09 Jul 2009 16:48:14 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113138/images/poker_02.gif"
+  },
+  "https://web.archive.org/web/20110208113148id_/http://highrollerssource.com/images/poker_42.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15286",
+        "date": "Tue, 08 Feb 2011 11:31:48 GMT",
+        "etag": "\"4c4dd4-3bb6-ba0da640\"",
+        "last-modified": "Thu, 09 Jul 2009 16:55:45 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113148/images/poker_42.gif"
+  },
+  "https://web.archive.org/web/20110208113152id_/http://highrollerssource.com/images/poker_27.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7031",
+        "date": "Tue, 08 Feb 2011 11:31:52 GMT",
+        "etag": "\"4c4db5-1b77-a95d3040\"",
+        "last-modified": "Thu, 09 Jul 2009 16:51:05 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113152/images/poker_27.gif"
+  },
+  "https://web.archive.org/web/20110208113157id_/http://highrollerssource.com/images/poker_30.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2951",
+        "date": "Tue, 08 Feb 2011 11:31:57 GMT",
+        "etag": "\"4c4db9-b87-aabc2400\"",
+        "last-modified": "Thu, 09 Jul 2009 16:51:28 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113157/images/poker_30.gif"
+  },
+  "https://web.archive.org/web/20110208113210id_/http://highrollerssource.com/images/poker_10.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5643",
+        "date": "Tue, 08 Feb 2011 11:32:09 GMT",
+        "etag": "\"4c4d8a-160b-a32a4640\"",
+        "last-modified": "Thu, 09 Jul 2009 16:49:21 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113210/images/poker_10.gif"
+  },
+  "https://web.archive.org/web/20110208113213id_/http://highrollerssource.com/images/poker_17.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4692",
+        "date": "Tue, 08 Feb 2011 11:32:13 GMT",
+        "etag": "\"4c4dab-1254-a5ab24c0\"",
+        "last-modified": "Thu, 09 Jul 2009 16:50:03 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113213/images/poker_17.gif"
+  },
+  "https://web.archive.org/web/20110208113216id_/http://highrollerssource.com/images/poker_11.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5126",
+        "date": "Tue, 08 Feb 2011 11:32:16 GMT",
+        "etag": "\"4c4da5-1406-a3769180\"",
+        "last-modified": "Thu, 09 Jul 2009 16:49:26 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113216/images/poker_11.gif"
+  },
+  "https://web.archive.org/web/20110208113219id_/http://highrollerssource.com/images/poker_08.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5655",
+        "date": "Tue, 08 Feb 2011 11:32:19 GMT",
+        "etag": "\"4c4da2-1617-a2085b80\"",
+        "last-modified": "Thu, 09 Jul 2009 16:49:02 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113219/images/poker_08.gif"
+  },
+  "https://web.archive.org/web/20110208113223id_/http://highrollerssource.com/images/poker_18.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4882",
+        "date": "Tue, 08 Feb 2011 11:32:22 GMT",
+        "etag": "\"4c4dac-1312-a62536c0\"",
+        "last-modified": "Thu, 09 Jul 2009 16:50:11 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113223/images/poker_18.gif"
+  },
+  "https://web.archive.org/web/20110208113226id_/http://highrollerssource.com/images/poker_47.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9790",
+        "date": "Tue, 08 Feb 2011 11:32:25 GMT",
+        "etag": "\"4c4de1-263e-c401de00\"",
+        "last-modified": "Thu, 09 Jul 2009 16:58:32 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113226/images/poker_47.gif"
+  },
+  "https://web.archive.org/web/20110208113229id_/http://highrollerssource.com/images/poker_16.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4475",
+        "date": "Tue, 08 Feb 2011 11:32:29 GMT",
+        "etag": "\"4c4daa-117b-a54f9740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:49:57 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113229/images/poker_16.gif"
+  },
+  "https://web.archive.org/web/20110208113232id_/http://highrollerssource.com/images/poker_09.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5795",
+        "date": "Tue, 08 Feb 2011 11:32:32 GMT",
+        "etag": "\"4c4da3-16a3-a2826d80\"",
+        "last-modified": "Thu, 09 Jul 2009 16:49:10 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113232/images/poker_09.gif"
+  },
+  "https://web.archive.org/web/20110208113236id_/http://highrollerssource.com/images/poker_40.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14158",
+        "date": "Tue, 08 Feb 2011 11:32:35 GMT",
+        "etag": "\"4c4dd2-374e-b8255e40\"",
+        "last-modified": "Thu, 09 Jul 2009 16:55:13 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113236/images/poker_40.gif"
+  },
+  "https://web.archive.org/web/20110208113239id_/http://highrollerssource.com/images/poker_43_guides.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10975",
+        "date": "Tue, 08 Feb 2011 11:32:39 GMT",
+        "etag": "\"4c4dd9-2adf-bdde3640\"",
+        "last-modified": "Thu, 09 Jul 2009 16:56:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113239/images/poker_43_guides.gif"
+  },
+  "https://web.archive.org/web/20110208113243id_/http://highrollerssource.com/images/poker_37_guides.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10526",
+        "date": "Tue, 08 Feb 2011 11:32:42 GMT",
+        "etag": "\"4c4dcb-291e-b37f2ec0\"",
+        "last-modified": "Thu, 09 Jul 2009 16:53:55 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113243/images/poker_37_guides.gif"
+  },
+  "https://web.archive.org/web/20110208113246id_/http://highrollerssource.com/images/poker_50.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "615",
+        "date": "Tue, 08 Feb 2011 11:32:45 GMT",
+        "etag": "\"4c4df0-267-cde6d380\"",
+        "last-modified": "Thu, 09 Jul 2009 17:01:18 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113246/images/poker_50.gif"
+  },
+  "https://web.archive.org/web/20110208113249id_/http://highrollerssource.com/images/poker_03.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14061",
+        "date": "Tue, 08 Feb 2011 11:32:49 GMT",
+        "etag": "\"4c4d82-36ed-a010d140\"",
+        "last-modified": "Thu, 09 Jul 2009 16:48:29 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113249/images/poker_03.gif"
+  },
+  "https://web.archive.org/web/20110208113252id_/http://highrollerssource.com/images/poker_39.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14221",
+        "date": "Tue, 08 Feb 2011 11:32:52 GMT",
+        "etag": "\"4c4dd1-378d-b75f0100\"",
+        "last-modified": "Thu, 09 Jul 2009 16:55:00 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113252/images/poker_39.gif"
+  },
+  "https://web.archive.org/web/20110208113256id_/http://highrollerssource.com/images/poker_37_equip.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10713",
+        "date": "Tue, 08 Feb 2011 11:32:55 GMT",
+        "etag": "\"4c4dc9-29d9-b25d4400\"",
+        "last-modified": "Thu, 09 Jul 2009 16:53:36 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113256/images/poker_37_equip.gif"
+  },
+  "https://web.archive.org/web/20110208113259id_/http://highrollerssource.com/images/poker_35.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5440",
+        "date": "Tue, 08 Feb 2011 11:32:59 GMT",
+        "etag": "\"4c4d92-1540-ae5eed40\"",
+        "last-modified": "Thu, 09 Jul 2009 16:52:29 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113259/images/poker_35.gif"
+  },
+  "https://web.archive.org/web/20110208113303id_/http://highrollerssource.com/images/poker_35_consulting.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5689",
+        "date": "Tue, 08 Feb 2011 11:33:02 GMT",
+        "etag": "\"4c4dc2-1639-aeba7ac0\"",
+        "last-modified": "Thu, 09 Jul 2009 16:52:35 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113303/images/poker_35_consulting.gif"
+  },
+  "https://web.archive.org/web/20110208113306id_/http://highrollerssource.com/images/poker_37.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10783",
+        "date": "Tue, 08 Feb 2011 11:33:06 GMT",
+        "etag": "\"4c4dc7-2a1f-b0ef0e00\"",
+        "last-modified": "Thu, 09 Jul 2009 16:53:12 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113306/images/poker_37.gif"
+  },
+  "https://web.archive.org/web/20110208113336id_/http://highrollerssource.com/images/poker_38_equip.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10277",
+        "date": "Tue, 08 Feb 2011 11:33:35 GMT",
+        "etag": "\"4c4dce-2825-b52a6dc0\"",
+        "last-modified": "Thu, 09 Jul 2009 16:54:23 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113336/images/poker_38_equip.gif"
+  },
+  "https://web.archive.org/web/20110208113339id_/http://highrollerssource.com/images/poker_46.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14743",
+        "date": "Tue, 08 Feb 2011 11:33:39 GMT",
+        "etag": "\"4c4d9d-3997-c34ac300\"",
+        "last-modified": "Thu, 09 Jul 2009 16:58:20 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113339/images/poker_46.gif"
+  },
+  "https://web.archive.org/web/20110208113342id_/http://highrollerssource.com/images/poker_38_forums.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10244",
+        "date": "Tue, 08 Feb 2011 11:33:42 GMT",
+        "etag": "\"4c4d98-2804-b5c30440\"",
+        "last-modified": "Thu, 09 Jul 2009 16:54:33 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113342/images/poker_38_forums.gif"
+  },
+  "https://web.archive.org/web/20110208113350id_/http://highrollerssource.com/images/poker_45.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14778",
+        "date": "Tue, 08 Feb 2011 11:33:49 GMT",
+        "etag": "\"4c4ddf-39ba-c2752380\"",
+        "last-modified": "Thu, 09 Jul 2009 16:58:06 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113350/images/poker_45.gif"
+  },
+  "https://web.archive.org/web/20110208113402id_/http://highrollerssource.com/images/poker_login.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1423",
+        "date": "Tue, 08 Feb 2011 11:34:01 GMT",
+        "etag": "\"4c4df1-58f-ce149a40\"",
+        "last-modified": "Thu, 09 Jul 2009 17:01:21 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113402/images/poker_login.gif"
+  },
+  "https://web.archive.org/web/20110208113405id_/http://highrollerssource.com/images/poker_37_consulting.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10401",
+        "date": "Tue, 08 Feb 2011 11:34:05 GMT",
+        "etag": "\"4c4dc8-28a1-b1b56b40\"",
+        "last-modified": "Thu, 09 Jul 2009 16:53:25 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113405/images/poker_37_consulting.gif"
+  },
+  "https://web.archive.org/web/20110208113414id_/http://highrollerssource.com/images/poker_38_guides.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10612",
+        "date": "Tue, 08 Feb 2011 11:34:14 GMT",
+        "etag": "\"4c4dd0-2974-b67a1f40\"",
+        "last-modified": "Thu, 09 Jul 2009 16:54:45 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113414/images/poker_38_guides.gif"
+  },
+  "https://web.archive.org/web/20110208113423id_/http://highrollerssource.com/images/poker_01.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12458",
+        "date": "Tue, 08 Feb 2011 11:34:26 GMT",
+        "etag": "\"4c4d9c-30aa-9eeee680\"",
+        "last-modified": "Thu, 09 Jul 2009 16:48:10 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113423/images/poker_01.gif"
+  },
+  "https://web.archive.org/web/20110208113446id_/http://highrollerssource.com/images/poker_35_forums.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5527",
+        "date": "Tue, 08 Feb 2011 11:34:45 GMT",
+        "etag": "\"4c4dc4-1597-af531140\"",
+        "last-modified": "Thu, 09 Jul 2009 16:52:45 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113446/images/poker_35_forums.gif"
+  },
+  "https://web.archive.org/web/20110208113449id_/http://highrollerssource.com/images/poker_38_consulting.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10208",
+        "date": "Tue, 08 Feb 2011 11:34:49 GMT",
+        "etag": "\"4c4dcd-27e0-b4b05bc0\"",
+        "last-modified": "Thu, 09 Jul 2009 16:54:15 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113449/images/poker_38_consulting.gif"
+  },
+  "https://web.archive.org/web/20110208113453id_/http://highrollerssource.com/images/poker_37_forums.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10552",
+        "date": "Tue, 08 Feb 2011 11:34:52 GMT",
+        "etag": "\"4c4dca-2938-b3051cc0\"",
+        "last-modified": "Thu, 09 Jul 2009 16:53:47 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113453/images/poker_37_forums.gif"
+  },
+  "https://web.archive.org/web/20110208113456id_/http://highrollerssource.com/images/poker_43_consulting.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11024",
+        "date": "Tue, 08 Feb 2011 11:34:55 GMT",
+        "etag": "\"4c4dd6-2b10-bb8b1e80\"",
+        "last-modified": "Thu, 09 Jul 2009 16:56:10 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113456/images/poker_43_consulting.gif"
+  },
+  "https://web.archive.org/web/20110208113502id_/http://highrollerssource.com/images/poker_35_guides.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5511",
+        "date": "Tue, 08 Feb 2011 11:35:02 GMT",
+        "etag": "\"4c4dc5-1587-af9f5c80\"",
+        "last-modified": "Thu, 09 Jul 2009 16:52:50 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113502/images/poker_35_guides.gif"
+  },
+  "https://web.archive.org/web/20110208113506id_/http://highrollerssource.com/images/poker_44_forums.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10886",
+        "date": "Tue, 08 Feb 2011 11:35:06 GMT",
+        "etag": "\"4c4d6f-2a86-c0baa240\"",
+        "last-modified": "Thu, 09 Jul 2009 16:57:37 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113506/images/poker_44_forums.gif"
+  },
+  "https://web.archive.org/web/20110208113510id_/http://highrollerssource.com/images/poker_43_equip.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10970",
+        "date": "Tue, 08 Feb 2011 11:35:09 GMT",
+        "etag": "\"4c4d9a-2ada-bc7f4280\"",
+        "last-modified": "Thu, 09 Jul 2009 16:56:26 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113510/images/poker_43_equip.gif"
+  },
+  "https://web.archive.org/web/20110208113513id_/http://highrollerssource.com/images/poker_35_equip.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5638",
+        "date": "Tue, 08 Feb 2011 11:35:12 GMT",
+        "etag": "\"4c4dc3-1606-af06c600\"",
+        "last-modified": "Thu, 09 Jul 2009 16:52:40 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113513/images/poker_35_equip.gif"
+  },
+  "https://web.archive.org/web/20110208113516id_/http://highrollerssource.com/images/poker_44_consulting.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11066",
+        "date": "Tue, 08 Feb 2011 11:35:16 GMT",
+        "etag": "\"4c4ddb-2b3a-bf2de7c0\"",
+        "last-modified": "Thu, 09 Jul 2009 16:57:11 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113516/images/poker_44_consulting.gif"
+  },
+  "https://web.archive.org/web/20110208113520id_/http://highrollerssource.com/images/poker_44_equip.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11249",
+        "date": "Tue, 08 Feb 2011 11:35:19 GMT",
+        "etag": "\"4c4ddc-2bf1-c012c980\"",
+        "last-modified": "Thu, 09 Jul 2009 16:57:26 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113520/images/poker_44_equip.gif"
+  },
+  "https://web.archive.org/web/20110208113531id_/http://highrollerssource.com/images/poker_44_guides.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10916",
+        "date": "Tue, 08 Feb 2011 11:35:31 GMT",
+        "etag": "\"4c4dde-2aa4-c1be0880\"",
+        "last-modified": "Thu, 09 Jul 2009 16:57:54 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113531/images/poker_44_guides.gif"
+  },
+  "https://web.archive.org/web/20110208113535id_/http://highrollerssource.com/images/poker_44.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11012",
+        "date": "Tue, 08 Feb 2011 11:35:34 GMT",
+        "etag": "\"4c4dda-2b04-be955140\"",
+        "last-modified": "Thu, 09 Jul 2009 16:57:01 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113535/images/poker_44.gif"
+  },
+  "https://web.archive.org/web/20110208113546id_/http://highrollerssource.com/images/poker_38.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10584",
+        "date": "Tue, 08 Feb 2011 11:35:46 GMT",
+        "etag": "\"4c4dcc-2958-b4088300\"",
+        "last-modified": "Thu, 09 Jul 2009 16:54:04 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113546/images/poker_38.gif"
+  },
+  "https://web.archive.org/web/20110208113553id_/http://highrollerssource.com/images/poker_43.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11584",
+        "date": "Tue, 08 Feb 2011 11:35:52 GMT",
+        "etag": "\"4c4dd5-2d40-bad40380\"",
+        "last-modified": "Thu, 09 Jul 2009 16:55:58 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113553/images/poker_43.gif"
+  },
+  "https://web.archive.org/web/20110208113557id_/http://highrollerssource.com/images/poker_43_forums.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10954",
+        "date": "Tue, 08 Feb 2011 11:35:56 GMT",
+        "etag": "\"4c4dd8-2aca-bd17d900\"",
+        "last-modified": "Thu, 09 Jul 2009 16:56:36 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110208113557/images/poker_43_forums.gif"
+  },
+  "https://web.archive.org/web/20110218060809id_/http://highrollerssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Fri, 18 Feb 2011 06:08:00 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110218060809/index.html"
+  },
+  "https://web.archive.org/web/20110321063951id_/http://highrollerssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Mon, 21 Mar 2011 06:39:41 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110321063951/index.html"
+  },
+  "https://web.archive.org/web/20110401163218id_/http://highrollerssource.com/equipment.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "21023",
+        "date": "Fri, 01 Apr 2011 16:32:15 GMT",
+        "etag": "\"4c4d96-521f-9035fac0\"",
+        "last-modified": "Thu, 09 Jul 2009 16:44:03 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110401163218/equipment.html"
+  },
+  "https://web.archive.org/web/20110423142155id_/http://highrollerssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Sat, 23 Apr 2011 14:21:52 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110423142155/index.html"
+  },
+  "https://web.archive.org/web/20110429073510id_/http://highrollerssource.com/consulting.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "22776",
+        "date": "Fri, 29 Apr 2011 07:35:00 GMT",
+        "etag": "\"4c4d2a-58f8-747c7e00\"",
+        "last-modified": "Wed, 15 Jul 2009 13:23:04 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110429073510/consulting.html"
+  },
+  "https://web.archive.org/web/20110525194919id_/http://highrollerssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "31",
+        "date": "Wed, 25 May 2011 19:49:15 GMT",
+        "etag": "\"2640ac-1f-b208ac40\"",
+        "last-modified": "Fri, 20 May 2011 20:09:13 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110525194919/index.html"
+  },
+  "https://web.archive.org/web/20110530152214id_/http://highrollerssource.com/consulting.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "22776",
+        "date": "Mon, 30 May 2011 15:22:11 GMT",
+        "etag": "\"4c4d2a-58f8-747c7e00\"",
+        "last-modified": "Wed, 15 Jul 2009 13:23:04 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "highrollerssource.com/20110530152214/consulting.html"
+  }
+}

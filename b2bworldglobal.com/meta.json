@@ -1,0 +1,70 @@
+{
+  "https://web.archive.org/web/20110201150849id_/http://b2bworldglobal.com/": {
+    "path": "b2bworldglobal.com/20110201150849/index.html"
+  },
+  "https://web.archive.org/web/20110201150931id_/http://b2bworldglobal.com/images/forum.jpg": {
+    "path": "b2bworldglobal.com/20110201150931/images/forum.jpg"
+  },
+  "https://web.archive.org/web/20110201150949id_/http://b2bworldglobal.com/favicon.ico": {
+    "path": "b2bworldglobal.com/20110201150949/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Tue, 01 Feb 2011 15:09:50 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110201150954id_/http://b2bworldglobal.com/style.css": {
+    "path": "b2bworldglobal.com/20110201150954/style.css"
+  },
+  "https://web.archive.org/web/20110201151005id_/http://b2bworldglobal.com/business_rss.html": {
+    "path": "b2bworldglobal.com/20110201151005/business_rss.html"
+  },
+  "https://web.archive.org/web/20110201151016id_/http://b2bworldglobal.com/images/section_04.jpg": {
+    "path": "b2bworldglobal.com/20110201151016/images/section_04.jpg"
+  },
+  "https://web.archive.org/web/20110201151020id_/http://b2bworldglobal.com/images/section_02.jpg": {
+    "path": "b2bworldglobal.com/20110201151020/images/section_02.jpg"
+  },
+  "https://web.archive.org/web/20110201151031id_/http://b2bworldglobal.com/images/section_01.jpg": {
+    "path": "b2bworldglobal.com/20110201151031/images/section_01.jpg"
+  },
+  "https://web.archive.org/web/20110201151042id_/http://b2bworldglobal.com/images/logo_header.jpg": {
+    "path": "b2bworldglobal.com/20110201151042/images/logo_header.jpg"
+  },
+  "https://web.archive.org/web/20110201151056id_/http://b2bworldglobal.com/images/section_03.jpg": {
+    "path": "b2bworldglobal.com/20110201151056/images/section_03.jpg"
+  },
+  "https://web.archive.org/web/20110224165549id_/http://b2bworldglobal.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "35807",
+        "date": "Thu, 24 Feb 2011 16:55:49 GMT",
+        "etag": "\"2021b-8bdf-ac913740\"",
+        "last-modified": "Fri, 28 Jan 2011 19:00:05 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "path": "b2bworldglobal.com/20110224165549/index.html"
+  },
+  "https://web.archive.org/web/20110226065248id_/http://b2bworldglobal.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "35807",
+        "date": "Sat, 26 Feb 2011 06:52:48 GMT",
+        "etag": "\"2021b-8bdf-ac913740\"",
+        "last-modified": "Fri, 28 Jan 2011 19:00:05 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "path": "b2bworldglobal.com/20110226065248/index.html"
+  }
+}

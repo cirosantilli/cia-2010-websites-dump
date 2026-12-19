@@ -1,0 +1,55 @@
+{
+  "https://web.archive.org/web/20110207204610id_/http://flyingtimeline.com/": {
+    "path": "flyingtimeline.com/20110207204610/index.html"
+  },
+  "https://web.archive.org/web/20110207204619id_/http://flyingtimeline.com/aircraft.html": {
+    "path": "flyingtimeline.com/20110207204619/aircraft.html"
+  },
+  "https://web.archive.org/web/20110207204626id_/http://flyingtimeline.com/a.a.a.c.class": {
+    "path": "flyingtimeline.com/20110207204626/a.a.a.c.class",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "994",
+        "date": "Mon, 07 Feb 2011 20:46:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207204631id_/http://flyingtimeline.com/favicon.ico": {
+    "path": "flyingtimeline.com/20110207204631/favicon.ico",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Mon, 07 Feb 2011 20:46:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207204640id_/http://flyingtimeline.com/aircraft.jar": {
+    "path": "flyingtimeline.com/20110207204640/aircraft.jar"
+  },
+  "https://web.archive.org/web/20110207204648id_/http://flyingtimeline.com/style.css": {
+    "path": "flyingtimeline.com/20110207204648/style.css"
+  },
+  "https://web.archive.org/web/20110207204652id_/http://flyingtimeline.com/style2.css": {
+    "path": "flyingtimeline.com/20110207204652/style2.css"
+  },
+  "https://web.archive.org/web/20110207204656id_/http://flyingtimeline.com/images/timeline.jpg": {
+    "path": "flyingtimeline.com/20110207204656/images/timeline.jpg"
+  },
+  "https://web.archive.org/web/20110207204700id_/http://flyingtimeline.com/images/rot/img7.jpg": {
+    "path": "flyingtimeline.com/20110207204700/images/rot/img7.jpg"
+  },
+  "https://web.archive.org/web/20110207204704id_/http://flyingtimeline.com/images/title.jpg": {
+    "path": "flyingtimeline.com/20110207204704/images/title.jpg"
+  },
+  "https://web.archive.org/web/20110207204711id_/http://flyingtimeline.com/images/rot/img1.jpg": {
+    "path": "flyingtimeline.com/20110207204711/images/rot/img1.jpg"
+  }
+}

@@ -1,0 +1,668 @@
+{
+  "https://web.archive.org/web/20070325210005id_/http://navaldefense.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070208171951id_/http://www.navaldefense.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110207155914id_/http://navaldefense.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9382",
+        "date": "Mon, 07 Feb 2011 15:59:14 GMT",
+        "etag": "W/\"9382-1279225799000\"",
+        "last-modified": "Thu, 15 Jul 2010 20:29:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207155914/index.html"
+  },
+  "https://web.archive.org/web/20110207155929id_/http://navaldefense.com/images/text.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6101",
+        "date": "Mon, 07 Feb 2011 15:59:29 GMT",
+        "etag": "W/\"6101-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207155929/images/text.jpg"
+  },
+  "https://web.archive.org/web/20110207155935id_/http://navaldefense.com/images/index_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "13016",
+        "date": "Mon, 07 Feb 2011 15:59:36 GMT",
+        "etag": "W/\"13016-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207155935/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20110207155947id_/http://navaldefense.com/images/index_05.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "13390",
+        "date": "Mon, 07 Feb 2011 15:59:47 GMT",
+        "etag": "W/\"13390-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207155947/images/index_05.jpg"
+  },
+  "https://web.archive.org/web/20110207160001id_/http://navaldefense.com/images/royal.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8320",
+        "date": "Mon, 07 Feb 2011 16:00:01 GMT",
+        "etag": "W/\"8320-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160001/images/royal.jpg"
+  },
+  "https://web.archive.org/web/20110207160012id_/http://navaldefense.com/homepage2.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "41289",
+        "date": "Mon, 07 Feb 2011 16:00:12 GMT",
+        "etag": "W/\"41289-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160012/homepage2.gif"
+  },
+  "https://web.archive.org/web/20110207160024id_/http://navaldefense.com/images/naval_btm.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9719",
+        "date": "Mon, 07 Feb 2011 16:00:24 GMT",
+        "etag": "W/\"9719-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160024/images/naval_btm.jpg"
+  },
+  "https://web.archive.org/web/20110207160036id_/http://navaldefense.com/images/index_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11927",
+        "date": "Mon, 07 Feb 2011 16:00:36 GMT",
+        "etag": "W/\"11927-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160036/images/index_03.jpg"
+  },
+  "https://web.archive.org/web/20110207160049id_/http://navaldefense.com/images/rss.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10935",
+        "date": "Mon, 07 Feb 2011 16:00:50 GMT",
+        "etag": "W/\"10935-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160049/images/rss.jpg"
+  },
+  "https://web.archive.org/web/20110207160058id_/http://navaldefense.com/)": {
+    "path": "navaldefense.com/20110207160058/)/index.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "958",
+        "date": "Mon, 07 Feb 2011 16:00:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110207160108id_/http://navaldefense.com/images/index_21.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2667",
+        "date": "Mon, 07 Feb 2011 16:01:08 GMT",
+        "etag": "W/\"2667-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160108/images/index_21.jpg"
+  },
+  "https://web.archive.org/web/20110207160115id_/http://navaldefense.com/images/libraries.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10056",
+        "date": "Mon, 07 Feb 2011 16:01:15 GMT",
+        "etag": "W/\"10056-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160115/images/libraries.jpg"
+  },
+  "https://web.archive.org/web/20110207160206id_/http://navaldefense.com/images/index_18.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10500",
+        "date": "Mon, 07 Feb 2011 16:02:06 GMT",
+        "etag": "W/\"10500-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160206/images/index_18.jpg"
+  },
+  "https://web.archive.org/web/20110207160216id_/http://navaldefense.com/images/naval_tech.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6380",
+        "date": "Mon, 07 Feb 2011 16:02:16 GMT",
+        "etag": "W/\"6380-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160216/images/naval_tech.jpg"
+  },
+  "https://web.archive.org/web/20110207160228id_/http://navaldefense.com/images/news_btm.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8087",
+        "date": "Mon, 07 Feb 2011 16:02:29 GMT",
+        "etag": "W/\"8087-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160228/images/news_btm.jpg"
+  },
+  "https://web.archive.org/web/20110207160239id_/http://navaldefense.com/images/title1a.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10384",
+        "date": "Mon, 07 Feb 2011 16:02:40 GMT",
+        "etag": "W/\"10384-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160239/images/title1a.jpg"
+  },
+  "https://web.archive.org/web/20110207160250id_/http://navaldefense.com/images/index_22.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2330",
+        "date": "Mon, 07 Feb 2011 16:02:51 GMT",
+        "etag": "W/\"2330-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160250/images/index_22.jpg"
+  },
+  "https://web.archive.org/web/20110207160259id_/http://navaldefense.com/images/naval_info.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11388",
+        "date": "Mon, 07 Feb 2011 16:03:00 GMT",
+        "etag": "W/\"11388-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160259/images/naval_info.jpg"
+  },
+  "https://web.archive.org/web/20110207160312id_/http://navaldefense.com/images/press_btm.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11831",
+        "date": "Mon, 07 Feb 2011 16:03:12 GMT",
+        "etag": "W/\"11831-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160312/images/press_btm.jpg"
+  },
+  "https://web.archive.org/web/20110207160325id_/http://navaldefense.com/images/products_btm.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12123",
+        "date": "Mon, 07 Feb 2011 16:03:25 GMT",
+        "etag": "W/\"12123-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160325/images/products_btm.jpg"
+  },
+  "https://web.archive.org/web/20110207160336id_/http://navaldefense.com/pj.mjcy.qb.iaii.class": {
+    "path": "navaldefense.com/20110207160336/pj.mjcy.qb.iaii.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1018",
+        "date": "Mon, 07 Feb 2011 16:03:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110207160348id_/http://navaldefense.com/images/title1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8340",
+        "date": "Mon, 07 Feb 2011 16:03:48 GMT",
+        "etag": "W/\"8340-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160348/images/title1.jpg"
+  },
+  "https://web.archive.org/web/20110207160355id_/http://navaldefense.com/news.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2143",
+        "date": "Mon, 07 Feb 2011 16:03:56 GMT",
+        "etag": "W/\"2143-1269418831000\"",
+        "last-modified": "Wed, 24 Mar 2010 08:20:31 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160355/news.html"
+  },
+  "https://web.archive.org/web/20110207160406id_/http://navaldefense.com/images/spacer.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Mon, 07 Feb 2011 16:04:06 GMT",
+        "etag": "W/\"43-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160406/images/spacer.gif"
+  },
+  "https://web.archive.org/web/20110207160412id_/http://navaldefense.com/images/index_15.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12169",
+        "date": "Mon, 07 Feb 2011 16:04:13 GMT",
+        "etag": "W/\"12169-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160412/images/index_15.jpg"
+  },
+  "https://web.archive.org/web/20110207160428id_/http://navaldefense.com/images/index_04.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12659",
+        "date": "Mon, 07 Feb 2011 16:04:29 GMT",
+        "etag": "W/\"12659-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160428/images/index_04.jpg"
+  },
+  "https://web.archive.org/web/20110207160441id_/http://navaldefense.com/images/index_24.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "379",
+        "date": "Mon, 07 Feb 2011 16:04:42 GMT",
+        "etag": "W/\"379-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160441/images/index_24.jpg"
+  },
+  "https://web.archive.org/web/20110207160451id_/http://navaldefense.com/images/index_16.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4681",
+        "date": "Mon, 07 Feb 2011 16:04:51 GMT",
+        "etag": "W/\"4681-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160451/images/index_16.jpg"
+  },
+  "https://web.archive.org/web/20110207160455id_/http://navaldefense.com/images/maritime_btm.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9483",
+        "date": "Mon, 07 Feb 2011 16:04:56 GMT",
+        "etag": "W/\"9483-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160455/images/maritime_btm.jpg"
+  },
+  "https://web.archive.org/web/20110207160506id_/http://navaldefense.com/covers.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "335614",
+        "date": "Mon, 07 Feb 2011 16:05:07 GMT",
+        "etag": "W/\"335614-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160506/covers.jar"
+  },
+  "https://web.archive.org/web/20110207160533id_/http://navaldefense.com/images/copyright.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5523",
+        "date": "Mon, 07 Feb 2011 16:05:34 GMT",
+        "etag": "W/\"5523-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160533/images/copyright.jpg"
+  },
+  "https://web.archive.org/web/20110207160539id_/http://navaldefense.com/images/index_17.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10640",
+        "date": "Mon, 07 Feb 2011 16:05:47 GMT",
+        "etag": "W/\"10640-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160539/images/index_17.jpg"
+  },
+  "https://web.archive.org/web/20110207160617id_/http://navaldefense.com/images/index_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12192",
+        "date": "Mon, 07 Feb 2011 16:06:17 GMT",
+        "etag": "W/\"12192-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160617/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20110207160628id_/http://navaldefense.com/images/industry_btm.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12212",
+        "date": "Mon, 07 Feb 2011 16:06:28 GMT",
+        "etag": "W/\"12212-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160628/images/industry_btm.jpg"
+  },
+  "https://web.archive.org/web/20110207160638id_/http://navaldefense.com/favicon.ico": {
+    "path": "navaldefense.com/20110207160638/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Mon, 07 Feb 2011 16:06:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110207160655id_/http://navaldefense.com/images/index_19.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10215",
+        "date": "Mon, 07 Feb 2011 16:06:55 GMT",
+        "etag": "W/\"10215-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160655/images/index_19.jpg"
+  },
+  "https://web.archive.org/web/20110207160702id_/http://navaldefense.com/images/news_subtitle.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3055",
+        "date": "Mon, 07 Feb 2011 16:07:03 GMT",
+        "etag": "W/\"3055-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160702/images/news_subtitle.jpg"
+  },
+  "https://web.archive.org/web/20110207160711id_/http://navaldefense.com/style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1518",
+        "date": "Mon, 07 Feb 2011 16:07:12 GMT",
+        "etag": "W/\"1518-1267542844000\"",
+        "last-modified": "Tue, 02 Mar 2010 15:14:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "navaldefense.com/20110207160711/style.css"
+  },
+  "https://web.archive.org/web/20110908182033id_/http://navaldefense.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "71",
+        "date": "Thu, 08 Sep 2011 18:20:18 GMT",
+        "etag": "\"328f67245154ca1:af6\"",
+        "last-modified": "Sat, 24 Oct 2009 02:24:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "navaldefense.com/20110908182033/robots.txt"
+  },
+  "https://web.archive.org/web/20110913141212id_/http://navaldefense.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "71",
+        "date": "Tue, 13 Sep 2011 14:11:59 GMT",
+        "etag": "\"328f67245154ca1:af6\"",
+        "last-modified": "Sat, 24 Oct 2009 02:24:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "navaldefense.com/20110913141212/robots.txt"
+  },
+  "https://web.archive.org/web/20110928035952id_/http://navaldefense.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "71",
+        "date": "Wed, 28 Sep 2011 03:59:47 GMT",
+        "etag": "\"328f67245154ca1:af6\"",
+        "last-modified": "Sat, 24 Oct 2009 02:24:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "navaldefense.com/20110928035952/robots.txt"
+  },
+  "https://web.archive.org/web/20111002034703id_/http://navaldefense.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "71",
+        "date": "Sun, 02 Oct 2011 03:47:00 GMT",
+        "etag": "\"328f67245154ca1:af6\"",
+        "last-modified": "Sat, 24 Oct 2009 02:24:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "navaldefense.com/20111002034703/robots.txt"
+  },
+  "https://web.archive.org/web/20111017201102id_/http://navaldefense.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "71",
+        "date": "Mon, 17 Oct 2011 20:11:08 GMT",
+        "etag": "\"328f67245154ca1:af6\"",
+        "last-modified": "Sat, 24 Oct 2009 02:24:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "navaldefense.com/20111017201102/robots.txt"
+  },
+  "https://web.archive.org/web/20111022052016id_/http://navaldefense.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "71",
+        "date": "Sat, 22 Oct 2011 05:19:50 GMT",
+        "etag": "\"328f67245154ca1:af6\"",
+        "last-modified": "Sat, 24 Oct 2009 02:24:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "navaldefense.com/20111022052016/robots.txt"
+  },
+  "https://web.archive.org/web/20111029100535id_/http://navaldefense.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "71",
+        "date": "Sat, 29 Oct 2011 10:05:11 GMT",
+        "etag": "\"328f67245154ca1:af6\"",
+        "last-modified": "Sat, 24 Oct 2009 02:24:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "navaldefense.com/20111029100535/robots.txt"
+  },
+  "https://web.archive.org/web/20111106013636id_/http://navaldefense.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "71",
+        "date": "Sun, 06 Nov 2011 01:36:17 GMT",
+        "etag": "\"328f67245154ca1:af6\"",
+        "last-modified": "Sat, 24 Oct 2009 02:24:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "navaldefense.com/20111106013636/robots.txt"
+  },
+  "https://web.archive.org/web/20111121042825id_/http://navaldefense.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "71",
+        "date": "Mon, 21 Nov 2011 04:28:15 GMT",
+        "etag": "\"328f67245154ca1:af6\"",
+        "last-modified": "Sat, 24 Oct 2009 02:24:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "navaldefense.com/20111121042825/robots.txt"
+  },
+  "https://web.archive.org/web/20111216044432id_/http://navaldefense.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "71",
+        "date": "Fri, 16 Dec 2011 04:44:03 GMT",
+        "etag": "\"328f67245154ca1:af6\"",
+        "last-modified": "Sat, 24 Oct 2009 02:24:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "navaldefense.com/20111216044432/robots.txt"
+  },
+  "https://web.archive.org/web/20120104013508id_/http://navaldefense.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "71",
+        "date": "Wed, 04 Jan 2012 01:35:03 GMT",
+        "etag": "\"328f67245154ca1:af6\"",
+        "last-modified": "Sat, 24 Oct 2009 02:24:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "navaldefense.com/20120104013508/robots.txt"
+  },
+  "https://web.archive.org/web/20120227023031id_/http://navaldefense.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "71",
+        "date": "Mon, 27 Feb 2012 02:30:29 GMT",
+        "etag": "\"328f67245154ca1:af6\"",
+        "last-modified": "Sat, 24 Oct 2009 02:24:41 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "navaldefense.com/20120227023031/robots.txt"
+  }
+}

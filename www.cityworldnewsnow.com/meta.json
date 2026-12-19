@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20111021131418id_/http://www.cityworldnewsnow.com/robots.txt": {
+    "path": "www.cityworldnewsnow.com/20111021131418/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "298",
+        "date": "Fri, 21 Oct 2011 13:14:47 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120418154718id_/http://www.cityworldnewsnow.com/robots.txt": {
+    "path": "www.cityworldnewsnow.com/20120418154718/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "298",
+        "date": "Wed, 18 Apr 2012 15:47:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

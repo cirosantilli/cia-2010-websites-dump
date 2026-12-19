@@ -1,0 +1,92 @@
+{
+  "https://web.archive.org/web/20130819084302id_/http://trip.round-trip-travel.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 19 Aug 2013 08:43:00 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "trip.round-trip-travel.com/20130819084302/index.html"
+  },
+  "https://web.archive.org/web/20130821121351id_/http://trip.round-trip-travel.com/robots.txt": {
+    "path": "trip.round-trip-travel.com/20130821121351/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 21 Aug 2013 12:13:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130825201815id_/http://trip.round-trip-travel.com/robots.txt": {
+    "path": "trip.round-trip-travel.com/20130825201815/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 25 Aug 2013 20:18:14 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130926040048id_/http://trip.round-trip-travel.com/robots.txt": {
+    "path": "trip.round-trip-travel.com/20130926040048/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 26 Sep 2013 04:00:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131022073255id_/http://trip.round-trip-travel.com/robots.txt": {
+    "path": "trip.round-trip-travel.com/20131022073255/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 22 Oct 2013 07:32:54 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131024022428id_/https://trip.round-trip-travel.com/robots.txt": {
+    "path": "trip.round-trip-travel.com/20131024022428/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 24 Oct 2013 02:24:30 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131024022438id_/https://trip.round-trip-travel.com/cgi-bin/hotels.cgi": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache, must-revalidate",
+        "connection": "close",
+        "content-length": "2016",
+        "date": "Thu, 24 Oct 2013 02:24:37 GMT",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "pragma": "nocache",
+        "server": "Apache"
+      }
+    },
+    "path": "trip.round-trip-travel.com/20131024022438/cgi-bin/hotels.cgi"
+  }
+}

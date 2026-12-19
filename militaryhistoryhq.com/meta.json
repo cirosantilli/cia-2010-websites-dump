@@ -1,0 +1,606 @@
+{
+  "https://web.archive.org/web/20100517105819id_/http://militaryhistoryhq.com/robots.txt": {
+    "path": "militaryhistoryhq.com/20100517105819/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Mon, 17 May 2010 09:15:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20100517105825id_/http://militaryhistoryhq.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3379",
+        "date": "Mon, 17 May 2010 09:15:50 GMT",
+        "etag": "W/\"3379-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20100517105825/index.html"
+  },
+  "https://web.archive.org/web/20100517105831id_/http://militaryhistoryhq.com/style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2395",
+        "date": "Mon, 17 May 2010 09:15:58 GMT",
+        "etag": "W/\"2395-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20100517105831/style.css"
+  },
+  "https://web.archive.org/web/20100517105838id_/http://militaryhistoryhq.com/images/main_img_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12520",
+        "date": "Mon, 17 May 2010 09:16:03 GMT",
+        "etag": "W/\"12520-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20100517105838/images/main_img_01.jpg"
+  },
+  "https://web.archive.org/web/20100517105844id_/http://militaryhistoryhq.com/images/main_img_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11212",
+        "date": "Mon, 17 May 2010 09:16:09 GMT",
+        "etag": "W/\"11212-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20100517105844/images/main_img_02.jpg"
+  },
+  "https://web.archive.org/web/20100517105851id_/http://militaryhistoryhq.com/images/ad1_dj.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3508",
+        "date": "Mon, 17 May 2010 09:16:14 GMT",
+        "etag": "W/\"3508-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20100517105851/images/ad1_dj.jpg"
+  },
+  "https://web.archive.org/web/20100517105856id_/http://militaryhistoryhq.com/images/ad2_nor.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2896",
+        "date": "Mon, 17 May 2010 09:16:23 GMT",
+        "etag": "W/\"2896-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20100517105856/images/ad2_nor.jpg"
+  },
+  "https://web.archive.org/web/20100517105904id_/http://militaryhistoryhq.com/images/ad3_amu.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2188",
+        "date": "Mon, 17 May 2010 09:16:28 GMT",
+        "etag": "W/\"2188-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20100517105904/images/ad3_amu.jpg"
+  },
+  "https://web.archive.org/web/20100517105910id_/http://militaryhistoryhq.com/links_home.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2842",
+        "date": "Mon, 17 May 2010 09:16:33 GMT",
+        "etag": "W/\"2842-1273482406000\"",
+        "last-modified": "Mon, 10 May 2010 09:06:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20100517105910/links_home.html"
+  },
+  "https://web.archive.org/web/20100517105916id_/http://militaryhistoryhq.com/feeds_home.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1094",
+        "date": "Mon, 17 May 2010 09:16:39 GMT",
+        "etag": "W/\"1094-1262906285000\"",
+        "last-modified": "Thu, 07 Jan 2010 23:18:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20100517105916/feeds_home.html"
+  },
+  "https://web.archive.org/web/20110201174415id_/http://militaryhistoryhq.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3379",
+        "date": "Tue, 01 Feb 2011 17:44:16 GMT",
+        "etag": "W/\"3379-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20110201174415/index.html"
+  },
+  "https://web.archive.org/web/20110201174424id_/http://militaryhistoryhq.com/images/ad3_amu.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2188",
+        "date": "Tue, 01 Feb 2011 17:44:24 GMT",
+        "etag": "W/\"2188-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20110201174424/images/ad3_amu.jpg"
+  },
+  "https://web.archive.org/web/20110201174433id_/http://militaryhistoryhq.com/images/main_img_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12520",
+        "date": "Tue, 01 Feb 2011 17:44:33 GMT",
+        "etag": "W/\"12520-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20110201174433/images/main_img_01.jpg"
+  },
+  "https://web.archive.org/web/20110201174445id_/http://militaryhistoryhq.com/images/ad1_dj.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3508",
+        "date": "Tue, 01 Feb 2011 17:44:45 GMT",
+        "etag": "W/\"3508-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20110201174445/images/ad1_dj.jpg"
+  },
+  "https://web.archive.org/web/20110201174454id_/http://militaryhistoryhq.com/favicon.ico": {
+    "path": "militaryhistoryhq.com/20110201174454/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Tue, 01 Feb 2011 17:44:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110201174503id_/http://militaryhistoryhq.com/links_home.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2842",
+        "date": "Tue, 01 Feb 2011 17:45:04 GMT",
+        "etag": "W/\"2842-1273482406000\"",
+        "last-modified": "Mon, 10 May 2010 09:06:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20110201174503/links_home.html"
+  },
+  "https://web.archive.org/web/20110201174513id_/http://militaryhistoryhq.com/images/main_img_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11212",
+        "date": "Tue, 01 Feb 2011 17:45:13 GMT",
+        "etag": "W/\"11212-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20110201174513/images/main_img_02.jpg"
+  },
+  "https://web.archive.org/web/20110201174522id_/http://militaryhistoryhq.com/style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2395",
+        "date": "Tue, 01 Feb 2011 17:45:22 GMT",
+        "etag": "W/\"2395-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20110201174522/style.css"
+  },
+  "https://web.archive.org/web/20110201174532id_/http://militaryhistoryhq.com/feeds_home.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1094",
+        "date": "Tue, 01 Feb 2011 17:45:32 GMT",
+        "etag": "W/\"1094-1262906285000\"",
+        "last-modified": "Thu, 07 Jan 2010 23:18:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20110201174532/feeds_home.html"
+  },
+  "https://web.archive.org/web/20110201174542id_/http://militaryhistoryhq.com/images/ad2_nor.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2896",
+        "date": "Tue, 01 Feb 2011 17:45:42 GMT",
+        "etag": "W/\"2896-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20110201174542/images/ad2_nor.jpg"
+  },
+  "https://web.archive.org/web/20110201174552id_/http://militaryhistoryhq.com/images/bg-img_03.jpg": {
+    "path": "militaryhistoryhq.com/20110201174552/images/bg-img_03.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1015",
+        "date": "Tue, 01 Feb 2011 17:45:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110201174601id_/http://militaryhistoryhq.com/ucq.zv.uvor.urzp.class": {
+    "path": "militaryhistoryhq.com/20110201174601/ucq.zv.uvor.urzp.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1021",
+        "date": "Tue, 01 Feb 2011 17:46:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110201174605id_/http://militaryhistoryhq.com/history.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "329680",
+        "date": "Tue, 01 Feb 2011 17:46:05 GMT",
+        "etag": "W/\"329680-1262906285000\"",
+        "last-modified": "Thu, 07 Jan 2010 23:18:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20110201174605/history.jar"
+  },
+  "https://web.archive.org/web/20111012171329id_/http://militaryhistoryhq.com/robots.txt": {
+    "path": "militaryhistoryhq.com/20111012171329/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Wed, 12 Oct 2011 17:13:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111012172836id_/http://militaryhistoryhq.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3379",
+        "date": "Wed, 12 Oct 2011 17:28:37 GMT",
+        "etag": "W/\"3379-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20111012172836/index.html"
+  },
+  "https://web.archive.org/web/20111205031838id_/http://militaryhistoryhq.com/robots.txt": {
+    "path": "militaryhistoryhq.com/20111205031838/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Mon, 05 Dec 2011 03:18:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111205031841id_/http://militaryhistoryhq.com/images/main_img_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11212",
+        "date": "Mon, 05 Dec 2011 03:18:41 GMT",
+        "etag": "W/\"11212-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20111205031841/images/main_img_02.jpg"
+  },
+  "https://web.archive.org/web/20111205032507id_/http://militaryhistoryhq.com/images/ad3_amu.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2188",
+        "date": "Mon, 05 Dec 2011 03:25:08 GMT",
+        "etag": "W/\"2188-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20111205032507/images/ad3_amu.jpg"
+  },
+  "https://web.archive.org/web/20111205034321id_/http://militaryhistoryhq.com/feeds_home.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1094",
+        "date": "Mon, 05 Dec 2011 03:43:21 GMT",
+        "etag": "W/\"1094-1262906285000\"",
+        "last-modified": "Thu, 07 Jan 2010 23:18:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20111205034321/feeds_home.html"
+  },
+  "https://web.archive.org/web/20111205042427id_/http://militaryhistoryhq.com/style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2395",
+        "date": "Mon, 05 Dec 2011 04:24:27 GMT",
+        "etag": "W/\"2395-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20111205042427/style.css"
+  },
+  "https://web.archive.org/web/20111205043905id_/http://militaryhistoryhq.com/favicon.ico": {
+    "path": "militaryhistoryhq.com/20111205043905/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Mon, 05 Dec 2011 04:39:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111205044355id_/http://militaryhistoryhq.com/images/ad2_nor.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2896",
+        "date": "Mon, 05 Dec 2011 04:43:55 GMT",
+        "etag": "W/\"2896-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20111205044355/images/ad2_nor.jpg"
+  },
+  "https://web.archive.org/web/20111205045345id_/http://militaryhistoryhq.com/images/ad1_dj.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3508",
+        "date": "Mon, 05 Dec 2011 04:53:45 GMT",
+        "etag": "W/\"3508-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20111205045345/images/ad1_dj.jpg"
+  },
+  "https://web.archive.org/web/20111205050325id_/http://militaryhistoryhq.com/images/main_img_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12520",
+        "date": "Mon, 05 Dec 2011 05:03:25 GMT",
+        "etag": "W/\"12520-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20111205050325/images/main_img_01.jpg"
+  },
+  "https://web.archive.org/web/20111205050514id_/http://militaryhistoryhq.com/links_home.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2842",
+        "date": "Mon, 05 Dec 2011 05:05:14 GMT",
+        "etag": "W/\"2842-1273482406000\"",
+        "last-modified": "Mon, 10 May 2010 09:06:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20111205050514/links_home.html"
+  },
+  "https://web.archive.org/web/20120509002159id_/http://militaryhistoryhq.com/robots.txt": {
+    "path": "militaryhistoryhq.com/20120509002159/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 09 May 2012 00:21:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120715011326id_/http://militaryhistoryhq.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3379",
+        "date": "Sun, 15 Jul 2012 01:06:05 GMT",
+        "etag": "W/\"3379-1262899117000\"",
+        "last-modified": "Thu, 07 Jan 2010 21:18:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "militaryhistoryhq.com/20120715011326/index.html"
+  },
+  "https://web.archive.org/web/20130111231537id_/http://militaryhistoryhq.com/feeds_modern.html": {
+    "http": {
+      "headers": {
+        "content-length": "271",
+        "date": "Fri, 11 Jan 2013 23:15:37 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.18"
+      }
+    },
+    "path": "militaryhistoryhq.com/20130111231537/feeds_modern.html"
+  },
+  "https://web.archive.org/web/20130111231537id_/http://militaryhistoryhq.com/links_modern.html": {
+    "http": {
+      "headers": {
+        "content-length": "271",
+        "date": "Fri, 11 Jan 2013 23:15:37 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.18"
+      }
+    },
+    "path": "militaryhistoryhq.com/20130111231537/links_modern.html"
+  },
+  "https://web.archive.org/web/20130111231545id_/http://militaryhistoryhq.com/feeds_early.html": {
+    "http": {
+      "headers": {
+        "content-length": "271",
+        "date": "Fri, 11 Jan 2013 23:15:45 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.18"
+      }
+    },
+    "path": "militaryhistoryhq.com/20130111231545/feeds_early.html"
+  },
+  "https://web.archive.org/web/20130111231545id_/http://militaryhistoryhq.com/links_early.html": {
+    "http": {
+      "headers": {
+        "content-length": "271",
+        "date": "Fri, 11 Jan 2013 23:15:45 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.18"
+      }
+    },
+    "path": "militaryhistoryhq.com/20130111231545/links_early.html"
+  },
+  "https://web.archive.org/web/20130111231549id_/http://militaryhistoryhq.com/feeds_ancient.html": {
+    "http": {
+      "headers": {
+        "content-length": "271",
+        "date": "Fri, 11 Jan 2013 23:15:48 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.18"
+      }
+    },
+    "path": "militaryhistoryhq.com/20130111231549/feeds_ancient.html"
+  },
+  "https://web.archive.org/web/20130111231549id_/http://militaryhistoryhq.com/links_ancient.html": {
+    "http": {
+      "headers": {
+        "content-length": "271",
+        "date": "Fri, 11 Jan 2013 23:15:48 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.18"
+      }
+    },
+    "path": "militaryhistoryhq.com/20130111231549/links_ancient.html"
+  },
+  "https://web.archive.org/web/20130617173519id_/http://militaryhistoryhq.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Mon, 17 Jun 2013 17:35:19 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "militaryhistoryhq.com/20130617173519/robots.txt"
+  },
+  "https://web.archive.org/web/20130709113112id_/http://militaryhistoryhq.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Tue, 09 Jul 2013 11:31:12 GMT",
+        "last-modified": "Fri, 07 Jun 2013 12:14:53 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "militaryhistoryhq.com/20130709113112/robots.txt"
+  },
+  "https://web.archive.org/web/20130821184305id_/http://militaryhistoryhq.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Wed, 21 Aug 2013 18:43:05 GMT",
+        "last-modified": "Fri, 07 Jun 2013 13:24:00 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "militaryhistoryhq.com/20130821184305/robots.txt"
+  },
+  "https://web.archive.org/web/20131008000823id_/http://militaryhistoryhq.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Tue, 08 Oct 2013 00:08:23 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "militaryhistoryhq.com/20131008000823/robots.txt"
+  }
+}

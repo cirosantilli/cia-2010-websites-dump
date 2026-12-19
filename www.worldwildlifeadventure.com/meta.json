@@ -1,0 +1,15 @@
+{
+  "https://web.archive.org/web/20120108014947id_/http://www.worldwildlifeadventure.com/robots.txt": {
+    "path": "www.worldwildlifeadventure.com/20120108014947/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "304",
+        "date": "Sun, 08 Jan 2012 01:49:04 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

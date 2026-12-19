@@ -1,0 +1,17 @@
+{
+  "https://web.archive.org/web/20130810131440id_/http://www.vejaaeuropa.com/": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "date": "Sat, 10 Aug 2013 13:14:40 GMT",
+        "server": "nginx/1.1.19",
+        "set-cookie": "PHPSESSID=gvpkktcgsbu647iolgsajnodf3; path=/; domain=.archive.org",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/5.3.10-1ubuntu3.2"
+      }
+    },
+    "path": "www.vejaaeuropa.com/20130810131440/index.html",
+    "status": "petabox",
+    "statusNotes": "HTTP 200 replayed the page titled \u201cWelcome to the US Petabox\u201d."
+  }
+}

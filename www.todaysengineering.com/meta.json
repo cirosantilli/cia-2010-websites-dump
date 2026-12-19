@@ -1,0 +1,15 @@
+{
+  "https://web.archive.org/web/20120526185828id_/http://www.todaysengineering.com/robots.txt": {
+    "path": "www.todaysengineering.com/20120526185828/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Sat, 26 May 2012 18:58:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

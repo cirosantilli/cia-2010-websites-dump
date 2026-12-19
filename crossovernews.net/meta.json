@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20130530084313id_/http://crossovernews.net/robots.txt": {
+    "path": "crossovernews.net/20130530084313/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 30 May 2013 08:43:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130530084317id_/http://crossovernews.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2310",
+        "date": "Thu, 30 May 2013 08:43:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "crossovernews.net/20130530084317/index.html"
+  }
+}

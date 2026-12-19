@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20130714134510id_/http://www.newsidori.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2947",
+        "date": "Sun, 14 Jul 2013 13:45:10 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.newsidori.com/20130714134510/index.html"
+  },
+  "https://web.archive.org/web/20130820130506id_/http://www.newsidori.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Tue, 20 Aug 2013 13:05:06 GMT",
+        "expires": "Tue, 20 Aug 2013 19:05:06 GMT",
+        "last-modified": "Wed, 13 Feb 2013 16:33:31 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "www.newsidori.com/20130820130506/robots.txt"
+  }
+}

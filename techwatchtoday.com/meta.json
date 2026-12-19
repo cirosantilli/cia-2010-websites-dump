@@ -1,0 +1,232 @@
+{
+  "https://web.archive.org/web/20071018193522id_/http://techwatchtoday.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20071024050209id_/http://techwatchtoday.com/robots.txt"
+  },
+  "https://web.archive.org/web/20071020030403id_/http://techwatchtoday.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20071024050209id_/http://techwatchtoday.com/robots.txt"
+  },
+  "https://web.archive.org/web/20071021100514id_/http://techwatchtoday.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20071024050209id_/http://techwatchtoday.com/robots.txt"
+  },
+  "https://web.archive.org/web/20071024050209id_/http://techwatchtoday.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Wed, 24 Oct 2007 05:02:09 GMT",
+        "client-peer": "207.189.104.86:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-length": "343",
+        "date": "Wed, 24 Oct 2007 05:02:09 GMT",
+        "etag": "\"6bb70-157-35903a00\"",
+        "last-modified": "Wed, 11 Apr 2007 03:53:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "techwatchtoday.com/20071024050209/robots.txt"
+  },
+  "https://web.archive.org/web/20071028112828id_/http://techwatchtoday.com/robots.txt": {
+    "path": "techwatchtoday.com/20071028112828/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "client-date": "Sun, 28 Oct 2007 11:28:28 GMT",
+        "client-peer": "66.45.238.60:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-length": "269",
+        "date": "Sun, 28 Oct 2007 11:28:28 GMT",
+        "server": "Apache",
+        "title": "techwatchtoday.com",
+        "x-powered-by": "PHP/5.1.6"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110127113203id_/http://techwatchtoday.com/": {
+    "path": "techwatchtoday.com/20110127113203/index.html"
+  },
+  "https://web.archive.org/web/20110129085015id_/http://techwatchtoday.com/technology.html": {
+    "path": "techwatchtoday.com/20110129085015/technology.html"
+  },
+  "https://web.archive.org/web/20110129085043id_/http://techwatchtoday.com/organizations.html": {
+    "path": "techwatchtoday.com/20110129085043/organizations.html"
+  },
+  "https://web.archive.org/web/20110130142730id_/http://techwatchtoday.com/weblogs.html": {
+    "path": "techwatchtoday.com/20110130142730/weblogs.html"
+  },
+  "https://web.archive.org/web/20110130142745id_/http://techwatchtoday.com/computersecurity.html": {
+    "path": "techwatchtoday.com/20110130142745/computersecurity.html"
+  },
+  "https://web.archive.org/web/20110130142751id_/http://techwatchtoday.com/infotechnology.html": {
+    "path": "techwatchtoday.com/20110130142751/infotechnology.html"
+  },
+  "https://web.archive.org/web/20110130142829id_/http://techwatchtoday.com/internetsecurity.html": {
+    "path": "techwatchtoday.com/20110130142829/internetsecurity.html"
+  },
+  "https://web.archive.org/web/20110201215958id_/http://techwatchtoday.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10124",
+        "date": "Tue, 01 Feb 2011 21:59:58 GMT",
+        "etag": "\"2c387d1-278c-53b535c0\"",
+        "last-modified": "Tue, 22 Jun 2010 15:46:39 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "techwatchtoday.com/20110201215958/index.html"
+  },
+  "https://web.archive.org/web/20110201220008id_/http://techwatchtoday.com/images/xml.gif": {
+    "path": "techwatchtoday.com/20110201220008/images/xml.gif"
+  },
+  "https://web.archive.org/web/20110201220011id_/http://techwatchtoday.com/images/Tikitag230.jpg": {
+    "path": "techwatchtoday.com/20110201220011/images/Tikitag230.jpg"
+  },
+  "https://web.archive.org/web/20110201220019id_/http://techwatchtoday.com/images/solar.jpg": {
+    "path": "techwatchtoday.com/20110201220019/images/solar.jpg"
+  },
+  "https://web.archive.org/web/20110201220028id_/http://techwatchtoday.com/a.a.class": {
+    "path": "techwatchtoday.com/20110201220028/a.a.class",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "179",
+        "date": "Tue, 01 Feb 2011 22:00:28 GMT",
+        "etag": "\"40f00c6-b3-60aa8c0\"",
+        "last-modified": "Mon, 03 Nov 2008 18:22:03 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201220038id_/http://techwatchtoday.com/images/bold802.jpg": {
+    "path": "techwatchtoday.com/20110201220038/images/bold802.jpg"
+  },
+  "https://web.archive.org/web/20110201220047id_/http://techwatchtoday.com/images/index_03.jpg": {
+    "path": "techwatchtoday.com/20110201220047/images/index_03.jpg"
+  },
+  "https://web.archive.org/web/20110201220055id_/http://techwatchtoday.com/images/naruto801.jpg": {
+    "path": "techwatchtoday.com/20110201220055/images/naruto801.jpg"
+  },
+  "https://web.archive.org/web/20110201220059id_/http://techwatchtoday.com/images/apple8015.jpg": {
+    "path": "techwatchtoday.com/20110201220059/images/apple8015.jpg"
+  },
+  "https://web.archive.org/web/20110201220109id_/http://techwatchtoday.com/images/antenna.jpg": {
+    "path": "techwatchtoday.com/20110201220109/images/antenna.jpg"
+  },
+  "https://web.archive.org/web/20110201220117id_/http://techwatchtoday.com/favicon.ico": {
+    "path": "techwatchtoday.com/20110201220117/favicon.ico",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "179",
+        "date": "Tue, 01 Feb 2011 22:01:17 GMT",
+        "etag": "\"40f00c6-b3-60aa8c0\"",
+        "last-modified": "Mon, 03 Nov 2008 18:22:03 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201220125id_/http://techwatchtoday.com/images/index_01.jpg": {
+    "path": "techwatchtoday.com/20110201220125/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20110201220129id_/http://techwatchtoday.com/images/index_10.jpg": {
+    "path": "techwatchtoday.com/20110201220129/images/index_10.jpg"
+  },
+  "https://web.archive.org/web/20110201220137id_/http://techwatchtoday.com/images/oled.jpg": {
+    "path": "techwatchtoday.com/20110201220137/images/oled.jpg"
+  },
+  "https://web.archive.org/web/20110201220147id_/http://techwatchtoday.com/style.css": {
+    "path": "techwatchtoday.com/20110201220147/style.css"
+  },
+  "https://web.archive.org/web/20110201220157id_/http://techwatchtoday.com/images/premethian.jpg": {
+    "path": "techwatchtoday.com/20110201220157/images/premethian.jpg"
+  },
+  "https://web.archive.org/web/20110201220207id_/http://techwatchtoday.com/images/index_02.jpg": {
+    "path": "techwatchtoday.com/20110201220207/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20110201220217id_/http://techwatchtoday.com/technology.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7527",
+        "date": "Tue, 01 Feb 2011 22:02:17 GMT",
+        "etag": "\"40f807e-1d67-9a79bf00\"",
+        "last-modified": "Wed, 05 Nov 2008 18:46:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "techwatchtoday.com/20110201220217/technology.html"
+  },
+  "https://web.archive.org/web/20110201220220id_/http://techwatchtoday.com/images/dna_illus.jpg": {
+    "path": "techwatchtoday.com/20110201220220/images/dna_illus.jpg"
+  },
+  "https://web.archive.org/web/20110201220229id_/http://techwatchtoday.com/images/index_04.jpg": {
+    "path": "techwatchtoday.com/20110201220229/images/index_04.jpg"
+  },
+  "https://web.archive.org/web/20110201220241id_/http://techwatchtoday.com/images/index_05.jpg": {
+    "path": "techwatchtoday.com/20110201220241/images/index_05.jpg"
+  },
+  "https://web.archive.org/web/20110201220252id_/http://techwatchtoday.com/Meter.jar": {
+    "path": "techwatchtoday.com/20110201220252/Meter.jar"
+  },
+  "https://web.archive.org/web/20110201220302id_/http://techwatchtoday.com/images/engine_des.jpg": {
+    "path": "techwatchtoday.com/20110201220302/images/engine_des.jpg"
+  },
+  "https://web.archive.org/web/20110201220305id_/http://techwatchtoday.com/images/wifi80.jpg": {
+    "path": "techwatchtoday.com/20110201220305/images/wifi80.jpg"
+  },
+  "https://web.archive.org/web/20110201220314id_/http://techwatchtoday.com/images/index_07.jpg": {
+    "path": "techwatchtoday.com/20110201220314/images/index_07.jpg"
+  },
+  "https://web.archive.org/web/20110201220324id_/http://techwatchtoday.com/images/index_15.jpg": {
+    "path": "techwatchtoday.com/20110201220324/images/index_15.jpg"
+  },
+  "https://web.archive.org/web/20110201220328id_/http://techwatchtoday.com/images/index_13.jpg": {
+    "path": "techwatchtoday.com/20110201220328/images/index_13.jpg"
+  },
+  "https://web.archive.org/web/20110201220337id_/http://techwatchtoday.com/images/index_12.jpg": {
+    "path": "techwatchtoday.com/20110201220337/images/index_12.jpg"
+  },
+  "https://web.archive.org/web/20110201220341id_/http://techwatchtoday.com/images/index_14.jpg": {
+    "path": "techwatchtoday.com/20110201220341/images/index_14.jpg"
+  },
+  "https://web.archive.org/web/20110201220351id_/http://techwatchtoday.com/images/index_06.jpg": {
+    "path": "techwatchtoday.com/20110201220351/images/index_06.jpg"
+  },
+  "https://web.archive.org/web/20110201220401id_/http://techwatchtoday.com/images/index_09.jpg": {
+    "path": "techwatchtoday.com/20110201220401/images/index_09.jpg"
+  },
+  "https://web.archive.org/web/20110201220410id_/http://techwatchtoday.com/images/index_11.jpg": {
+    "path": "techwatchtoday.com/20110201220410/images/index_11.jpg"
+  },
+  "https://web.archive.org/web/20110201220421id_/http://techwatchtoday.com/images/image002.jpg": {
+    "path": "techwatchtoday.com/20110201220421/images/image002.jpg"
+  },
+  "https://web.archive.org/web/20120524200040id_/http://techwatchtoday.com/robots.txt": {
+    "path": "techwatchtoday.com/20120524200040/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "179",
+        "date": "Thu, 24 May 2012 20:00:40 GMT",
+        "etag": "\"2c3af41-b3-4766d880\"",
+        "last-modified": "Tue, 22 May 2012 16:12:02 GMT",
+        "server": "Apache"
+      }
+    }
+  }
+}

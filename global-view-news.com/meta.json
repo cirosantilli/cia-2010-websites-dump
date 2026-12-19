@@ -1,0 +1,90 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=global-view-news.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110201100028id_/http://global-view-news.com/": {
+    "path": "global-view-news.com/20110201100028/index.html"
+  },
+  "https://web.archive.org/web/20110201100034id_/http://global-view-news.com/images/banner_01.jpg": {
+    "path": "global-view-news.com/20110201100034/images/banner_01.jpg"
+  },
+  "https://web.archive.org/web/20110201100039id_/http://global-view-news.com/world.applet.Worldnews.class": {
+    "path": "global-view-news.com/20110201100039/world.applet.Worldnews.class",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "345",
+        "date": "Tue, 01 Feb 2011 10:00:39 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201100045id_/http://global-view-news.com/images/banner_02.jpg": {
+    "path": "global-view-news.com/20110201100045/images/banner_02.jpg"
+  },
+  "https://web.archive.org/web/20110201100048id_/http://global-view-news.com/favicon.ico": {
+    "path": "global-view-news.com/20110201100048/favicon.ico",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "328",
+        "date": "Tue, 01 Feb 2011 10:00:48 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201100054id_/http://global-view-news.com/world.htm": {
+    "path": "global-view-news.com/20110201100054/world.htm"
+  },
+  "https://web.archive.org/web/20110201100059id_/http://global-view-news.com/ticker.jar": {
+    "path": "global-view-news.com/20110201100059/ticker.jar"
+  },
+  "https://web.archive.org/web/20110201100106id_/http://global-view-news.com/euro_news_styles.css": {
+    "path": "global-view-news.com/20110201100106/euro_news_styles.css"
+  },
+  "https://web.archive.org/web/20110201100114id_/http://global-view-news.com/images/banner_btm.jpg": {
+    "path": "global-view-news.com/20110201100114/images/banner_btm.jpg"
+  },
+  "https://web.archive.org/web/20110201100119id_/http://global-view-news.com/images/footer.jpg": {
+    "path": "global-view-news.com/20110201100119/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20110201100124id_/http://global-view-news.com/images/bkgrnd.jpg": {
+    "path": "global-view-news.com/20110201100124/images/bkgrnd.jpg"
+  },
+  "https://web.archive.org/web/20110201100128id_/http://global-view-news.com/images/banner_03.jpg": {
+    "path": "global-view-news.com/20110201100128/images/banner_03.jpg"
+  },
+  "https://web.archive.org/web/20110201100133id_/http://global-view-news.com/images/banner_04.jpg": {
+    "path": "global-view-news.com/20110201100133/images/banner_04.jpg"
+  },
+  "https://web.archive.org/web/20110228235503id_/http://global-view-news.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "17405",
+        "date": "Mon, 28 Feb 2011 23:55:03 GMT",
+        "last-modified": "Fri, 29 May 2009 19:14:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "global-view-news.com/20110228235503/index.html"
+  },
+  "https://web.archive.org/web/20110228235507id_/http://global-view-news.com/world.applet.Worldnews.class": {
+    "path": "global-view-news.com/20110228235507/world.applet.Worldnews.class",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "345",
+        "date": "Mon, 28 Feb 2011 23:55:07 GMT",
+        "server": "Apache"
+      }
+    }
+  }
+}

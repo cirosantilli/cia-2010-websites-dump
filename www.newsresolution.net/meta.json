@@ -1,0 +1,15 @@
+{
+  "https://web.archive.org/web/20110926081657id_/http://www.newsresolution.net/robots.txt": {
+    "path": "www.newsresolution.net/20110926081657/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Mon, 26 Sep 2011 08:16:56 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

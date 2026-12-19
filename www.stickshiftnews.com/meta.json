@@ -1,0 +1,77 @@
+{
+  "https://web.archive.org/web/20111115024440id_/http://www.stickshiftnews.com/robots.txt": {
+    "path": "www.stickshiftnews.com/20111115024440/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 15 Nov 2011 02:44:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120517113548id_/http://www.stickshiftnews.com/robots.txt": {
+    "path": "www.stickshiftnews.com/20120517113548/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 17 May 2012 11:33:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120523025631id_/http://www.stickshiftnews.com/robots.txt": {
+    "path": "www.stickshiftnews.com/20120523025631/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 23 May 2012 02:55:36 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130209184055id_/http://www.stickshiftnews.com/robots.txt": {
+    "path": "www.stickshiftnews.com/20130209184055/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 09 Feb 2013 18:41:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130325164828id_/http://www.stickshiftnews.com/robots.txt": {
+    "path": "www.stickshiftnews.com/20130325164828/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 25 Mar 2013 16:48:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130628221616id_/http://www.stickshiftnews.com/robots.txt": {
+    "path": "www.stickshiftnews.com/20130628221616/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 28 Jun 2013 23:08:10 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

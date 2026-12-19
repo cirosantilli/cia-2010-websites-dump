@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20110927214506id_/http://www.arborstribune.org/robots.txt": {
+    "path": "www.arborstribune.org/20110927214506/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 27 Sep 2011 21:45:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120207014120id_/http://www.arborstribune.org/robots.txt": {
+    "path": "www.arborstribune.org/20120207014120/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 07 Feb 2012 01:41:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

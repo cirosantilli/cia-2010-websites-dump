@@ -1,0 +1,401 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=financecentraltoday.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110203041325id_/http://financecentraltoday.com/": {
+    "path": "financecentraltoday.com/20110203041325/index.html"
+  },
+  "https://web.archive.org/web/20110203041329id_/http://financecentraltoday.com/images/pg1/Investment%20Banking.jpg": {
+    "path": "financecentraltoday.com/20110203041329/images/pg1/Investment%20Banking.jpg"
+  },
+  "https://web.archive.org/web/20110203041332id_/http://financecentraltoday.com/favicon.ico": {
+    "path": "financecentraltoday.com/20110203041332/favicon.ico",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "938",
+        "date": "Thu, 03 Feb 2011 04:13:30 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110203041336id_/http://financecentraltoday.com/images/pg1/one.gif": {
+    "path": "financecentraltoday.com/20110203041336/images/pg1/one.gif"
+  },
+  "https://web.archive.org/web/20110203041339id_/http://financecentraltoday.com/images/pg1/two.gif": {
+    "path": "financecentraltoday.com/20110203041339/images/pg1/two.gif"
+  },
+  "https://web.archive.org/web/20110203041343id_/http://financecentraltoday.com/images/pg1/WE.jpg": {
+    "path": "financecentraltoday.com/20110203041343/images/pg1/WE.jpg"
+  },
+  "https://web.archive.org/web/20110203041347id_/http://financecentraltoday.com/report.jar": {
+    "path": "financecentraltoday.com/20110203041347/report.jar"
+  },
+  "https://web.archive.org/web/20110203041355id_/http://financecentraltoday.com/images/back3.jpg": {
+    "path": "financecentraltoday.com/20110203041355/images/back3.jpg"
+  },
+  "https://web.archive.org/web/20110203041359id_/http://financecentraltoday.com/images/investuae.jpg": {
+    "path": "financecentraltoday.com/20110203041359/images/investuae.jpg"
+  },
+  "https://web.archive.org/web/20110203041402id_/http://financecentraltoday.com/report.display.Finance.class": {
+    "path": "financecentraltoday.com/20110203041402/report.display.Finance.class",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "938",
+        "date": "Thu, 03 Feb 2011 04:14:00 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110203041406id_/http://financecentraltoday.com/finance.css": {
+    "path": "financecentraltoday.com/20110203041406/finance.css"
+  },
+  "https://web.archive.org/web/20120407174149id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20120407174149/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "938",
+        "date": "Sat, 07 Apr 2012 17:41:48 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120414070851id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20120414070851/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "938",
+        "date": "Sat, 14 Apr 2012 07:08:50 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120423053834id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20120423053834/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "938",
+        "date": "Mon, 23 Apr 2012 05:38:34 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130106165107id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130106165107/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "938",
+        "date": "Sun, 06 Jan 2013 16:51:07 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130222210118id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130222210118/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "938",
+        "date": "Fri, 22 Feb 2013 21:01:17 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130530201232id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130530201232/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "938",
+        "date": "Thu, 30 May 2013 20:12:31 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130530201236id_/http://financecentraltoday.com/": {
+    "path": "financecentraltoday.com/20130530201236/index.html"
+  },
+  "https://web.archive.org/web/20130624001150id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130624001150/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "938",
+        "date": "Mon, 24 Jun 2013 00:11:48 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130722024229id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130722024229/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "938",
+        "date": "Mon, 22 Jul 2013 02:42:29 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130727185601id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130727185601/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "938",
+        "date": "Sat, 27 Jul 2013 18:56:01 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130820115455id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130820115455/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "938",
+        "date": "Tue, 20 Aug 2013 11:54:54 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130826144300id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130826144300/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "938",
+        "date": "Mon, 26 Aug 2013 14:43:00 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130902210536id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130902210536/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "938",
+        "date": "Mon, 02 Sep 2013 21:05:36 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130902210540id_/http://financecentraltoday.com/images/pg1/WE.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4744",
+        "date": "Mon, 02 Sep 2013 21:05:40 GMT",
+        "last-modified": "Tue, 06 Jan 2009 23:27:08 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "financecentraltoday.com/20130902210540/images/pg1/WE.jpg"
+  },
+  "https://web.archive.org/web/20130902222441id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130902222441/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "938",
+        "date": "Mon, 02 Sep 2013 22:24:40 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130902222444id_/http://financecentraltoday.com/report.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "98079",
+        "date": "Mon, 02 Sep 2013 22:24:44 GMT",
+        "last-modified": "Wed, 05 May 2010 13:52:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "financecentraltoday.com/20130902222444/report.jar"
+  },
+  "https://web.archive.org/web/20130902224311id_/http://financecentraltoday.com/favicon.ico": {
+    "path": "financecentraltoday.com/20130902224311/favicon.ico",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "938",
+        "date": "Mon, 02 Sep 2013 22:43:10 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130902232453id_/http://financecentraltoday.com/images/pg1/Investment%20Banking.jpg": {
+    "path": "financecentraltoday.com/20130902232453/images/pg1/Investment%20Banking.jpg"
+  },
+  "https://web.archive.org/web/20130902233615id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130902233615/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "938",
+        "date": "Mon, 02 Sep 2013 23:36:15 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130902235125id_/http://financecentraltoday.com/report.display.Finance.class": {
+    "path": "financecentraltoday.com/20130902235125/report.display.Finance.class",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "938",
+        "date": "Mon, 02 Sep 2013 23:51:24 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130902235140id_/http://financecentraltoday.com/finance.css": {
+    "path": "financecentraltoday.com/20130902235140/finance.css"
+  },
+  "https://web.archive.org/web/20130903004531id_/http://financecentraltoday.com/images/back3.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "398",
+        "date": "Tue, 03 Sep 2013 00:45:31 GMT",
+        "last-modified": "Tue, 06 Jan 2009 23:26:09 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "financecentraltoday.com/20130903004531/images/back3.jpg"
+  },
+  "https://web.archive.org/web/20130903005502id_/http://financecentraltoday.com/images/pg1/one.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8450",
+        "date": "Tue, 03 Sep 2013 00:55:02 GMT",
+        "last-modified": "Tue, 06 Jan 2009 23:27:17 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "financecentraltoday.com/20130903005502/images/pg1/one.gif"
+  },
+  "https://web.archive.org/web/20130903011339id_/http://financecentraltoday.com/images/investuae.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "31473",
+        "date": "Tue, 03 Sep 2013 01:13:39 GMT",
+        "last-modified": "Tue, 06 Jan 2009 23:26:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "financecentraltoday.com/20130903011339/images/investuae.jpg"
+  },
+  "https://web.archive.org/web/20130903012737id_/http://financecentraltoday.com/images/pg1/two.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8692",
+        "date": "Tue, 03 Sep 2013 01:27:37 GMT",
+        "last-modified": "Tue, 06 Jan 2009 23:27:01 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "financecentraltoday.com/20130903012737/images/pg1/two.gif"
+  },
+  "https://web.archive.org/web/20130903014838id_/http://financecentraltoday.com/finan_ezi.php": {
+    "path": "financecentraltoday.com/20130903014838/finan_ezi.php"
+  },
+  "https://web.archive.org/web/20130903020217id_/http://financecentraltoday.com/index.php": {
+    "path": "financecentraltoday.com/20130903020217/index.php"
+  },
+  "https://web.archive.org/web/20130903021305id_/http://financecentraltoday.com/finan_com.php": {
+    "path": "financecentraltoday.com/20130903021305/finan_com.php"
+  },
+  "https://web.archive.org/web/20130903021732id_/http://financecentraltoday.com/finan_lin.php": {
+    "path": "financecentraltoday.com/20130903021732/finan_lin.php"
+  },
+  "https://web.archive.org/web/20130903022221id_/http://financecentraltoday.com/finan_ser.php": {
+    "path": "financecentraltoday.com/20130903022221/finan_ser.php"
+  },
+  "https://web.archive.org/web/20130903022519id_/http://financecentraltoday.com/finan_cal.php": {
+    "path": "financecentraltoday.com/20130903022519/finan_cal.php"
+  },
+  "https://web.archive.org/web/20130928061019id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20130928061019/robots.txt"
+  },
+  "https://web.archive.org/web/20131013090534id_/http://financecentraltoday.com/robots.txt": {
+    "path": "financecentraltoday.com/20131013090534/robots.txt"
+  },
+  "https://web.archive.org/web/20131016222508id_/http://financecentraltoday.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Wed, 16 Oct 2013 22:25:08 GMT",
+        "last-modified": "Thu, 14 Jun 2012 07:53:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "financecentraltoday.com/20131016222508/robots.txt"
+  }
+}

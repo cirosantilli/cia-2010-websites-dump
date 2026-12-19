@@ -1,0 +1,59 @@
+{
+  "https://web.archive.org/web/20120524192103id_/http://www.directfreekick.com/robots.txt": {
+    "path": "www.directfreekick.com/20120524192103/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "399",
+        "date": "Thu, 24 May 2012 19:21:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121020202632id_/http://www.directfreekick.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "59",
+        "date": "Sat, 20 Oct 2012 20:26:32 GMT",
+        "server": "Apache",
+        "x-pingback": "http://directfreekick.com/xmlrpc.php",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "www.directfreekick.com/20121020202632/robots.txt"
+  },
+  "https://web.archive.org/web/20121223034237id_/http://www.directfreekick.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "no-cache, must-revalidate, max-age=0",
+        "connection": "close",
+        "content-length": "6713",
+        "date": "Sun, 23 Dec 2012 03:42:37 GMT",
+        "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+        "last-modified": "Sun, 23 Dec 2012 03:42:37 GMT",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "x-pingback": "http://directfreekick.com/xmlrpc.php",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "www.directfreekick.com/20121223034237/robots.txt",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  "https://web.archive.org/web/20121230192909id_/http://www.directfreekick.com/robots.txt": {
+    "path": "www.directfreekick.com/20121230192909/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "327",
+        "date": "Sun, 30 Dec 2012 19:29:09 GMT",
+        "server": "hosting"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

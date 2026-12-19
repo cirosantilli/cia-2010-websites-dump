@@ -1,0 +1,385 @@
+{
+  "https://web.archive.org/web/20090420131359id_/http://fastnews-online.com/": {
+    "path": "fastnews-online.com/20090420131359/index.html"
+  },
+  "https://web.archive.org/web/20090421194826id_/http://fastnews-online.com/african_artentertain.html": {
+    "path": "fastnews-online.com/20090421194826/african_artentertain.html"
+  },
+  "https://web.archive.org/web/20090421194843id_/http://fastnews-online.com/american_rss_news.html": {
+    "path": "fastnews-online.com/20090421194843/american_rss_news.html"
+  },
+  "https://web.archive.org/web/20090421194854id_/http://fastnews-online.com/european_rss_news.html": {
+    "path": "fastnews-online.com/20090421194854/european_rss_news.html"
+  },
+  "https://web.archive.org/web/20090421194924id_/http://fastnews-online.com/middleeast_rss_news.html": {
+    "path": "fastnews-online.com/20090421194924/middleeast_rss_news.html"
+  },
+  "https://web.archive.org/web/20090421200015id_/http://fastnews-online.com/african_rss_news.html": {
+    "path": "fastnews-online.com/20090421200015/african_rss_news.html"
+  },
+  "https://web.archive.org/web/20090421200621id_/http://fastnews-online.com/european_artentertain.html": {
+    "path": "fastnews-online.com/20090421200621/european_artentertain.html"
+  },
+  "https://web.archive.org/web/20090421200718id_/http://fastnews-online.com/middleeast_artentertain.html": {
+    "path": "fastnews-online.com/20090421200718/middleeast_artentertain.html"
+  },
+  "https://web.archive.org/web/20090422040550id_/http://fastnews-online.com/african_newslinks.html": {
+    "path": "fastnews-online.com/20090422040550/african_newslinks.html"
+  },
+  "https://web.archive.org/web/20090422040555id_/http://fastnews-online.com/african_scienceenvironment.html": {
+    "path": "fastnews-online.com/20090422040555/african_scienceenvironment.html"
+  },
+  "https://web.archive.org/web/20090422040613id_/http://fastnews-online.com/american_scienceenvironment.html": {
+    "path": "fastnews-online.com/20090422040613/american_scienceenvironment.html"
+  },
+  "https://web.archive.org/web/20090422040620id_/http://fastnews-online.com/americas_artentertain.html": {
+    "path": "fastnews-online.com/20090422040620/americas_artentertain.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-language": "en-US",
+        "content-length": "1033",
+        "date": "Wed, 22 Apr 2009 04:06:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20090422040642id_/http://fastnews-online.com/european_scienceenvironment.html": {
+    "path": "fastnews-online.com/20090422040642/european_scienceenvironment.html"
+  },
+  "https://web.archive.org/web/20090422040651id_/http://fastnews-online.com/middleeast_buseconomy.html": {
+    "path": "fastnews-online.com/20090422040651/middleeast_buseconomy.html"
+  },
+  "https://web.archive.org/web/20090422040741id_/http://fastnews-online.com/middleeast_scienceenvironment.html": {
+    "path": "fastnews-online.com/20090422040741/middleeast_scienceenvironment.html"
+  },
+  "https://web.archive.org/web/20090422040816id_/http://fastnews-online.com/african_buseconomy.html": {
+    "path": "fastnews-online.com/20090422040816/african_buseconomy.html"
+  },
+  "https://web.archive.org/web/20090422040821id_/http://fastnews-online.com/american_artentertain.html": {
+    "path": "fastnews-online.com/20090422040821/american_artentertain.html"
+  },
+  "https://web.archive.org/web/20090422040835id_/http://fastnews-online.com/american_buseconomy.html": {
+    "path": "fastnews-online.com/20090422040835/american_buseconomy.html"
+  },
+  "https://web.archive.org/web/20090422041055id_/http://fastnews-online.com/american_newslinks.html": {
+    "path": "fastnews-online.com/20090422041055/american_newslinks.html"
+  },
+  "https://web.archive.org/web/20090422041115id_/http://fastnews-online.com/european_buseconomy.html": {
+    "path": "fastnews-online.com/20090422041115/european_buseconomy.html"
+  },
+  "https://web.archive.org/web/20090422041143id_/http://fastnews-online.com/european_newslinks.html": {
+    "path": "fastnews-online.com/20090422041143/european_newslinks.html"
+  },
+  "https://web.archive.org/web/20090422041221id_/http://fastnews-online.com/middleeast_newslinks.html": {
+    "path": "fastnews-online.com/20090422041221/middleeast_newslinks.html"
+  },
+  "https://web.archive.org/web/20110202145228id_/http://fastnews-online.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "14552",
+        "date": "Wed, 02 Feb 2011 14:51:48 GMT",
+        "etag": "W/\"14552-1287749220000\"",
+        "last-modified": "Fri, 22 Oct 2010 12:07:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "fastnews-online.com/20110202145228/index.html"
+  },
+  "https://web.archive.org/web/20110202145232id_/http://fastnews-online.com/american_rss_news.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1127",
+        "date": "Wed, 02 Feb 2011 14:51:52 GMT",
+        "etag": "W/\"1127-1287749220000\"",
+        "last-modified": "Fri, 22 Oct 2010 12:07:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "fastnews-online.com/20110202145232/american_rss_news.html"
+  },
+  "https://web.archive.org/web/20110202145235id_/http://fastnews-online.com/images/news_links.jpg": {
+    "path": "fastnews-online.com/20110202145235/images/news_links.jpg"
+  },
+  "https://web.archive.org/web/20110202145239id_/http://fastnews-online.com/images/index_03.jpg": {
+    "path": "fastnews-online.com/20110202145239/images/index_03.jpg"
+  },
+  "https://web.archive.org/web/20110202145245id_/http://fastnews-online.com/images/african.jpg": {
+    "path": "fastnews-online.com/20110202145245/images/african.jpg"
+  },
+  "https://web.archive.org/web/20110202145253id_/http://fastnews-online.com/images/index_18.jpg": {
+    "path": "fastnews-online.com/20110202145253/images/index_18.jpg"
+  },
+  "https://web.archive.org/web/20110202145258id_/http://fastnews-online.com/images/index_24.jpg": {
+    "path": "fastnews-online.com/20110202145258/images/index_24.jpg"
+  },
+  "https://web.archive.org/web/20110202145301id_/http://fastnews-online.com/images/middleeast.jpg": {
+    "path": "fastnews-online.com/20110202145301/images/middleeast.jpg"
+  },
+  "https://web.archive.org/web/20110202145318id_/http://fastnews-online.com/images/index_04.jpg": {
+    "path": "fastnews-online.com/20110202145318/images/index_04.jpg"
+  },
+  "https://web.archive.org/web/20110202145322id_/http://fastnews-online.com/images/business_economy.jpg": {
+    "path": "fastnews-online.com/20110202145322/images/business_economy.jpg"
+  },
+  "https://web.archive.org/web/20110202145333id_/http://fastnews-online.com/images/bg_image.jpg": {
+    "path": "fastnews-online.com/20110202145333/images/bg_image.jpg"
+  },
+  "https://web.archive.org/web/20110202145339id_/http://fastnews-online.com/images/index_20.jpg": {
+    "path": "fastnews-online.com/20110202145339/images/index_20.jpg"
+  },
+  "https://web.archive.org/web/20110202145344id_/http://fastnews-online.com/images/arts_entertainment.jpg": {
+    "path": "fastnews-online.com/20110202145344/images/arts_entertainment.jpg"
+  },
+  "https://web.archive.org/web/20110202145355id_/http://fastnews-online.com/images/index_13.jpg": {
+    "path": "fastnews-online.com/20110202145355/images/index_13.jpg"
+  },
+  "https://web.archive.org/web/20110202145404id_/http://fastnews-online.com/style.css": {
+    "path": "fastnews-online.com/20110202145404/style.css"
+  },
+  "https://web.archive.org/web/20110202145410id_/http://fastnews-online.com/images/index_17.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "331",
+        "date": "Wed, 02 Feb 2011 14:53:30 GMT",
+        "etag": "W/\"331-1287749220000\"",
+        "last-modified": "Fri, 22 Oct 2010 12:07:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "fastnews-online.com/20110202145410/images/index_17.jpg"
+  },
+  "https://web.archive.org/web/20110202145418id_/http://fastnews-online.com/images/index_23.jpg": {
+    "path": "fastnews-online.com/20110202145418/images/index_23.jpg"
+  },
+  "https://web.archive.org/web/20110202145435id_/http://fastnews-online.com/images/index_28.jpg": {
+    "path": "fastnews-online.com/20110202145435/images/index_28.jpg"
+  },
+  "https://web.archive.org/web/20110202145441id_/http://fastnews-online.com/worldnews.jar": {
+    "path": "fastnews-online.com/20110202145441/worldnews.jar"
+  },
+  "https://web.archive.org/web/20110202145455id_/http://fastnews-online.com/images/index_06.jpg": {
+    "path": "fastnews-online.com/20110202145455/images/index_06.jpg"
+  },
+  "https://web.archive.org/web/20110202145501id_/http://fastnews-online.com/images/index_19.jpg": {
+    "path": "fastnews-online.com/20110202145501/images/index_19.jpg"
+  },
+  "https://web.archive.org/web/20110202145509id_/http://fastnews-online.com/european_rss_news.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1186",
+        "date": "Wed, 02 Feb 2011 14:54:29 GMT",
+        "etag": "W/\"1186-1287749220000\"",
+        "last-modified": "Fri, 22 Oct 2010 12:07:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "fastnews-online.com/20110202145509/european_rss_news.html"
+  },
+  "https://web.archive.org/web/20110202145520id_/http://fastnews-online.com/images/index_08.jpg": {
+    "path": "fastnews-online.com/20110202145520/images/index_08.jpg"
+  },
+  "https://web.archive.org/web/20110202145529id_/http://fastnews-online.com/images/index_27.jpg": {
+    "path": "fastnews-online.com/20110202145529/images/index_27.jpg"
+  },
+  "https://web.archive.org/web/20110202145538id_/http://fastnews-online.com/images/index_15.jpg": {
+    "path": "fastnews-online.com/20110202145538/images/index_15.jpg"
+  },
+  "https://web.archive.org/web/20110202145544id_/http://fastnews-online.com/art.entertainment.trade.artApplet.class": {
+    "path": "fastnews-online.com/20110202145544/art.entertainment.trade.artApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1072",
+        "date": "Wed, 02 Feb 2011 14:55:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110202145550id_/http://fastnews-online.com/images/european.jpg": {
+    "path": "fastnews-online.com/20110202145550/images/european.jpg"
+  },
+  "https://web.archive.org/web/20110202145604id_/http://fastnews-online.com/images/header.jpg": {
+    "path": "fastnews-online.com/20110202145604/images/header.jpg"
+  },
+  "https://web.archive.org/web/20110202145609id_/http://fastnews-online.com/images/american.jpg": {
+    "path": "fastnews-online.com/20110202145609/images/american.jpg"
+  },
+  "https://web.archive.org/web/20110202145614id_/http://fastnews-online.com/images/index_29.jpg": {
+    "path": "fastnews-online.com/20110202145614/images/index_29.jpg"
+  },
+  "https://web.archive.org/web/20110202145617id_/http://fastnews-online.com/images/science_environment.jpg": {
+    "path": "fastnews-online.com/20110202145617/images/science_environment.jpg"
+  },
+  "https://web.archive.org/web/20110202145624id_/http://fastnews-online.com/african_rss_news.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1180",
+        "date": "Wed, 02 Feb 2011 14:55:44 GMT",
+        "etag": "W/\"1180-1287749220000\"",
+        "last-modified": "Fri, 22 Oct 2010 12:07:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "fastnews-online.com/20110202145624/african_rss_news.html"
+  },
+  "https://web.archive.org/web/20110202145627id_/http://fastnews-online.com/favicon.ico": {
+    "path": "fastnews-online.com/20110202145627/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Wed, 02 Feb 2011 14:55:47 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110202145630id_/http://fastnews-online.com/mm_menu.js": {
+    "path": "fastnews-online.com/20110202145630/mm_menu.js"
+  },
+  "https://web.archive.org/web/20110202145634id_/http://fastnews-online.com/middleeast_rss_news.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1195",
+        "date": "Wed, 02 Feb 2011 14:55:54 GMT",
+        "etag": "W/\"1195-1287749220000\"",
+        "last-modified": "Fri, 22 Oct 2010 12:07:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "fastnews-online.com/20110202145634/middleeast_rss_news.html"
+  },
+  "https://web.archive.org/web/20110202145637id_/http://fastnews-online.com/images/index_26.jpg": {
+    "path": "fastnews-online.com/20110202145637/images/index_26.jpg"
+  },
+  "https://web.archive.org/web/20110202145641id_/http://fastnews-online.com/images/index_11.jpg": {
+    "path": "fastnews-online.com/20110202145641/images/index_11.jpg"
+  },
+  "https://web.archive.org/web/20110913075015id_/http://fastnews-online.com/robots.txt": {
+    "path": "fastnews-online.com/20110913075015/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 13 Sep 2011 07:48:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111112170359id_/http://fastnews-online.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "14552",
+        "date": "Sat, 12 Nov 2011 17:02:04 GMT",
+        "etag": "W/\"14552-1287749220000\"",
+        "last-modified": "Fri, 22 Oct 2010 12:07:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "fastnews-online.com/20111112170359/index.html"
+  },
+  "https://web.archive.org/web/20111113084416id_/http://fastnews-online.com/european_rss_news.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1186",
+        "date": "Sun, 13 Nov 2011 08:42:21 GMT",
+        "etag": "W/\"1186-1287749220000\"",
+        "last-modified": "Fri, 22 Oct 2010 12:07:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "fastnews-online.com/20111113084416/european_rss_news.html"
+  },
+  "https://web.archive.org/web/20111113084446id_/http://fastnews-online.com/middleeast_rss_news.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1195",
+        "date": "Sun, 13 Nov 2011 08:42:51 GMT",
+        "etag": "W/\"1195-1287749220000\"",
+        "last-modified": "Fri, 22 Oct 2010 12:07:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "fastnews-online.com/20111113084446/middleeast_rss_news.html"
+  },
+  "https://web.archive.org/web/20111113084516id_/http://fastnews-online.com/african_rss_news.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1180",
+        "date": "Sun, 13 Nov 2011 08:43:21 GMT",
+        "etag": "W/\"1180-1287749220000\"",
+        "last-modified": "Fri, 22 Oct 2010 12:07:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "fastnews-online.com/20111113084516/african_rss_news.html"
+  },
+  "https://web.archive.org/web/20111113084522id_/http://fastnews-online.com/american_rss_news.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1127",
+        "date": "Sun, 13 Nov 2011 08:43:26 GMT",
+        "etag": "W/\"1127-1287749220000\"",
+        "last-modified": "Fri, 22 Oct 2010 12:07:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "fastnews-online.com/20111113084522/american_rss_news.html"
+  },
+  "https://web.archive.org/web/20111213073034id_/http://fastnews-online.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "14552",
+        "date": "Tue, 13 Dec 2011 07:28:19 GMT",
+        "etag": "W/\"14552-1287749220000\"",
+        "last-modified": "Fri, 22 Oct 2010 12:07:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "fastnews-online.com/20111213073034/index.html"
+  },
+  "https://web.archive.org/web/20120118080417id_/http://fastnews-online.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "14552",
+        "date": "Wed, 18 Jan 2012 08:01:39 GMT",
+        "etag": "W/\"14552-1287749220000\"",
+        "last-modified": "Fri, 22 Oct 2010 12:07:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "fastnews-online.com/20120118080417/index.html"
+  },
+  "https://web.archive.org/web/20120423002531id_/http://fastnews-online.com/robots.txt": {
+    "path": "fastnews-online.com/20120423002531/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 23 Apr 2012 00:21:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

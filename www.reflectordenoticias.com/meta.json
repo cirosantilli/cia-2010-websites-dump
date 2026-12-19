@@ -1,0 +1,27 @@
+{
+  "https://web.archive.org/web/20120517152715id_/http://www.reflectordenoticias.com/robots.txt": {
+    "path": "www.reflectordenoticias.com/20120517152715/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 17 May 2012 15:27:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130107143607id_/http://www.reflectordenoticias.com/robots.txt": {
+    "path": "www.reflectordenoticias.com/20130107143607/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 07 Jan 2013 14:36:06 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

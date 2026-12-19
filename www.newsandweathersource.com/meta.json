@@ -1,0 +1,82 @@
+{
+  "https://web.archive.org/web/20091212105838id_/http://www.newsandweathersource.com/": {
+    "path": "www.newsandweathersource.com/20091212105838/index.html"
+  },
+  "https://web.archive.org/web/20100112044730id_/http://www.newsandweathersource.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "14702",
+        "date": "Tue, 12 Jan 2010 04:47:29 GMT",
+        "etag": "W/\"14702-1248085702000\"",
+        "last-modified": "Mon, 20 Jul 2009 10:28:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.newsandweathersource.com/20100112044730/index.html"
+  },
+  "https://web.archive.org/web/20120511153443id_/http://www.newsandweathersource.com/robots.txt": {
+    "path": "www.newsandweathersource.com/20120511153443/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 11 May 2012 15:34:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121224204826id_/http://www.newsandweathersource.com/robots.txt": {
+    "path": "www.newsandweathersource.com/20121224204826/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 24 Dec 2012 20:48:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130108085743id_/http://www.newsandweathersource.com/robots.txt": {
+    "path": "www.newsandweathersource.com/20130108085743/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 08 Jan 2013 08:57:42 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130905071057id_/http://www.newsandweathersource.com/robots.txt": {
+    "path": "www.newsandweathersource.com/20130905071057/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 05 Sep 2013 07:10:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131016124907id_/http://www.newsandweathersource.com/robots.txt": {
+    "path": "www.newsandweathersource.com/20131016124907/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 16 Oct 2013 12:49:06 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "https://web.archive.org/web/20070717142139id_/http://www.bcenews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040910060056id_/http://www.bcenews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070723103033id_/http://www.bcenews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040910060056id_/http://www.bcenews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070831140847id_/http://www.bcenews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040910060056id_/http://www.bcenews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20071012232948id_/http://www.bcenews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040910060056id_/http://www.bcenews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20071021061302id_/http://www.bcenews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040910060056id_/http://www.bcenews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20071031025414id_/http://www.bcenews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040910060056id_/http://www.bcenews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20071106081100id_/http://www.bcenews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040910060056id_/http://www.bcenews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20111013054415id_/http://www.bcenews.com/robots.txt": {
+    "path": "www.bcenews.com/20111013054415/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 13 Oct 2011 05:44:15 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

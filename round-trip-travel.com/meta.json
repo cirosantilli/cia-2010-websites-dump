@@ -1,0 +1,971 @@
+{
+  "https://web.archive.org/web/20110207095302id_/http://round-trip-travel.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "126179",
+        "date": "Mon, 07 Feb 2011 09:50:01 GMT",
+        "etag": "\"16821-1ece3-346af580\"",
+        "last-modified": "Thu, 02 Dec 2010 08:28:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095302/index.html"
+  },
+  "https://web.archive.org/web/20110207095312id_/http://round-trip-travel.com/travel01.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "781",
+        "date": "Mon, 07 Feb 2011 09:50:19 GMT",
+        "etag": "\"16824-30d-580afdc0\"",
+        "last-modified": "Fri, 16 Jul 2010 13:39:11 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095312/travel01.html"
+  },
+  "https://web.archive.org/web/20110207095356id_/http://round-trip-travel.com/images/roundtrip-img_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "24907",
+        "date": "Mon, 07 Feb 2011 09:50:56 GMT",
+        "etag": "\"1681b-614b-e3f6a4c0\"",
+        "last-modified": "Thu, 15 Jul 2010 19:12:59 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095356/images/roundtrip-img_01.jpg"
+  },
+  "https://web.archive.org/web/20110207095405id_/http://round-trip-travel.com/images/logo_history_channel.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11109",
+        "date": "Mon, 07 Feb 2011 09:51:05 GMT",
+        "etag": "\"16813-2b65-d5176e80\"",
+        "last-modified": "Fri, 16 Jul 2010 13:02:34 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095405/images/logo_history_channel.jpg"
+  },
+  "https://web.archive.org/web/20110207095452id_/http://round-trip-travel.com/images/guide_bradmans.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12459",
+        "date": "Mon, 07 Feb 2011 09:51:51 GMT",
+        "etag": "\"16814-30ab-bc884fc0\"",
+        "last-modified": "Fri, 16 Jul 2010 11:44:07 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095452/images/guide_bradmans.jpg"
+  },
+  "https://web.archive.org/web/20110207095535id_/http://round-trip-travel.com/images/logo_yahoo.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7855",
+        "date": "Mon, 07 Feb 2011 09:52:34 GMT",
+        "etag": "\"1681a-1eaf-7b54c0\"",
+        "last-modified": "Fri, 16 Jul 2010 12:03:07 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095535/images/logo_yahoo.jpg"
+  },
+  "https://web.archive.org/web/20110207095543id_/http://round-trip-travel.com/images/roundtrip-img_02.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "25392",
+        "date": "Mon, 07 Feb 2011 09:52:43 GMT",
+        "etag": "\"1680f-6330-e3f6a4c0\"",
+        "last-modified": "Thu, 15 Jul 2010 19:12:59 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095543/images/roundtrip-img_02.jpg"
+  },
+  "https://web.archive.org/web/20110207095552id_/http://round-trip-travel.com/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2538",
+        "date": "Mon, 07 Feb 2011 09:52:51 GMT",
+        "etag": "\"16823-9ea-32e8c400\"",
+        "last-modified": "Fri, 16 Jul 2010 13:28:48 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095552/style.css"
+  },
+  "https://web.archive.org/web/20110207095600id_/http://round-trip-travel.com/images/guide_insiders.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "22718",
+        "date": "Mon, 07 Feb 2011 09:52:59 GMT",
+        "etag": "\"16810-58be-c2f842c0\"",
+        "last-modified": "Fri, 16 Jul 2010 11:45:55 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095600/images/guide_insiders.jpg"
+  },
+  "https://web.archive.org/web/20110207095609id_/http://round-trip-travel.com/favicon.ico": {
+    "path": "round-trip-travel.com/20110207095609/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Mon, 07 Feb 2011 09:53:08 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207095617id_/http://round-trip-travel.com/images/guide_timeout.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "19107",
+        "date": "Mon, 07 Feb 2011 09:53:16 GMT",
+        "etag": "\"1681d-4aa3-c4d14880\"",
+        "last-modified": "Fri, 16 Jul 2010 11:46:26 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095617/images/guide_timeout.jpg"
+  },
+  "https://web.archive.org/web/20110207095626id_/http://round-trip-travel.com/images/logo_frommer.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10325",
+        "date": "Mon, 07 Feb 2011 09:53:25 GMT",
+        "etag": "\"16811-2855-54008c0\"",
+        "last-modified": "Fri, 16 Jul 2010 12:04:27 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095626/images/logo_frommer.jpg"
+  },
+  "https://web.archive.org/web/20110207095634id_/http://round-trip-travel.com/images/logo_travel_channel.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10637",
+        "date": "Mon, 07 Feb 2011 09:53:33 GMT",
+        "etag": "\"1680d-298d-fe5603c0\"",
+        "last-modified": "Fri, 16 Jul 2010 12:02:31 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095634/images/logo_travel_channel.jpg"
+  },
+  "https://web.archive.org/web/20110207095643id_/http://round-trip-travel.com/images/logo_roughguides.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11527",
+        "date": "Mon, 07 Feb 2011 09:53:42 GMT",
+        "etag": "\"16819-2d07-fbc5e300\"",
+        "last-modified": "Fri, 16 Jul 2010 12:01:48 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095643/images/logo_roughguides.jpg"
+  },
+  "https://web.archive.org/web/20110207095651id_/http://round-trip-travel.com/images/logo_lonely_planet.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8852",
+        "date": "Mon, 07 Feb 2011 09:53:51 GMT",
+        "etag": "\"16812-2294-f9a09200\"",
+        "last-modified": "Fri, 16 Jul 2010 12:01:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095651/images/logo_lonely_planet.jpg"
+  },
+  "https://web.archive.org/web/20110207095700id_/http://round-trip-travel.com/images/logo_fodors.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "25568",
+        "date": "Mon, 07 Feb 2011 09:53:59 GMT",
+        "etag": "\"16816-63e0-c7cc3900\"",
+        "last-modified": "Fri, 16 Jul 2010 11:47:16 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095700/images/logo_fodors.jpg"
+  },
+  "https://web.archive.org/web/20110207095708id_/http://round-trip-travel.com/images/guide_frommers.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "19298",
+        "date": "Mon, 07 Feb 2011 09:54:08 GMT",
+        "etag": "\"16820-4b62-c1a89140\"",
+        "last-modified": "Fri, 16 Jul 2010 11:45:33 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095708/images/guide_frommers.jpg"
+  },
+  "https://web.archive.org/web/20110207095716id_/http://round-trip-travel.com/images/logo_insiders.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "25213",
+        "date": "Mon, 07 Feb 2011 09:54:16 GMT",
+        "etag": "\"16817-627d-d31fe440\"",
+        "last-modified": "Fri, 16 Jul 2010 13:02:01 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095716/images/logo_insiders.jpg"
+  },
+  "https://web.archive.org/web/20110207095732id_/http://round-trip-travel.com/images/logo_go.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16259",
+        "date": "Mon, 07 Feb 2011 09:54:32 GMT",
+        "etag": "\"1681f-3f83-d7b6d180\"",
+        "last-modified": "Fri, 16 Jul 2010 13:03:18 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095732/images/logo_go.jpg"
+  },
+  "https://web.archive.org/web/20110207095742id_/http://round-trip-travel.com/images/logo_wtg.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "19202",
+        "date": "Mon, 07 Feb 2011 09:54:41 GMT",
+        "etag": "\"1680b-4b02-d0eb5100\"",
+        "last-modified": "Fri, 16 Jul 2010 13:01:24 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095742/images/logo_wtg.jpg"
+  },
+  "https://web.archive.org/web/20110207095750id_/http://round-trip-travel.com/images/roundtrip-login-img_03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12982",
+        "date": "Mon, 07 Feb 2011 09:54:50 GMT",
+        "etag": "\"1680e-32b6-e6142fc0\"",
+        "last-modified": "Fri, 16 Jul 2010 13:07:19 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095750/images/roundtrip-login-img_03.jpg"
+  },
+  "https://web.archive.org/web/20110207095759id_/http://round-trip-travel.com/images/roundtrip-img_04.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14068",
+        "date": "Mon, 07 Feb 2011 09:54:58 GMT",
+        "etag": "\"1681c-36f4-e3f6a4c0\"",
+        "last-modified": "Thu, 15 Jul 2010 19:12:59 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095759/images/roundtrip-img_04.jpg"
+  },
+  "https://web.archive.org/web/20110207095808id_/http://round-trip-travel.com/images/roundtrip-img_05.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8821",
+        "date": "Mon, 07 Feb 2011 09:55:07 GMT",
+        "etag": "\"1680a-2275-e3f6a4c0\"",
+        "last-modified": "Thu, 15 Jul 2010 19:12:59 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095808/images/roundtrip-img_05.jpg"
+  },
+  "https://web.archive.org/web/20110207095816id_/http://round-trip-travel.com/images/roundtrip-img_03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7598",
+        "date": "Mon, 07 Feb 2011 09:55:16 GMT",
+        "etag": "\"1681e-1dae-e3f6a4c0\"",
+        "last-modified": "Thu, 15 Jul 2010 19:12:59 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "round-trip-travel.com/20110207095816/images/roundtrip-img_03.jpg"
+  },
+  "https://web.archive.org/web/20111119164552id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20111119164552/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Sat, 19 Nov 2011 16:41:37 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120203111032id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20120203111032/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Fri, 03 Feb 2012 11:04:49 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120216002946id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20120216002946/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Thu, 16 Feb 2012 00:29:44 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120216110637id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20120216110637/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Thu, 16 Feb 2012 11:06:35 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120518165349id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20120518165349/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Fri, 18 May 2012 16:49:45 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120820223513id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20120820223513/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Mon, 20 Aug 2012 22:35:13 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120828145036id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20120828145036/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Tue, 28 Aug 2012 14:50:34 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121230044721id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20121230044721/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 30 Dec 2012 04:47:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130107205342id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20130107205342/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 07 Jan 2013 20:53:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130227103437id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20130227103437/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 27 Feb 2013 10:34:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130506055407id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20130506055407/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 06 May 2013 05:54:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130515134352id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20130515134352/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 15 May 2013 13:43:51 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130614233726id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20130614233726/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 14 Jun 2013 23:37:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130614233730id_/http://round-trip-travel.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 14 Jun 2013 23:37:29 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "round-trip-travel.com/20130614233730/index.html"
+  },
+  "https://web.archive.org/web/20130701235501id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20130701235501/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 01 Jul 2013 23:55:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130815004301id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20130815004301/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 15 Aug 2013 00:43:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130821013426id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20130821013426/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 21 Aug 2013 01:34:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130828130856id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20130828130856/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 28 Aug 2013 13:08:55 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130902230321id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20130902230321/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 02 Sep 2013 23:03:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131010090215id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20131010090215/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 10 Oct 2013 09:02:14 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131020103918id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20131020103918/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 20 Oct 2013 10:39:17 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023130336id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20131023130336/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 23 Oct 2013 13:03:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023130339id_/http://round-trip-travel.com/images/logo_fodors.jpg": {
+    "path": "round-trip-travel.com/20131023130339/images/logo_fodors.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "220",
+        "date": "Wed, 23 Oct 2013 13:03:39 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023130425id_/http://round-trip-travel.com/images/logo_insiders.jpg": {
+    "path": "round-trip-travel.com/20131023130425/images/logo_insiders.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "222",
+        "date": "Wed, 23 Oct 2013 13:04:24 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023130558id_/http://round-trip-travel.com/robots.txt": {
+    "path": "round-trip-travel.com/20131023130558/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 23 Oct 2013 13:05:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023130601id_/http://round-trip-travel.com/travel02.php": {
+    "path": "round-trip-travel.com/20131023130601/travel02.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "210",
+        "date": "Wed, 23 Oct 2013 13:06:01 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023131931id_/http://round-trip-travel.com/travel05.php": {
+    "path": "round-trip-travel.com/20131023131931/travel05.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "210",
+        "date": "Wed, 23 Oct 2013 13:19:30 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023140731id_/http://round-trip-travel.com/images/guide_insiders.jpg": {
+    "path": "round-trip-travel.com/20131023140731/images/guide_insiders.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "223",
+        "date": "Wed, 23 Oct 2013 14:07:31 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023150300id_/http://round-trip-travel.com/images/roundtrip-img_02.jpg": {
+    "path": "round-trip-travel.com/20131023150300/images/roundtrip-img_02.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "225",
+        "date": "Wed, 23 Oct 2013 15:03:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023160318id_/http://round-trip-travel.com/images/logo_wtg.jpg": {
+    "path": "round-trip-travel.com/20131023160318/images/logo_wtg.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "217",
+        "date": "Wed, 23 Oct 2013 16:03:17 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023172012id_/http://round-trip-travel.com/images/guide_timeout.jpg": {
+    "path": "round-trip-travel.com/20131023172012/images/guide_timeout.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "222",
+        "date": "Wed, 23 Oct 2013 17:20:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023173745id_/http://round-trip-travel.com/travel03.php": {
+    "path": "round-trip-travel.com/20131023173745/travel03.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "210",
+        "date": "Wed, 23 Oct 2013 17:37:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023184052id_/http://round-trip-travel.com/images/logo_lonely_planet.jpg": {
+    "path": "round-trip-travel.com/20131023184052/images/logo_lonely_planet.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "227",
+        "date": "Wed, 23 Oct 2013 18:40:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023193258id_/http://round-trip-travel.com/style.css": {
+    "path": "round-trip-travel.com/20131023193258/style.css",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "207",
+        "date": "Wed, 23 Oct 2013 19:32:58 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023201856id_/http://round-trip-travel.com/travel11.php": {
+    "path": "round-trip-travel.com/20131023201856/travel11.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "210",
+        "date": "Wed, 23 Oct 2013 20:18:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023202646id_/http://round-trip-travel.com/favicon.ico": {
+    "path": "round-trip-travel.com/20131023202646/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "209",
+        "date": "Wed, 23 Oct 2013 20:26:46 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023202809id_/http://round-trip-travel.com/images/guide_frommers.jpg": {
+    "path": "round-trip-travel.com/20131023202809/images/guide_frommers.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "223",
+        "date": "Wed, 23 Oct 2013 20:28:08 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023204059id_/http://round-trip-travel.com/images/logo_go.jpg": {
+    "path": "round-trip-travel.com/20131023204059/images/logo_go.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "216",
+        "date": "Wed, 23 Oct 2013 20:40:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023204706id_/http://round-trip-travel.com/images/logo_history_channel.jpg": {
+    "path": "round-trip-travel.com/20131023204706/images/logo_history_channel.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "229",
+        "date": "Wed, 23 Oct 2013 20:47:05 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023212225id_/http://round-trip-travel.com/images/logo_yahoo.jpg": {
+    "path": "round-trip-travel.com/20131023212225/images/logo_yahoo.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "219",
+        "date": "Wed, 23 Oct 2013 21:22:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131023220226id_/http://round-trip-travel.com/travel07.php": {
+    "path": "round-trip-travel.com/20131023220226/travel07.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "210",
+        "date": "Wed, 23 Oct 2013 22:02:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131024004110id_/http://round-trip-travel.com/travel10.php": {
+    "path": "round-trip-travel.com/20131024004110/travel10.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "210",
+        "date": "Thu, 24 Oct 2013 00:41:09 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131024004901id_/http://round-trip-travel.com/images/logo_roughguides.jpg": {
+    "path": "round-trip-travel.com/20131024004901/images/logo_roughguides.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "225",
+        "date": "Thu, 24 Oct 2013 00:49:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131024010700id_/http://round-trip-travel.com/images/roundtrip-img_01.jpg": {
+    "path": "round-trip-travel.com/20131024010700/images/roundtrip-img_01.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "225",
+        "date": "Thu, 24 Oct 2013 01:06:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131024012717id_/http://round-trip-travel.com/images/guide_bradmans.jpg": {
+    "path": "round-trip-travel.com/20131024012717/images/guide_bradmans.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "223",
+        "date": "Thu, 24 Oct 2013 01:27:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131024015557id_/http://round-trip-travel.com/images/logo_frommer.jpg": {
+    "path": "round-trip-travel.com/20131024015557/images/logo_frommer.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "221",
+        "date": "Thu, 24 Oct 2013 01:55:55 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131024020637id_/http://round-trip-travel.com/images/logo_travel_channel.jpg": {
+    "path": "round-trip-travel.com/20131024020637/images/logo_travel_channel.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "228",
+        "date": "Thu, 24 Oct 2013 02:06:37 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131024021508id_/http://round-trip-travel.com/travel06.php": {
+    "path": "round-trip-travel.com/20131024021508/travel06.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "210",
+        "date": "Thu, 24 Oct 2013 02:15:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131024025031id_/http://round-trip-travel.com/travel01.php": {
+    "path": "round-trip-travel.com/20131024025031/travel01.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "210",
+        "date": "Thu, 24 Oct 2013 02:50:30 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

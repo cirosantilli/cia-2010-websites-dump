@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20111023123138id_/http://www.continental-business-news.com/robots.txt": {
+    "path": "www.continental-business-news.com/20111023123138/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 23 Oct 2011 12:31:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120419072250id_/http://www.continental-business-news.com/robots.txt": {
+    "path": "www.continental-business-news.com/20120419072250/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 19 Apr 2012 07:22:49 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

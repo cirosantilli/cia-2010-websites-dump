@@ -1,0 +1,835 @@
+{
+  "https://web.archive.org/web/20110201212908id_/http://technologyreviewsonline.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "13593",
+        "date": "Tue, 01 Feb 2011 21:29:09 GMT",
+        "etag": "\"83cc-3519-1abc5580\"",
+        "last-modified": "Thu, 19 Aug 2010 15:47:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201212908/index.html"
+  },
+  "https://web.archive.org/web/20110201212949id_/http://technologyreviewsonline.com/images/ecdl.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9100",
+        "date": "Tue, 01 Feb 2011 21:29:50 GMT",
+        "etag": "\"18662-238c-e20cb140\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201212949/images/ecdl.jpg"
+  },
+  "https://web.archive.org/web/20110201212959id_/http://technologyreviewsonline.com/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5832",
+        "date": "Tue, 01 Feb 2011 21:30:01 GMT",
+        "etag": "\"8c7a-16c8-23981500\"",
+        "last-modified": "Tue, 07 Apr 2009 12:27:32 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201212959/style.css"
+  },
+  "https://web.archive.org/web/20110201213042id_/http://technologyreviewsonline.com/images/index_08.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3375",
+        "date": "Tue, 01 Feb 2011 21:30:42 GMT",
+        "etag": "\"18670-d2f-e22b35c0\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213042/images/index_08.jpg"
+  },
+  "https://web.archive.org/web/20110201213052id_/http://technologyreviewsonline.com/images/index_10.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8177",
+        "date": "Tue, 01 Feb 2011 21:30:52 GMT",
+        "etag": "\"18671-1ff1-e22b35c0\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213052/images/index_10.jpg"
+  },
+  "https://web.archive.org/web/20110201213103id_/http://technologyreviewsonline.com/favicon.ico": {
+    "path": "technologyreviewsonline.com/20110201213103/favicon.ico",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "288",
+        "date": "Tue, 01 Feb 2011 21:31:03 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201213114id_/http://technologyreviewsonline.com/images/i-phone.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11622",
+        "date": "Tue, 01 Feb 2011 21:31:14 GMT",
+        "etag": "\"18668-2d66-e21bf380\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213114/images/i-phone.jpg"
+  },
+  "https://web.archive.org/web/20110201213124id_/http://technologyreviewsonline.com/images/index_02.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8133",
+        "date": "Tue, 01 Feb 2011 21:31:24 GMT",
+        "etag": "\"1866a-1fc5-e21bf380\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213124/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20110201213134id_/http://technologyreviewsonline.com/images/index_14.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3389",
+        "date": "Tue, 01 Feb 2011 21:31:34 GMT",
+        "etag": "\"18675-d3d-e22b35c0\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213134/images/index_14.jpg"
+  },
+  "https://web.archive.org/web/20110201213144id_/http://technologyreviewsonline.com/images/future_cars.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12266",
+        "date": "Tue, 01 Feb 2011 21:31:45 GMT",
+        "etag": "\"18666-2fea-e21bf380\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213144/images/future_cars.jpg"
+  },
+  "https://web.archive.org/web/20110201213158id_/http://technologyreviewsonline.com/images/index_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5548",
+        "date": "Tue, 01 Feb 2011 21:31:58 GMT",
+        "etag": "\"18669-15ac-e21bf380\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213158/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20110201213208id_/http://technologyreviewsonline.com/images/forum.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6066",
+        "date": "Tue, 01 Feb 2011 21:32:09 GMT",
+        "etag": "\"18665-17b2-e20cb140\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213208/images/forum.jpg"
+  },
+  "https://web.archive.org/web/20110201213220id_/http://technologyreviewsonline.com/images/index_22.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2239",
+        "date": "Tue, 01 Feb 2011 21:32:21 GMT",
+        "etag": "\"1867b-8bf-e23a7800\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213220/images/index_22.jpg"
+  },
+  "https://web.archive.org/web/20110201213231id_/http://technologyreviewsonline.com/images/index_03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8989",
+        "date": "Tue, 01 Feb 2011 21:32:32 GMT",
+        "etag": "\"1866b-231d-e21bf380\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213231/images/index_03.jpg"
+  },
+  "https://web.archive.org/web/20110201213243id_/http://technologyreviewsonline.com/images/sepbitop.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7658",
+        "date": "Tue, 01 Feb 2011 21:32:44 GMT",
+        "etag": "\"18682-1dea-e23a7800\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213243/images/sepbitop.jpg"
+  },
+  "https://web.archive.org/web/20110201213254id_/http://technologyreviewsonline.com/images/index_16.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16673",
+        "date": "Tue, 01 Feb 2011 21:32:55 GMT",
+        "etag": "\"18677-4121-e22b35c0\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213254/images/index_16.jpg"
+  },
+  "https://web.archive.org/web/20110201213308id_/http://technologyreviewsonline.com/images/intracom.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14834",
+        "date": "Tue, 01 Feb 2011 21:33:09 GMT",
+        "etag": "\"1867c-39f2-e23a7800\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213308/images/intracom.jpg"
+  },
+  "https://web.archive.org/web/20110201213322id_/http://technologyreviewsonline.com/images/medical.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11878",
+        "date": "Tue, 01 Feb 2011 21:33:22 GMT",
+        "etag": "\"1867e-2e66-e23a7800\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213322/images/medical.jpg"
+  },
+  "https://web.archive.org/web/20110201213333id_/http://technologyreviewsonline.com/images/epr.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6310",
+        "date": "Tue, 01 Feb 2011 21:33:33 GMT",
+        "etag": "\"18664-18a6-e20cb140\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213333/images/epr.jpg"
+  },
+  "https://web.archive.org/web/20110201213344id_/http://technologyreviewsonline.com/images/index_11.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6878",
+        "date": "Tue, 01 Feb 2011 21:33:44 GMT",
+        "etag": "\"18672-1ade-e22b35c0\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213344/images/index_11.jpg"
+  },
+  "https://web.archive.org/web/20110201213356id_/http://technologyreviewsonline.com/images/index_07.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5846",
+        "date": "Tue, 01 Feb 2011 21:33:56 GMT",
+        "etag": "\"1866f-16d6-e22b35c0\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213356/images/index_07.jpg"
+  },
+  "https://web.archive.org/web/20110201213407id_/http://technologyreviewsonline.com/images/index_06.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6503",
+        "date": "Tue, 01 Feb 2011 21:34:08 GMT",
+        "etag": "\"1866e-1967-e22b35c0\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213407/images/index_06.jpg"
+  },
+  "https://web.archive.org/web/20110201213413id_/http://technologyreviewsonline.com/news.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6561",
+        "date": "Tue, 01 Feb 2011 21:34:14 GMT",
+        "etag": "\"8c7c-19a1-1aea1c40\"",
+        "last-modified": "Thu, 19 Aug 2010 15:47:53 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213413/news.html"
+  },
+  "https://web.archive.org/web/20110201213423id_/http://technologyreviewsonline.com/images/index_05.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9312",
+        "date": "Tue, 01 Feb 2011 21:34:23 GMT",
+        "etag": "\"1866d-2460-e21bf380\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213423/images/index_05.jpg"
+  },
+  "https://web.archive.org/web/20110201213434id_/http://technologyreviewsonline.com/images/sepbitop2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6994",
+        "date": "Tue, 01 Feb 2011 21:34:35 GMT",
+        "etag": "\"18683-1b52-e23a7800\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213434/images/sepbitop2.jpg"
+  },
+  "https://web.archive.org/web/20110201213445id_/http://technologyreviewsonline.com/images/crmf.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7776",
+        "date": "Tue, 01 Feb 2011 21:34:45 GMT",
+        "etag": "\"18660-1e60-e20cb140\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213445/images/crmf.jpg"
+  },
+  "https://web.archive.org/web/20110201213455id_/http://technologyreviewsonline.com/images/energy.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12050",
+        "date": "Tue, 01 Feb 2011 21:34:56 GMT",
+        "etag": "\"18663-2f12-e20cb140\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213455/images/energy.jpg"
+  },
+  "https://web.archive.org/web/20110201213512id_/http://technologyreviewsonline.com/images/index_19.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "27037",
+        "date": "Tue, 01 Feb 2011 21:35:12 GMT",
+        "etag": "\"1867a-699d-e23a7800\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213512/images/index_19.jpg"
+  },
+  "https://web.archive.org/web/20110201213525id_/http://technologyreviewsonline.com/images/index_15.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14881",
+        "date": "Tue, 01 Feb 2011 21:35:25 GMT",
+        "etag": "\"18676-3a21-e22b35c0\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213525/images/index_15.jpg"
+  },
+  "https://web.archive.org/web/20110201213539id_/http://technologyreviewsonline.com/images/cameras.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11070",
+        "date": "Tue, 01 Feb 2011 21:35:40 GMT",
+        "etag": "\"1865f-2b3e-e20cb140\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213539/images/cameras.jpg"
+  },
+  "https://web.archive.org/web/20110201213551id_/http://technologyreviewsonline.com/images/index_17.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7095",
+        "date": "Tue, 01 Feb 2011 21:35:52 GMT",
+        "etag": "\"18678-1bb7-e22b35c0\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213551/images/index_17.jpg"
+  },
+  "https://web.archive.org/web/20110201213608id_/http://technologyreviewsonline.com/images/index_04.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8774",
+        "date": "Tue, 01 Feb 2011 21:36:08 GMT",
+        "etag": "\"1866c-2246-e21bf380\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213608/images/index_04.jpg"
+  },
+  "https://web.archive.org/web/20110201213620id_/http://technologyreviewsonline.com/images/date.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15452",
+        "date": "Tue, 01 Feb 2011 21:36:21 GMT",
+        "etag": "\"18661-3c5c-e20cb140\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213620/images/date.jpg"
+  },
+  "https://web.archive.org/web/20110201213629id_/http://technologyreviewsonline.com/images/rss-feed.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "879",
+        "date": "Tue, 01 Feb 2011 21:36:30 GMT",
+        "etag": "\"18681-36f-e23a7800\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213629/images/rss-feed.jpg"
+  },
+  "https://web.archive.org/web/20110201213639id_/http://technologyreviewsonline.com/images/index_12.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5854",
+        "date": "Tue, 01 Feb 2011 21:36:39 GMT",
+        "etag": "\"18673-16de-e22b35c0\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213639/images/index_12.jpg"
+  },
+  "https://web.archive.org/web/20110201213650id_/http://technologyreviewsonline.com/images/index_13.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3467",
+        "date": "Tue, 01 Feb 2011 21:36:50 GMT",
+        "etag": "\"18674-d8b-e22b35c0\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213650/images/index_13.jpg"
+  },
+  "https://web.archive.org/web/20110201213700id_/http://technologyreviewsonline.com/images/index_18.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16190",
+        "date": "Tue, 01 Feb 2011 21:37:01 GMT",
+        "etag": "\"18679-3f3e-e22b35c0\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213700/images/index_18.jpg"
+  },
+  "https://web.archive.org/web/20110201213713id_/http://technologyreviewsonline.com/images/bkg.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6703",
+        "date": "Tue, 01 Feb 2011 21:37:13 GMT",
+        "etag": "\"1865e-1a2f-e1fd6f00\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:32 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213713/images/bkg.jpg"
+  },
+  "https://web.archive.org/web/20110201213723id_/http://technologyreviewsonline.com/images/over_btms.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "341",
+        "date": "Tue, 01 Feb 2011 21:37:23 GMT",
+        "etag": "\"18680-155-e23a7800\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213723/images/over_btms.gif"
+  },
+  "https://web.archive.org/web/20110201213733id_/http://technologyreviewsonline.com/images/navegation.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "40207",
+        "date": "Tue, 01 Feb 2011 21:37:33 GMT",
+        "etag": "\"1867f-9d0f-e23a7800\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213733/images/navegation.jpg"
+  },
+  "https://web.archive.org/web/20110201213743id_/http://technologyreviewsonline.com/images/main_content.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11857",
+        "date": "Tue, 01 Feb 2011 21:37:44 GMT",
+        "etag": "\"1867d-2e51-e23a7800\"",
+        "last-modified": "Mon, 06 Apr 2009 12:17:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologyreviewsonline.com/20110201213743/images/main_content.jpg"
+  },
+  "https://web.archive.org/web/20120918060940id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20120918060940/robots.txt",
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic",
+    "http": {
+      "status": 301,
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "185",
+        "date": "Tue, 18 Sep 2012 06:09:40 GMT",
+        "server": "nginx/1.0.14"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120918222214id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20120918222214/robots.txt",
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic",
+    "http": {
+      "status": 301,
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "185",
+        "date": "Tue, 18 Sep 2012 22:22:14 GMT",
+        "server": "nginx/1.0.14"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121020164147id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20121020164147/robots.txt",
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic",
+    "http": {
+      "status": 301,
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "185",
+        "date": "Sat, 20 Oct 2012 16:41:47 GMT",
+        "server": "nginx/1.0.14"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121027123624id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20121027123624/robots.txt",
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic",
+    "http": {
+      "status": 301,
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "185",
+        "date": "Sat, 27 Oct 2012 12:36:24 GMT",
+        "server": "nginx/1.0.14"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121118173653id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20121118173653/robots.txt",
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic",
+    "http": {
+      "status": 301,
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "185",
+        "date": "Sun, 18 Nov 2012 17:36:53 GMT",
+        "server": "nginx/1.0.14"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121231012829id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20121231012829/robots.txt",
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic",
+    "http": {
+      "status": 301,
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "185",
+        "date": "Mon, 31 Dec 2012 01:28:29 GMT",
+        "server": "nginx/1.0.14"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130123025545id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130123025545/robots.txt",
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic",
+    "http": {
+      "status": 301,
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "185",
+        "date": "Wed, 23 Jan 2013 02:55:45 GMT",
+        "server": "nginx/1.0.14"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130221011120id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130221011120/robots.txt",
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic",
+    "http": {
+      "status": 301,
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "185",
+        "date": "Thu, 21 Feb 2013 01:11:20 GMT",
+        "server": "nginx/1.0.14"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130226024811id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130226024811/robots.txt",
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic",
+    "http": {
+      "status": 301,
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "185",
+        "date": "Tue, 26 Feb 2013 02:48:11 GMT",
+        "server": "nginx/1.0.14"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130309172345id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130309172345/robots.txt",
+    "content_type": "text/html",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=DirectTraffic",
+    "http": {
+      "status": 301,
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "185",
+        "date": "Sat, 09 Mar 2013 17:23:45 GMT",
+        "server": "nginx/1.0.14"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130518100034id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130518100034/robots.txt",
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "0",
+        "date": "Sat, 18 May 2013 10:00:33 GMT",
+        "server": "Apache/2.2.15 (CentOS)",
+        "x-powered-by": "PHP/5.3.16"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130720193822id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130720193822/robots.txt",
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "0",
+        "date": "Sat, 20 Jul 2013 19:38:22 GMT",
+        "server": "Apache/2.2.15 (CentOS)",
+        "x-powered-by": "PHP/5.3.16"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130720193826id_/http://technologyreviewsonline.com/": {
+    "path": "technologyreviewsonline.com/20130720193826/index.html",
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "0",
+        "date": "Sat, 20 Jul 2013 19:38:26 GMT",
+        "server": "Apache/2.2.15 (CentOS)",
+        "x-powered-by": "PHP/5.3.16"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130721230248id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130721230248/robots.txt",
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "0",
+        "date": "Sun, 21 Jul 2013 23:02:48 GMT",
+        "server": "Apache/2.2.15 (CentOS)",
+        "x-powered-by": "PHP/5.3.16"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130727193141id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130727193141/robots.txt",
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "0",
+        "date": "Sat, 27 Jul 2013 19:31:41 GMT",
+        "server": "Apache/2.2.15 (CentOS)",
+        "x-powered-by": "PHP/5.3.16"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130910205301id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20130910205301/robots.txt",
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "0",
+        "date": "Tue, 10 Sep 2013 20:53:01 GMT",
+        "server": "Apache/2.2.15 (CentOS)",
+        "x-powered-by": "PHP/5.3.16"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131209060002id_/http://technologyreviewsonline.com/robots.txt": {
+    "path": "technologyreviewsonline.com/20131209060002/robots.txt",
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "0",
+        "date": "Mon, 09 Dec 2013 06:00:02 GMT",
+        "server": "Apache/2.2.15 (CentOS)",
+        "x-powered-by": "PHP/5.3.16"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131209060005id_/http://technologyreviewsonline.com/favicon.ico": {
+    "path": "technologyreviewsonline.com/20131209060005/favicon.ico",
+    "content_type": "text/html; charset=UTF-8",
+    "location": "http://www.directdomains.com/profile/technologyreviewsonline.com/?utm_source=DirectDomains&utm_medium=technologyreviewsonline.com&utm_campaign=directdomains_PRI&traffic_id=DirectDomains&traffic_type=DirectDomains",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "0",
+        "date": "Mon, 09 Dec 2013 06:00:05 GMT",
+        "server": "Apache/2.2.15 (CentOS)",
+        "x-powered-by": "PHP/5.3.16"
+      }
+    }
+  }
+}

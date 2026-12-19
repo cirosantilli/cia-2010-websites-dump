@@ -1,0 +1,629 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=exer-fitness.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20100513074719id_/http://exer-fitness.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "47179",
+        "date": "Thu, 13 May 2010 07:47:29 GMT",
+        "etag": "W/\"47179-1271736505000\"",
+        "last-modified": "Tue, 20 Apr 2010 04:08:25 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20100513074719/index.html"
+  },
+  "https://web.archive.org/web/20100613213126id_/http://exer-fitness.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "47179",
+        "date": "Sun, 13 Jun 2010 21:31:38 GMT",
+        "etag": "W/\"47179-1271736505000\"",
+        "last-modified": "Tue, 20 Apr 2010 04:08:25 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20100613213126/index.html"
+  },
+  "https://web.archive.org/web/20100712192904id_/http://exer-fitness.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "47179",
+        "date": "Mon, 12 Jul 2010 19:28:17 GMT",
+        "etag": "W/\"47179-1271736505000\"",
+        "last-modified": "Tue, 20 Apr 2010 04:08:25 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20100712192904/index.html"
+  },
+  "https://web.archive.org/web/20100714015837id_/http://exer-fitness.com/fitnessfeed01.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2617",
+        "date": "Wed, 14 Jul 2010 01:57:51 GMT",
+        "etag": "W/\"2617-1260290041000\"",
+        "last-modified": "Tue, 08 Dec 2009 16:34:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20100714015837/fitnessfeed01.html"
+  },
+  "https://web.archive.org/web/20100714133628id_/http://exer-fitness.com/fitnessfeed02.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3058",
+        "date": "Wed, 14 Jul 2010 13:35:42 GMT",
+        "etag": "W/\"3058-1260290029000\"",
+        "last-modified": "Tue, 08 Dec 2009 16:33:49 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20100714133628/fitnessfeed02.html"
+  },
+  "https://web.archive.org/web/20100714133635id_/http://exer-fitness.com/fitnessfeed03.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3357",
+        "date": "Wed, 14 Jul 2010 13:35:49 GMT",
+        "etag": "W/\"3357-1260290020000\"",
+        "last-modified": "Tue, 08 Dec 2009 16:33:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20100714133635/fitnessfeed03.html"
+  },
+  "https://web.archive.org/web/20100714133726id_/http://exer-fitness.com/fitnessfeed04.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2505",
+        "date": "Wed, 14 Jul 2010 13:36:39 GMT",
+        "etag": "W/\"2505-1260290019000\"",
+        "last-modified": "Tue, 08 Dec 2009 16:33:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20100714133726/fitnessfeed04.html"
+  },
+  "https://web.archive.org/web/20110202021020id_/http://exer-fitness.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "46206",
+        "date": "Wed, 02 Feb 2011 02:09:48 GMT",
+        "etag": "W/\"46206-1291660106000\"",
+        "last-modified": "Mon, 06 Dec 2010 18:28:26 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021020/index.html"
+  },
+  "https://web.archive.org/web/20110202021103id_/http://exer-fitness.com/images/exar-img_04.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2478",
+        "date": "Wed, 02 Feb 2011 02:10:31 GMT",
+        "etag": "W/\"2478-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021103/images/exar-img_04.jpg"
+  },
+  "https://web.archive.org/web/20110202021112id_/http://exer-fitness.com/images/exar-img_09.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4320",
+        "date": "Wed, 02 Feb 2011 02:10:39 GMT",
+        "etag": "W/\"4320-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021112/images/exar-img_09.jpg"
+  },
+  "https://web.archive.org/web/20110202021115id_/http://exer-fitness.com/images/exar-img_16.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7999",
+        "date": "Wed, 02 Feb 2011 02:10:43 GMT",
+        "etag": "W/\"7999-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021115/images/exar-img_16.jpg"
+  },
+  "https://web.archive.org/web/20110202021125id_/http://exer-fitness.com/images/exar-img_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2831",
+        "date": "Wed, 02 Feb 2011 02:10:52 GMT",
+        "etag": "W/\"2831-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021125/images/exar-img_03.jpg"
+  },
+  "https://web.archive.org/web/20110202021128id_/http://exer-fitness.com/images/exar-img_07.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4376",
+        "date": "Wed, 02 Feb 2011 02:10:56 GMT",
+        "etag": "W/\"4376-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021128/images/exar-img_07.jpg"
+  },
+  "https://web.archive.org/web/20110202021138id_/http://exer-fitness.com/images/exar-img_13.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4937",
+        "date": "Wed, 02 Feb 2011 02:11:05 GMT",
+        "etag": "W/\"4937-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021138/images/exar-img_13.jpg"
+  },
+  "https://web.archive.org/web/20110202021148id_/http://exer-fitness.com/images/exar-img_15.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6474",
+        "date": "Wed, 02 Feb 2011 02:11:16 GMT",
+        "etag": "W/\"6474-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021148/images/exar-img_15.jpg"
+  },
+  "https://web.archive.org/web/20110202021157id_/http://exer-fitness.com/images/exar-img_10.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8089",
+        "date": "Wed, 02 Feb 2011 02:11:25 GMT",
+        "etag": "W/\"8089-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021157/images/exar-img_10.jpg"
+  },
+  "https://web.archive.org/web/20110202021207id_/http://exer-fitness.com/images/exar-img_08.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4603",
+        "date": "Wed, 02 Feb 2011 02:11:34 GMT",
+        "etag": "W/\"4603-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021207/images/exar-img_08.jpg"
+  },
+  "https://web.archive.org/web/20110202021217id_/http://exer-fitness.com/images/exar-img_21.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5225",
+        "date": "Wed, 02 Feb 2011 02:11:45 GMT",
+        "etag": "W/\"5225-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021217/images/exar-img_21.jpg"
+  },
+  "https://web.archive.org/web/20110202021226id_/http://exer-fitness.com/images/exar-img_05.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6443",
+        "date": "Wed, 02 Feb 2011 02:11:54 GMT",
+        "etag": "W/\"6443-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021226/images/exar-img_05.jpg"
+  },
+  "https://web.archive.org/web/20110202021230id_/http://exer-fitness.com/fitnessfeed01.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2545",
+        "date": "Wed, 02 Feb 2011 02:12:03 GMT",
+        "etag": "W/\"2545-1281375642000\"",
+        "last-modified": "Mon, 09 Aug 2010 17:40:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021230/fitnessfeed01.html"
+  },
+  "https://web.archive.org/web/20110202021310id_/http://exer-fitness.com/images/exar-img_17.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8167",
+        "date": "Wed, 02 Feb 2011 02:12:37 GMT",
+        "etag": "W/\"8167-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021310/images/exar-img_17.jpg"
+  },
+  "https://web.archive.org/web/20110202021320id_/http://exer-fitness.com/style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4368",
+        "date": "Wed, 02 Feb 2011 02:12:48 GMT",
+        "etag": "W/\"4368-1260291482000\"",
+        "last-modified": "Tue, 08 Dec 2009 16:58:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021320/style.css"
+  },
+  "https://web.archive.org/web/20110202021329id_/http://exer-fitness.com/workout.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "329685",
+        "date": "Wed, 02 Feb 2011 02:12:57 GMT",
+        "etag": "W/\"329685-1260806374000\"",
+        "last-modified": "Mon, 14 Dec 2009 15:59:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021329/workout.jar"
+  },
+  "https://web.archive.org/web/20110202021410id_/http://exer-fitness.com/images/exar-img_14.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4946",
+        "date": "Wed, 02 Feb 2011 02:13:37 GMT",
+        "etag": "W/\"4946-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021410/images/exar-img_14.jpg"
+  },
+  "https://web.archive.org/web/20110202021423id_/http://exer-fitness.com/images/exar-img_11.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8161",
+        "date": "Wed, 02 Feb 2011 02:13:50 GMT",
+        "etag": "W/\"8161-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021423/images/exar-img_11.jpg"
+  },
+  "https://web.archive.org/web/20110202021432id_/http://exer-fitness.com/images/exar-img_06.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5145",
+        "date": "Wed, 02 Feb 2011 02:14:00 GMT",
+        "etag": "W/\"5145-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021432/images/exar-img_06.jpg"
+  },
+  "https://web.archive.org/web/20110202021442id_/http://exer-fitness.com/images/exar-img_19.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8035",
+        "date": "Wed, 02 Feb 2011 02:14:10 GMT",
+        "etag": "W/\"8035-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021442/images/exar-img_19.jpg"
+  },
+  "https://web.archive.org/web/20110202021453id_/http://exer-fitness.com/images/exar-img_12.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8081",
+        "date": "Wed, 02 Feb 2011 02:14:20 GMT",
+        "etag": "W/\"8081-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021453/images/exar-img_12.jpg"
+  },
+  "https://web.archive.org/web/20110202021539id_/http://exer-fitness.com/images/gymticket.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6756",
+        "date": "Wed, 02 Feb 2011 02:15:06 GMT",
+        "etag": "W/\"6756-1260287151000\"",
+        "last-modified": "Tue, 08 Dec 2009 15:45:51 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021539/images/gymticket.jpg"
+  },
+  "https://web.archive.org/web/20110202021548id_/http://exer-fitness.com/images/hers_logo.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "14418",
+        "date": "Wed, 02 Feb 2011 02:15:16 GMT",
+        "etag": "W/\"14418-1260287063000\"",
+        "last-modified": "Tue, 08 Dec 2009 15:44:23 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021548/images/hers_logo.jpg"
+  },
+  "https://web.archive.org/web/20110202021559id_/http://exer-fitness.com/images/health-clubs_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5728",
+        "date": "Wed, 02 Feb 2011 02:15:27 GMT",
+        "etag": "W/\"5728-1260287090000\"",
+        "last-modified": "Tue, 08 Dec 2009 15:44:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021559/images/health-clubs_01.jpg"
+  },
+  "https://web.archive.org/web/20110202021609id_/http://exer-fitness.com/images/a1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "13581",
+        "date": "Wed, 02 Feb 2011 02:15:37 GMT",
+        "etag": "W/\"13581-1260287289000\"",
+        "last-modified": "Tue, 08 Dec 2009 15:48:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021609/images/a1.jpg"
+  },
+  "https://web.archive.org/web/20110202021613id_/http://exer-fitness.com/images/mainbann2.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5095",
+        "date": "Wed, 02 Feb 2011 02:15:41 GMT",
+        "etag": "W/\"5095-1260286883000\"",
+        "last-modified": "Tue, 08 Dec 2009 15:41:23 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021613/images/mainbann2.jpg"
+  },
+  "https://web.archive.org/web/20110202021623id_/http://exer-fitness.com/images/logo.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5103",
+        "date": "Wed, 02 Feb 2011 02:15:51 GMT",
+        "etag": "W/\"5103-1260287014000\"",
+        "last-modified": "Tue, 08 Dec 2009 15:43:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021623/images/logo.jpg"
+  },
+  "https://web.archive.org/web/20110202021633id_/http://exer-fitness.com/images/fitness_logo.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10802",
+        "date": "Wed, 02 Feb 2011 02:16:01 GMT",
+        "etag": "W/\"10802-1260287173000\"",
+        "last-modified": "Tue, 08 Dec 2009 15:46:13 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021633/images/fitness_logo.jpg"
+  },
+  "https://web.archive.org/web/20110202021641id_/http://exer-fitness.com/images/logo2.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8847",
+        "date": "Wed, 02 Feb 2011 02:16:09 GMT",
+        "etag": "W/\"8847-1260287027000\"",
+        "last-modified": "Tue, 08 Dec 2009 15:43:47 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021641/images/logo2.jpg"
+  },
+  "https://web.archive.org/web/20110202021651id_/http://exer-fitness.com/images/big_logo.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8192",
+        "date": "Wed, 02 Feb 2011 02:16:19 GMT",
+        "etag": "W/\"8192-1260287219000\"",
+        "last-modified": "Tue, 08 Dec 2009 15:46:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021651/images/big_logo.jpg"
+  },
+  "https://web.archive.org/web/20110202021701id_/http://exer-fitness.com/images/logo_prevention.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5715",
+        "date": "Wed, 02 Feb 2011 02:16:28 GMT",
+        "etag": "W/\"5715-1260286988000\"",
+        "last-modified": "Tue, 08 Dec 2009 15:43:08 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021701/images/logo_prevention.jpg"
+  },
+  "https://web.archive.org/web/20110202021710id_/http://exer-fitness.com/images/logo-marathon.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8551",
+        "date": "Wed, 02 Feb 2011 02:16:38 GMT",
+        "etag": "W/\"8551-1260286906000\"",
+        "last-modified": "Tue, 08 Dec 2009 15:41:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021710/images/logo-marathon.jpg"
+  },
+  "https://web.archive.org/web/20110202021713id_/http://exer-fitness.com/fitnessnews02.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "895",
+        "date": "Wed, 02 Feb 2011 02:16:41 GMT",
+        "etag": "W/\"895-1260282538000\"",
+        "last-modified": "Tue, 08 Dec 2009 14:28:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021713/fitnessnews02.html"
+  },
+  "https://web.archive.org/web/20110202021722id_/http://exer-fitness.com/images/muscle-surf.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8660",
+        "date": "Wed, 02 Feb 2011 02:16:49 GMT",
+        "etag": "W/\"8660-1260287319000\"",
+        "last-modified": "Tue, 08 Dec 2009 15:48:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021722/images/muscle-surf.jpg"
+  },
+  "https://web.archive.org/web/20110202021733id_/http://exer-fitness.com/images/exar-img_18.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7900",
+        "date": "Wed, 02 Feb 2011 02:17:01 GMT",
+        "etag": "W/\"7900-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021733/images/exar-img_18.jpg"
+  },
+  "https://web.archive.org/web/20110202021737id_/http://exer-fitness.com/images/header.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3209",
+        "date": "Wed, 02 Feb 2011 02:17:05 GMT",
+        "etag": "W/\"3209-1260287132000\"",
+        "last-modified": "Tue, 08 Dec 2009 15:45:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021737/images/header.jpg"
+  },
+  "https://web.archive.org/web/20110202021746id_/http://exer-fitness.com/images/logo-fitness.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9122",
+        "date": "Wed, 02 Feb 2011 02:17:13 GMT",
+        "etag": "W/\"9122-1260286934000\"",
+        "last-modified": "Tue, 08 Dec 2009 15:42:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021746/images/logo-fitness.jpg"
+  },
+  "https://web.archive.org/web/20110202021756id_/http://exer-fitness.com/images/exar-img_22.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5945",
+        "date": "Wed, 02 Feb 2011 02:17:23 GMT",
+        "etag": "W/\"5945-1258040761000\"",
+        "last-modified": "Thu, 12 Nov 2009 15:46:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021756/images/exar-img_22.jpg"
+  },
+  "https://web.archive.org/web/20110202021806id_/http://exer-fitness.com/images/exar-img_20.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4076",
+        "date": "Wed, 02 Feb 2011 02:17:34 GMT",
+        "etag": "W/\"4076-1260288052000\"",
+        "last-modified": "Tue, 08 Dec 2009 16:00:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021806/images/exar-img_20.jpg"
+  },
+  "https://web.archive.org/web/20110202021816id_/http://exer-fitness.com/images/exar-img-bkgd.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "658",
+        "date": "Wed, 02 Feb 2011 02:17:44 GMT",
+        "etag": "W/\"658-1258045505000\"",
+        "last-modified": "Thu, 12 Nov 2009 17:05:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021816/images/exar-img-bkgd.jpg"
+  },
+  "https://web.archive.org/web/20110202021820id_/http://exer-fitness.com/images/redslate_backgroundOVER.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "882",
+        "date": "Wed, 02 Feb 2011 02:17:54 GMT",
+        "etag": "W/\"882-1257867159000\"",
+        "last-modified": "Tue, 10 Nov 2009 15:32:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "exer-fitness.com/20110202021820/images/redslate_backgroundOVER.jpg"
+  }
+}

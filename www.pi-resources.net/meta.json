@@ -1,0 +1,98 @@
+{
+  "https://web.archive.org/web/20070814174427id_/http://www.pi-resources.net/robots.txt": {
+    "path": "www.pi-resources.net/20070814174427/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "client-date": "Tue, 14 Aug 2007 17:44:27 GMT",
+        "client-peer": "212.209.79.51:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Tue, 14 Aug 2007 17:44:27 GMT",
+        "server": "Apache-Coyote/1.1",
+        "title": "Apache Tomcat/5.0.27 - Error report"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20110926125002id_/http://www.pi-resources.net/robots.txt": {
+    "path": "www.pi-resources.net/20110926125002/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Mon, 26 Sep 2011 12:50:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20120202002147id_/http://www.pi-resources.net/robots.txt": {
+    "path": "www.pi-resources.net/20120202002147/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Thu, 02 Feb 2012 00:21:47 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20120514181135id_/http://www.pi-resources.net/robots.txt": {
+    "path": "www.pi-resources.net/20120514181135/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Mon, 14 May 2012 18:11:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20120831191149id_/http://www.pi-resources.net/robots.txt": {
+    "path": "www.pi-resources.net/20120831191149/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Fri, 31 Aug 2012 19:11:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20120913041349id_/http://www.pi-resources.net/robots.txt": {
+    "path": "www.pi-resources.net/20120913041349/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Thu, 13 Sep 2012 04:13:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20130824004946id_/http://www.pi-resources.net/robots.txt": {
+    "path": "www.pi-resources.net/20130824004946/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 24 Aug 2013 00:49:46 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

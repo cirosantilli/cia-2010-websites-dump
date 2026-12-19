@@ -1,0 +1,27 @@
+{
+  "https://web.archive.org/web/20100517151602id_/http://minutosdenoticias.com/robots.txt": {
+    "path": "minutosdenoticias.com/20100517151602/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Mon, 17 May 2010 15:05:48 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20100517151612id_/http://minutosdenoticias.com/": {
+    "path": "minutosdenoticias.com/20100517151612/index.html"
+  },
+  "https://web.archive.org/web/20100517151619id_/http://minutosdenoticias.com/images/Minutos.css": {
+    "path": "minutosdenoticias.com/20100517151619/images/Minutos.css"
+  },
+  "https://web.archive.org/web/20100517151630id_/http://minutosdenoticias.com/images/bbcmundo.jpg": {
+    "path": "minutosdenoticias.com/20100517151630/images/bbcmundo.jpg"
+  },
+  "https://web.archive.org/web/20100517151637id_/http://minutosdenoticias.com/images/elmundo.jpg": {
+    "path": "minutosdenoticias.com/20100517151637/images/elmundo.jpg"
+  }
+}

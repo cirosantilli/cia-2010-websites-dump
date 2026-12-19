@@ -1,0 +1,41 @@
+{
+  "https://web.archive.org/web/20110203053728id_/http://mundialdelfutbol.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5994",
+        "date": "Thu, 03 Feb 2011 05:37:28 GMT",
+        "etag": "W/\"5994-1256100770000\"",
+        "last-modified": "Wed, 21 Oct 2009 04:52:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mundialdelfutbol.com/20110203053728/index.html"
+  },
+  "https://web.archive.org/web/20110203053739id_/http://mundialdelfutbol.com/images/header_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4007",
+        "date": "Thu, 03 Feb 2011 05:37:39 GMT",
+        "etag": "W/\"4007-1255969424000\"",
+        "last-modified": "Mon, 19 Oct 2009 16:23:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mundialdelfutbol.com/20110203053739/images/header_02.jpg"
+  },
+  "https://web.archive.org/web/20110203053813id_/http://mundialdelfutbol.com/favicon.ico": {
+    "path": "mundialdelfutbol.com/20110203053813/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Thu, 03 Feb 2011 05:38:13 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

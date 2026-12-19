@@ -1,0 +1,54 @@
+{
+  "https://web.archive.org/web/20120409004121id_/http://www.techandgadgetguide.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Mon, 09 Apr 2012 00:41:21 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.techandgadgetguide.com/20120409004121/robots.txt"
+  },
+  "https://web.archive.org/web/20120427055422id_/http://www.techandgadgetguide.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Fri, 27 Apr 2012 05:54:22 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.techandgadgetguide.com/20120427055422/robots.txt"
+  },
+  "https://web.archive.org/web/20120507230631id_/http://www.techandgadgetguide.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Mon, 07 May 2012 23:06:31 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.techandgadgetguide.com/20120507230631/robots.txt"
+  },
+  "https://web.archive.org/web/20120508231750id_/http://www.techandgadgetguide.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Tue, 08 May 2012 23:17:50 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.techandgadgetguide.com/20120508231750/robots.txt"
+  }
+}

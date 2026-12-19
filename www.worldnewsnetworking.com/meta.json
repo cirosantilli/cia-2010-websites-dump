@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20110921130429id_/http://www.worldnewsnetworking.com/robots.txt": {
+    "path": "www.worldnewsnetworking.com/20110921130429/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 21 Sep 2011 13:04:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120108001809id_/http://www.worldnewsnetworking.com/robots.txt": {
+    "path": "www.worldnewsnetworking.com/20120108001809/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 08 Jan 2012 00:18:08 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  }
+}

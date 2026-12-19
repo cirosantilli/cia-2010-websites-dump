@@ -1,0 +1,84 @@
+{
+  "https://web.archive.org/web/20110917052412id_/http://www.newsandsportscentral.com/robots.txt": {
+    "path": "www.newsandsportscentral.com/20110917052412/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 17 Sep 2011 05:24:11 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111220030703id_/http://www.newsandsportscentral.com/robots.txt": {
+    "path": "www.newsandsportscentral.com/20111220030703/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 20 Dec 2011 03:07:03 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130102054940id_/http://www.newsandsportscentral.com/robots.txt": {
+    "path": "www.newsandsportscentral.com/20130102054940/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 02 Jan 2013 05:49:40 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130108085739id_/http://www.newsandsportscentral.com/robots.txt": {
+    "path": "www.newsandsportscentral.com/20130108085739/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 08 Jan 2013 08:57:39 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130303171405id_/http://www.newsandsportscentral.com/robots.txt": {
+    "path": "www.newsandsportscentral.com/20130303171405/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 03 Mar 2013 17:14:05 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130402191012id_/http://www.newsandsportscentral.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-length": "168",
+        "date": "Tue, 02 Apr 2013 19:10:11 GMT",
+        "etag": "\"b87cca56beedcc1:0\"",
+        "last-modified": "Fri, 17 Feb 2012 21:51:44 GMT",
+        "server": "ATS/3.2.4",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.newsandsportscentral.com/20130402191012/robots.txt"
+  }
+}

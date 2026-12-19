@@ -1,0 +1,318 @@
+{
+  "https://web.archive.org/web/20111009224802id_/http://altworldnews.com/robots.txt": {
+    "path": "altworldnews.com/20111009224802/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "290",
+        "date": "Sun, 09 Oct 2011 22:48:02 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120223153807id_/http://altworldnews.com/robots.txt": {
+    "path": "altworldnews.com/20120223153807/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "290",
+        "date": "Thu, 23 Feb 2012 15:38:08 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121218224946id_/http://altworldnews.com/robots.txt": {
+    "path": "altworldnews.com/20121218224946/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 18 Dec 2012 22:49:45 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130501234307id_/http://altworldnews.com/robots.txt": {
+    "path": "altworldnews.com/20130501234307/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 01 May 2013 23:43:05 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130501234310id_/http://altworldnews.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 01 May 2013 23:43:08 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130501234310/index.html"
+  },
+  "https://web.archive.org/web/20130723025525id_/http://altworldnews.com/robots.txt": {
+    "path": "altworldnews.com/20130723025525/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 23 Jul 2013 02:55:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130723025530id_/http://altworldnews.com/jquery-1.4.2.min.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "72174",
+        "date": "Tue, 23 Jul 2013 02:55:29 GMT",
+        "etag": "\"8023-119ee-60edb180\"",
+        "last-modified": "Mon, 27 Sep 2010 15:28:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130723025530/jquery-1.4.2.min.js"
+  },
+  "https://web.archive.org/web/20130723025534id_/http://altworldnews.com/iframe.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "252",
+        "date": "Tue, 23 Jul 2013 02:55:33 GMT",
+        "etag": "\"8011-fc-61493f00\"",
+        "last-modified": "Mon, 27 Sep 2010 15:28:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130723025534/iframe.js"
+  },
+  "https://web.archive.org/web/20130723025546id_/http://altworldnews.com/images/ad3393.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8299",
+        "date": "Tue, 23 Jul 2013 02:55:45 GMT",
+        "etag": "\"8020-206b-97958100\"",
+        "last-modified": "Mon, 27 Sep 2010 14:32:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130723025546/images/ad3393.jpg"
+  },
+  "https://web.archive.org/web/20130723025653id_/http://altworldnews.com/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8880",
+        "date": "Tue, 23 Jul 2013 02:56:52 GMT",
+        "etag": "\"8031-22b0-bbc09880\"",
+        "last-modified": "Mon, 08 Apr 2013 11:28:18 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130723025653/style.css"
+  },
+  "https://web.archive.org/web/20130723025659id_/http://altworldnews.com/widget.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "519",
+        "date": "Tue, 23 Jul 2013 02:56:58 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130723025659/widget.php"
+  },
+  "https://web.archive.org/web/20130723025719id_/http://altworldnews.com/robots.txt": {
+    "path": "altworldnews.com/20130723025719/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 23 Jul 2013 02:57:18 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130723025723id_/http://altworldnews.com/images/ad3343.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11804",
+        "date": "Tue, 23 Jul 2013 02:57:21 GMT",
+        "etag": "\"801c-2e1c-8cdaec00\"",
+        "last-modified": "Mon, 27 Sep 2010 14:29:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130723025723/images/ad3343.jpg"
+  },
+  "https://web.archive.org/web/20130723025727id_/http://altworldnews.com/favicon.ico": {
+    "path": "altworldnews.com/20130723025727/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "209",
+        "date": "Tue, 23 Jul 2013 02:57:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130723030054id_/http://altworldnews.com/economy.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3213",
+        "date": "Tue, 23 Jul 2013 03:00:53 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130723030054/economy.php"
+  },
+  "https://web.archive.org/web/20130723030359id_/http://altworldnews.com/robots.txt": {
+    "path": "altworldnews.com/20130723030359/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 23 Jul 2013 03:03:58 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130723030402id_/http://altworldnews.com/travel.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2500",
+        "date": "Tue, 23 Jul 2013 03:04:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130723030402/travel.php"
+  },
+  "https://web.archive.org/web/20130723030407id_/http://altworldnews.com/electronics.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6529",
+        "date": "Tue, 23 Jul 2013 03:04:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130723030407/electronics.php"
+  },
+  "https://web.archive.org/web/20130723030507id_/http://altworldnews.com/health.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3072",
+        "date": "Tue, 23 Jul 2013 03:05:06 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130723030507/health.php"
+  },
+  "https://web.archive.org/web/20130723030609id_/http://altworldnews.com/politics.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2895",
+        "date": "Tue, 23 Jul 2013 03:06:08 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130723030609/politics.php"
+  },
+  "https://web.archive.org/web/20130723030718id_/http://altworldnews.com/science.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3490",
+        "date": "Tue, 23 Jul 2013 03:07:17 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130723030718/science.php"
+  },
+  "https://web.archive.org/web/20130723030750id_/http://altworldnews.com/sports.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2639",
+        "date": "Tue, 23 Jul 2013 03:07:49 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130723030750/sports.php"
+  },
+  "https://web.archive.org/web/20130723030820id_/http://altworldnews.com/financial.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3156",
+        "date": "Tue, 23 Jul 2013 03:08:19 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130723030820/financial.php"
+  },
+  "https://web.archive.org/web/20130723030950id_/http://altworldnews.com/entertainment.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3311",
+        "date": "Tue, 23 Jul 2013 03:09:49 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130723030950/entertainment.php"
+  },
+  "https://web.archive.org/web/20130723031752id_/http://altworldnews.com/worldnews.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6114",
+        "date": "Tue, 23 Jul 2013 03:17:51 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130723031752/worldnews.php"
+  },
+  "https://web.archive.org/web/20130723031950id_/http://altworldnews.com/markets.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2958",
+        "date": "Tue, 23 Jul 2013 03:19:49 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "altworldnews.com/20130723031950/markets.php"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "https://web.archive.org/web/20051231165921id_/http://www.abbozzo.net/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20101228230638id_/http://abbozzo.net/robots.txt"
+  },
+  "https://web.archive.org/web/20110923231155id_/http://www.abbozzo.net/robots.txt": {
+    "path": "www.abbozzo.net/20110923231155/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 23 Sep 2011 23:11:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120408101408id_/http://www.abbozzo.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "112",
+        "date": "Sun, 08 Apr 2012 10:14:08 GMT",
+        "etag": "\"70-43359cfc8ec80\"",
+        "last-modified": "Wed, 20 Jun 2007 17:32:18 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-cache": "MISS from 176955"
+      }
+    },
+    "path": "www.abbozzo.net/20120408101408/robots.txt"
+  },
+  "https://web.archive.org/web/20121024065117id_/http://www.abbozzo.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "112",
+        "date": "Wed, 24 Oct 2012 06:51:17 GMT",
+        "etag": "\"70-43359cfc8ec80\"",
+        "last-modified": "Wed, 20 Jun 2007 17:32:18 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-cache": "MISS from 106286"
+      }
+    },
+    "path": "www.abbozzo.net/20121024065117/robots.txt"
+  },
+  "https://web.archive.org/web/20121124172041id_/http://www.abbozzo.net/robots.txt": {
+    "http": {
+      "headers": {
+        "date": "Sat, 24 Nov 2012 17:20:40 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "www.abbozzo.net/20121124172041/robots.txt"
+  },
+  "https://web.archive.org/web/20121129054124id_/http://www.abbozzo.net/robots.txt": {
+    "http": {
+      "headers": {
+        "date": "Thu, 29 Nov 2012 05:41:24 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "www.abbozzo.net/20121129054124/robots.txt"
+  },
+  "https://web.archive.org/web/20130101082811id_/http://www.abbozzo.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "112",
+        "date": "Tue, 01 Jan 2013 08:28:11 GMT",
+        "etag": "\"70-43359cfc8ec80\"",
+        "last-modified": "Wed, 20 Jun 2007 17:32:18 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-cache": "MISS from 246623"
+      }
+    },
+    "path": "www.abbozzo.net/20130101082811/robots.txt"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "https://web.archive.org/web/20100315121029id_/http://www.nsmovies.net/iframe.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1230",
+        "date": "Mon, 15 Mar 2010 12:10:29 GMT",
+        "etag": "W/\"1230-1240877402000\"",
+        "last-modified": "Tue, 28 Apr 2009 00:10:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.nsmovies.net/20100315121029/iframe.html"
+  },
+  "https://web.archive.org/web/20100323015959id_/http://www.nsmovies.net/filmmaking.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "20544",
+        "date": "Tue, 23 Mar 2010 01:59:58 GMT",
+        "etag": "W/\"20544-1262193598000\"",
+        "last-modified": "Wed, 30 Dec 2009 17:19:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.nsmovies.net/20100323015959/filmmaking.html"
+  },
+  "https://web.archive.org/web/20100416084925id_/http://www.nsmovies.net/iframe.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1230",
+        "date": "Fri, 16 Apr 2010 08:49:27 GMT",
+        "etag": "W/\"1230-1240877402000\"",
+        "last-modified": "Tue, 28 Apr 2009 00:10:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.nsmovies.net/20100416084925/iframe.html"
+  },
+  "https://web.archive.org/web/20100424090904id_/http://www.nsmovies.net/filmmaking.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "19834",
+        "date": "Sat, 24 Apr 2010 09:09:06 GMT",
+        "etag": "W/\"19834-1270565617000\"",
+        "last-modified": "Tue, 06 Apr 2010 14:53:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.nsmovies.net/20100424090904/filmmaking.html"
+  },
+  "https://web.archive.org/web/20100523133852id_/http://www.nsmovies.net/iframe.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1230",
+        "date": "Sun, 23 May 2010 13:38:57 GMT",
+        "etag": "W/\"1230-1240877402000\"",
+        "last-modified": "Tue, 28 Apr 2009 00:10:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.nsmovies.net/20100523133852/iframe.html"
+  },
+  "https://web.archive.org/web/20100525212223id_/http://www.nsmovies.net/filmmaking.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "19834",
+        "date": "Tue, 25 May 2010 21:22:27 GMT",
+        "etag": "W/\"19834-1270565617000\"",
+        "last-modified": "Tue, 06 Apr 2010 14:53:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.nsmovies.net/20100525212223/filmmaking.html"
+  },
+  "https://web.archive.org/web/20100629023910id_/http://www.nsmovies.net/filmmaking.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "19834",
+        "date": "Tue, 29 Jun 2010 02:37:05 GMT",
+        "etag": "W/\"19834-1270565617000\"",
+        "last-modified": "Tue, 06 Apr 2010 14:53:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.nsmovies.net/20100629023910/filmmaking.html"
+  },
+  "https://web.archive.org/web/20110926090949id_/http://www.nsmovies.net/robots.txt": {
+    "path": "www.nsmovies.net/20110926090949/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 26 Sep 2011 09:09:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120201091936id_/http://www.nsmovies.net/robots.txt": {
+    "path": "www.nsmovies.net/20120201091936/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 01 Feb 2012 09:19:36 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

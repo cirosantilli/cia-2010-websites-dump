@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20120425164359id_/http://www.hai-pow.com/robots.txt": {
+    "path": "www.hai-pow.com/20120425164359/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 25 Apr 2012 16:43:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120626152753id_/http://www.hai-pow.com/robots.txt": {
+    "path": "www.hai-pow.com/20120626152753/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 26 Jun 2012 15:27:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

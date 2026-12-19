@@ -1,0 +1,560 @@
+{
+  "https://web.archive.org/web/20101229090453id_/http://guiadealtamar.net/robots.txt": {
+    "path": "guiadealtamar.net/20101229090453/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Wed, 29 Dec 2010 09:04:57 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229090516id_/http://guiadealtamar.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9115",
+        "date": "Wed, 29 Dec 2010 09:05:17 GMT",
+        "etag": "W/\"9115-1283409415000\"",
+        "last-modified": "Thu, 02 Sep 2010 06:36:55 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090516/index.html"
+  },
+  "https://web.archive.org/web/20101229090526id_/http://guiadealtamar.net/omi.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "17333",
+        "date": "Wed, 29 Dec 2010 09:05:27 GMT",
+        "etag": "W/\"17333-1252505518000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:11:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090526/omi.html"
+  },
+  "https://web.archive.org/web/20101229090534id_/http://guiadealtamar.net/favicon.ico": {
+    "path": "guiadealtamar.net/20101229090534/favicon.ico",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Wed, 29 Dec 2010 09:05:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229090542id_/http://guiadealtamar.net/images/index_15.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9269",
+        "date": "Wed, 29 Dec 2010 09:05:43 GMT",
+        "etag": "W/\"9269-1252505521000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090542/images/index_15.jpg"
+  },
+  "https://web.archive.org/web/20101229090553id_/http://guiadealtamar.net/images/index_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11197",
+        "date": "Wed, 29 Dec 2010 09:05:54 GMT",
+        "etag": "W/\"11197-1252505519000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:11:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090553/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20101229090603id_/http://guiadealtamar.net/images/index_08.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12295",
+        "date": "Wed, 29 Dec 2010 09:06:04 GMT",
+        "etag": "W/\"12295-1252505520000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090603/images/index_08.jpg"
+  },
+  "https://web.archive.org/web/20101229090612id_/http://guiadealtamar.net/images/index_05.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10879",
+        "date": "Wed, 29 Dec 2010 09:06:13 GMT",
+        "etag": "W/\"10879-1252505520000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090612/images/index_05.jpg"
+  },
+  "https://web.archive.org/web/20101229090621id_/http://guiadealtamar.net/images/solas_btn.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7130",
+        "date": "Wed, 29 Dec 2010 09:06:22 GMT",
+        "etag": "W/\"7130-1252505523000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090621/images/solas_btn.jpg"
+  },
+  "https://web.archive.org/web/20101229090628id_/http://guiadealtamar.net/images/index_07.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12154",
+        "date": "Wed, 29 Dec 2010 09:06:30 GMT",
+        "etag": "W/\"12154-1252505520000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090628/images/index_07.jpg"
+  },
+  "https://web.archive.org/web/20101229090644id_/http://guiadealtamar.net/images/index_09.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12020",
+        "date": "Wed, 29 Dec 2010 09:06:45 GMT",
+        "etag": "W/\"12020-1252505520000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090644/images/index_09.jpg"
+  },
+  "https://web.archive.org/web/20101229090701id_/http://guiadealtamar.net/images/index_34.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11556",
+        "date": "Wed, 29 Dec 2010 09:07:02 GMT",
+        "etag": "W/\"11556-1252505521000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090701/images/index_34.jpg"
+  },
+  "https://web.archive.org/web/20101229090720id_/http://guiadealtamar.net/images/rss.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1432",
+        "date": "Wed, 29 Dec 2010 09:07:21 GMT",
+        "etag": "W/\"1432-1252505523000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090720/images/rss.gif"
+  },
+  "https://web.archive.org/web/20101229090726id_/http://guiadealtamar.net/images/index_17.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9040",
+        "date": "Wed, 29 Dec 2010 09:07:27 GMT",
+        "etag": "W/\"9040-1252505521000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090726/images/index_17.jpg"
+  },
+  "https://web.archive.org/web/20101229090733id_/http://guiadealtamar.net/images/index_18.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11885",
+        "date": "Wed, 29 Dec 2010 09:07:35 GMT",
+        "etag": "W/\"11885-1252505521000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090733/images/index_18.jpg"
+  },
+  "https://web.archive.org/web/20101229090752id_/http://guiadealtamar.net/images/regulations_btn.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5985",
+        "date": "Wed, 29 Dec 2010 09:07:53 GMT",
+        "etag": "W/\"5985-1252505523000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090752/images/regulations_btn.jpg"
+  },
+  "https://web.archive.org/web/20101229090802id_/http://guiadealtamar.net/images/index_21.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3010",
+        "date": "Wed, 29 Dec 2010 09:08:03 GMT",
+        "etag": "W/\"3010-1252505521000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090802/images/index_21.jpg"
+  },
+  "https://web.archive.org/web/20101229090811id_/http://guiadealtamar.net/images/omi_btn.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6650",
+        "date": "Wed, 29 Dec 2010 09:08:12 GMT",
+        "etag": "W/\"6650-1252505522000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090811/images/omi_btn.jpg"
+  },
+  "https://web.archive.org/web/20101229090818id_/http://guiadealtamar.net/images/index_14.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10250",
+        "date": "Wed, 29 Dec 2010 09:08:22 GMT",
+        "etag": "W/\"10250-1252505521000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090818/images/index_14.jpg"
+  },
+  "https://web.archive.org/web/20101229090845id_/http://guiadealtamar.net/images/index_12.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12165",
+        "date": "Wed, 29 Dec 2010 09:08:46 GMT",
+        "etag": "W/\"12165-1252505520000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090845/images/index_12.jpg"
+  },
+  "https://web.archive.org/web/20101229090855id_/http://guiadealtamar.net/images/index_30.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8909",
+        "date": "Wed, 29 Dec 2010 09:08:56 GMT",
+        "etag": "W/\"8909-1252505521000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090855/images/index_30.jpg"
+  },
+  "https://web.archive.org/web/20101229090905id_/http://guiadealtamar.net/images/index_04.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11727",
+        "date": "Wed, 29 Dec 2010 09:09:15 GMT",
+        "etag": "W/\"11727-1252505520000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090905/images/index_04.jpg"
+  },
+  "https://web.archive.org/web/20101229090947id_/http://guiadealtamar.net/images/index_16.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9704",
+        "date": "Wed, 29 Dec 2010 09:09:48 GMT",
+        "etag": "W/\"9704-1252505521000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229090947/images/index_16.jpg"
+  },
+  "https://web.archive.org/web/20101229091001id_/http://guiadealtamar.net/images/index_29.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10770",
+        "date": "Wed, 29 Dec 2010 09:10:02 GMT",
+        "etag": "W/\"10770-1252505521000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091001/images/index_29.jpg"
+  },
+  "https://web.archive.org/web/20101229091009id_/http://guiadealtamar.net/images/index_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11239",
+        "date": "Wed, 29 Dec 2010 09:10:10 GMT",
+        "etag": "W/\"11239-1252505519000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:11:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091009/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20101229091016id_/http://guiadealtamar.net/style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4238",
+        "date": "Wed, 29 Dec 2010 09:10:17 GMT",
+        "etag": "W/\"4238-1252505518000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:11:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091016/style.css"
+  },
+  "https://web.archive.org/web/20101229091022id_/http://guiadealtamar.net/iframe.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1260",
+        "date": "Wed, 29 Dec 2010 09:10:23 GMT",
+        "etag": "W/\"1260-1252505518000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:11:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091022/iframe.html"
+  },
+  "https://web.archive.org/web/20101229091028id_/http://guiadealtamar.net/images/index_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11956",
+        "date": "Wed, 29 Dec 2010 09:10:29 GMT",
+        "etag": "W/\"11956-1252505520000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091028/images/index_03.jpg"
+  },
+  "https://web.archive.org/web/20101229091037id_/http://guiadealtamar.net/images/transporte_btn.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6556",
+        "date": "Wed, 29 Dec 2010 09:10:38 GMT",
+        "etag": "W/\"6556-1252505523000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091037/images/transporte_btn.jpg"
+  },
+  "https://web.archive.org/web/20101229091045id_/http://guiadealtamar.net/images/puertos_btn.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5693",
+        "date": "Wed, 29 Dec 2010 09:10:45 GMT",
+        "etag": "W/\"5693-1252505522000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091045/images/puertos_btn.jpg"
+  },
+  "https://web.archive.org/web/20101229091052id_/http://guiadealtamar.net/images/index_11.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11575",
+        "date": "Wed, 29 Dec 2010 09:10:53 GMT",
+        "etag": "W/\"11575-1252505520000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091052/images/index_11.jpg"
+  },
+  "https://web.archive.org/web/20101229091101id_/http://guiadealtamar.net/images/noticias_btn.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6039",
+        "date": "Wed, 29 Dec 2010 09:11:02 GMT",
+        "etag": "W/\"6039-1252505522000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091101/images/noticias_btn.jpg"
+  },
+  "https://web.archive.org/web/20101229091108id_/http://guiadealtamar.net/images/index_13.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11631",
+        "date": "Wed, 29 Dec 2010 09:11:09 GMT",
+        "etag": "W/\"11631-1252505520000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091108/images/index_13.jpg"
+  },
+  "https://web.archive.org/web/20101229091119id_/http://guiadealtamar.net/images/index_06.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11808",
+        "date": "Wed, 29 Dec 2010 09:11:19 GMT",
+        "etag": "W/\"11808-1252505520000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091119/images/index_06.jpg"
+  },
+  "https://web.archive.org/web/20101229091127id_/http://guiadealtamar.net/images/conferencias_btn.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6742",
+        "date": "Wed, 29 Dec 2010 09:11:28 GMT",
+        "etag": "W/\"6742-1252505519000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:11:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091127/images/conferencias_btn.jpg"
+  },
+  "https://web.archive.org/web/20101229091134id_/http://guiadealtamar.net/images/index_10.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11300",
+        "date": "Wed, 29 Dec 2010 09:11:35 GMT",
+        "etag": "W/\"11300-1252505520000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091134/images/index_10.jpg"
+  },
+  "https://web.archive.org/web/20101229091141id_/http://guiadealtamar.net/images/column2.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11758",
+        "date": "Wed, 29 Dec 2010 09:11:42 GMT",
+        "etag": "W/\"11758-1252505519000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:11:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091141/images/column2.jpg"
+  },
+  "https://web.archive.org/web/20101229091151id_/http://guiadealtamar.net/images/index_32.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11121",
+        "date": "Wed, 29 Dec 2010 09:11:52 GMT",
+        "etag": "W/\"11121-1252505521000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091151/images/index_32.jpg"
+  },
+  "https://web.archive.org/web/20101229091158id_/http://guiadealtamar.net/images/index_35.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11988",
+        "date": "Wed, 29 Dec 2010 09:11:59 GMT",
+        "etag": "W/\"11988-1252505521000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091158/images/index_35.jpg"
+  },
+  "https://web.archive.org/web/20101229091228id_/http://guiadealtamar.net/images/column1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8370",
+        "date": "Wed, 29 Dec 2010 09:12:29 GMT",
+        "etag": "W/\"8370-1252505519000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:11:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091228/images/column1.jpg"
+  },
+  "https://web.archive.org/web/20101229091237id_/http://guiadealtamar.net/images/index_33.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9218",
+        "date": "Wed, 29 Dec 2010 09:12:38 GMT",
+        "etag": "W/\"9218-1252505521000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:12:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091237/images/index_33.jpg"
+  },
+  "https://web.archive.org/web/20101229091244id_/http://guiadealtamar.net/servlet/mariner": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "0",
+        "date": "Wed, 29 Dec 2010 09:12:45 GMT",
+        "server": "Apache-Coyote/1.1",
+        "set-cookie": "JSESSIONID=86E4F96EC33260FE139A807A6725EFB8; Path=/servlet"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091244/servlet/mariner/index.html"
+  },
+  "https://web.archive.org/web/20101229091250id_/http://guiadealtamar.net/guiadealtamar.swf": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "20910",
+        "date": "Wed, 29 Dec 2010 09:12:51 GMT",
+        "etag": "W/\"20910-1252505518000\"",
+        "last-modified": "Wed, 09 Sep 2009 14:11:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "guiadealtamar.net/20101229091250/guiadealtamar.swf"
+  }
+}

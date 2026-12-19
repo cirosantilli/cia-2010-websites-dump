@@ -1,0 +1,15 @@
+{
+  "https://web.archive.org/web/20120521001658id_/http://www.show-dustry.com/robots.txt": {
+    "path": "www.show-dustry.com/20120521001658/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "289",
+        "date": "Mon, 21 May 2012 00:16:57 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

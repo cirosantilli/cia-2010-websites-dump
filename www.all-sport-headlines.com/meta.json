@@ -1,0 +1,39 @@
+{
+  "https://web.archive.org/web/20111009040431id_/http://www.all-sport-headlines.com/robots.txt": {
+    "path": "www.all-sport-headlines.com/20111009040431/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Sun, 09 Oct 2011 04:04:31 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120223004033id_/http://www.all-sport-headlines.com/robots.txt": {
+    "path": "www.all-sport-headlines.com/20120223004033/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Thu, 23 Feb 2012 00:40:37 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120913111927id_/http://www.all-sport-headlines.com/robots.txt": {
+    "path": "www.all-sport-headlines.com/20120913111927/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Thu, 13 Sep 2012 11:19:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

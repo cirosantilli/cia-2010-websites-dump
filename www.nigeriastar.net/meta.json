@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20110926083155id_/http://www.nigeriastar.net/robots.txt": {
+    "path": "www.nigeriastar.net/20110926083155/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 26 Sep 2011 08:31:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120201064723id_/http://www.nigeriastar.net/robots.txt": {
+    "path": "www.nigeriastar.net/20120201064723/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 01 Feb 2012 06:47:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

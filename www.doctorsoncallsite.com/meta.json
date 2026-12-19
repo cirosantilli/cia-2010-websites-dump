@@ -1,0 +1,51 @@
+{
+  "https://web.archive.org/web/20110607203743id_/http://www.doctorsoncallsite.com/robots.txt": {
+    "path": "www.doctorsoncallsite.com/20110607203743/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 07 Jun 2011 20:37:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120421005639id_/http://www.doctorsoncallsite.com/robots.txt": {
+    "path": "www.doctorsoncallsite.com/20120421005639/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 21 Apr 2012 00:56:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130104161211id_/http://www.doctorsoncallsite.com/robots.txt": {
+    "path": "www.doctorsoncallsite.com/20130104161211/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 04 Jan 2013 16:12:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130416075419id_/http://www.doctorsoncallsite.com/robots.txt": {
+    "path": "www.doctorsoncallsite.com/20130416075419/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 16 Apr 2013 07:54:19 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

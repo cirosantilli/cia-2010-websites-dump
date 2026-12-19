@@ -1,0 +1,84 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=eurosportssummary.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110201194602id_/http://eurosportssummary.com/": {
+    "path": "eurosportssummary.com/20110201194602/index.html"
+  },
+  "https://web.archive.org/web/20110201194615id_/http://eurosportssummary.com/images/reuters120.gif": {
+    "path": "eurosportssummary.com/20110201194615/images/reuters120.gif"
+  },
+  "https://web.archive.org/web/20110201194624id_/http://eurosportssummary.com/images/sports_logo.gif": {
+    "path": "eurosportssummary.com/20110201194624/images/sports_logo.gif"
+  },
+  "https://web.archive.org/web/20110201194751id_/http://eurosportssummary.com/reset.css": {
+    "path": "eurosportssummary.com/20110201194751/reset.css"
+  },
+  "https://web.archive.org/web/20110201194807id_/http://eurosportssummary.com/images/sportlogo.gif": {
+    "path": "eurosportssummary.com/20110201194807/images/sportlogo.gif"
+  },
+  "https://web.archive.org/web/20110201194819id_/http://eurosportssummary.com/images/IHT_sportslogo.gif": {
+    "path": "eurosportssummary.com/20110201194819/images/IHT_sportslogo.gif"
+  },
+  "https://web.archive.org/web/20110201194825id_/http://eurosportssummary.com/latest.html": {
+    "path": "eurosportssummary.com/20110201194825/latest.html"
+  },
+  "https://web.archive.org/web/20110201194835id_/http://eurosportssummary.com/images/footer_logo_ccc.gif": {
+    "path": "eurosportssummary.com/20110201194835/images/footer_logo_ccc.gif"
+  },
+  "https://web.archive.org/web/20110201194839id_/http://eurosportssummary.com/images/banner_left.jpg": {
+    "path": "eurosportssummary.com/20110201194839/images/banner_left.jpg"
+  },
+  "https://web.archive.org/web/20110201194851id_/http://eurosportssummary.com/images/euro_sport.png": {
+    "path": "eurosportssummary.com/20110201194851/images/euro_sport.png"
+  },
+  "https://web.archive.org/web/20110201194902id_/http://eurosportssummary.com/euro_sp.css": {
+    "path": "eurosportssummary.com/20110201194902/euro_sp.css"
+  },
+  "https://web.archive.org/web/20110201194913id_/http://eurosportssummary.com/sports.jar": {
+    "path": "eurosportssummary.com/20110201194913/sports.jar"
+  },
+  "https://web.archive.org/web/20110201194935id_/http://eurosportssummary.com/images/golf365.gif": {
+    "path": "eurosportssummary.com/20110201194935/images/golf365.gif"
+  },
+  "https://web.archive.org/web/20110201195017id_/http://eurosportssummary.com/images/cnn_logo.gif": {
+    "path": "eurosportssummary.com/20110201195017/images/cnn_logo.gif"
+  },
+  "https://web.archive.org/web/20110201195028id_/http://eurosportssummary.com/images/eurosp_logo_new.gif": {
+    "path": "eurosportssummary.com/20110201195028/images/eurosp_logo_new.gif"
+  },
+  "https://web.archive.org/web/20110201195038id_/http://eurosportssummary.com/images/footer.jpg": {
+    "path": "eurosportssummary.com/20110201195038/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20110201195051id_/http://eurosportssummary.com/images/nav_top.jpg": {
+    "path": "eurosportssummary.com/20110201195051/images/nav_top.jpg"
+  },
+  "https://web.archive.org/web/20110201195058id_/http://eurosportssummary.com/images/banner1.jpg": {
+    "path": "eurosportssummary.com/20110201195058/images/banner1.jpg"
+  },
+  "https://web.archive.org/web/20110201195108id_/http://eurosportssummary.com/images/nav_bk.jpg": {
+    "path": "eurosportssummary.com/20110201195108/images/nav_bk.jpg"
+  },
+  "https://web.archive.org/web/20110201195120id_/http://eurosportssummary.com/images/bkgrnd.jpg": {
+    "path": "eurosportssummary.com/20110201195120/images/bkgrnd.jpg"
+  },
+  "https://web.archive.org/web/20110201195124id_/http://eurosportssummary.com/images/banner2.jpg": {
+    "path": "eurosportssummary.com/20110201195124/images/banner2.jpg"
+  },
+  "https://web.archive.org/web/20130717004738id_/http://eurosportssummary.com/robots.txt": {
+    "path": "eurosportssummary.com/20130717004738/robots.txt"
+  },
+  "https://web.archive.org/web/20130729042106id_/http://eurosportssummary.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Mon, 29 Jul 2013 04:21:06 GMT",
+        "last-modified": "Fri, 07 Jun 2013 13:24:00 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "eurosportssummary.com/20130729042106/robots.txt"
+  }
+}

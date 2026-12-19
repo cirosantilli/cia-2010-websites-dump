@@ -1,0 +1,47 @@
+{
+  "https://web.archive.org/web/20070401073914id_/http://www.techtopnews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20110921060533id_/http://techtopnews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20071030021121id_/http://www.techtopnews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20110921060533id_/http://techtopnews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110921060533id_/http://www.techtopnews.com/robots.txt": {
+    "path": "www.techtopnews.com/20110921060533/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 21 Sep 2011 06:05:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120106114300id_/http://www.techtopnews.com/robots.txt": {
+    "path": "www.techtopnews.com/20120106114300/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 06 Jan 2012 11:42:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121218164825id_/http://www.techtopnews.com/robots.txt": {
+    "path": "www.techtopnews.com/20121218164825/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 18 Dec 2012 16:48:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

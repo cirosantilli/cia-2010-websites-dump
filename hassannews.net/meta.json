@@ -1,0 +1,115 @@
+{
+  "https://web.archive.org/web/20101229101156id_/http://hassannews.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "370",
+        "date": "Wed, 29 Dec 2010 09:40:24 GMT",
+        "last-modified": "Wed, 10 Nov 2010 22:32:14 GMT",
+        "server": "Sun-ONE-Web-Server/6.1"
+      }
+    },
+    "path": "hassannews.net/20101229101156/robots.txt"
+  },
+  "https://web.archive.org/web/20101229101207id_/http://hassannews.net/": {
+    "http": {
+      "status": 301
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20101229101232id_/http://hassannews.net/favicon.ico": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "894",
+        "date": "Wed, 29 Dec 2010 09:58:39 GMT",
+        "last-modified": "Wed, 10 Nov 2010 22:32:14 GMT",
+        "server": "Sun-ONE-Web-Server/6.1"
+      }
+    },
+    "path": "hassannews.net/20101229101232/favicon.ico"
+  },
+  "https://web.archive.org/web/20110925143718id_/http://hassannews.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "370",
+        "date": "Sun, 25 Sep 2011 14:35:50 GMT",
+        "etag": "\"172-4dfb5141\"",
+        "last-modified": "Fri, 17 Jun 2011 13:06:09 GMT",
+        "server": "Sun-ONE-Web-Server/6.1"
+      }
+    },
+    "path": "hassannews.net/20110925143718/robots.txt"
+  },
+  "https://web.archive.org/web/20120128232020id_/http://hassannews.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "370",
+        "date": "Sat, 28 Jan 2012 23:17:06 GMT",
+        "etag": "\"172-4f1dd73a\"",
+        "last-modified": "Mon, 23 Jan 2012 21:55:06 GMT",
+        "server": "Sun-ONE-Web-Server/6.1"
+      }
+    },
+    "path": "hassannews.net/20120128232020/robots.txt"
+  },
+  "https://web.archive.org/web/20120521182708id_/http://hassannews.net/robots.txt": {
+    "path": "hassannews.net/20120521182708/robots.txt",
+    "location": "http://hassannews.net/robots.txt?2ccd2430",
+    "http": {
+      "status": 302,
+      "headers": {
+        "content-length": "0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121127014606id_/http://hassannews.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "370",
+        "date": "Tue, 27 Nov 2012 01:36:25 GMT",
+        "etag": "\"172-507e1019\"",
+        "last-modified": "Wed, 17 Oct 2012 01:55:37 GMT",
+        "server": "Sun-ONE-Web-Server/6.1"
+      }
+    },
+    "path": "hassannews.net/20121127014606/robots.txt"
+  },
+  "https://web.archive.org/web/20130604094826id_/http://hassannews.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "370",
+        "date": "Tue, 04 Jun 2013 09:37:50 GMT",
+        "last-modified": "Fri, 10 May 2013 12:31:23 GMT",
+        "server": "Sun-ONE-Web-Server/6.1"
+      }
+    },
+    "path": "hassannews.net/20130604094826/robots.txt"
+  },
+  "https://web.archive.org/web/20130604094830id_/http://hassannews.net/": {
+    "http": {
+      "status": 301
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130714005856id_/http://hassannews.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sun, 14 Jul 2013 00:58:56 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "hassannews.net/20130714005856/robots.txt"
+  }
+}

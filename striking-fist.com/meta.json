@@ -1,0 +1,137 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=striking-fist.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110208063446id_/http://striking-fist.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3003",
+        "date": "Tue, 08 Feb 2011 06:34:47 GMT",
+        "etag": "W/\"3003-1267632200000\"",
+        "last-modified": "Wed, 03 Mar 2010 16:03:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "striking-fist.com/20110208063446/index.html"
+  },
+  "https://web.archive.org/web/20110208063455id_/http://striking-fist.com/home_feed.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "939",
+        "date": "Tue, 08 Feb 2011 06:35:04 GMT",
+        "etag": "W/\"939-1266945310000\"",
+        "last-modified": "Tue, 23 Feb 2010 17:15:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "striking-fist.com/20110208063455/home_feed.html"
+  },
+  "https://web.archive.org/web/20110208063536id_/http://striking-fist.com/images/template_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "16955",
+        "date": "Tue, 08 Feb 2011 06:35:36 GMT",
+        "etag": "W/\"16955-1266436680000\"",
+        "last-modified": "Wed, 17 Feb 2010 19:58:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "striking-fist.com/20110208063536/images/template_01.jpg"
+  },
+  "https://web.archive.org/web/20110208063545id_/http://striking-fist.com/k_style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2763",
+        "date": "Tue, 08 Feb 2011 06:35:46 GMT",
+        "etag": "W/\"2763-1267643586000\"",
+        "last-modified": "Wed, 03 Mar 2010 19:13:06 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "striking-fist.com/20110208063545/k_style.css"
+  },
+  "https://web.archive.org/web/20110208063602id_/http://striking-fist.com/striking-fist.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "31961",
+        "date": "Tue, 08 Feb 2011 06:36:02 GMT",
+        "etag": "W/\"31961-1267637830000\"",
+        "last-modified": "Wed, 03 Mar 2010 17:37:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "striking-fist.com/20110208063602/striking-fist.jar"
+  },
+  "https://web.archive.org/web/20110208063639id_/http://striking-fist.com/home_link.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3006",
+        "date": "Tue, 08 Feb 2011 06:36:39 GMT",
+        "etag": "W/\"3006-1266879474000\"",
+        "last-modified": "Mon, 22 Feb 2010 22:57:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "striking-fist.com/20110208063639/home_link.html"
+  },
+  "https://web.archive.org/web/20110208063642id_/http://striking-fist.com/images/wkf.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3969",
+        "date": "Tue, 08 Feb 2011 06:36:43 GMT",
+        "etag": "W/\"3969-1266891098000\"",
+        "last-modified": "Tue, 23 Feb 2010 02:11:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "striking-fist.com/20110208063642/images/wkf.jpg"
+  },
+  "https://web.archive.org/web/20110208063651id_/http://striking-fist.com/home_desc.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1407",
+        "date": "Tue, 08 Feb 2011 06:36:51 GMT",
+        "etag": "W/\"1407-1266508520000\"",
+        "last-modified": "Thu, 18 Feb 2010 15:55:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "striking-fist.com/20110208063651/home_desc.html"
+  },
+  "https://web.archive.org/web/20110208063701id_/http://striking-fist.com/k_ads/7most.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10571",
+        "date": "Tue, 08 Feb 2011 06:37:02 GMT",
+        "etag": "W/\"10571-1266419874000\"",
+        "last-modified": "Wed, 17 Feb 2010 15:17:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "striking-fist.com/20110208063701/k_ads/7most.jpg"
+  },
+  "https://web.archive.org/web/20130714140435id_/http://striking-fist.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Sun, 14 Jul 2013 14:04:35 GMT",
+        "expires": "Sun, 14 Jul 2013 20:04:35 GMT",
+        "last-modified": "Thu, 21 Mar 2013 19:16:02 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "striking-fist.com/20130714140435/robots.txt"
+  }
+}

@@ -1,0 +1,535 @@
+{
+  "https://web.archive.org/web/20110106212623id_/http://politicalscope.net/robots.txt": {
+    "path": "politicalscope.net/20110106212623/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Thu, 06 Jan 2011 21:26:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110106212643id_/http://politicalscope.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1012",
+        "date": "Thu, 06 Jan 2011 21:26:44 GMT",
+        "etag": "W/\"1012-1271425543000\"",
+        "last-modified": "Fri, 16 Apr 2010 13:45:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106212643/index.html"
+  },
+  "https://web.archive.org/web/20110106212707id_/http://politicalscope.net/favicon.ico": {
+    "path": "politicalscope.net/20110106212707/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Thu, 06 Jan 2011 21:27:08 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110106212726id_/http://politicalscope.net/news.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10778",
+        "date": "Thu, 06 Jan 2011 21:27:27 GMT",
+        "etag": "W/\"10778-1271885472000\"",
+        "last-modified": "Wed, 21 Apr 2010 21:31:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106212726/news.html"
+  },
+  "https://web.archive.org/web/20110106212740id_/http://politicalscope.net/style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4331",
+        "date": "Thu, 06 Jan 2011 21:27:41 GMT",
+        "etag": "W/\"4331-1271427634000\"",
+        "last-modified": "Fri, 16 Apr 2010 14:20:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106212740/style.css"
+  },
+  "https://web.archive.org/web/20110106212752id_/http://politicalscope.net/images/logos/logo_time.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2633",
+        "date": "Thu, 06 Jan 2011 21:27:53 GMT",
+        "etag": "W/\"2633-1227713178000\"",
+        "last-modified": "Wed, 26 Nov 2008 15:26:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106212752/images/logos/logo_time.jpg"
+  },
+  "https://web.archive.org/web/20110106212800id_/http://politicalscope.net/international.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "31784",
+        "date": "Thu, 06 Jan 2011 21:28:01 GMT",
+        "etag": "W/\"31784-1271861503000\"",
+        "last-modified": "Wed, 21 Apr 2010 14:51:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106212800/international.jar"
+  },
+  "https://web.archive.org/web/20110106212826id_/http://politicalscope.net/images/logos/reuters.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4612",
+        "date": "Thu, 06 Jan 2011 21:28:27 GMT",
+        "etag": "W/\"4612-1135882058000\"",
+        "last-modified": "Thu, 29 Dec 2005 18:47:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106212826/images/logos/reuters.jpg"
+  },
+  "https://web.archive.org/web/20110106212849id_/http://politicalscope.net/scopefeedcontrol.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3043",
+        "date": "Thu, 06 Jan 2011 21:28:50 GMT",
+        "etag": "W/\"3043-1271273590000\"",
+        "last-modified": "Wed, 14 Apr 2010 19:33:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106212849/scopefeedcontrol.css"
+  },
+  "https://web.archive.org/web/20110106212857id_/http://politicalscope.net/images/logos/logo_guardian.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1486",
+        "date": "Thu, 06 Jan 2011 21:28:58 GMT",
+        "etag": "W/\"1486-1227714648000\"",
+        "last-modified": "Wed, 26 Nov 2008 15:50:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106212857/images/logos/logo_guardian.jpg"
+  },
+  "https://web.archive.org/web/20110106212912id_/http://politicalscope.net/images/logos/logo_espn.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2259",
+        "date": "Thu, 06 Jan 2011 21:29:13 GMT",
+        "etag": "W/\"2259-1227713376000\"",
+        "last-modified": "Wed, 26 Nov 2008 15:29:36 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106212912/images/logos/logo_espn.jpg"
+  },
+  "https://web.archive.org/web/20110106212924id_/http://politicalscope.net/images/logos/wn.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3649",
+        "date": "Thu, 06 Jan 2011 21:29:25 GMT",
+        "etag": "W/\"3649-1207319484000\"",
+        "last-modified": "Fri, 04 Apr 2008 14:31:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106212924/images/logos/wn.jpg"
+  },
+  "https://web.archive.org/web/20110106212931id_/http://politicalscope.net/images/logos/logo_advisor.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2098",
+        "date": "Thu, 06 Jan 2011 21:29:32 GMT",
+        "etag": "W/\"2098-1227713432000\"",
+        "last-modified": "Wed, 26 Nov 2008 15:30:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106212931/images/logos/logo_advisor.jpg"
+  },
+  "https://web.archive.org/web/20110106212945id_/http://politicalscope.net/images/logos/logo_travelocity.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2081",
+        "date": "Thu, 06 Jan 2011 21:29:46 GMT",
+        "etag": "W/\"2081-1227713508000\"",
+        "last-modified": "Wed, 26 Nov 2008 15:31:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106212945/images/logos/logo_travelocity.jpg"
+  },
+  "https://web.archive.org/web/20110106212956id_/http://politicalscope.net/images/logos/aljazeera.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3241",
+        "date": "Thu, 06 Jan 2011 21:29:57 GMT",
+        "etag": "W/\"3241-1207316348000\"",
+        "last-modified": "Fri, 04 Apr 2008 13:39:08 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106212956/images/logos/aljazeera.jpg"
+  },
+  "https://web.archive.org/web/20110106213004id_/http://politicalscope.net/a.a.b.c.class": {
+    "path": "politicalscope.net/20110106213004/a.a.b.c.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "994",
+        "date": "Thu, 06 Jan 2011 21:30:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110106213013id_/http://politicalscope.net/images/logos/logo_newser.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1738",
+        "date": "Thu, 06 Jan 2011 21:30:14 GMT",
+        "etag": "W/\"1738-1227714212000\"",
+        "last-modified": "Wed, 26 Nov 2008 15:43:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106213013/images/logos/logo_newser.jpg"
+  },
+  "https://web.archive.org/web/20110106213024id_/http://politicalscope.net/images/logos/logo_msnbc.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1843",
+        "date": "Thu, 06 Jan 2011 21:30:25 GMT",
+        "etag": "W/\"1843-1227713348000\"",
+        "last-modified": "Wed, 26 Nov 2008 15:29:08 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106213024/images/logos/logo_msnbc.jpg"
+  },
+  "https://web.archive.org/web/20110106213031id_/http://politicalscope.net/images/logos/logo_ein.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2162",
+        "date": "Thu, 06 Jan 2011 21:30:32 GMT",
+        "etag": "W/\"2162-1227717194000\"",
+        "last-modified": "Wed, 26 Nov 2008 16:33:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106213031/images/logos/logo_ein.jpg"
+  },
+  "https://web.archive.org/web/20110106213040id_/http://politicalscope.net/images/logos/logo_bbc.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1971",
+        "date": "Thu, 06 Jan 2011 21:30:41 GMT",
+        "etag": "W/\"1971-1227713404000\"",
+        "last-modified": "Wed, 26 Nov 2008 15:30:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106213040/images/logos/logo_bbc.jpg"
+  },
+  "https://web.archive.org/web/20110106213049id_/http://politicalscope.net/images/logos/logo_asiatimes.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1615",
+        "date": "Thu, 06 Jan 2011 21:30:50 GMT",
+        "etag": "W/\"1615-1227713600000\"",
+        "last-modified": "Wed, 26 Nov 2008 15:33:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106213049/images/logos/logo_asiatimes.jpg"
+  },
+  "https://web.archive.org/web/20110106213056id_/http://politicalscope.net/images/tabrightE.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5183",
+        "date": "Thu, 06 Jan 2011 21:30:57 GMT",
+        "etag": "W/\"5183-1134569940000\"",
+        "last-modified": "Wed, 14 Dec 2005 14:19:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106213056/images/tabrightE.gif"
+  },
+  "https://web.archive.org/web/20110106213114id_/http://politicalscope.net/images/back.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "251",
+        "date": "Thu, 06 Jan 2011 21:31:15 GMT",
+        "etag": "W/\"251-1270051891000\"",
+        "last-modified": "Wed, 31 Mar 2010 16:11:31 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106213114/images/back.gif"
+  },
+  "https://web.archive.org/web/20110106213121id_/http://politicalscope.net/images/tableftE.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1116",
+        "date": "Thu, 06 Jan 2011 21:31:22 GMT",
+        "etag": "W/\"1116-1134570000000\"",
+        "last-modified": "Wed, 14 Dec 2005 14:20:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106213121/images/tableftE.gif"
+  },
+  "https://web.archive.org/web/20110106213130id_/http://politicalscope.net/images/banner1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "23599",
+        "date": "Thu, 06 Jan 2011 21:31:31 GMT",
+        "etag": "W/\"23599-1270051891000\"",
+        "last-modified": "Wed, 31 Mar 2010 16:11:31 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106213130/images/banner1.jpg"
+  },
+  "https://web.archive.org/web/20110106213148id_/http://politicalscope.net/images/nav.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2421",
+        "date": "Thu, 06 Jan 2011 21:31:49 GMT",
+        "etag": "W/\"2421-1270051891000\"",
+        "last-modified": "Wed, 31 Mar 2010 16:11:31 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106213148/images/nav.jpg"
+  },
+  "https://web.archive.org/web/20110106213155id_/http://politicalscope.net/images/banner2.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "31725",
+        "date": "Thu, 06 Jan 2011 21:31:56 GMT",
+        "etag": "W/\"31725-1270063300000\"",
+        "last-modified": "Wed, 31 Mar 2010 19:21:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106213155/images/banner2.jpg"
+  },
+  "https://web.archive.org/web/20110106213218id_/http://politicalscope.net/images/backimg.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "16167",
+        "date": "Thu, 06 Jan 2011 21:32:19 GMT",
+        "etag": "W/\"16167-1270063300000\"",
+        "last-modified": "Wed, 31 Mar 2010 19:21:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110106213218/images/backimg.jpg"
+  },
+  "https://web.archive.org/web/20110112075547id_/http://politicalscope.net/robots.txt": {
+    "path": "politicalscope.net/20110112075547/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Wed, 12 Jan 2011 07:55:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110112075620id_/http://politicalscope.net/images/tabrightE.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5183",
+        "date": "Wed, 12 Jan 2011 07:56:21 GMT",
+        "etag": "W/\"5183-1134569940000\"",
+        "last-modified": "Wed, 14 Dec 2005 14:19:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110112075620/images/tabrightE.gif"
+  },
+  "https://web.archive.org/web/20110112075630id_/http://politicalscope.net/images/tableftE.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1116",
+        "date": "Wed, 12 Jan 2011 07:56:31 GMT",
+        "etag": "W/\"1116-1134570000000\"",
+        "last-modified": "Wed, 14 Dec 2005 14:20:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110112075630/images/tableftE.gif"
+  },
+  "https://web.archive.org/web/20110203060554id_/http://politicalscope.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1012",
+        "date": "Thu, 03 Feb 2011 06:05:53 GMT",
+        "etag": "W/\"1012-1271425543000\"",
+        "last-modified": "Fri, 16 Apr 2010 13:45:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110203060554/index.html"
+  },
+  "https://web.archive.org/web/20110204122936id_/http://politicalscope.net/news.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10778",
+        "date": "Fri, 04 Feb 2011 12:29:34 GMT",
+        "etag": "W/\"10778-1271885472000\"",
+        "last-modified": "Wed, 21 Apr 2010 21:31:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110204122936/news.html"
+  },
+  "https://web.archive.org/web/20110204122940id_/http://politicalscope.net/publications.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12970",
+        "date": "Fri, 04 Feb 2011 12:29:39 GMT",
+        "etag": "W/\"12970-1292879255000\"",
+        "last-modified": "Mon, 20 Dec 2010 21:07:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110204122940/publications.html"
+  },
+  "https://web.archive.org/web/20110204123319id_/http://politicalscope.net/resources.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "17919",
+        "date": "Fri, 04 Feb 2011 12:33:18 GMT",
+        "etag": "W/\"17919-1292879258000\"",
+        "last-modified": "Mon, 20 Dec 2010 21:07:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "politicalscope.net/20110204123319/resources.html"
+  },
+  "https://web.archive.org/web/20110926135055id_/http://politicalscope.net/robots.txt": {
+    "path": "politicalscope.net/20110926135055/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 26 Sep 2011 13:50:55 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120202034048id_/http://politicalscope.net/robots.txt": {
+    "path": "politicalscope.net/20120202034048/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 02 Feb 2012 03:40:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120416065416id_/http://politicalscope.net/robots.txt": {
+    "path": "politicalscope.net/20120416065416/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 16 Apr 2012 06:54:15 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121128153332id_/http://politicalscope.net/robots.txt": {
+    "path": "politicalscope.net/20121128153332/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 28 Nov 2012 15:33:31 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130804162825id_/http://politicalscope.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Sun, 04 Aug 2013 16:28:25 GMT",
+        "expires": "Sun, 04 Aug 2013 22:28:25 GMT",
+        "last-modified": "Wed, 13 Feb 2013 20:00:54 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "politicalscope.net/20130804162825/robots.txt"
+  },
+  "https://web.archive.org/web/20130823052114id_/http://politicalscope.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Fri, 23 Aug 2013 05:21:14 GMT",
+        "expires": "Fri, 23 Aug 2013 11:21:14 GMT",
+        "last-modified": "Mon, 11 Feb 2013 17:00:09 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "politicalscope.net/20130823052114/robots.txt"
+  }
+}

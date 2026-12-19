@@ -1,0 +1,52 @@
+{
+  "https://web.archive.org/web/20130703034015id_/http://explorealtmeds.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 03 Jul 2013 03:40:13 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "explorealtmeds.com/20130703034015/index.html"
+  },
+  "https://web.archive.org/web/20130721111421id_/http://explorealtmeds.com/robots.txt": {
+    "path": "explorealtmeds.com/20130721111421/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 21 Jul 2013 11:14:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130824080925id_/http://explorealtmeds.com/robots.txt": {
+    "path": "explorealtmeds.com/20130824080925/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 24 Aug 2013 08:09:24 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130826092210id_/http://explorealtmeds.com/robots.txt": {
+    "path": "explorealtmeds.com/20130826092210/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 26 Aug 2013 09:22:10 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

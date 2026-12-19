@@ -1,0 +1,67 @@
+{
+  "https://web.archive.org/web/20120424193019id_/http://www.globalnewsbulletin.com/robots.txt": {
+    "path": "www.globalnewsbulletin.com/20120424193019/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "300",
+        "date": "Tue, 24 Apr 2012 19:30:19 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120708040906id_/http://www.globalnewsbulletin.com/robots.txt": {
+    "path": "www.globalnewsbulletin.com/20120708040906/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Sun, 08 Jul 2012 04:09:06 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130105202138id_/http://www.globalnewsbulletin.com/robots.txt": {
+    "path": "www.globalnewsbulletin.com/20130105202138/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 05 Jan 2013 20:21:38 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130517090855id_/http://www.globalnewsbulletin.com/robots.txt": {
+    "path": "www.globalnewsbulletin.com/20130517090855/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 17 May 2013 09:08:54 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131018085251id_/http://www.globalnewsbulletin.com/robots.txt": {
+    "path": "www.globalnewsbulletin.com/20131018085251/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 18 Oct 2013 08:52:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

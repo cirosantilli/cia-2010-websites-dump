@@ -1,0 +1,322 @@
+{
+  "https://web.archive.org/web/20110210051638id_/http://mythriftytrip.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12377",
+        "date": "Thu, 10 Feb 2011 05:16:37 GMT",
+        "etag": "\"1b02b-3059-d2740d80\"",
+        "last-modified": "Fri, 16 Jul 2010 03:29:10 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051638/index.html"
+  },
+  "https://web.archive.org/web/20110210051642id_/http://mythriftytrip.com/favicon.ico": {
+    "path": "mythriftytrip.com/20110210051642/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Thu, 10 Feb 2011 05:16:41 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110210051645id_/http://mythriftytrip.com/images/photo.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "64214",
+        "date": "Thu, 10 Feb 2011 05:16:44 GMT",
+        "etag": "\"1b01e-fad6-2d82cb80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:46:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051645/images/photo.jpg"
+  },
+  "https://web.archive.org/web/20110210051651id_/http://mythriftytrip.com/news.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "735",
+        "date": "Thu, 10 Feb 2011 05:16:49 GMT",
+        "etag": "\"1b030-2df-2d738940\"",
+        "last-modified": "Wed, 17 Mar 2010 14:46:21 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051651/news.html"
+  },
+  "https://web.archive.org/web/20110210051654id_/http://mythriftytrip.com/images/cheaptickets.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3794",
+        "date": "Thu, 10 Feb 2011 05:16:52 GMT",
+        "etag": "\"1b029-ed2-2d82cb80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:46:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051654/images/cheaptickets.png"
+  },
+  "https://web.archive.org/web/20110210051658id_/http://mythriftytrip.com/images/orbitz.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2368",
+        "date": "Thu, 10 Feb 2011 05:16:56 GMT",
+        "etag": "\"1b025-940-2d82cb80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:46:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051658/images/orbitz.png"
+  },
+  "https://web.archive.org/web/20110210051702id_/http://mythriftytrip.com/images/icons.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "13073",
+        "date": "Thu, 10 Feb 2011 05:17:00 GMT",
+        "etag": "\"1b017-3311-2d82cb80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:46:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051702/images/icons.jpg"
+  },
+  "https://web.archive.org/web/20110210051705id_/http://mythriftytrip.com/images/mobissimo_com.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3189",
+        "date": "Thu, 10 Feb 2011 05:17:04 GMT",
+        "etag": "\"1b013-c75-2d82cb80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:46:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051705/images/mobissimo_com.jpg"
+  },
+  "https://web.archive.org/web/20110210051711id_/http://mythriftytrip.com/images/kayak.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7981",
+        "date": "Thu, 10 Feb 2011 05:17:09 GMT",
+        "etag": "\"1b014-1f2d-2d82cb80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:46:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051711/images/kayak.png"
+  },
+  "https://web.archive.org/web/20110210051714id_/http://mythriftytrip.com/images/kidinsuitcase.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33227",
+        "date": "Thu, 10 Feb 2011 05:17:12 GMT",
+        "etag": "\"1b020-81cb-2d82cb80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:46:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051714/images/kidinsuitcase.jpg"
+  },
+  "https://web.archive.org/web/20110210051718id_/http://mythriftytrip.com/images/titlearea.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "26499",
+        "date": "Thu, 10 Feb 2011 05:17:16 GMT",
+        "etag": "\"1b02a-6783-2d82cb80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:46:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051718/images/titlearea.jpg"
+  },
+  "https://web.archive.org/web/20110210051723id_/http://mythriftytrip.com/travel.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3498",
+        "date": "Thu, 10 Feb 2011 05:17:22 GMT",
+        "etag": "\"1b038-daa-52132180\"",
+        "last-modified": "Fri, 19 Mar 2010 19:26:14 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051723/travel.css"
+  },
+  "https://web.archive.org/web/20110210051729id_/http://mythriftytrip.com/images/hotwire-logo-3d.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2149",
+        "date": "Thu, 10 Feb 2011 05:17:28 GMT",
+        "etag": "\"1b023-865-2d82cb80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:46:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051729/images/hotwire-logo-3d.gif"
+  },
+  "https://web.archive.org/web/20110210051735id_/http://mythriftytrip.com/images/fly_logo.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4467",
+        "date": "Thu, 10 Feb 2011 05:17:33 GMT",
+        "etag": "\"1b022-1173-2d82cb80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:46:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051735/images/fly_logo.png"
+  },
+  "https://web.archive.org/web/20110210051739id_/http://mythriftytrip.com/gfeed.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4622",
+        "date": "Thu, 10 Feb 2011 05:17:37 GMT",
+        "etag": "\"1b00e-120e-2d738940\"",
+        "last-modified": "Wed, 17 Mar 2010 14:46:21 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051739/gfeed.css"
+  },
+  "https://web.archive.org/web/20110210051743id_/http://mythriftytrip.com/js/feedscripts.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6018",
+        "date": "Thu, 10 Feb 2011 05:17:42 GMT",
+        "etag": "\"1b02d-1782-2d82cb80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:46:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051743/js/feedscripts.js"
+  },
+  "https://web.archive.org/web/20110210051748id_/http://mythriftytrip.com/images/pgtop2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7721",
+        "date": "Thu, 10 Feb 2011 05:17:46 GMT",
+        "etag": "\"1b05d-1e29-e2cb7880\"",
+        "last-modified": "Fri, 19 Mar 2010 20:06:42 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051748/images/pgtop2.jpg"
+  },
+  "https://web.archive.org/web/20110210051755id_/http://mythriftytrip.com/images/footer.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10574",
+        "date": "Thu, 10 Feb 2011 05:17:53 GMT",
+        "etag": "\"1b01b-294e-2d82cb80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:46:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051755/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20110210051759id_/http://mythriftytrip.com/images/bkgrnd2.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "281",
+        "date": "Thu, 10 Feb 2011 05:17:57 GMT",
+        "etag": "\"1b05e-119-95aa9900\"",
+        "last-modified": "Fri, 19 Mar 2010 19:45:08 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051759/images/bkgrnd2.gif"
+  },
+  "https://web.archive.org/web/20110210051802id_/http://mythriftytrip.com/images/pgtop.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3181",
+        "date": "Thu, 10 Feb 2011 05:18:00 GMT",
+        "etag": "\"1b019-c6d-2d82cb80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:46:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051802/images/pgtop.jpg"
+  },
+  "https://web.archive.org/web/20110210051806id_/http://mythriftytrip.com/images/footer2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10584",
+        "date": "Thu, 10 Feb 2011 05:18:04 GMT",
+        "etag": "\"1b05c-2958-d9f92b80\"",
+        "last-modified": "Fri, 19 Mar 2010 20:04:14 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051806/images/footer2.jpg"
+  },
+  "https://web.archive.org/web/20110210051814id_/http://mythriftytrip.com/images/bkgrnd.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "353",
+        "date": "Thu, 10 Feb 2011 05:18:12 GMT",
+        "etag": "\"1b018-161-2d82cb80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:46:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "mythriftytrip.com/20110210051814/images/bkgrnd.gif"
+  },
+  "https://web.archive.org/web/20120510205953id_/http://mythriftytrip.com/robots.txt": {
+    "path": "mythriftytrip.com/20120510205953/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "291",
+        "date": "Thu, 10 May 2012 20:59:53 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

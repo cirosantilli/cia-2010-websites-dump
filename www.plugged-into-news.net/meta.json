@@ -1,0 +1,67 @@
+{
+  "https://web.archive.org/web/20110926133359id_/http://www.plugged-into-news.net/robots.txt": {
+    "path": "www.plugged-into-news.net/20110926133359/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "285",
+        "date": "Mon, 26 Sep 2011 13:33:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120202024402id_/http://www.plugged-into-news.net/robots.txt": {
+    "path": "www.plugged-into-news.net/20120202024402/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "281",
+        "date": "Thu, 02 Feb 2012 02:44:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120510071324id_/http://www.plugged-into-news.net/robots.txt": {
+    "path": "www.plugged-into-news.net/20120510071324/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "285",
+        "date": "Thu, 10 May 2012 07:13:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120913003707id_/http://www.plugged-into-news.net/robots.txt": {
+    "path": "www.plugged-into-news.net/20120913003707/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 13 Sep 2012 00:28:06 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130529045420id_/http://www.plugged-into-news.net/robots.txt": {
+    "path": "www.plugged-into-news.net/20130529045420/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 29 May 2013 04:36:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

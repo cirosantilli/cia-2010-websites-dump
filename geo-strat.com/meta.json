@@ -1,0 +1,584 @@
+{
+  "https://web.archive.org/web/20110128133316id_/http://geo-strat.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4805",
+        "date": "Fri, 28 Jan 2011 13:33:17 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20110128133316/index.html"
+  },
+  "https://web.archive.org/web/20110128133320id_/http://geo-strat.com/images/env.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "580",
+        "date": "Fri, 28 Jan 2011 13:33:20 GMT",
+        "etag": "\"39dec2b-244-48a55fe1cdbc0\"",
+        "last-modified": "Thu, 01 Jul 2010 16:30:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20110128133320/images/env.jpg"
+  },
+  "https://web.archive.org/web/20110128133323id_/http://geo-strat.com/favicon.ico": {
+    "path": "geo-strat.com/20110128133323/favicon.ico",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "209",
+        "date": "Fri, 28 Jan 2011 13:33:21 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110128133326id_/http://geo-strat.com/images/content_top.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6206",
+        "date": "Fri, 28 Jan 2011 13:33:29 GMT",
+        "etag": "\"39dec2a-183e-48a55fe2c1e00\"",
+        "last-modified": "Thu, 01 Jul 2010 16:30:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20110128133326/images/content_top.jpg"
+  },
+  "https://web.archive.org/web/20110128133330id_/http://geo-strat.com/images/lock.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "520",
+        "date": "Fri, 28 Jan 2011 13:33:32 GMT",
+        "etag": "\"39dec20-208-48a55fe2c1e00\"",
+        "last-modified": "Thu, 01 Jul 2010 16:30:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20110128133330/images/lock.jpg"
+  },
+  "https://web.archive.org/web/20110128133333id_/http://geo-strat.com/images/register.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1150",
+        "date": "Fri, 28 Jan 2011 13:33:32 GMT",
+        "etag": "\"39dec22-47e-48a55fe2c1e00\"",
+        "last-modified": "Thu, 01 Jul 2010 16:30:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20110128133333/images/register.jpg"
+  },
+  "https://web.archive.org/web/20110128133336id_/http://geo-strat.com/scripts/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4793",
+        "date": "Fri, 28 Jan 2011 13:33:34 GMT",
+        "last-modified": "Thu, 01 Jul 2010 16:30:53 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20110128133336/scripts/style.css"
+  },
+  "https://web.archive.org/web/20110128133340id_/http://geo-strat.com/images/sidebar_top.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2027",
+        "date": "Fri, 28 Jan 2011 13:33:39 GMT",
+        "etag": "\"39dec26-7eb-48a55fe2c1e00\"",
+        "last-modified": "Thu, 01 Jul 2010 16:30:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20110128133340/images/sidebar_top.jpg"
+  },
+  "https://web.archive.org/web/20110128133343id_/http://geo-strat.com/images/repeater.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "19435",
+        "date": "Fri, 28 Jan 2011 13:33:44 GMT",
+        "etag": "\"39dec23-4beb-48a55fe2c1e00\"",
+        "last-modified": "Thu, 01 Jul 2010 16:30:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20110128133343/images/repeater.jpg"
+  },
+  "https://web.archive.org/web/20110128133346id_/http://geo-strat.com/images/left_off.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "423",
+        "date": "Fri, 28 Jan 2011 13:33:47 GMT",
+        "etag": "\"39dec27-1a7-48a55fe2c1e00\"",
+        "last-modified": "Thu, 01 Jul 2010 16:30:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20110128133346/images/left_off.jpg"
+  },
+  "https://web.archive.org/web/20110128133350id_/http://geo-strat.com/images/left_on.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "398",
+        "date": "Fri, 28 Jan 2011 13:33:51 GMT",
+        "etag": "\"39dec1f-18e-48a55fe2c1e00\"",
+        "last-modified": "Thu, 01 Jul 2010 16:30:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20110128133350/images/left_on.jpg"
+  },
+  "https://web.archive.org/web/20110128133402id_/http://geo-strat.com/images/banner.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "67185",
+        "date": "Fri, 28 Jan 2011 13:34:00 GMT",
+        "etag": "\"39dec28-10671-48a55fe1cdbc0\"",
+        "last-modified": "Thu, 01 Jul 2010 16:30:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20110128133402/images/banner.jpg"
+  },
+  "https://web.archive.org/web/20110128133406id_/http://geo-strat.com/images/header.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "657",
+        "date": "Fri, 28 Jan 2011 13:34:04 GMT",
+        "etag": "\"39dec1e-291-48a55fe2c1e00\"",
+        "last-modified": "Thu, 01 Jul 2010 16:30:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20110128133406/images/header.jpg"
+  },
+  "https://web.archive.org/web/20110128133411id_/http://geo-strat.com/images/right_off.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "441",
+        "date": "Fri, 28 Jan 2011 13:34:08 GMT",
+        "etag": "\"39dec24-1b9-48a55fe2c1e00\"",
+        "last-modified": "Thu, 01 Jul 2010 16:30:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20110128133411/images/right_off.jpg"
+  },
+  "https://web.archive.org/web/20110128133415id_/http://geo-strat.com/images/nav.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4585",
+        "date": "Fri, 28 Jan 2011 13:34:16 GMT",
+        "etag": "\"39dec21-11e9-48a55fe2c1e00\"",
+        "last-modified": "Thu, 01 Jul 2010 16:30:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20110128133415/images/nav.jpg"
+  },
+  "https://web.archive.org/web/20110128133420id_/http://geo-strat.com/images/bkg.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1198",
+        "date": "Fri, 28 Jan 2011 13:34:18 GMT",
+        "etag": "\"39dec29-4ae-48a55fe1cdbc0\"",
+        "last-modified": "Thu, 01 Jul 2010 16:30:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20110128133420/images/bkg.jpg"
+  },
+  "https://web.archive.org/web/20110128133425id_/http://geo-strat.com/images/footer.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4910",
+        "date": "Fri, 28 Jan 2011 13:34:23 GMT",
+        "etag": "\"39dec2c-132e-48a55fe2c1e00\"",
+        "last-modified": "Thu, 01 Jul 2010 16:30:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20110128133425/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20110128133428id_/http://geo-strat.com/images/right_on.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "416",
+        "date": "Fri, 28 Jan 2011 13:34:30 GMT",
+        "etag": "\"39dec25-1a0-48a55fe2c1e00\"",
+        "last-modified": "Thu, 01 Jul 2010 16:30:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20110128133428/images/right_on.jpg"
+  },
+  "https://web.archive.org/web/20120424113751id_/http://geo-strat.com/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20120514025648id_/http://geo-strat.com/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130609023851id_/http://geo-strat.com/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130609023855id_/https://geo-strat.com/robots.txt": {
+    "path": "geo-strat.com/20130609023855/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 09 Jun 2013 02:38:56 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130609023859id_/http://geo-strat.com/": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130717191358id_/http://geo-strat.com/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130717191415id_/http://geo-strat.com/news.php": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130717191416id_/https://geo-strat.com/news.php": {
+    "http": {
+      "headers": {
+        "date": "Wed, 17 Jul 2013 19:14:15 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "geo-strat.com/20130717191416/news.php"
+  },
+  "https://web.archive.org/web/20130717191418id_/https://geo-strat.com/services.htm": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "8084",
+        "date": "Wed, 17 Jul 2013 19:14:18 GMT",
+        "etag": "\"1f94-4afa766fe3025\"",
+        "last-modified": "Wed, 19 Oct 2011 14:10:29 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "geo-strat.com/20130717191418/services.htm"
+  },
+  "https://web.archive.org/web/20130717191423id_/https://geo-strat.com/products.htm": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "5757",
+        "date": "Wed, 17 Jul 2013 19:14:23 GMT",
+        "etag": "\"167d-4ca8b5a2a3ef7\"",
+        "last-modified": "Tue, 25 Sep 2012 19:02:48 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "geo-strat.com/20130717191423/products.htm"
+  },
+  "https://web.archive.org/web/20130717191427id_/https://geo-strat.com/about-us.htm": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "6208",
+        "date": "Wed, 17 Jul 2013 19:14:27 GMT",
+        "etag": "\"1840-4ca8b5a04ce28\"",
+        "last-modified": "Tue, 25 Sep 2012 19:02:46 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "geo-strat.com/20130717191427/about-us.htm"
+  },
+  "https://web.archive.org/web/20130717191523id_/https://geo-strat.com/index.php": {
+    "http": {
+      "headers": {
+        "date": "Wed, 17 Jul 2013 19:15:23 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "geo-strat.com/20130717191523/index.php"
+  },
+  "https://web.archive.org/web/20130801141836id_/http://geo-strat.com/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130930054635id_/https://geo-strat.com/robots.txt": {
+    "path": "geo-strat.com/20130930054635/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "date": "Mon, 30 Sep 2013 05:46:30 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130930054947id_/http://geo-strat.com/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130930054950id_/http://geo-strat.com/favicon.ico": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20130930060143id_/https://geo-strat.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 30 Sep 2013 06:01:37 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "geo-strat.com/20130930060143/index.html"
+  },
+  "https://web.archive.org/web/20131014071311id_/http://geo-strat.com/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20131224091730id_/https://geo-strat.com/robots.txt": {
+    "path": "geo-strat.com/20131224091730/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "date": "Tue, 24 Dec 2013 09:17:31 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131224091734id_/https://geo-strat.com/favicon.ico": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=2592000",
+        "connection": "close",
+        "content-length": "0",
+        "date": "Tue, 24 Dec 2013 09:17:34 GMT",
+        "etag": "\"0-4a2e0888a9480\"",
+        "expires": "Thu, 23 Jan 2014 09:17:34 GMT",
+        "last-modified": "Mon, 09 May 2011 23:52:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20131224091734/favicon.ico"
+  },
+  "https://web.archive.org/web/20131224091803id_/https://geo-strat.com/robots.txt": {
+    "path": "geo-strat.com/20131224091803/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "date": "Tue, 24 Dec 2013 09:18:04 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131224091807id_/https://geo-strat.com/images/env.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=5184000",
+        "connection": "close",
+        "content-length": "580",
+        "date": "Tue, 24 Dec 2013 09:18:07 GMT",
+        "etag": "\"244-4a36f801e2840\"",
+        "expires": "Sat, 22 Feb 2014 09:18:07 GMT",
+        "last-modified": "Tue, 17 May 2011 02:26:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20131224091807/images/env.jpg"
+  },
+  "https://web.archive.org/web/20131224091832id_/https://geo-strat.com/robots.txt": {
+    "path": "geo-strat.com/20131224091832/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "date": "Tue, 24 Dec 2013 09:18:32 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131224091835id_/https://geo-strat.com/scripts/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=86400",
+        "connection": "close",
+        "content-length": "4793",
+        "date": "Tue, 24 Dec 2013 09:18:35 GMT",
+        "etag": "\"12b9-4a36f81e7ebc0\"",
+        "expires": "Wed, 25 Dec 2013 09:18:35 GMT",
+        "last-modified": "Tue, 17 May 2011 02:27:03 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "geo-strat.com/20131224091835/scripts/style.css"
+  },
+  "https://web.archive.org/web/20131224092114id_/https://geo-strat.com/robots.txt": {
+    "path": "geo-strat.com/20131224092114/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "date": "Tue, 24 Dec 2013 09:21:14 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131224092117id_/https://geo-strat.com/images/register.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=5184000",
+        "connection": "close",
+        "content-length": "1150",
+        "date": "Tue, 24 Dec 2013 09:21:17 GMT",
+        "etag": "\"47e-4a36f7fc29ac0\"",
+        "expires": "Sat, 22 Feb 2014 09:21:17 GMT",
+        "last-modified": "Tue, 17 May 2011 02:26:27 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20131224092117/images/register.jpg"
+  },
+  "https://web.archive.org/web/20131224093102id_/https://geo-strat.com/robots.txt": {
+    "path": "geo-strat.com/20131224093102/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "date": "Tue, 24 Dec 2013 09:31:02 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131224093105id_/https://geo-strat.com/images/content_top.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=5184000",
+        "connection": "close",
+        "content-length": "6206",
+        "date": "Tue, 24 Dec 2013 09:31:06 GMT",
+        "etag": "\"183e-4a36f805b3140\"",
+        "expires": "Sat, 22 Feb 2014 09:31:06 GMT",
+        "last-modified": "Tue, 17 May 2011 02:26:37 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20131224093105/images/content_top.jpg"
+  },
+  "https://web.archive.org/web/20131224093543id_/https://geo-strat.com/robots.txt": {
+    "path": "geo-strat.com/20131224093543/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "date": "Tue, 24 Dec 2013 09:35:43 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131224093547id_/https://geo-strat.com/images/lock.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=5184000",
+        "connection": "close",
+        "content-length": "520",
+        "date": "Tue, 24 Dec 2013 09:35:47 GMT",
+        "etag": "\"208-4a36f7fd1dd00\"",
+        "expires": "Sat, 22 Feb 2014 09:35:47 GMT",
+        "last-modified": "Tue, 17 May 2011 02:26:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "geo-strat.com/20131224093547/images/lock.jpg"
+  }
+}

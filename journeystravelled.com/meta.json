@@ -1,0 +1,102 @@
+{
+  "https://web.archive.org/web/20110208052713id_/http://journeystravelled.com/": {
+    "path": "journeystravelled.com/20110208052713/index.html"
+  },
+  "https://web.archive.org/web/20110208052739id_/http://journeystravelled.com/home.html": {
+    "path": "journeystravelled.com/20110208052739/home.html"
+  },
+  "https://web.archive.org/web/20110208052747id_/http://journeystravelled.com/a.a.class": {
+    "path": "journeystravelled.com/20110208052747/a.a.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "294",
+        "date": "Tue, 08 Feb 2011 05:27:47 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110208052755id_/http://journeystravelled.com/time.jar": {
+    "path": "journeystravelled.com/20110208052755/time.jar"
+  },
+  "https://web.archive.org/web/20110208052813id_/http://journeystravelled.com/favicon.ico": {
+    "path": "journeystravelled.com/20110208052813/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Tue, 08 Feb 2011 05:28:13 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110208052819id_/http://journeystravelled.com/style.css": {
+    "path": "journeystravelled.com/20110208052819/style.css"
+  },
+  "https://web.archive.org/web/20110208052824id_/http://journeystravelled.com/images/virgin_atlantic.gif": {
+    "path": "journeystravelled.com/20110208052824/images/virgin_atlantic.gif"
+  },
+  "https://web.archive.org/web/20110208052830id_/http://journeystravelled.com/images/blue2.jpg": {
+    "path": "journeystravelled.com/20110208052830/images/blue2.jpg"
+  },
+  "https://web.archive.org/web/20110208052842id_/http://journeystravelled.com/images/right_border.jpg": {
+    "path": "journeystravelled.com/20110208052842/images/right_border.jpg"
+  },
+  "https://web.archive.org/web/20110208052905id_/http://journeystravelled.com/images/travel4.jpg": {
+    "path": "journeystravelled.com/20110208052905/images/travel4.jpg"
+  },
+  "https://web.archive.org/web/20110208052918id_/http://journeystravelled.com/images/title.jpg": {
+    "path": "journeystravelled.com/20110208052918/images/title.jpg"
+  },
+  "https://web.archive.org/web/20110208052936id_/http://journeystravelled.com/images/travel3.jpg": {
+    "path": "journeystravelled.com/20110208052936/images/travel3.jpg"
+  },
+  "https://web.archive.org/web/20110208052942id_/http://journeystravelled.com/images/travel2.jpg": {
+    "path": "journeystravelled.com/20110208052942/images/travel2.jpg"
+  },
+  "https://web.archive.org/web/20110208052954id_/http://journeystravelled.com/images/green1.jpg": {
+    "path": "journeystravelled.com/20110208052954/images/green1.jpg"
+  },
+  "https://web.archive.org/web/20110208053006id_/http://journeystravelled.com/images/blue1.jpg": {
+    "path": "journeystravelled.com/20110208053006/images/blue1.jpg"
+  },
+  "https://web.archive.org/web/20110208053012id_/http://journeystravelled.com/images/travel1.jpg": {
+    "path": "journeystravelled.com/20110208053012/images/travel1.jpg"
+  },
+  "https://web.archive.org/web/20110208053017id_/http://journeystravelled.com/images/left_border.jpg": {
+    "path": "journeystravelled.com/20110208053017/images/left_border.jpg"
+  },
+  "https://web.archive.org/web/20110208053037id_/http://journeystravelled.com/images/blank.jpg": {
+    "path": "journeystravelled.com/20110208053037/images/blank.jpg"
+  },
+  "https://web.archive.org/web/20111205180004id_/http://journeystravelled.com/robots.txt": {
+    "path": "journeystravelled.com/20111205180004/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Mon, 05 Dec 2011 18:00:03 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120430143051id_/http://journeystravelled.com/robots.txt": {
+    "path": "journeystravelled.com/20120430143051/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Mon, 30 Apr 2012 14:30:50 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

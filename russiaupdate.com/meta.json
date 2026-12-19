@@ -1,0 +1,150 @@
+{
+  "https://web.archive.org/web/20030204124001id_/http://russiaupdate.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 04 Feb 2003 12:40:01 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "russiaupdate.com/20030204124001/index.html"
+  },
+  "https://web.archive.org/web/20030204124001id_/http://russiaupdate.com/robots.txt": {
+    "path": "russiaupdate.com/20030204124001/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 04 Feb 2003 12:40:01 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20030210120437id_/http://russiaupdate.com/robots.txt": {
+    "path": "russiaupdate.com/20030210120437/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 10 Feb 2003 12:04:40 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20030210120438id_/http://russiaupdate.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 10 Feb 2003 12:04:40 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "russiaupdate.com/20030210120438/index.html"
+  },
+  "https://web.archive.org/web/20030322043035id_/http://russiaupdate.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 22 Mar 2003 04:30:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "russiaupdate.com/20030322043035/index.html"
+  },
+  "https://web.archive.org/web/20030322043035id_/http://russiaupdate.com/robots.txt": {
+    "path": "russiaupdate.com/20030322043035/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 22 Mar 2003 04:30:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20030404084459id_/http://russiaupdate.com/robots.txt": {
+    "path": "russiaupdate.com/20030404084459/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 04 Apr 2003 08:44:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20030404084500id_/http://russiaupdate.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 04 Apr 2003 08:44:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "russiaupdate.com/20030404084500/index.html"
+  },
+  "https://web.archive.org/web/20041113074750id_/http://russiaupdate.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20030404084459id_/http://russiaupdate.com/robots.txt"
+  },
+  "https://web.archive.org/web/20050617131107id_/http://russiaupdate.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20030404084459id_/http://russiaupdate.com/robots.txt"
+  },
+  "https://web.archive.org/web/20050729142327id_/http://russiaupdate.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20030404084459id_/http://russiaupdate.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110915161617id_/http://russiaupdate.com/robots.txt": {
+    "path": "russiaupdate.com/20110915161617/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 15 Sep 2011 16:27:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110918133744id_/http://russiaupdate.com/robots.txt": {
+    "path": "russiaupdate.com/20110918133744/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 18 Sep 2011 13:49:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111216090745id_/http://russiaupdate.com/robots.txt": {
+    "path": "russiaupdate.com/20111216090745/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 16 Dec 2011 09:07:45 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111223201738id_/http://russiaupdate.com/robots.txt": {
+    "path": "russiaupdate.com/20111223201738/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 23 Dec 2011 20:17:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

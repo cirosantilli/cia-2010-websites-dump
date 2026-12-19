@@ -1,0 +1,66 @@
+{
+  "https://web.archive.org/web/20130620211952id_/http://tech-topix.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3417",
+        "date": "Thu, 20 Jun 2013 21:26:44 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "x-powered-by": "PHP/5.1.6"
+      }
+    },
+    "path": "tech-topix.com/20130620211952/index.html"
+  },
+  "https://web.archive.org/web/20130818045943id_/http://tech-topix.com/robots.txt": {
+    "path": "tech-topix.com/20130818045943/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "288",
+        "date": "Sun, 18 Aug 2013 05:07:35 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130829224901id_/http://tech-topix.com/robots.txt": {
+    "path": "tech-topix.com/20130829224901/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "288",
+        "date": "Thu, 29 Aug 2013 22:57:06 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130924220547id_/http://tech-topix.com/robots.txt": {
+    "path": "tech-topix.com/20130924220547/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "288",
+        "date": "Tue, 24 Sep 2013 22:14:18 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131021193541id_/http://tech-topix.com/robots.txt": {
+    "path": "tech-topix.com/20131021193541/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "288",
+        "date": "Mon, 21 Oct 2013 19:44:40 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

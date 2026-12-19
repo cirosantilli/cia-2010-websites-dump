@@ -1,0 +1,44 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=playbackpolitics.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110207234643id_/http://playbackpolitics.com/": {
+    "path": "playbackpolitics.com/20110207234643/index.html"
+  },
+  "https://web.archive.org/web/20110207234654id_/http://playbackpolitics.com/news.html": {
+    "path": "playbackpolitics.com/20110207234654/news.html"
+  },
+  "https://web.archive.org/web/20110207234704id_/http://playbackpolitics.com/images/huffingtonpost.gif": {
+    "path": "playbackpolitics.com/20110207234704/images/huffingtonpost.gif"
+  },
+  "https://web.archive.org/web/20110207234708id_/http://playbackpolitics.com/images/drudgereport.gif": {
+    "path": "playbackpolitics.com/20110207234708/images/drudgereport.gif"
+  },
+  "https://web.archive.org/web/20110207234719id_/http://playbackpolitics.com/politics.js": {
+    "path": "playbackpolitics.com/20110207234719/politics.js"
+  },
+  "https://web.archive.org/web/20110207234730id_/http://playbackpolitics.com/images/politico.gif": {
+    "path": "playbackpolitics.com/20110207234730/images/politico.gif"
+  },
+  "https://web.archive.org/web/20110207234739id_/http://playbackpolitics.com/playback.css": {
+    "path": "playbackpolitics.com/20110207234739/playback.css"
+  },
+  "https://web.archive.org/web/20110207234749id_/http://playbackpolitics.com/images/salon.gif": {
+    "path": "playbackpolitics.com/20110207234749/images/salon.gif"
+  },
+  "https://web.archive.org/web/20110207234759id_/http://playbackpolitics.com/images/bg1.gif": {
+    "path": "playbackpolitics.com/20110207234759/images/bg1.gif"
+  },
+  "https://web.archive.org/web/20110207234809id_/http://playbackpolitics.com/images/headback.jpg": {
+    "path": "playbackpolitics.com/20110207234809/images/headback.jpg"
+  },
+  "https://web.archive.org/web/20110207234819id_/http://playbackpolitics.com/images/0.jpg": {
+    "path": "playbackpolitics.com/20110207234819/images/0.jpg"
+  },
+  "https://web.archive.org/web/20110207234829id_/http://playbackpolitics.com/images/bg1c.gif": {
+    "path": "playbackpolitics.com/20110207234829/images/bg1c.gif"
+  },
+  "https://web.archive.org/web/20110207234839id_/http://playbackpolitics.com/images/imgr.gif": {
+    "path": "playbackpolitics.com/20110207234839/images/imgr.gif"
+  }
+}

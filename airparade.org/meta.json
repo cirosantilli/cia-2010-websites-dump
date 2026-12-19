@@ -1,0 +1,89 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=airparade.org&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20100923092432id_/http://airparade.org/aircraft.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16572",
+        "date": "Thu, 23 Sep 2010 09:24:32 GMT",
+        "etag": "\"11807-40bc-7cef2dc0\"",
+        "last-modified": "Tue, 24 Aug 2010 23:54:39 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "airparade.org/20100923092432/aircraft.html"
+  },
+  "https://web.archive.org/web/20100925014936id_/http://airparade.org/agencies.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14552",
+        "date": "Sat, 25 Sep 2010 01:49:36 GMT",
+        "etag": "\"11806-38d8-7cdfeb80\"",
+        "last-modified": "Tue, 24 Aug 2010 23:54:38 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "airparade.org/20100925014936/agencies.html"
+  },
+  "https://web.archive.org/web/20100925014941id_/http://airparade.org/airfreight.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11839",
+        "date": "Sat, 25 Sep 2010 01:49:41 GMT",
+        "etag": "\"11808-2e3f-5416e500\"",
+        "last-modified": "Fri, 09 Apr 2010 18:54:44 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "airparade.org/20100925014941/airfreight.html"
+  },
+  "https://web.archive.org/web/20100927001000id_/http://airparade.org/index.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7852",
+        "date": "Mon, 27 Sep 2010 00:10:00 GMT",
+        "etag": "\"1180a-1eac-7cfe7000\"",
+        "last-modified": "Tue, 24 Aug 2010 23:54:40 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "airparade.org/20100927001000/index.html"
+  },
+  "https://web.archive.org/web/20100927002028id_/http://airparade.org/consultants.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "13357",
+        "date": "Mon, 27 Sep 2010 00:20:28 GMT",
+        "etag": "\"11809-342d-535fca00\"",
+        "last-modified": "Fri, 09 Apr 2010 18:54:32 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "airparade.org/20100927002028/consultants.html"
+  },
+  "https://web.archive.org/web/20110623064813id_/http://airparade.org/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7852",
+        "date": "Thu, 23 Jun 2011 06:48:13 GMT",
+        "etag": "\"1180a-1eac-7cfe7000\"",
+        "last-modified": "Tue, 24 Aug 2010 23:54:40 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "airparade.org/20110623064813/index.html"
+  }
+}

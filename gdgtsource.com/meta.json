@@ -1,0 +1,60 @@
+{
+  "https://web.archive.org/web/20110128095039id_/http://gdgtsource.com/": {
+    "path": "gdgtsource.com/20110128095039/index.html"
+  },
+  "https://web.archive.org/web/20110128095043id_/http://gdgtsource.com/favicon.ico": {
+    "path": "gdgtsource.com/20110128095043/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "289",
+        "date": "Fri, 28 Jan 2011 09:50:42 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110128095046id_/http://gdgtsource.com/style.css": {
+    "path": "gdgtsource.com/20110128095046/style.css"
+  },
+  "https://web.archive.org/web/20110128095049id_/http://gdgtsource.com/home.html": {
+    "path": "gdgtsource.com/20110128095049/home.html"
+  },
+  "https://web.archive.org/web/20110128095052id_/http://gdgtsource.com/images/banner.jpg": {
+    "path": "gdgtsource.com/20110128095052/images/banner.jpg"
+  },
+  "https://web.archive.org/web/20110128095056id_/http://gdgtsource.com/images/right_bg.jpg": {
+    "path": "gdgtsource.com/20110128095056/images/right_bg.jpg"
+  },
+  "https://web.archive.org/web/20110128095059id_/http://gdgtsource.com/images/left_bg.jpg": {
+    "path": "gdgtsource.com/20110128095059/images/left_bg.jpg"
+  },
+  "https://web.archive.org/web/20110128095103id_/http://gdgtsource.com/images/labpixies_pixies.jpg": {
+    "path": "gdgtsource.com/20110128095103/images/labpixies_pixies.jpg"
+  },
+  "https://web.archive.org/web/20110128095106id_/http://gdgtsource.com/images/logo2.jpg": {
+    "path": "gdgtsource.com/20110128095106/images/logo2.jpg"
+  },
+  "https://web.archive.org/web/20110128095110id_/http://gdgtsource.com/images/logo5.jpg": {
+    "path": "gdgtsource.com/20110128095110/images/logo5.jpg"
+  },
+  "https://web.archive.org/web/20110128095115id_/http://gdgtsource.com/images/logo4.jpg": {
+    "path": "gdgtsource.com/20110128095115/images/logo4.jpg"
+  },
+  "https://web.archive.org/web/20110128095119id_/http://gdgtsource.com/images/header_short1.jpg": {
+    "path": "gdgtsource.com/20110128095119/images/header_short1.jpg"
+  },
+  "https://web.archive.org/web/20110128095123id_/http://gdgtsource.com/images/logo.jpg": {
+    "path": "gdgtsource.com/20110128095123/images/logo.jpg"
+  },
+  "https://web.archive.org/web/20110128095127id_/http://gdgtsource.com/images/kubrickheader.jpg": {
+    "path": "gdgtsource.com/20110128095127/images/kubrickheader.jpg"
+  },
+  "https://web.archive.org/web/20110128095130id_/http://gdgtsource.com/images/gs_logo.jpg": {
+    "path": "gdgtsource.com/20110128095130/images/gs_logo.jpg"
+  },
+  "https://web.archive.org/web/20110128095134id_/http://gdgtsource.com/images/logo3.jpg": {
+    "path": "gdgtsource.com/20110128095134/images/logo3.jpg"
+  }
+}

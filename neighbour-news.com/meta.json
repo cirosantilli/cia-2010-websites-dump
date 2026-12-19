@@ -1,0 +1,489 @@
+{
+  "https://web.archive.org/web/20110207204722id_/http://neighbour-news.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10888",
+        "date": "Mon, 07 Feb 2011 20:47:22 GMT",
+        "etag": "\"203ae-2a88-8f7c1e80\"",
+        "last-modified": "Sat, 07 Aug 2010 02:30:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204722/index.html"
+  },
+  "https://web.archive.org/web/20110207204733id_/http://neighbour-news.com/favicon.ico": {
+    "path": "neighbour-news.com/20110207204733/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "279",
+        "date": "Mon, 07 Feb 2011 20:47:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207204741id_/http://neighbour-news.com/c.a.class": {
+    "path": "neighbour-news.com/20110207204741/c.a.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "277",
+        "date": "Mon, 07 Feb 2011 20:47:42 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207204745id_/http://neighbour-news.com/images/neigh-img_09.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5043",
+        "date": "Mon, 07 Feb 2011 20:47:45 GMT",
+        "etag": "\"2039d-13b3-9614a800\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204745/images/neigh-img_09.jpg"
+  },
+  "https://web.archive.org/web/20110207204757id_/http://neighbour-news.com/german01.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "753",
+        "date": "Mon, 07 Feb 2011 20:47:58 GMT",
+        "etag": "\"8ca1-2f1-98b04300\"",
+        "last-modified": "Thu, 18 Jun 2009 18:30:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204757/german01.html"
+  },
+  "https://web.archive.org/web/20110207204802id_/http://neighbour-news.com/images/neigh-img_05.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5049",
+        "date": "Mon, 07 Feb 2011 20:48:02 GMT",
+        "etag": "\"20399-13b9-9614a800\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204802/images/neigh-img_05.jpg"
+  },
+  "https://web.archive.org/web/20110207204810id_/http://neighbour-news.com/images/neigh-img_11.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5099",
+        "date": "Mon, 07 Feb 2011 20:48:10 GMT",
+        "etag": "\"2039f-13eb-9623ea40\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204810/images/neigh-img_11.jpg"
+  },
+  "https://web.archive.org/web/20110207204814id_/http://neighbour-news.com/images/neigh-img_06.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5082",
+        "date": "Mon, 07 Feb 2011 20:48:14 GMT",
+        "etag": "\"2039a-13da-9614a800\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204814/images/neigh-img_06.jpg"
+  },
+  "https://web.archive.org/web/20110207204824id_/http://neighbour-news.com/images/neigh-img_19.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4748",
+        "date": "Mon, 07 Feb 2011 20:48:24 GMT",
+        "etag": "\"203a7-128c-9623ea40\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204824/images/neigh-img_19.jpg"
+  },
+  "https://web.archive.org/web/20110207204827id_/http://neighbour-news.com/bwmeter.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "24092",
+        "date": "Mon, 07 Feb 2011 20:48:28 GMT",
+        "etag": "\"8cc9-5e1c-26e34700\"",
+        "last-modified": "Mon, 06 Jul 2009 14:16:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204827/bwmeter.jar"
+  },
+  "https://web.archive.org/web/20110207204836id_/http://neighbour-news.com/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4051",
+        "date": "Mon, 07 Feb 2011 20:48:36 GMT",
+        "etag": "\"8caa-fd3-b13384c0\"",
+        "last-modified": "Thu, 02 Jul 2009 20:14:51 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204836/style.css"
+  },
+  "https://web.archive.org/web/20110207204840id_/http://neighbour-news.com/images/435.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "24399",
+        "date": "Mon, 07 Feb 2011 20:48:40 GMT",
+        "etag": "\"2038e-5f4f-e942d700\"",
+        "last-modified": "Mon, 08 Sep 2008 17:40:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204840/images/435.jpg"
+  },
+  "https://web.archive.org/web/20110207204850id_/http://neighbour-news.com/images/neigh-img_12.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4988",
+        "date": "Mon, 07 Feb 2011 20:48:50 GMT",
+        "etag": "\"203a0-137c-9623ea40\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204850/images/neigh-img_12.jpg"
+  },
+  "https://web.archive.org/web/20110207204901id_/http://neighbour-news.com/images/neigh-img_23.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3299",
+        "date": "Mon, 07 Feb 2011 20:49:01 GMT",
+        "etag": "\"203aa-ce3-9623ea40\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204901/images/neigh-img_23.jpg"
+  },
+  "https://web.archive.org/web/20110207204904id_/http://neighbour-news.com/images/neigh-img_10.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5080",
+        "date": "Mon, 07 Feb 2011 20:49:04 GMT",
+        "etag": "\"2039e-13d8-9614a800\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204904/images/neigh-img_10.jpg"
+  },
+  "https://web.archive.org/web/20110207204907id_/http://neighbour-news.com/images/neigh-img_03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4932",
+        "date": "Mon, 07 Feb 2011 20:49:07 GMT",
+        "etag": "\"20397-1344-9614a800\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204907/images/neigh-img_03.jpg"
+  },
+  "https://web.archive.org/web/20110207204916id_/http://neighbour-news.com/images/neigh-img_14.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5109",
+        "date": "Mon, 07 Feb 2011 20:49:16 GMT",
+        "etag": "\"203a2-13f5-9623ea40\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204916/images/neigh-img_14.jpg"
+  },
+  "https://web.archive.org/web/20110207204926id_/http://neighbour-news.com/images/neigh-img_22.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1567",
+        "date": "Mon, 07 Feb 2011 20:49:27 GMT",
+        "etag": "\"203a9-61f-9623ea40\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204926/images/neigh-img_22.jpg"
+  },
+  "https://web.archive.org/web/20110207204930id_/http://neighbour-news.com/images/neigh-img_24.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4969",
+        "date": "Mon, 07 Feb 2011 20:49:30 GMT",
+        "etag": "\"203ab-1369-9623ea40\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204930/images/neigh-img_24.jpg"
+  },
+  "https://web.archive.org/web/20110207204939id_/http://neighbour-news.com/images/neigh-img_07.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5101",
+        "date": "Mon, 07 Feb 2011 20:49:39 GMT",
+        "etag": "\"2039b-13ed-9614a800\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204939/images/neigh-img_07.jpg"
+  },
+  "https://web.archive.org/web/20110207204949id_/http://neighbour-news.com/images/neigh-img_13.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5101",
+        "date": "Mon, 07 Feb 2011 20:49:49 GMT",
+        "etag": "\"203a1-13ed-9623ea40\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204949/images/neigh-img_13.jpg"
+  },
+  "https://web.archive.org/web/20110207204952id_/http://neighbour-news.com/images/neigh-img_21.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4319",
+        "date": "Mon, 07 Feb 2011 20:49:52 GMT",
+        "etag": "\"203a8-10df-9623ea40\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204952/images/neigh-img_21.jpg"
+  },
+  "https://web.archive.org/web/20110207204956id_/http://neighbour-news.com/images/neigh-img_15.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4240",
+        "date": "Mon, 07 Feb 2011 20:49:56 GMT",
+        "etag": "\"203a3-1090-9623ea40\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207204956/images/neigh-img_15.jpg"
+  },
+  "https://web.archive.org/web/20110207205005id_/http://neighbour-news.com/images/neigh-img_04.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1168",
+        "date": "Mon, 07 Feb 2011 20:50:05 GMT",
+        "etag": "\"20398-490-9614a800\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207205005/images/neigh-img_04.jpg"
+  },
+  "https://web.archive.org/web/20110207205009id_/http://neighbour-news.com/images/neigh-img_08.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5086",
+        "date": "Mon, 07 Feb 2011 20:50:09 GMT",
+        "etag": "\"2039c-13de-9614a800\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207205009/images/neigh-img_08.jpg"
+  },
+  "https://web.archive.org/web/20110207205019id_/http://neighbour-news.com/images/neigh-img_18.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4966",
+        "date": "Mon, 07 Feb 2011 20:50:19 GMT",
+        "etag": "\"203a6-1366-9623ea40\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207205019/images/neigh-img_18.jpg"
+  },
+  "https://web.archive.org/web/20110207205024id_/http://neighbour-news.com/images/neigh-img_16.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4892",
+        "date": "Mon, 07 Feb 2011 20:50:24 GMT",
+        "etag": "\"203a4-131c-9623ea40\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207205024/images/neigh-img_16.jpg"
+  },
+  "https://web.archive.org/web/20110207205027id_/http://neighbour-news.com/images/menu1.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3225",
+        "date": "Mon, 07 Feb 2011 20:50:27 GMT",
+        "etag": "\"20392-c99-5fb9a380\"",
+        "last-modified": "Wed, 17 Jun 2009 17:10:54 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207205027/images/menu1.gif"
+  },
+  "https://web.archive.org/web/20110207205038id_/http://neighbour-news.com/images/neigh-img_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5003",
+        "date": "Mon, 07 Feb 2011 20:50:38 GMT",
+        "etag": "\"20396-138b-9614a800\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207205038/images/neigh-img_01.jpg"
+  },
+  "https://web.archive.org/web/20110207205042id_/http://neighbour-news.com/images/menu_034_h.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "767",
+        "date": "Mon, 07 Feb 2011 20:50:42 GMT",
+        "etag": "\"20394-2ff-1dc4ef40\"",
+        "last-modified": "Tue, 16 Jun 2009 20:35:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207205042/images/menu_034_h.jpg"
+  },
+  "https://web.archive.org/web/20110207205051id_/http://neighbour-news.com/images/neigh-img_17.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5024",
+        "date": "Mon, 07 Feb 2011 20:50:51 GMT",
+        "etag": "\"203a5-13a0-9623ea40\"",
+        "last-modified": "Wed, 17 Jun 2009 15:02:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207205051/images/neigh-img_17.jpg"
+  },
+  "https://web.archive.org/web/20110207205106id_/http://neighbour-news.com/images/neigh-img-bkgd.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "551",
+        "date": "Mon, 07 Feb 2011 20:51:06 GMT",
+        "etag": "\"20395-227-1a396440\"",
+        "last-modified": "Wed, 17 Jun 2009 15:39:53 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "neighbour-news.com/20110207205106/images/neigh-img-bkgd.jpg"
+  },
+  "https://web.archive.org/web/20111107124200id_/http://neighbour-news.com/robots.txt": {
+    "path": "neighbour-news.com/20111107124200/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "278",
+        "date": "Mon, 07 Nov 2011 12:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120511082448id_/http://neighbour-news.com/robots.txt": {
+    "path": "neighbour-news.com/20120511082448/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "278",
+        "date": "Fri, 11 May 2012 08:24:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130728202242id_/http://neighbour-news.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Sun, 28 Jul 2013 20:22:42 GMT",
+        "expires": "Mon, 29 Jul 2013 02:22:42 GMT",
+        "last-modified": "Wed, 13 Feb 2013 20:00:54 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "neighbour-news.com/20130728202242/robots.txt"
+  }
+}

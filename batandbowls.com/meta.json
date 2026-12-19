@@ -1,0 +1,135 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=batandbowls.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110202161639id_/http://batandbowls.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2496",
+        "date": "Wed, 02 Feb 2011 16:16:31 GMT",
+        "last-modified": "Tue, 23 Jun 2009 14:20:21 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "batandbowls.com/20110202161639/index.html"
+  },
+  "https://web.archive.org/web/20110202161648id_/http://batandbowls.com/links.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12138",
+        "date": "Wed, 02 Feb 2011 16:16:40 GMT",
+        "last-modified": "Tue, 23 Jun 2009 13:53:17 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "batandbowls.com/20110202161648/links.html"
+  },
+  "https://web.archive.org/web/20110202161658id_/http://batandbowls.com/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2218",
+        "date": "Wed, 02 Feb 2011 16:16:50 GMT",
+        "last-modified": "Tue, 23 Jun 2009 13:56:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "batandbowls.com/20110202161658/style.css"
+  },
+  "https://web.archive.org/web/20110202161723id_/http://batandbowls.com/PaddleTime.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "103898",
+        "date": "Wed, 02 Feb 2011 16:17:14 GMT",
+        "last-modified": "Tue, 23 Jun 2009 14:38:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "batandbowls.com/20110202161723/PaddleTime.jar"
+  },
+  "https://web.archive.org/web/20110202161733id_/http://batandbowls.com/images/wicketkeeper.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "58748",
+        "date": "Wed, 02 Feb 2011 16:17:25 GMT",
+        "last-modified": "Tue, 23 Jun 2009 13:58:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "batandbowls.com/20110202161733/images/wicketkeeper.jpg"
+  },
+  "https://web.archive.org/web/20110202161744id_/http://batandbowls.com/images/ballongrass.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "19127",
+        "date": "Wed, 02 Feb 2011 16:17:35 GMT",
+        "last-modified": "Tue, 23 Jun 2009 13:56:21 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "batandbowls.com/20110202161744/images/ballongrass.jpg"
+  },
+  "https://web.archive.org/web/20110224205410id_/http://batandbowls.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2496",
+        "date": "Thu, 24 Feb 2011 20:53:58 GMT",
+        "last-modified": "Tue, 23 Jun 2009 14:20:21 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "batandbowls.com/20110224205410/index.html"
+  },
+  "https://web.archive.org/web/20110224205414id_/http://batandbowls.com/PaddleTime.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "103898",
+        "date": "Thu, 24 Feb 2011 20:54:02 GMT",
+        "last-modified": "Tue, 23 Jun 2009 14:38:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "batandbowls.com/20110224205414/PaddleTime.jar"
+  },
+  "https://web.archive.org/web/20110226110724id_/http://batandbowls.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2496",
+        "date": "Sat, 26 Feb 2011 11:07:19 GMT",
+        "last-modified": "Tue, 23 Jun 2009 14:20:21 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "batandbowls.com/20110226110724/index.html"
+  },
+  "https://web.archive.org/web/20110226110727id_/http://batandbowls.com/PaddleTime.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "103898",
+        "date": "Sat, 26 Feb 2011 11:07:22 GMT",
+        "last-modified": "Tue, 23 Jun 2009 14:38:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "batandbowls.com/20110226110727/PaddleTime.jar"
+  }
+}

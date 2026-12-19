@@ -1,0 +1,126 @@
+{
+  "https://web.archive.org/web/20100204181612id_/http://www.capture-nature.com/links_home.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9034",
+        "date": "Thu, 04 Feb 2010 18:16:12 GMT",
+        "etag": "W/\"9034-1229374661000\"",
+        "last-modified": "Mon, 15 Dec 2008 20:57:41 GMT",
+        "server": "Apache/2.0.54 (Unix) mod_ssl/2.0.54 OpenSSL/0.9.7d DAV/2 PHP/4.3.11 mod_jk/1.2.10"
+      }
+    },
+    "path": "www.capture-nature.com/20100204181612/links_home.html"
+  },
+  "https://web.archive.org/web/20111017033041id_/http://www.capture-nature.com/robots.txt": {
+    "path": "www.capture-nature.com/20111017033041/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 17 Oct 2011 03:30:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120306041923id_/http://www.capture-nature.com/robots.txt": {
+    "path": "www.capture-nature.com/20120306041923/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 06 Mar 2012 04:19:21 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121007231733id_/http://www.capture-nature.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3075",
+        "date": "Sun, 07 Oct 2012 23:17:33 GMT",
+        "etag": "W/\"3075-1291221427000\"",
+        "last-modified": "Wed, 01 Dec 2010 16:37:07 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.capture-nature.com/20121007231733/index.html"
+  },
+  "https://web.archive.org/web/20121008221417id_/http://www.capture-nature.com/ads_home.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1097",
+        "date": "Mon, 08 Oct 2012 22:14:15 GMT",
+        "etag": "W/\"1097-1301680440000\"",
+        "last-modified": "Fri, 01 Apr 2011 17:54:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.capture-nature.com/20121008221417/ads_home.html"
+  },
+  "https://web.archive.org/web/20121008221451id_/http://www.capture-nature.com/links_home.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8560",
+        "date": "Mon, 08 Oct 2012 22:14:49 GMT",
+        "etag": "W/\"8560-1301680465000\"",
+        "last-modified": "Fri, 01 Apr 2011 17:54:25 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.capture-nature.com/20121008221451/links_home.html"
+  },
+  "https://web.archive.org/web/20121124031634id_/http://www.capture-nature.com/robots.txt": {
+    "path": "www.capture-nature.com/20121124031634/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 24 Nov 2012 03:16:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121124031637id_/http://www.capture-nature.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3073",
+        "date": "Sat, 24 Nov 2012 03:16:37 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.capture-nature.com/20121124031637/index.html"
+  },
+  "https://web.archive.org/web/20121125074853id_/http://www.capture-nature.com/robots.txt": {
+    "path": "www.capture-nature.com/20121125074853/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 25 Nov 2012 07:48:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121125074857id_/http://www.capture-nature.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3073",
+        "date": "Sun, 25 Nov 2012 07:48:55 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.capture-nature.com/20121125074857/index.html"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20110913135239id_/http://www.negativeaperture.com/robots.txt": {
+    "path": "www.negativeaperture.com/20110913135239/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "298",
+        "date": "Tue, 13 Sep 2011 13:52:39 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110916001524id_/http://www.negativeaperture.com/robots.txt": {
+    "path": "www.negativeaperture.com/20110916001524/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "298",
+        "date": "Fri, 16 Sep 2011 00:15:24 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20120429131059id_/http://www.itechnewstoday.com/robots.txt": {
+    "path": "www.itechnewstoday.com/20120429131059/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Sun, 29 Apr 2012 13:10:59 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121223103350id_/http://www.itechnewstoday.com/robots.txt": {
+    "path": "www.itechnewstoday.com/20121223103350/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Sun, 23 Dec 2012 10:33:50 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

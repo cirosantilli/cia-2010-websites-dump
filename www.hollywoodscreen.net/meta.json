@@ -1,0 +1,57 @@
+{
+  "https://web.archive.org/web/20110925154819id_/http://www.hollywoodscreen.net/robots.txt": {
+    "path": "www.hollywoodscreen.net/20110925154819/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 25 Sep 2011 15:48:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120129042506id_/http://www.hollywoodscreen.net/robots.txt": {
+    "path": "www.hollywoodscreen.net/20120129042506/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20120602142250id_/http://www.hollywoodscreen.net/robots.txt": {
+    "path": "www.hollywoodscreen.net/20120602142250/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 02 Jun 2012 14:22:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120912213711id_/http://www.hollywoodscreen.net/robots.txt": {
+    "path": "www.hollywoodscreen.net/20120912213711/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 12 Sep 2012 21:37:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121128193827id_/http://www.hollywoodscreen.net/robots.txt": {
+    "path": "www.hollywoodscreen.net/20121128193827/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 28 Nov 2012 19:38:26 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  }
+}

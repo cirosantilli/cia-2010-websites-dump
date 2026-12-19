@@ -1,0 +1,42 @@
+{
+  "https://web.archive.org/web/20060402211136id_/http://www.atomworldnews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20111011162613id_/http://atomworldnews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20111011162614id_/http://www.atomworldnews.com/robots.txt": {
+    "path": "www.atomworldnews.com/20111011162614/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 11 Oct 2011 16:26:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120226173532id_/http://www.atomworldnews.com/robots.txt": {
+    "path": "www.atomworldnews.com/20120226173532/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 26 Feb 2012 17:35:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121221014848id_/http://www.atomworldnews.com/robots.txt": {
+    "path": "www.atomworldnews.com/20121221014848/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 21 Dec 2012 01:46:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "https://web.archive.org/web/20110202222044id_/http://jbc-online-news.com/": {
+    "path": "jbc-online-news.com/20110202222044/index.html"
+  },
+  "https://web.archive.org/web/20110202222047id_/http://jbc-online-news.com/images/logo.gif": {
+    "path": "jbc-online-news.com/20110202222047/images/logo.gif"
+  },
+  "https://web.archive.org/web/20110202222054id_/http://jbc-online-news.com/images/bottom-curve.jpg": {
+    "path": "jbc-online-news.com/20110202222054/images/bottom-curve.jpg"
+  },
+  "https://web.archive.org/web/20110202222101id_/http://jbc-online-news.com/style.css": {
+    "path": "jbc-online-news.com/20110202222101/style.css"
+  },
+  "https://web.archive.org/web/20110202222105id_/http://jbc-online-news.com/images/world.gif": {
+    "path": "jbc-online-news.com/20110202222105/images/world.gif"
+  },
+  "https://web.archive.org/web/20110202222108id_/http://jbc-online-news.com/favicon.ico": {
+    "path": "jbc-online-news.com/20110202222108/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Wed, 02 Feb 2011 22:20:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110202222132id_/http://jbc-online-news.com/images/footer-divider.gif": {
+    "path": "jbc-online-news.com/20110202222132/images/footer-divider.gif"
+  },
+  "https://web.archive.org/web/20110202222136id_/http://jbc-online-news.com/images/bannerII.jpg": {
+    "path": "jbc-online-news.com/20110202222136/images/bannerII.jpg"
+  },
+  "https://web.archive.org/web/20110202222141id_/http://jbc-online-news.com/images/bullet.gif": {
+    "path": "jbc-online-news.com/20110202222141/images/bullet.gif"
+  },
+  "https://web.archive.org/web/20110304125946id_/http://jbc-online-news.com/images/bannerII.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4889",
+        "date": "Fri, 04 Mar 2011 12:59:03 GMT",
+        "etag": "W/\"4889-1253647420000\"",
+        "last-modified": "Tue, 22 Sep 2009 19:23:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "jbc-online-news.com/20110304125946/images/bannerII.jpg"
+  }
+}

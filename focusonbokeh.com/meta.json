@@ -1,0 +1,30 @@
+{
+  "https://web.archive.org/web/20110207222330id_/http://focusonbokeh.com/images/logo_014.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4576",
+        "date": "Mon, 07 Feb 2011 22:22:17 GMT",
+        "etag": "\"16011-11e0-103f6100\"",
+        "last-modified": "Tue, 14 Sep 2010 13:19:32 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "focusonbokeh.com/20110207222330/images/logo_014.jpg"
+  },
+  "https://web.archive.org/web/20110207222348id_/http://focusonbokeh.com/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4703",
+        "date": "Mon, 07 Feb 2011 22:22:35 GMT",
+        "etag": "\"1585b-125f-c1de9200\"",
+        "last-modified": "Tue, 14 Sep 2010 14:09:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "focusonbokeh.com/20110207222348/style.css"
+  }
+}

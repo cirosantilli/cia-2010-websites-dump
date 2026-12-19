@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20120511131634id_/http://www.newdaynewsonline.com/robots.txt": {
+    "path": "www.newdaynewsonline.com/20120511131634/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Fri, 11 May 2012 13:16:34 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121229232127id_/http://www.newdaynewsonline.com/robots.txt": {
+    "path": "www.newdaynewsonline.com/20121229232127/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Sat, 29 Dec 2012 23:21:27 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  }
+}

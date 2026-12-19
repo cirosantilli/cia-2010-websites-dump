@@ -1,0 +1,317 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=mer-weather.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20100516222051id_/http://mer-weather.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5727",
+        "date": "Sun, 16 May 2010 22:20:44 GMT",
+        "last-modified": "Wed, 02 May 2007 21:05:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20100516222051/index.html"
+  },
+  "https://web.archive.org/web/20100516222059id_/http://mer-weather.com/weatherstyles.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2787",
+        "date": "Sun, 16 May 2010 22:20:52 GMT",
+        "last-modified": "Wed, 02 May 2007 21:06:15 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20100516222059/weatherstyles.css"
+  },
+  "https://web.archive.org/web/20100516222114id_/http://mer-weather.com/images/index_02.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8233",
+        "date": "Sun, 16 May 2010 22:21:05 GMT",
+        "last-modified": "Wed, 02 May 2007 21:04:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20100516222114/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20100516222120id_/http://mer-weather.com/images/index_03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9025",
+        "date": "Sun, 16 May 2010 22:21:13 GMT",
+        "last-modified": "Wed, 02 May 2007 21:04:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20100516222120/images/index_03.jpg"
+  },
+  "https://web.archive.org/web/20100516222128id_/http://mer-weather.com/me.htm": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1799",
+        "date": "Sun, 16 May 2010 22:21:19 GMT",
+        "last-modified": "Wed, 02 May 2007 21:06:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20100516222128/me.htm"
+  },
+  "https://web.archive.org/web/20100516222141id_/http://mer-weather.com/images/index_05.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9216",
+        "date": "Sun, 16 May 2010 22:21:34 GMT",
+        "last-modified": "Wed, 02 May 2007 21:04:58 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20100516222141/images/index_05.jpg"
+  },
+  "https://web.archive.org/web/20100516222149id_/http://mer-weather.com/images/index_07.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8301",
+        "date": "Sun, 16 May 2010 22:21:42 GMT",
+        "last-modified": "Wed, 02 May 2007 21:05:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20100516222149/images/index_07.jpg"
+  },
+  "https://web.archive.org/web/20100516222156id_/http://mer-weather.com/images/countries.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "746",
+        "date": "Sun, 16 May 2010 22:21:50 GMT",
+        "last-modified": "Wed, 02 May 2007 21:04:24 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20100516222156/images/countries.gif"
+  },
+  "https://web.archive.org/web/20100516222204id_/http://mer-weather.com/images/relatedlinks.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "986",
+        "date": "Sun, 16 May 2010 22:21:59 GMT",
+        "last-modified": "Wed, 02 May 2007 21:05:19 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20100516222204/images/relatedlinks.gif"
+  },
+  "https://web.archive.org/web/20100516222214id_/http://mer-weather.com/change.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "101493",
+        "date": "Sun, 16 May 2010 22:22:11 GMT",
+        "last-modified": "Fri, 09 Apr 2010 15:24:38 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20100516222214/change.jar"
+  },
+  "https://web.archive.org/web/20110128231347id_/http://mer-weather.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5727",
+        "date": "Fri, 28 Jan 2011 23:13:37 GMT",
+        "last-modified": "Wed, 02 May 2007 21:05:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20110128231347/index.html"
+  },
+  "https://web.archive.org/web/20110128231350id_/http://mer-weather.com/images/countries.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "746",
+        "date": "Fri, 28 Jan 2011 23:13:41 GMT",
+        "last-modified": "Wed, 02 May 2007 21:04:24 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20110128231350/images/countries.gif"
+  },
+  "https://web.archive.org/web/20110128231407id_/http://mer-weather.com/me.htm": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1799",
+        "date": "Fri, 28 Jan 2011 23:13:57 GMT",
+        "last-modified": "Wed, 02 May 2007 21:06:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20110128231407/me.htm"
+  },
+  "https://web.archive.org/web/20110128231416id_/http://mer-weather.com/weatherstyles.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2787",
+        "date": "Fri, 28 Jan 2011 23:14:06 GMT",
+        "last-modified": "Wed, 02 May 2007 21:06:15 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20110128231416/weatherstyles.css"
+  },
+  "https://web.archive.org/web/20110128231420id_/http://mer-weather.com/change.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "101493",
+        "date": "Fri, 28 Jan 2011 23:14:10 GMT",
+        "last-modified": "Fri, 09 Apr 2010 15:24:38 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20110128231420/change.jar"
+  },
+  "https://web.archive.org/web/20110128231429id_/http://mer-weather.com/images/index_03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9025",
+        "date": "Fri, 28 Jan 2011 23:14:19 GMT",
+        "last-modified": "Wed, 02 May 2007 21:04:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20110128231429/images/index_03.jpg"
+  },
+  "https://web.archive.org/web/20110128231442id_/http://mer-weather.com/images/relatedlinks.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "986",
+        "date": "Fri, 28 Jan 2011 23:14:32 GMT",
+        "last-modified": "Wed, 02 May 2007 21:05:19 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20110128231442/images/relatedlinks.gif"
+  },
+  "https://web.archive.org/web/20110128231446id_/http://mer-weather.com/images/index_04.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8830",
+        "date": "Fri, 28 Jan 2011 23:14:36 GMT",
+        "last-modified": "Wed, 02 May 2007 21:05:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20110128231446/images/index_04.jpg"
+  },
+  "https://web.archive.org/web/20110128231500id_/http://mer-weather.com/images/index_07.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8301",
+        "date": "Fri, 28 Jan 2011 23:14:50 GMT",
+        "last-modified": "Wed, 02 May 2007 21:05:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20110128231500/images/index_07.jpg"
+  },
+  "https://web.archive.org/web/20110128231503id_/http://mer-weather.com/images/index_05.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9216",
+        "date": "Fri, 28 Jan 2011 23:14:54 GMT",
+        "last-modified": "Wed, 02 May 2007 21:04:58 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20110128231503/images/index_05.jpg"
+  },
+  "https://web.archive.org/web/20110128231508id_/http://mer-weather.com/images/index_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7362",
+        "date": "Fri, 28 Jan 2011 23:14:58 GMT",
+        "last-modified": "Wed, 02 May 2007 21:04:38 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20110128231508/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20110128231512id_/http://mer-weather.com/images/index_02.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8233",
+        "date": "Fri, 28 Jan 2011 23:15:02 GMT",
+        "last-modified": "Wed, 02 May 2007 21:04:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20110128231512/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20110128231516id_/http://mer-weather.com/images/me.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "977",
+        "date": "Fri, 28 Jan 2011 23:15:06 GMT",
+        "last-modified": "Wed, 02 May 2007 21:05:15 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20110128231516/images/me.gif"
+  },
+  "https://web.archive.org/web/20110128231521id_/http://mer-weather.com/images/bkgrnd.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "653",
+        "date": "Fri, 28 Jan 2011 23:15:11 GMT",
+        "last-modified": "Wed, 02 May 2007 21:04:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20110128231521/images/bkgrnd.gif"
+  }
+}

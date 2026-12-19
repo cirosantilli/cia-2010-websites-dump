@@ -1,0 +1,29 @@
+{
+  "https://web.archive.org/web/20130815064046id_/https://ssl.beyondnetworknews.com/robots.txt": {
+    "path": "ssl.beyondnetworknews.com/20130815064046/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 15 Aug 2013 06:40:46 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130815064052id_/https://ssl.beyondnetworknews.com/cgi-bin/local.cgi": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache, must-revalidate",
+        "connection": "close",
+        "content-length": "1964",
+        "date": "Thu, 15 Aug 2013 06:40:52 GMT",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "pragma": "nocache",
+        "server": "Apache"
+      }
+    },
+    "path": "ssl.beyondnetworknews.com/20130815064052/cgi-bin/local.cgi"
+  }
+}

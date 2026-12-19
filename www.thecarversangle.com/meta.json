@@ -1,0 +1,393 @@
+{
+  "https://web.archive.org/web/20101219082822id_/http://www.thecarversangle.com/glossary.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "39365",
+        "date": "Sun, 19 Dec 2010 08:28:22 GMT",
+        "etag": "W/\"39365-1253612480000\"",
+        "last-modified": "Tue, 22 Sep 2009 09:41:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.thecarversangle.com/20101219082822/glossary.html"
+  },
+  "https://web.archive.org/web/20101219082849id_/http://www.thecarversangle.com/tools.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "14452",
+        "date": "Sun, 19 Dec 2010 08:28:49 GMT",
+        "etag": "W/\"14452-1253612470000\"",
+        "last-modified": "Tue, 22 Sep 2009 09:41:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.thecarversangle.com/20101219082849/tools.html"
+  },
+  "https://web.archive.org/web/20101220143138id_/http://www.thecarversangle.com/carving.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9877",
+        "date": "Mon, 20 Dec 2010 14:31:38 GMT",
+        "etag": "W/\"9877-1253612484000\"",
+        "last-modified": "Tue, 22 Sep 2009 09:41:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.thecarversangle.com/20101220143138/carving.html"
+  },
+  "https://web.archive.org/web/20101220143201id_/http://www.thecarversangle.com/woods.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7186",
+        "date": "Mon, 20 Dec 2010 14:32:01 GMT",
+        "etag": "W/\"7186-1253612466000\"",
+        "last-modified": "Tue, 22 Sep 2009 09:41:06 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.thecarversangle.com/20101220143201/woods.html"
+  },
+  "https://web.archive.org/web/20110815213657id_/http://www.thecarversangle.com/?f": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "866",
+        "date": "Mon, 15 Aug 2011 21:36:57 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": "uid=www4e499179bc3582.66031649; expires=Tue, 16-Aug-2011 21:36:57 GMT",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.2"
+      }
+    },
+    "path": "www.thecarversangle.com/20110815213657/index.html?f"
+  },
+  "https://web.archive.org/web/20110815213657id_/http://www.thecarversangle.com/links.html": {
+    "path": "www.thecarversangle.com/20110815213657/links.html",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "0",
+        "date": "Mon, 15 Aug 2011 21:36:57 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "vary": "Accept-Encoding",
+        "x-pad": "avoid browser bug",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.2"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://www.thecarversangle.com/?f"
+  },
+  "https://web.archive.org/web/20120311203110id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "214",
+        "date": "Sun, 11 Mar 2012 20:31:10 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": "WEB=W2; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.2"
+      }
+    },
+    "path": "www.thecarversangle.com/20120311203110/robots.txt"
+  },
+  "https://web.archive.org/web/20120410185304id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "214",
+        "date": "Tue, 10 Apr 2012 18:53:04 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": "WEB=W2; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.2"
+      }
+    },
+    "path": "www.thecarversangle.com/20120410185304/robots.txt"
+  },
+  "https://web.archive.org/web/20120510204151id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "214",
+        "date": "Thu, 10 May 2012 20:41:51 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": "WEB=W3; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.2"
+      }
+    },
+    "path": "www.thecarversangle.com/20120510204151/robots.txt"
+  },
+  "https://web.archive.org/web/20120512235534id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "214",
+        "date": "Sat, 12 May 2012 23:55:34 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": "WEB=W1; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.2"
+      }
+    },
+    "path": "www.thecarversangle.com/20120512235534/robots.txt"
+  },
+  "https://web.archive.org/web/20120525105523id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "214",
+        "date": "Fri, 25 May 2012 10:55:23 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": "WEB=W4; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.8"
+      }
+    },
+    "path": "www.thecarversangle.com/20120525105523/robots.txt"
+  },
+  "https://web.archive.org/web/20120526114556id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "214",
+        "date": "Sat, 26 May 2012 11:45:56 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": "WEB=W3; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.8"
+      }
+    },
+    "path": "www.thecarversangle.com/20120526114556/robots.txt"
+  },
+  "https://web.archive.org/web/20120711044732id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "214",
+        "date": "Wed, 11 Jul 2012 04:46:04 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": "WEB=W3; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.8"
+      }
+    },
+    "path": "www.thecarversangle.com/20120711044732/robots.txt"
+  },
+  "https://web.archive.org/web/20120723113734id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "214",
+        "date": "Mon, 23 Jul 2012 11:34:21 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": "WEB=W3; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.8"
+      }
+    },
+    "path": "www.thecarversangle.com/20120723113734/robots.txt"
+  },
+  "https://web.archive.org/web/20120808170512id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "214",
+        "date": "Wed, 08 Aug 2012 16:59:42 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": "WEB=W4; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.8"
+      }
+    },
+    "path": "www.thecarversangle.com/20120808170512/robots.txt"
+  },
+  "https://web.archive.org/web/20120907172737id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "188",
+        "date": "Fri, 07 Sep 2012 17:27:36 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": "WEB=W1; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.10"
+      }
+    },
+    "path": "www.thecarversangle.com/20120907172737/robots.txt"
+  },
+  "https://web.archive.org/web/20120917023918id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "188",
+        "date": "Mon, 17 Sep 2012 02:39:18 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": "WEB=W1; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.10"
+      }
+    },
+    "path": "www.thecarversangle.com/20120917023918/robots.txt"
+  },
+  "https://web.archive.org/web/20121004103130id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "188",
+        "date": "Thu, 04 Oct 2012 10:31:30 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": "WEB=W4; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.11"
+      }
+    },
+    "path": "www.thecarversangle.com/20121004103130/robots.txt"
+  },
+  "https://web.archive.org/web/20121023102410id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "188",
+        "date": "Tue, 23 Oct 2012 10:24:10 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": "WEB=W4; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.11"
+      }
+    },
+    "path": "www.thecarversangle.com/20121023102410/robots.txt"
+  },
+  "https://web.archive.org/web/20121113021737id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "188",
+        "date": "Tue, 13 Nov 2012 02:17:37 GMT",
+        "server": "Apache/2.2.17 (Ubuntu)",
+        "set-cookie": "WEB=W3; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.5-1ubuntu7.11"
+      }
+    },
+    "path": "www.thecarversangle.com/20121113021737/robots.txt"
+  },
+  "https://web.archive.org/web/20121227093437id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "cartoon": "aalander7",
+        "connection": "close",
+        "content-length": "78",
+        "date": "Thu, 27 Dec 2012 09:34:37 GMT",
+        "server": "Apache",
+        "set-cookie": "referrer=www.thecarversangle.com; path=/",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.thecarversangle.com/20121227093437/robots.txt"
+  },
+  "https://web.archive.org/web/20130105195304id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "cartoon": "aalander4",
+        "connection": "close",
+        "content-length": "78",
+        "date": "Sat, 05 Jan 2013 19:53:04 GMT",
+        "server": "Apache",
+        "set-cookie": "referrer=www.thecarversangle.com; path=/",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.thecarversangle.com/20130105195304/robots.txt"
+  },
+  "https://web.archive.org/web/20130114021830id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "cartoon": "aalander4",
+        "connection": "close",
+        "content-length": "78",
+        "date": "Mon, 14 Jan 2013 02:18:29 GMT",
+        "server": "Apache",
+        "set-cookie": "referrer=www.thecarversangle.com; path=/",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.thecarversangle.com/20130114021830/robots.txt"
+  },
+  "https://web.archive.org/web/20130204042441id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "188",
+        "date": "Mon, 04 Feb 2013 04:24:41 GMT",
+        "server": "Apache/2.2.22 (Ubuntu)",
+        "set-cookie": "WEB=W2; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.10-1ubuntu3.4"
+      }
+    },
+    "path": "www.thecarversangle.com/20130204042441/robots.txt"
+  },
+  "https://web.archive.org/web/20130306045108id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "188",
+        "date": "Wed, 06 Mar 2013 04:51:08 GMT",
+        "server": "Apache/2.2.22 (Ubuntu)",
+        "set-cookie": "WEB=W4; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.10-1ubuntu3.4"
+      }
+    },
+    "path": "www.thecarversangle.com/20130306045108/robots.txt"
+  },
+  "https://web.archive.org/web/20130312040106id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "188",
+        "date": "Tue, 12 Mar 2013 04:01:06 GMT",
+        "server": "Apache/2.2.22 (Ubuntu)",
+        "set-cookie": "WEB=W3; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.10-1ubuntu3.4"
+      }
+    },
+    "path": "www.thecarversangle.com/20130312040106/robots.txt"
+  },
+  "https://web.archive.org/web/20130506034919id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "188",
+        "date": "Mon, 06 May 2013 03:49:19 GMT",
+        "server": "Apache/2.2.22 (Ubuntu)",
+        "set-cookie": "WEB=W4; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.10-1ubuntu3.4"
+      }
+    },
+    "path": "www.thecarversangle.com/20130506034919/robots.txt"
+  },
+  "https://web.archive.org/web/20130511043126id_/http://www.thecarversangle.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "188",
+        "date": "Sat, 11 May 2013 04:31:26 GMT",
+        "server": "Apache/2.2.22 (Ubuntu)",
+        "set-cookie": "WEB=W1; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.10-1ubuntu3.4"
+      }
+    },
+    "path": "www.thecarversangle.com/20130511043126/robots.txt"
+  }
+}

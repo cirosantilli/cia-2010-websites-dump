@@ -1,0 +1,341 @@
+{
+  "https://web.archive.org/web/20050612053309id_/http://worldnewscenter.net/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20101230073652id_/http://worldnewscenter.net/robots.txt"
+  },
+  "https://web.archive.org/web/20101230073652id_/http://worldnewscenter.net/robots.txt": {
+    "path": "worldnewscenter.net/20101230073652/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Thu, 30 Dec 2010 07:36:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101230073658id_/http://worldnewscenter.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3920",
+        "date": "Thu, 30 Dec 2010 07:36:59 GMT",
+        "etag": "W/\"3920-1231197443000\"",
+        "last-modified": "Mon, 05 Jan 2009 23:17:23 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldnewscenter.net/20101230073658/index.html"
+  },
+  "https://web.archive.org/web/20101230073704id_/http://worldnewscenter.net/images/unrwa.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5176",
+        "date": "Thu, 30 Dec 2010 07:37:05 GMT",
+        "etag": "W/\"5176-1230905330000\"",
+        "last-modified": "Fri, 02 Jan 2009 14:08:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldnewscenter.net/20101230073704/images/unrwa.jpg"
+  },
+  "https://web.archive.org/web/20101230073711id_/http://worldnewscenter.net/images/jazeeraLogo.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5639",
+        "date": "Thu, 30 Dec 2010 07:37:12 GMT",
+        "etag": "W/\"5639-1230905112000\"",
+        "last-modified": "Fri, 02 Jan 2009 14:05:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldnewscenter.net/20101230073711/images/jazeeraLogo.jpg"
+  },
+  "https://web.archive.org/web/20101230073719id_/http://worldnewscenter.net/banner.js": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7071",
+        "date": "Thu, 30 Dec 2010 07:37:20 GMT",
+        "etag": "W/\"7071-1231193118000\"",
+        "last-modified": "Mon, 05 Jan 2009 22:05:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldnewscenter.net/20101230073719/banner.js"
+  },
+  "https://web.archive.org/web/20101230073726id_/http://worldnewscenter.net/images/moheet_logo.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2846",
+        "date": "Thu, 30 Dec 2010 07:37:27 GMT",
+        "etag": "W/\"2846-1230905158000\"",
+        "last-modified": "Fri, 02 Jan 2009 14:05:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldnewscenter.net/20101230073726/images/moheet_logo.jpg"
+  },
+  "https://web.archive.org/web/20101230073732id_/http://worldnewscenter.net/favicon.ico": {
+    "path": "worldnewscenter.net/20101230073732/favicon.ico",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Thu, 30 Dec 2010 07:37:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101230073737id_/http://worldnewscenter.net/news.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3480",
+        "date": "Thu, 30 Dec 2010 07:37:38 GMT",
+        "etag": "W/\"3480-1230920932000\"",
+        "last-modified": "Fri, 02 Jan 2009 18:28:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldnewscenter.net/20101230073737/news.css"
+  },
+  "https://web.archive.org/web/20101230073743id_/http://worldnewscenter.net/images/banner_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12504",
+        "date": "Thu, 30 Dec 2010 07:37:43 GMT",
+        "etag": "W/\"12504-1230901332000\"",
+        "last-modified": "Fri, 02 Jan 2009 13:02:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldnewscenter.net/20101230073743/images/banner_03.jpg"
+  },
+  "https://web.archive.org/web/20101230073804id_/http://worldnewscenter.net/images/img04.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8006",
+        "date": "Thu, 30 Dec 2010 07:38:05 GMT",
+        "etag": "W/\"8006-1230912258000\"",
+        "last-modified": "Fri, 02 Jan 2009 16:04:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldnewscenter.net/20101230073804/images/img04.jpg"
+  },
+  "https://web.archive.org/web/20101230073815id_/http://worldnewscenter.net/images/img06.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "179",
+        "date": "Thu, 30 Dec 2010 07:38:15 GMT",
+        "etag": "W/\"179-1184357100000\"",
+        "last-modified": "Fri, 13 Jul 2007 20:05:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldnewscenter.net/20101230073815/images/img06.gif"
+  },
+  "https://web.archive.org/web/20101230073822id_/http://worldnewscenter.net/images/img05.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1650",
+        "date": "Thu, 30 Dec 2010 07:38:23 GMT",
+        "etag": "W/\"1650-1190384566000\"",
+        "last-modified": "Fri, 21 Sep 2007 14:22:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldnewscenter.net/20101230073822/images/img05.gif"
+  },
+  "https://web.archive.org/web/20101230073827id_/http://worldnewscenter.net/images/banner_04.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6494",
+        "date": "Thu, 30 Dec 2010 07:38:28 GMT",
+        "etag": "W/\"6494-1230901332000\"",
+        "last-modified": "Fri, 02 Jan 2009 13:02:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldnewscenter.net/20101230073827/images/banner_04.jpg"
+  },
+  "https://web.archive.org/web/20101230073835id_/http://worldnewscenter.net/images/banner_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "13144",
+        "date": "Thu, 30 Dec 2010 07:38:36 GMT",
+        "etag": "W/\"13144-1230901332000\"",
+        "last-modified": "Fri, 02 Jan 2009 13:02:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldnewscenter.net/20101230073835/images/banner_02.jpg"
+  },
+  "https://web.archive.org/web/20101230073910id_/http://worldnewscenter.net/images/banner_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6490",
+        "date": "Thu, 30 Dec 2010 07:39:10 GMT",
+        "etag": "W/\"6490-1230901332000\"",
+        "last-modified": "Fri, 02 Jan 2009 13:02:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldnewscenter.net/20101230073910/images/banner_01.jpg"
+  },
+  "https://web.archive.org/web/20101230073917id_/http://worldnewscenter.net/images/img08.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "936",
+        "date": "Thu, 30 Dec 2010 07:39:18 GMT",
+        "etag": "W/\"936-1190888512000\"",
+        "last-modified": "Thu, 27 Sep 2007 10:21:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "worldnewscenter.net/20101230073917/images/img08.jpg"
+  },
+  "https://web.archive.org/web/20110927144910id_/http://worldnewscenter.net/robots.txt": {
+    "path": "worldnewscenter.net/20110927144910/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 27 Sep 2011 14:49:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120205213804id_/http://worldnewscenter.net/robots.txt": {
+    "path": "worldnewscenter.net/20120205213804/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 05 Feb 2012 21:38:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120601084323id_/http://worldnewscenter.net/robots.txt": {
+    "path": "worldnewscenter.net/20120601084323/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 01 Jun 2012 08:43:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120912231239id_/http://worldnewscenter.net/robots.txt": {
+    "path": "worldnewscenter.net/20120912231239/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 12 Sep 2012 23:12:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130403203137id_/http://worldnewscenter.net/robots.txt": {
+    "path": "worldnewscenter.net/20130403203137/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "277",
+        "date": "Wed, 03 Apr 2013 20:31:35 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130711034632id_/http://worldnewscenter.net/robots.txt": {
+    "path": "worldnewscenter.net/20130711034632/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "277",
+        "date": "Thu, 11 Jul 2013 03:46:32 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130717182724id_/http://worldnewscenter.net/robots.txt": {
+    "path": "worldnewscenter.net/20130717182724/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "277",
+        "date": "Wed, 17 Jul 2013 18:27:24 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130717182728id_/http://worldnewscenter.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "341",
+        "date": "Wed, 17 Jul 2013 18:27:27 GMT",
+        "p3p": "CP=\"NOI CURa ADMa DEVa TAIa OUR DELa BUS IND PHY ONL UNI COM NAV INT DEM PRE\"",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.1.6"
+      }
+    },
+    "path": "worldnewscenter.net/20130717182728/index.html"
+  },
+  "https://web.archive.org/web/20131207190747id_/http://worldnewscenter.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "26",
+        "date": "Sat, 07 Dec 2013 19:07:45 GMT",
+        "etag": "\"220148-1a-4e32eda38d100\"",
+        "last-modified": "Mon, 05 Aug 2013 08:11:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "worldnewscenter.net/20131207190747/robots.txt"
+  },
+  "https://web.archive.org/web/20131207190751id_/http://worldnewscenter.net/favicon.ico": {
+    "path": "worldnewscenter.net/20131207190751/favicon.ico",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "278",
+        "date": "Sat, 07 Dec 2013 19:07:51 GMT",
+        "server": "Apache"
+      }
+    }
+  }
+}

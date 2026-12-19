@@ -1,0 +1,508 @@
+{
+  "https://web.archive.org/web/20040528135527id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20040528135527/robots.txt",
+    "http": {
+      "status": 403,
+      "headers": {
+        "connection": "close",
+        "content-length": "300",
+        "date": "Fri, 28 May 2004 13:55:28 GMT",
+        "expires": "Fri, 28 May 2004 13:55:28 GMT",
+        "mime-version": "1.0",
+        "server": "Squid/2.3.STABLE4",
+        "x-cache": "MISS from www1525.boca15-verio.com",
+        "x-squid-error": "denied.html 0"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20051029133457id_/http://afghanpoetry.net/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040528135527id_/http://afghanpoetry.net/robots.txt"
+  },
+  "https://web.archive.org/web/20051113012121id_/http://afghanpoetry.net/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040528135527id_/http://afghanpoetry.net/robots.txt"
+  },
+  "https://web.archive.org/web/20060206112327id_/http://afghanpoetry.net/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040528135527id_/http://afghanpoetry.net/robots.txt"
+  },
+  "https://web.archive.org/web/20080112173810id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20080112173810/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Sat, 12 Jan 2008 17:38:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20080112173811id_/http://afghanpoetry.net/arts.htm": {
+    "path": "afghanpoetry.net/20080112173811/arts.htm"
+  },
+  "https://web.archive.org/web/20080213185749id_/http://afghanpoetry.net/arts.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9503",
+        "date": "Wed, 13 Feb 2008 18:57:49 GMT",
+        "etag": "W/\"9503-1172845029000\"",
+        "last-modified": "Fri, 02 Mar 2007 14:17:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "afghanpoetry.net/20080213185749/arts.htm"
+  },
+  "https://web.archive.org/web/20080213185749id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20080213185749/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Wed, 13 Feb 2008 18:57:49 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20080317070347id_/http://afghanpoetry.net/arts.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9503",
+        "date": "Mon, 17 Mar 2008 07:03:47 GMT",
+        "etag": "W/\"9503-1172845029000\"",
+        "last-modified": "Fri, 02 Mar 2007 14:17:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "afghanpoetry.net/20080317070347/arts.htm"
+  },
+  "https://web.archive.org/web/20080317070347id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20080317070347/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Mon, 17 Mar 2008 07:03:47 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20081003122245id_/http://afghanpoetry.net/arts.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9503",
+        "date": "Fri, 03 Oct 2008 12:22:44 GMT",
+        "etag": "W/\"9503-1172845029000\"",
+        "last-modified": "Fri, 02 Mar 2007 14:17:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "afghanpoetry.net/20081003122245/arts.htm"
+  },
+  "https://web.archive.org/web/20101229104340id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20101229104340/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Wed, 29 Dec 2010 10:43:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101229104343id_/http://afghanpoetry.net/": {
+    "path": "afghanpoetry.net/20101229104343/index.html"
+  },
+  "https://web.archive.org/web/20101229104346id_/http://afghanpoetry.net/styles.css": {
+    "path": "afghanpoetry.net/20101229104346/styles.css"
+  },
+  "https://web.archive.org/web/20101229104349id_/http://afghanpoetry.net/iframe.html": {
+    "path": "afghanpoetry.net/20101229104349/iframe.html"
+  },
+  "https://web.archive.org/web/20101229104353id_/http://afghanpoetry.net/favicon.ico": {
+    "path": "afghanpoetry.net/20101229104353/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Wed, 29 Dec 2010 10:43:53 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101229104356id_/http://afghanpoetry.net/images/icame_title.jpg": {
+    "path": "afghanpoetry.net/20101229104356/images/icame_title.jpg"
+  },
+  "https://web.archive.org/web/20101229104359id_/http://afghanpoetry.net/news.htm": {
+    "path": "afghanpoetry.net/20101229104359/news.htm"
+  },
+  "https://web.archive.org/web/20101229104402id_/http://afghanpoetry.net/images/love_title.jpg": {
+    "path": "afghanpoetry.net/20101229104402/images/love_title.jpg"
+  },
+  "https://web.archive.org/web/20101229104406id_/http://afghanpoetry.net/images/fruit_title.gif": {
+    "path": "afghanpoetry.net/20101229104406/images/fruit_title.gif"
+  },
+  "https://web.archive.org/web/20101229104409id_/http://afghanpoetry.net/images/pentip.gif": {
+    "path": "afghanpoetry.net/20101229104409/images/pentip.gif"
+  },
+  "https://web.archive.org/web/20101229104412id_/http://afghanpoetry.net/images/navline.gif": {
+    "path": "afghanpoetry.net/20101229104412/images/navline.gif"
+  },
+  "https://web.archive.org/web/20101229104416id_/http://afghanpoetry.net/images/swish.gif": {
+    "path": "afghanpoetry.net/20101229104416/images/swish.gif"
+  },
+  "https://web.archive.org/web/20101229104419id_/http://afghanpoetry.net/images/flower.jpg": {
+    "path": "afghanpoetry.net/20101229104419/images/flower.jpg"
+  },
+  "https://web.archive.org/web/20101229104422id_/http://afghanpoetry.net/images/border_leaf.gif": {
+    "path": "afghanpoetry.net/20101229104422/images/border_leaf.gif"
+  },
+  "https://web.archive.org/web/20101229104426id_/http://afghanpoetry.net/images/orangecurve.gif": {
+    "path": "afghanpoetry.net/20101229104426/images/orangecurve.gif"
+  },
+  "https://web.archive.org/web/20101229104429id_/http://afghanpoetry.net/images/afg_btm.jpg": {
+    "path": "afghanpoetry.net/20101229104429/images/afg_btm.jpg"
+  },
+  "https://web.archive.org/web/20101229104433id_/http://afghanpoetry.net/images/pen.jpg": {
+    "path": "afghanpoetry.net/20101229104433/images/pen.jpg"
+  },
+  "https://web.archive.org/web/20101229104436id_/http://afghanpoetry.net/images/watermark.gif": {
+    "path": "afghanpoetry.net/20101229104436/images/watermark.gif"
+  },
+  "https://web.archive.org/web/20101229104440id_/http://afghanpoetry.net/images/afg.jpg": {
+    "path": "afghanpoetry.net/20101229104440/images/afg.jpg"
+  },
+  "https://web.archive.org/web/20101229104443id_/http://afghanpoetry.net/servlet/poetpictures": {
+    "path": "afghanpoetry.net/20101229104443/servlet/poetpictures/index.html"
+  },
+  "https://web.archive.org/web/20101229104446id_/http://afghanpoetry.net/afghanpoetry.swf": {
+    "path": "afghanpoetry.net/20101229104446/afghanpoetry.swf"
+  },
+  "https://web.archive.org/web/20110924010042id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20110924010042/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 24 Sep 2011 01:00:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111012105801id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20111012105801/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 12 Oct 2011 10:58:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111101085526id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20111101085526/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 01 Nov 2011 08:55:26 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111104204554id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20111104204554/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 04 Nov 2011 20:45:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120119235548id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20120119235548/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 19 Jan 2012 23:55:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120913103020id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20120913103020/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "290",
+        "date": "Thu, 13 Sep 2012 10:30:18 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121127201007id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20121127201007/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 27 Nov 2012 20:10:06 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121224225607id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20121224225607/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 24 Dec 2012 22:56:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130507073410id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20130507073410/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 07 May 2013 07:34:08 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130511022516id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20130511022516/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 11 May 2013 02:25:15 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130511022519id_/http://afghanpoetry.net/": {
+    "path": "afghanpoetry.net/20130511022519/index.html"
+  },
+  "https://web.archive.org/web/20130623102430id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20130623102430/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 23 Jun 2013 10:24:29 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130709233239id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20130709233239/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 09 Jul 2013 23:32:38 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130725012652id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20130725012652/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 25 Jul 2013 01:26:51 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130725012656id_/http://afghanpoetry.net/images/love_title.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2881",
+        "date": "Thu, 25 Jul 2013 01:26:55 GMT",
+        "etag": "\"1b815-b41-f4407a40\"",
+        "last-modified": "Thu, 15 Feb 2007 19:34:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "afghanpoetry.net/20130725012656/images/love_title.jpg"
+  },
+  "https://web.archive.org/web/20130725012718id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20130725012718/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 25 Jul 2013 01:27:18 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130725012722id_/http://afghanpoetry.net/images/fruit_title.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2003",
+        "date": "Thu, 25 Jul 2013 01:27:21 GMT",
+        "etag": "\"1b81d-7d3-4c992180\"",
+        "last-modified": "Tue, 20 Feb 2007 16:54:46 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "afghanpoetry.net/20130725012722/images/fruit_title.gif"
+  },
+  "https://web.archive.org/web/20130725012726id_/http://afghanpoetry.net/images/flower.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "18545",
+        "date": "Thu, 25 Jul 2013 01:27:25 GMT",
+        "etag": "\"1b821-4871-3c9ca5c0\"",
+        "last-modified": "Thu, 15 Feb 2007 19:55:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "afghanpoetry.net/20130725012726/images/flower.jpg"
+  },
+  "https://web.archive.org/web/20130725012748id_/http://afghanpoetry.net/styles.css": {
+    "path": "afghanpoetry.net/20130725012748/styles.css"
+  },
+  "https://web.archive.org/web/20130725012753id_/http://afghanpoetry.net/favicon.ico": {
+    "path": "afghanpoetry.net/20130725012753/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "209",
+        "date": "Thu, 25 Jul 2013 01:27:53 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130725012757id_/http://afghanpoetry.net/images/icame_title.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3670",
+        "date": "Thu, 25 Jul 2013 01:27:58 GMT",
+        "etag": "\"1b817-e56-2989d5c0\"",
+        "last-modified": "Thu, 15 Feb 2007 19:49:51 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "afghanpoetry.net/20130725012757/images/icame_title.jpg"
+  },
+  "https://web.archive.org/web/20130725012824id_/http://afghanpoetry.net/arts.php": {
+    "path": "afghanpoetry.net/20130725012824/arts.php"
+  },
+  "https://web.archive.org/web/20130725012828id_/http://afghanpoetry.net/poets.php": {
+    "path": "afghanpoetry.net/20130725012828/poets.php"
+  },
+  "https://web.archive.org/web/20130725012832id_/http://afghanpoetry.net/links.php": {
+    "path": "afghanpoetry.net/20130725012832/links.php"
+  },
+  "https://web.archive.org/web/20130725012838id_/http://afghanpoetry.net/resources.php": {
+    "path": "afghanpoetry.net/20130725012838/resources.php"
+  },
+  "https://web.archive.org/web/20130725014345id_/http://afghanpoetry.net/news.php": {
+    "path": "afghanpoetry.net/20130725014345/news.php"
+  },
+  "https://web.archive.org/web/20130816015624id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20130816015624/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 16 Aug 2013 01:56:23 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130821175707id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20130821175707/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 21 Aug 2013 17:57:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130826171542id_/http://afghanpoetry.net/robots.txt": {
+    "path": "afghanpoetry.net/20130826171542/robots.txt"
+  },
+  "https://web.archive.org/web/20130902120548id_/http://afghanpoetry.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "36",
+        "date": "Mon, 02 Sep 2013 12:05:47 GMT",
+        "etag": "\"1c028-24-f8718ec0\"",
+        "last-modified": "Fri, 23 Aug 2013 15:22:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "afghanpoetry.net/20130902120548/robots.txt"
+  }
+}

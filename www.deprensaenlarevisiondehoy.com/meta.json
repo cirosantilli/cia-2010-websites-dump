@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20111127134243id_/http://www.deprensaenlarevisiondehoy.com/robots.txt": {
+    "path": "www.deprensaenlarevisiondehoy.com/20111127134243/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 27 Nov 2011 13:42:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120420120827id_/http://www.deprensaenlarevisiondehoy.com/robots.txt": {
+    "path": "www.deprensaenlarevisiondehoy.com/20120420120827/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 20 Apr 2012 12:08:26 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

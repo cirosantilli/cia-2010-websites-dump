@@ -1,0 +1,109 @@
+{
+  "https://web.archive.org/web/20110927011147id_/http://noticias-caracas.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 27 Sep 2011 01:22:48 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "x-powered-by": "PHP/5.1.6"
+      }
+    },
+    "path": "noticias-caracas.com/20110927011147/index.html"
+  },
+  "https://web.archive.org/web/20111029051302id_/http://noticias-caracas.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 29 Oct 2011 05:22:31 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "x-powered-by": "PHP/5.1.6"
+      }
+    },
+    "path": "noticias-caracas.com/20111029051302/index.html"
+  },
+  "https://web.archive.org/web/20111129055206id_/http://noticias-caracas.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 29 Nov 2011 05:52:04 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "x-powered-by": "PHP/5.1.6"
+      }
+    },
+    "path": "noticias-caracas.com/20111129055206/index.html"
+  },
+  "https://web.archive.org/web/20111229204329id_/http://noticias-caracas.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Thu, 29 Dec 2011 20:43:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "x-powered-by": "PHP/5.1.6"
+      }
+    },
+    "path": "noticias-caracas.com/20111229204329/index.html"
+  },
+  "https://web.archive.org/web/20130423083919id_/http://noticias-caracas.com/robots.txt": {
+    "path": "noticias-caracas.com/20130423083919/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "294",
+        "date": "Tue, 23 Apr 2013 08:39:18 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130501021220id_/http://noticias-caracas.com/robots.txt": {
+    "path": "noticias-caracas.com/20130501021220/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "294",
+        "date": "Wed, 01 May 2013 02:12:19 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130614050026id_/http://noticias-caracas.com/robots.txt": {
+    "path": "noticias-caracas.com/20130614050026/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "294",
+        "date": "Fri, 14 Jun 2013 05:00:25 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130614050030id_/http://noticias-caracas.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 14 Jun 2013 05:00:29 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "x-powered-by": "PHP/5.1.6"
+      }
+    },
+    "path": "noticias-caracas.com/20130614050030/index.html"
+  },
+  "https://web.archive.org/web/20130622135342id_/http://noticias-caracas.com/robots.txt": {
+    "path": "noticias-caracas.com/20130622135342/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "294",
+        "date": "Sat, 22 Jun 2013 13:53:41 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "https://web.archive.org/web/20110930125207id_/http://www.cubriendonoticias.com/": {
+    "path": "www.cubriendonoticias.com/20110930125207/index.html"
+  },
+  "https://web.archive.org/web/20111030175801id_/http://www.cubriendonoticias.com/robots.txt": {
+    "path": "www.cubriendonoticias.com/20111030175801/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 30 Oct 2011 17:58:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111031070556id_/http://www.cubriendonoticias.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "21073",
+        "date": "Mon, 31 Oct 2011 07:05:56 GMT",
+        "etag": "W/\"21073-1309457216000\"",
+        "last-modified": "Thu, 30 Jun 2011 18:06:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.cubriendonoticias.com/20111031070556/index.html"
+  },
+  "https://web.archive.org/web/20111201071802id_/http://www.cubriendonoticias.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "21073",
+        "date": "Thu, 01 Dec 2011 07:18:02 GMT",
+        "etag": "W/\"21073-1309457216000\"",
+        "last-modified": "Thu, 30 Jun 2011 18:06:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.cubriendonoticias.com/20111201071802/index.html"
+  },
+  "https://web.archive.org/web/20111231234457id_/http://www.cubriendonoticias.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "21073",
+        "date": "Sat, 31 Dec 2011 23:44:56 GMT",
+        "etag": "W/\"21073-1309457216000\"",
+        "last-modified": "Thu, 30 Jun 2011 18:06:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.cubriendonoticias.com/20111231234457/index.html"
+  },
+  "https://web.archive.org/web/20120201230353id_/http://www.cubriendonoticias.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "21073",
+        "date": "Wed, 01 Feb 2012 23:03:53 GMT",
+        "etag": "W/\"21073-1309457216000\"",
+        "last-modified": "Thu, 30 Jun 2011 18:06:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.cubriendonoticias.com/20120201230353/index.html"
+  },
+  "https://web.archive.org/web/20120307171850id_/http://www.cubriendonoticias.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "21073",
+        "date": "Wed, 07 Mar 2012 17:18:50 GMT",
+        "etag": "W/\"21073-1309457216000\"",
+        "last-modified": "Thu, 30 Jun 2011 18:06:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.cubriendonoticias.com/20120307171850/index.html"
+  },
+  "https://web.archive.org/web/20120419052613id_/http://www.cubriendonoticias.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "21073",
+        "date": "Thu, 19 Apr 2012 05:26:13 GMT",
+        "etag": "W/\"21073-1309457216000\"",
+        "last-modified": "Thu, 30 Jun 2011 18:06:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.cubriendonoticias.com/20120419052613/index.html"
+  },
+  "https://web.archive.org/web/20120419195127id_/http://www.cubriendonoticias.com/robots.txt": {
+    "path": "www.cubriendonoticias.com/20120419195127/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 19 Apr 2012 19:51:27 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120627023603id_/http://www.cubriendonoticias.com/": {
+    "path": "www.cubriendonoticias.com/20120627023603/index.html"
+  }
+}

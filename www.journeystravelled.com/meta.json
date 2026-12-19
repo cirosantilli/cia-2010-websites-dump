@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20111205180004id_/http://www.journeystravelled.com/robots.txt": {
+    "path": "www.journeystravelled.com/20111205180004/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Mon, 05 Dec 2011 18:00:03 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120430143049id_/http://www.journeystravelled.com/robots.txt": {
+    "path": "www.journeystravelled.com/20120430143049/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "299",
+        "date": "Mon, 30 Apr 2012 14:30:49 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

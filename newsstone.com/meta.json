@@ -1,0 +1,315 @@
+{
+  "https://web.archive.org/web/20080530090209id_/http://newsstone.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20060221043546id_/http://www.newsstone.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110208070936id_/http://newsstone.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5057",
+        "date": "Tue, 08 Feb 2011 07:09:37 GMT",
+        "etag": "W/\"5057-1242159916000\"",
+        "last-modified": "Tue, 12 May 2009 20:25:16 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "newsstone.com/20110208070936/index.html"
+  },
+  "https://web.archive.org/web/20110208071015id_/http://newsstone.com/images/index_09.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2021",
+        "date": "Tue, 08 Feb 2011 07:10:16 GMT",
+        "etag": "W/\"2021-1242081815000\"",
+        "last-modified": "Mon, 11 May 2009 22:43:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "newsstone.com/20110208071015/images/index_09.jpg"
+  },
+  "https://web.archive.org/web/20110208071019id_/http://newsstone.com/images/index_13.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2010",
+        "date": "Tue, 08 Feb 2011 07:10:20 GMT",
+        "etag": "W/\"2010-1242081815000\"",
+        "last-modified": "Mon, 11 May 2009 22:43:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "newsstone.com/20110208071019/images/index_13.jpg"
+  },
+  "https://web.archive.org/web/20110208071029id_/http://newsstone.com/ajaxtabs.js": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11717",
+        "date": "Tue, 08 Feb 2011 07:10:29 GMT",
+        "etag": "W/\"11717-1242081791000\"",
+        "last-modified": "Mon, 11 May 2009 22:43:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "newsstone.com/20110208071029/ajaxtabs.js"
+  },
+  "https://web.archive.org/web/20110208071040id_/http://newsstone.com/world.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "330428",
+        "date": "Tue, 08 Feb 2011 07:10:40 GMT",
+        "etag": "W/\"330428-1242159924000\"",
+        "last-modified": "Tue, 12 May 2009 20:25:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "newsstone.com/20110208071040/world.jar"
+  },
+  "https://web.archive.org/web/20110208071121id_/http://newsstone.com/images/index_12.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1534",
+        "date": "Tue, 08 Feb 2011 07:11:22 GMT",
+        "etag": "W/\"1534-1242081815000\"",
+        "last-modified": "Mon, 11 May 2009 22:43:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "newsstone.com/20110208071121/images/index_12.jpg"
+  },
+  "https://web.archive.org/web/20110208071133id_/http://newsstone.com/jyr.br.bws.alwz.class": {
+    "path": "newsstone.com/20110208071133/jyr.br.bws.alwz.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1018",
+        "date": "Tue, 08 Feb 2011 07:11:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208071145id_/http://newsstone.com/images/index_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1657",
+        "date": "Tue, 08 Feb 2011 07:11:46 GMT",
+        "etag": "W/\"1657-1242081815000\"",
+        "last-modified": "Mon, 11 May 2009 22:43:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "newsstone.com/20110208071145/images/index_03.jpg"
+  },
+  "https://web.archive.org/web/20110208071151id_/http://newsstone.com/images/index_11.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1383",
+        "date": "Tue, 08 Feb 2011 07:11:52 GMT",
+        "etag": "W/\"1383-1242081815000\"",
+        "last-modified": "Mon, 11 May 2009 22:43:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "newsstone.com/20110208071151/images/index_11.jpg"
+  },
+  "https://web.archive.org/web/20110208071203id_/http://newsstone.com/images/index_10.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2281",
+        "date": "Tue, 08 Feb 2011 07:12:04 GMT",
+        "etag": "W/\"2281-1242081815000\"",
+        "last-modified": "Mon, 11 May 2009 22:43:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "newsstone.com/20110208071203/images/index_10.jpg"
+  },
+  "https://web.archive.org/web/20110208071207id_/http://newsstone.com/ajaxtabs.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1662",
+        "date": "Tue, 08 Feb 2011 07:12:08 GMT",
+        "etag": "W/\"1662-1242081791000\"",
+        "last-modified": "Mon, 11 May 2009 22:43:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "newsstone.com/20110208071207/ajaxtabs.css"
+  },
+  "https://web.archive.org/web/20110208071217id_/http://newsstone.com/images/index_04.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2342",
+        "date": "Tue, 08 Feb 2011 07:12:18 GMT",
+        "etag": "W/\"2342-1242081815000\"",
+        "last-modified": "Mon, 11 May 2009 22:43:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "newsstone.com/20110208071217/images/index_04.jpg"
+  },
+  "https://web.archive.org/web/20110208071228id_/http://newsstone.com/images/index_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1888",
+        "date": "Tue, 08 Feb 2011 07:12:29 GMT",
+        "etag": "W/\"1888-1242081815000\"",
+        "last-modified": "Mon, 11 May 2009 22:43:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "newsstone.com/20110208071228/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20110208071239id_/http://newsstone.com/images/index_14.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2204",
+        "date": "Tue, 08 Feb 2011 07:12:39 GMT",
+        "etag": "W/\"2204-1242081815000\"",
+        "last-modified": "Mon, 11 May 2009 22:43:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "newsstone.com/20110208071239/images/index_14.jpg"
+  },
+  "https://web.archive.org/web/20110208071250id_/http://newsstone.com/favicon.ico": {
+    "path": "newsstone.com/20110208071250/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Tue, 08 Feb 2011 07:12:51 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208071254id_/http://newsstone.com/images/index_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11584",
+        "date": "Tue, 08 Feb 2011 07:13:02 GMT",
+        "etag": "W/\"11584-1242081815000\"",
+        "last-modified": "Mon, 11 May 2009 22:43:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "newsstone.com/20110208071254/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20110208071335id_/http://newsstone.com/images/index_05.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9769",
+        "date": "Tue, 08 Feb 2011 07:13:35 GMT",
+        "etag": "W/\"9769-1242081815000\"",
+        "last-modified": "Mon, 11 May 2009 22:43:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "newsstone.com/20110208071335/images/index_05.jpg"
+  },
+  "https://web.archive.org/web/20110208071349id_/http://newsstone.com/images/index_08.gif": {
+    "path": "newsstone.com/20110208071349/images/index_08.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1012",
+        "date": "Tue, 08 Feb 2011 07:13:49 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208071352id_/http://newsstone.com/images/index_06.gif": {
+    "path": "newsstone.com/20110208071352/images/index_06.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1012",
+        "date": "Tue, 08 Feb 2011 07:14:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208071435id_/http://newsstone.com/images/index_07.jpg": {
+    "path": "newsstone.com/20110208071435/images/index_07.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1012",
+        "date": "Tue, 08 Feb 2011 07:14:36 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110917052739id_/http://newsstone.com/robots.txt": {
+    "path": "newsstone.com/20110917052739/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 17 Sep 2011 05:27:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111220031958id_/http://newsstone.com/robots.txt": {
+    "path": "newsstone.com/20111220031958/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 20 Dec 2011 03:19:57 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121215134243id_/http://newsstone.com/robots.txt": {
+    "path": "newsstone.com/20121215134243/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 15 Dec 2012 13:42:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130728211225id_/http://newsstone.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "28",
+        "date": "Sun, 28 Jul 2013 21:12:24 GMT",
+        "etag": "\"2130077-1c-4d6a36b3cc280\"",
+        "last-modified": "Tue, 26 Feb 2013 16:47:54 GMT",
+        "server": "Apache/2.2.22 (Unix)"
+      }
+    },
+    "path": "newsstone.com/20130728211225/robots.txt"
+  }
+}

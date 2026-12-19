@@ -1,0 +1,38 @@
+{
+  "https://web.archive.org/web/20110915161617id_/http://www.russiaupdate.com/robots.txt": {
+    "path": "www.russiaupdate.com/20110915161617/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 15 Sep 2011 16:27:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110918133745id_/http://www.russiaupdate.com/robots.txt": {
+    "path": "www.russiaupdate.com/20110918133745/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 18 Sep 2011 13:49:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111216090746id_/http://www.russiaupdate.com/robots.txt": {
+    "path": "www.russiaupdate.com/20111216090746/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 16 Dec 2011 09:07:45 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

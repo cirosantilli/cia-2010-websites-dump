@@ -1,0 +1,84 @@
+{
+  "https://web.archive.org/web/20110107091554id_/http://world-news-now.net/robots.txt": {
+    "path": "world-news-now.net/20110107091554/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Fri, 07 Jan 2011 09:14:07 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110107091601id_/http://world-news-now.net/": {
+    "path": "world-news-now.net/20110107091601/index.html"
+  },
+  "https://web.archive.org/web/20110107091609id_/http://world-news-now.net/bwmeter.jar": {
+    "path": "world-news-now.net/20110107091609/bwmeter.jar"
+  },
+  "https://web.archive.org/web/20110107091621id_/http://world-news-now.net/images/header_02.jpg": {
+    "path": "world-news-now.net/20110107091621/images/header_02.jpg"
+  },
+  "https://web.archive.org/web/20110107091631id_/http://world-news-now.net/images/header_03.jpg": {
+    "path": "world-news-now.net/20110107091631/images/header_03.jpg"
+  },
+  "https://web.archive.org/web/20110107091641id_/http://world-news-now.net/images/header_01.jpg": {
+    "path": "world-news-now.net/20110107091641/images/header_01.jpg"
+  },
+  "https://web.archive.org/web/20110107091651id_/http://world-news-now.net/favicon.ico": {
+    "path": "world-news-now.net/20110107091651/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "293",
+        "date": "Fri, 07 Jan 2011 09:15:04 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110107091659id_/http://world-news-now.net/c.a.class": {
+    "path": "world-news-now.net/20110107091659/c.a.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "291",
+        "date": "Fri, 07 Jan 2011 09:15:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110107091706id_/http://world-news-now.net/us.html": {
+    "path": "world-news-now.net/20110107091706/us.html"
+  },
+  "https://web.archive.org/web/20110107091714id_/http://world-news-now.net/style.css": {
+    "path": "world-news-now.net/20110107091714/style.css"
+  },
+  "https://web.archive.org/web/20110107091721id_/http://world-news-now.net/images/images/bullet_03.gif": {
+    "path": "world-news-now.net/20110107091721/images/images/bullet_03.gif",
+    "http": {
+      "status": 403,
+      "headers": {
+        "connection": "close",
+        "content-length": "313",
+        "date": "Fri, 07 Jan 2011 09:15:34 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110107091729id_/http://world-news-now.net/images/nav_bg.jpg": {
+    "path": "world-news-now.net/20110107091729/images/nav_bg.jpg"
+  },
+  "https://web.archive.org/web/20110107091737id_/http://world-news-now.net/images/footer_bg.jpg": {
+    "path": "world-news-now.net/20110107091737/images/footer_bg.jpg"
+  },
+  "https://web.archive.org/web/20110107091745id_/http://world-news-now.net/images/header_bg.jpg": {
+    "path": "world-news-now.net/20110107091745/images/header_bg.jpg"
+  }
+}

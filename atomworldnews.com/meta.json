@@ -1,0 +1,421 @@
+{
+  "https://web.archive.org/web/20041225052857id_/http://atomworldnews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20111011162613id_/http://atomworldnews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110128153629id_/http://atomworldnews.com/": {
+    "path": "atomworldnews.com/20110128153629/index.html"
+  },
+  "https://web.archive.org/web/20110128153633id_/http://atomworldnews.com/images/logo2.jpg": {
+    "path": "atomworldnews.com/20110128153633/images/logo2.jpg"
+  },
+  "https://web.archive.org/web/20110128153637id_/http://atomworldnews.com/favicon.ico": {
+    "path": "atomworldnews.com/20110128153637/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Fri, 28 Jan 2011 15:36:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128153642id_/http://atomworldnews.com/images/bannerbar.jpg": {
+    "path": "atomworldnews.com/20110128153642/images/bannerbar.jpg"
+  },
+  "https://web.archive.org/web/20110128153645id_/http://atomworldnews.com/images/ad101.jpg": {
+    "path": "atomworldnews.com/20110128153645/images/ad101.jpg"
+  },
+  "https://web.archive.org/web/20110128153649id_/http://atomworldnews.com/images/logo3.jpg": {
+    "path": "atomworldnews.com/20110128153649/images/logo3.jpg"
+  },
+  "https://web.archive.org/web/20110128153652id_/http://atomworldnews.com/_rss_index.html": {
+    "path": "atomworldnews.com/20110128153652/_rss_index.html"
+  },
+  "https://web.archive.org/web/20110128153656id_/http://atomworldnews.com/images/logo1.jpg": {
+    "path": "atomworldnews.com/20110128153656/images/logo1.jpg"
+  },
+  "https://web.archive.org/web/20110128153700id_/http://atomworldnews.com/_rss_marketnews.html": {
+    "path": "atomworldnews.com/20110128153700/_rss_marketnews.html"
+  },
+  "https://web.archive.org/web/20110128153705id_/http://atomworldnews.com/images/logo4.jpg": {
+    "path": "atomworldnews.com/20110128153705/images/logo4.jpg"
+  },
+  "https://web.archive.org/web/20110128153710id_/http://atomworldnews.com/_rss_worldsports.html": {
+    "path": "atomworldnews.com/20110128153710/_rss_worldsports.html"
+  },
+  "https://web.archive.org/web/20110128153714id_/http://atomworldnews.com/b.a.a.c.class": {
+    "path": "atomworldnews.com/20110128153714/b.a.a.c.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "994",
+        "date": "Fri, 28 Jan 2011 15:37:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128153718id_/http://atomworldnews.com/_rss_tech.html": {
+    "path": "atomworldnews.com/20110128153718/_rss_tech.html"
+  },
+  "https://web.archive.org/web/20110128153721id_/http://atomworldnews.com/world.jar": {
+    "path": "atomworldnews.com/20110128153721/world.jar"
+  },
+  "https://web.archive.org/web/20110128153725id_/http://atomworldnews.com/images/ad102.jpg": {
+    "path": "atomworldnews.com/20110128153725/images/ad102.jpg"
+  },
+  "https://web.archive.org/web/20110128153728id_/http://atomworldnews.com/style.css": {
+    "path": "atomworldnews.com/20110128153728/style.css"
+  },
+  "https://web.archive.org/web/20110128153732id_/http://atomworldnews.com/_rss_travel.html": {
+    "path": "atomworldnews.com/20110128153732/_rss_travel.html"
+  },
+  "https://web.archive.org/web/20110128153736id_/http://atomworldnews.com/rss.css": {
+    "path": "atomworldnews.com/20110128153736/rss.css"
+  },
+  "https://web.archive.org/web/20110128153740id_/http://atomworldnews.com/images/bottomstripe.jpg": {
+    "path": "atomworldnews.com/20110128153740/images/bottomstripe.jpg"
+  },
+  "https://web.archive.org/web/20110128153743id_/http://atomworldnews.com/images/button.gif": {
+    "path": "atomworldnews.com/20110128153743/images/button.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1006",
+        "date": "Fri, 28 Jan 2011 15:37:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128153748id_/http://atomworldnews.com/images/topb2.jpg": {
+    "path": "atomworldnews.com/20110128153748/images/topb2.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1003",
+        "date": "Fri, 28 Jan 2011 15:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128153752id_/http://atomworldnews.com/images/ftrbk.jpg": {
+    "path": "atomworldnews.com/20110128153752/images/ftrbk.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1003",
+        "date": "Fri, 28 Jan 2011 15:37:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128153755id_/http://atomworldnews.com/images/topstripe.jpg": {
+    "path": "atomworldnews.com/20110128153755/images/topstripe.jpg"
+  },
+  "https://web.archive.org/web/20110128153758id_/http://atomworldnews.com/images/nav11.jpg": {
+    "path": "atomworldnews.com/20110128153758/images/nav11.jpg"
+  },
+  "https://web.archive.org/web/20110128153802id_/http://atomworldnews.com/images/blue.jpg": {
+    "path": "atomworldnews.com/20110128153802/images/blue.jpg"
+  },
+  "https://web.archive.org/web/20110128153815id_/http://atomworldnews.com/images/backg.jpg": {
+    "path": "atomworldnews.com/20110128153815/images/backg.jpg"
+  },
+  "https://web.archive.org/web/20110128153818id_/http://atomworldnews.com/images/middlenav.jpg": {
+    "path": "atomworldnews.com/20110128153818/images/middlenav.jpg"
+  },
+  "https://web.archive.org/web/20110128153822id_/http://atomworldnews.com/images/topnav.jpg": {
+    "path": "atomworldnews.com/20110128153822/images/topnav.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1006",
+        "date": "Fri, 28 Jan 2011 15:38:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111011162613id_/http://atomworldnews.com/robots.txt": {
+    "path": "atomworldnews.com/20111011162613/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 11 Oct 2011 16:26:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120226173532id_/http://atomworldnews.com/robots.txt": {
+    "path": "atomworldnews.com/20120226173532/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 26 Feb 2012 17:35:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121221014853id_/http://atomworldnews.com/robots.txt": {
+    "path": "atomworldnews.com/20121221014853/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 21 Dec 2012 01:47:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130518091641id_/http://atomworldnews.com/robots.txt": {
+    "path": "atomworldnews.com/20130518091641/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 18 May 2013 09:16:40 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130518091644id_/http://atomworldnews.com/": {
+    "path": "atomworldnews.com/20130518091644/index.html"
+  },
+  "https://web.archive.org/web/20130728182652id_/http://atomworldnews.com/robots.txt": {
+    "path": "atomworldnews.com/20130728182652/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 28 Jul 2013 18:26:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130728182656id_/http://atomworldnews.com/marketnews.php": {
+    "path": "atomworldnews.com/20130728182656/marketnews.php"
+  },
+  "https://web.archive.org/web/20130728184106id_/http://atomworldnews.com/robots.txt": {
+    "path": "atomworldnews.com/20130728184106/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 28 Jul 2013 18:41:05 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130728184109id_/http://atomworldnews.com/images/bannerbar.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2918",
+        "date": "Sun, 28 Jul 2013 18:41:09 GMT",
+        "etag": "\"4e35a-b66-e91a7180\"",
+        "last-modified": "Tue, 06 Apr 2010 20:01:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "atomworldnews.com/20130728184109/images/bannerbar.jpg"
+  },
+  "https://web.archive.org/web/20130728184703id_/http://atomworldnews.com/favicon.ico": {
+    "path": "atomworldnews.com/20130728184703/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "209",
+        "date": "Sun, 28 Jul 2013 18:47:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130728184804id_/http://atomworldnews.com/b.a.a.c.class": {
+    "path": "atomworldnews.com/20130728184804/b.a.a.c.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "211",
+        "date": "Sun, 28 Jul 2013 18:48:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130728184945id_/http://atomworldnews.com/robots.txt": {
+    "path": "atomworldnews.com/20130728184945/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 28 Jul 2013 18:49:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130728184948id_/http://atomworldnews.com/images/logo2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8283",
+        "date": "Sun, 28 Jul 2013 18:49:48 GMT",
+        "etag": "\"4e35f-205b-cc22ac00\"",
+        "last-modified": "Tue, 06 Apr 2010 19:53:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "atomworldnews.com/20130728184948/images/logo2.jpg"
+  },
+  "https://web.archive.org/web/20130728185149id_/http://atomworldnews.com/images/ad102.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11734",
+        "date": "Sun, 28 Jul 2013 18:51:48 GMT",
+        "etag": "\"4e358-2dd6-de044f00\"",
+        "last-modified": "Tue, 06 Apr 2010 19:58:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "atomworldnews.com/20130728185149/images/ad102.jpg"
+  },
+  "https://web.archive.org/web/20130728185905id_/http://atomworldnews.com/tech2.php": {
+    "path": "atomworldnews.com/20130728185905/tech2.php"
+  },
+  "https://web.archive.org/web/20130728190847id_/http://atomworldnews.com/worldsports.php": {
+    "path": "atomworldnews.com/20130728190847/worldsports.php"
+  },
+  "https://web.archive.org/web/20130728191201id_/http://atomworldnews.com/worldsports2.php": {
+    "path": "atomworldnews.com/20130728191201/worldsports2.php"
+  },
+  "https://web.archive.org/web/20130728191340id_/http://atomworldnews.com/images/logo4.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9381",
+        "date": "Sun, 28 Jul 2013 19:13:40 GMT",
+        "etag": "\"4e361-24a5-cc22ac00\"",
+        "last-modified": "Tue, 06 Apr 2010 19:53:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "atomworldnews.com/20130728191340/images/logo4.jpg"
+  },
+  "https://web.archive.org/web/20130728191443id_/http://atomworldnews.com/style.css": {
+    "path": "atomworldnews.com/20130728191443/style.css"
+  },
+  "https://web.archive.org/web/20130728191725id_/http://atomworldnews.com/images/logo3.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8031",
+        "date": "Sun, 28 Jul 2013 19:17:25 GMT",
+        "etag": "\"4e360-1f5f-cc22ac00\"",
+        "last-modified": "Tue, 06 Apr 2010 19:53:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "atomworldnews.com/20130728191725/images/logo3.jpg"
+  },
+  "https://web.archive.org/web/20130728192403id_/http://atomworldnews.com/tech.php": {
+    "path": "atomworldnews.com/20130728192403/tech.php"
+  },
+  "https://web.archive.org/web/20130728192840id_/http://atomworldnews.com/health.php": {
+    "path": "atomworldnews.com/20130728192840/health.php"
+  },
+  "https://web.archive.org/web/20130728195239id_/http://atomworldnews.com/travel.php": {
+    "path": "atomworldnews.com/20130728195239/travel.php"
+  },
+  "https://web.archive.org/web/20130728195910id_/http://atomworldnews.com/images/logo1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7158",
+        "date": "Sun, 28 Jul 2013 19:59:10 GMT",
+        "etag": "\"4e35e-1bf6-cc22ac00\"",
+        "last-modified": "Tue, 06 Apr 2010 19:53:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "atomworldnews.com/20130728195910/images/logo1.jpg"
+  },
+  "https://web.archive.org/web/20130728200244id_/http://atomworldnews.com/economy.php": {
+    "path": "atomworldnews.com/20130728200244/economy.php"
+  },
+  "https://web.archive.org/web/20130728200307id_/http://atomworldnews.com/images/ad101.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8136",
+        "date": "Sun, 28 Jul 2013 20:03:06 GMT",
+        "etag": "\"4e357-1fc8-d5137d80\"",
+        "last-modified": "Tue, 06 Apr 2010 19:55:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "atomworldnews.com/20130728200307/images/ad101.jpg"
+  },
+  "https://web.archive.org/web/20130728200541id_/http://atomworldnews.com/business.php": {
+    "path": "atomworldnews.com/20130728200541/business.php"
+  },
+  "https://web.archive.org/web/20130728201145id_/http://atomworldnews.com/index_content.php": {
+    "path": "atomworldnews.com/20130728201145/index_content.php"
+  },
+  "https://web.archive.org/web/20130728201208id_/http://atomworldnews.com/entertainment.php": {
+    "path": "atomworldnews.com/20130728201208/entertainment.php"
+  },
+  "https://web.archive.org/web/20130728201230id_/http://atomworldnews.com/gadgets.php": {
+    "path": "atomworldnews.com/20130728201230/gadgets.php"
+  },
+  "https://web.archive.org/web/20130728202631id_/http://atomworldnews.com/world.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "32624",
+        "date": "Sun, 28 Jul 2013 20:26:30 GMT",
+        "etag": "\"4e347-7f70-77dda800\"",
+        "last-modified": "Wed, 19 May 2010 15:54:08 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "atomworldnews.com/20130728202631/world.jar"
+  },
+  "https://web.archive.org/web/20130728202955id_/http://atomworldnews.com/science.php": {
+    "path": "atomworldnews.com/20130728202955/science.php"
+  }
+}

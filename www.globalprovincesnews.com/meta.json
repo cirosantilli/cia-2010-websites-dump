@@ -1,0 +1,90 @@
+{
+  "https://web.archive.org/web/20111004181531id_/http://www.globalprovincesnews.com/robots.txt": {
+    "path": "www.globalprovincesnews.com/20111004181531/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 04 Oct 2011 18:15:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111109155253id_/http://www.globalprovincesnews.com/robots.txt": {
+    "path": "www.globalprovincesnews.com/20111109155253/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 09 Nov 2011 15:52:53 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111111172410id_/http://www.globalprovincesnews.com/robots.txt": {
+    "path": "www.globalprovincesnews.com/20111111172410/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 11 Nov 2011 17:24:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120424193644id_/http://www.globalprovincesnews.com/robots.txt": {
+    "path": "www.globalprovincesnews.com/20120424193644/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 24 Apr 2012 19:36:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120724110105id_/http://www.globalprovincesnews.com/robots.txt": {
+    "path": "www.globalprovincesnews.com/20120724110105/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 24 Jul 2012 11:01:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130106175511id_/http://www.globalprovincesnews.com/robots.txt": {
+    "path": "www.globalprovincesnews.com/20130106175511/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 06 Jan 2013 17:55:10 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130729111146id_/http://www.globalprovincesnews.com/servlet/News": {
+    "path": "www.globalprovincesnews.com/20130729111146/servlet/News/index.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "keep-alive",
+        "date": "Mon, 29 Jul 2013 11:11:46 GMT",
+        "server": "nginx/1.1.19",
+        "set-cookie": "PHPSESSID=el13mdgonppbbgpvcv267dm9t5; path=/; domain=.archive.org",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/5.3.10-1ubuntu3.2"
+      }
+    },
+    "content_type": "text/html; charset=UTF-8"
+  }
+}

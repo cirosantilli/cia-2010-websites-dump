@@ -1,0 +1,27 @@
+{
+  "https://web.archive.org/web/20131011012026id_/http://the-golden-rule.info/": {
+    "http": {
+      "headers": {
+        "content-length": "271",
+        "date": "Fri, 11 Oct 2013 01:20:26 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.21"
+      }
+    },
+    "path": "the-golden-rule.info/20131011012026/index.html"
+  },
+  "https://web.archive.org/web/20131019062131id_/http://the-golden-rule.info/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sat, 19 Oct 2013 06:21:31 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "the-golden-rule.info/20131019062131/robots.txt"
+  }
+}

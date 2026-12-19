@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20090827004119id_/http://www.efiinvestment.com/news03.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7297",
+        "date": "Thu, 27 Aug 2009 00:41:19 GMT",
+        "etag": "W/\"7297-1226509814000\"",
+        "last-modified": "Wed, 12 Nov 2008 17:10:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.efiinvestment.com/20090827004119/news03.html"
+  },
+  "https://web.archive.org/web/20090828064846id_/http://www.efiinvestment.com/forex01.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "819",
+        "date": "Fri, 28 Aug 2009 06:48:45 GMT",
+        "etag": "W/\"819-1226509784000\"",
+        "last-modified": "Wed, 12 Nov 2008 17:09:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.efiinvestment.com/20090828064846/forex01.html"
+  }
+}

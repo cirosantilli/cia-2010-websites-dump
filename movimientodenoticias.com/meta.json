@@ -1,0 +1,720 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=movimientodenoticias.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20090905143123id_/http://movimientodenoticias.com/seguridad.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4360",
+        "date": "Sat, 05 Sep 2009 14:31:22 GMT",
+        "etag": "W/\"4360-1234537088000\"",
+        "last-modified": "Fri, 13 Feb 2009 14:58:08 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20090905143123/seguridad.html"
+  },
+  "https://web.archive.org/web/20110203000839id_/http://movimientodenoticias.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "13239",
+        "date": "Thu, 03 Feb 2011 00:08:40 GMT",
+        "etag": "W/\"13239-1294261904000\"",
+        "last-modified": "Wed, 05 Jan 2011 21:11:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203000839/index.html"
+  },
+  "https://web.archive.org/web/20110203000905id_/http://movimientodenoticias.com/latinoamerica.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6895",
+        "date": "Thu, 03 Feb 2011 00:09:06 GMT",
+        "etag": "W/\"6895-1294261906000\"",
+        "last-modified": "Wed, 05 Jan 2011 21:11:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203000905/latinoamerica.html"
+  },
+  "https://web.archive.org/web/20110203000914id_/http://movimientodenoticias.com/images/index_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5982",
+        "date": "Thu, 03 Feb 2011 00:09:15 GMT",
+        "etag": "W/\"5982-1234289884000\"",
+        "last-modified": "Tue, 10 Feb 2009 18:18:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203000914/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20110203000925id_/http://movimientodenoticias.com/style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5160",
+        "date": "Thu, 03 Feb 2011 00:09:26 GMT",
+        "etag": "W/\"5160-1234801290000\"",
+        "last-modified": "Mon, 16 Feb 2009 16:21:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203000925/style.css"
+  },
+  "https://web.archive.org/web/20110203000933id_/http://movimientodenoticias.com/noticias.js": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7812",
+        "date": "Thu, 03 Feb 2011 00:09:34 GMT",
+        "etag": "W/\"7812-1236176367000\"",
+        "last-modified": "Wed, 04 Mar 2009 14:19:27 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203000933/noticias.js"
+  },
+  "https://web.archive.org/web/20110203000941id_/http://movimientodenoticias.com/images/rss_feed_small.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "906",
+        "date": "Thu, 03 Feb 2011 00:09:42 GMT",
+        "etag": "W/\"906-1234528674000\"",
+        "last-modified": "Fri, 13 Feb 2009 12:37:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203000941/images/rss_feed_small.jpg"
+  },
+  "https://web.archive.org/web/20110203000947id_/http://movimientodenoticias.com/images/univision.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5455",
+        "date": "Thu, 03 Feb 2011 00:09:48 GMT",
+        "etag": "W/\"5455-1234357352000\"",
+        "last-modified": "Wed, 11 Feb 2009 13:02:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203000947/images/univision.jpg"
+  },
+  "https://web.archive.org/web/20110203000955id_/http://movimientodenoticias.com/images/world_weather.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10537",
+        "date": "Thu, 03 Feb 2011 00:09:56 GMT",
+        "etag": "W/\"10537-1234354972000\"",
+        "last-modified": "Wed, 11 Feb 2009 12:22:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203000955/images/world_weather.jpg"
+  },
+  "https://web.archive.org/web/20110203001017id_/http://movimientodenoticias.com/images/reuters.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6362",
+        "date": "Thu, 03 Feb 2011 00:10:18 GMT",
+        "etag": "W/\"6362-1234356404000\"",
+        "last-modified": "Wed, 11 Feb 2009 12:46:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001017/images/reuters.jpg"
+  },
+  "https://web.archive.org/web/20110203001026id_/http://movimientodenoticias.com/images/index_04.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6313",
+        "date": "Thu, 03 Feb 2011 00:10:27 GMT",
+        "etag": "W/\"6313-1234289884000\"",
+        "last-modified": "Tue, 10 Feb 2009 18:18:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001026/images/index_04.jpg"
+  },
+  "https://web.archive.org/web/20110203001048id_/http://movimientodenoticias.com/images/index_07.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4363",
+        "date": "Thu, 03 Feb 2011 00:10:49 GMT",
+        "etag": "W/\"4363-1234289884000\"",
+        "last-modified": "Tue, 10 Feb 2009 18:18:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001048/images/index_07.jpg"
+  },
+  "https://web.archive.org/web/20110203001053id_/http://movimientodenoticias.com/images/index_11.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "558",
+        "date": "Thu, 03 Feb 2011 00:10:54 GMT",
+        "etag": "W/\"558-1234289884000\"",
+        "last-modified": "Tue, 10 Feb 2009 18:18:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001053/images/index_11.jpg"
+  },
+  "https://web.archive.org/web/20110203001059id_/http://movimientodenoticias.com/images/detail_2.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1162",
+        "date": "Thu, 03 Feb 2011 00:11:00 GMT",
+        "etag": "W/\"1162-1234362534000\"",
+        "last-modified": "Wed, 11 Feb 2009 14:28:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001059/images/detail_2.jpg"
+  },
+  "https://web.archive.org/web/20110203001104id_/http://movimientodenoticias.com/images/labolsa.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4772",
+        "date": "Thu, 03 Feb 2011 00:11:05 GMT",
+        "etag": "W/\"4772-1234355576000\"",
+        "last-modified": "Wed, 11 Feb 2009 12:32:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001104/images/labolsa.jpg"
+  },
+  "https://web.archive.org/web/20110203001121id_/http://movimientodenoticias.com/images/index_10.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4341",
+        "date": "Thu, 03 Feb 2011 00:11:22 GMT",
+        "etag": "W/\"4341-1234289884000\"",
+        "last-modified": "Tue, 10 Feb 2009 18:18:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001121/images/index_10.jpg"
+  },
+  "https://web.archive.org/web/20110203001126id_/http://movimientodenoticias.com/images/index_06.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5412",
+        "date": "Thu, 03 Feb 2011 00:11:28 GMT",
+        "etag": "W/\"5412-1234289884000\"",
+        "last-modified": "Tue, 10 Feb 2009 18:18:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001126/images/index_06.jpg"
+  },
+  "https://web.archive.org/web/20110203001135id_/http://movimientodenoticias.com/images/index_14.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10972",
+        "date": "Thu, 03 Feb 2011 00:11:36 GMT",
+        "etag": "W/\"10972-1234289884000\"",
+        "last-modified": "Tue, 10 Feb 2009 18:18:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001135/images/index_14.jpg"
+  },
+  "https://web.archive.org/web/20110203001143id_/http://movimientodenoticias.com/images/index_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4817",
+        "date": "Thu, 03 Feb 2011 00:11:44 GMT",
+        "etag": "W/\"4817-1234289884000\"",
+        "last-modified": "Tue, 10 Feb 2009 18:18:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001143/images/index_03.jpg"
+  },
+  "https://web.archive.org/web/20110203001149id_/http://movimientodenoticias.com/images/electronics.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11460",
+        "date": "Thu, 03 Feb 2011 00:11:50 GMT",
+        "etag": "W/\"11460-1234794698000\"",
+        "last-modified": "Mon, 16 Feb 2009 14:31:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001149/images/electronics.jpg"
+  },
+  "https://web.archive.org/web/20110203001159id_/http://movimientodenoticias.com/images/agricultura.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12199",
+        "date": "Thu, 03 Feb 2011 00:12:00 GMT",
+        "etag": "W/\"12199-1234363520000\"",
+        "last-modified": "Wed, 11 Feb 2009 14:45:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001159/images/agricultura.jpg"
+  },
+  "https://web.archive.org/web/20110203001210id_/http://movimientodenoticias.com/images/detail.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1163",
+        "date": "Thu, 03 Feb 2011 00:12:11 GMT",
+        "etag": "W/\"1163-1234362018000\"",
+        "last-modified": "Wed, 11 Feb 2009 14:20:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001210/images/detail.jpg"
+  },
+  "https://web.archive.org/web/20110203001215id_/http://movimientodenoticias.com/images/stock_market.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10138",
+        "date": "Thu, 03 Feb 2011 00:12:16 GMT",
+        "etag": "W/\"10138-1234362830000\"",
+        "last-modified": "Wed, 11 Feb 2009 14:33:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001215/images/stock_market.jpg"
+  },
+  "https://web.archive.org/web/20110203001307id_/http://movimientodenoticias.com/images/finance.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6502",
+        "date": "Thu, 03 Feb 2011 00:13:08 GMT",
+        "etag": "W/\"6502-1234797232000\"",
+        "last-modified": "Mon, 16 Feb 2009 15:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001307/images/finance.jpg"
+  },
+  "https://web.archive.org/web/20110203001327id_/http://movimientodenoticias.com/images/index_05.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5784",
+        "date": "Thu, 03 Feb 2011 00:13:28 GMT",
+        "etag": "W/\"5784-1234289884000\"",
+        "last-modified": "Tue, 10 Feb 2009 18:18:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001327/images/index_05.jpg"
+  },
+  "https://web.archive.org/web/20110203001335id_/http://movimientodenoticias.com/images/index_12.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10056",
+        "date": "Thu, 03 Feb 2011 00:13:36 GMT",
+        "etag": "W/\"10056-1234289884000\"",
+        "last-modified": "Tue, 10 Feb 2009 18:18:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001335/images/index_12.jpg"
+  },
+  "https://web.archive.org/web/20110203001431id_/http://movimientodenoticias.com/images/index_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3105",
+        "date": "Thu, 03 Feb 2011 00:14:32 GMT",
+        "etag": "W/\"3105-1234289884000\"",
+        "last-modified": "Tue, 10 Feb 2009 18:18:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001431/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20110203001437id_/http://movimientodenoticias.com/images/hispavista.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7216",
+        "date": "Thu, 03 Feb 2011 00:14:38 GMT",
+        "etag": "W/\"7216-1234355438000\"",
+        "last-modified": "Wed, 11 Feb 2009 12:30:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001437/images/hispavista.jpg"
+  },
+  "https://web.archive.org/web/20110203001446id_/http://movimientodenoticias.com/images/index_13.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10061",
+        "date": "Thu, 03 Feb 2011 00:14:47 GMT",
+        "etag": "W/\"10061-1234289884000\"",
+        "last-modified": "Tue, 10 Feb 2009 18:18:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001446/images/index_13.jpg"
+  },
+  "https://web.archive.org/web/20110203001453id_/http://movimientodenoticias.com/images/index_09.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8122",
+        "date": "Thu, 03 Feb 2011 00:14:54 GMT",
+        "etag": "W/\"8122-1234289884000\"",
+        "last-modified": "Tue, 10 Feb 2009 18:18:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001453/images/index_09.jpg"
+  },
+  "https://web.archive.org/web/20110203001502id_/http://movimientodenoticias.com/images/index_08.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5161",
+        "date": "Thu, 03 Feb 2011 00:15:03 GMT",
+        "etag": "W/\"5161-1234289884000\"",
+        "last-modified": "Tue, 10 Feb 2009 18:18:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001502/images/index_08.jpg"
+  },
+  "https://web.archive.org/web/20110203001524id_/http://movimientodenoticias.com/images/peru.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "431",
+        "date": "Thu, 03 Feb 2011 00:15:25 GMT",
+        "etag": "W/\"431-1234377776000\"",
+        "last-modified": "Wed, 11 Feb 2009 18:42:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001524/images/peru.jpg"
+  },
+  "https://web.archive.org/web/20110203001530id_/http://movimientodenoticias.com/images/cuba.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "698",
+        "date": "Thu, 03 Feb 2011 00:15:30 GMT",
+        "etag": "W/\"698-1234378872000\"",
+        "last-modified": "Wed, 11 Feb 2009 19:01:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001530/images/cuba.jpg"
+  },
+  "https://web.archive.org/web/20110203001535id_/http://movimientodenoticias.com/images/panama.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "694",
+        "date": "Thu, 03 Feb 2011 00:15:36 GMT",
+        "etag": "W/\"694-1234377750000\"",
+        "last-modified": "Wed, 11 Feb 2009 18:42:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001535/images/panama.jpg"
+  },
+  "https://web.archive.org/web/20110203001556id_/http://movimientodenoticias.com/images/bolivia.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "578",
+        "date": "Thu, 03 Feb 2011 00:15:57 GMT",
+        "etag": "W/\"578-1234368150000\"",
+        "last-modified": "Wed, 11 Feb 2009 16:02:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001556/images/bolivia.jpg"
+  },
+  "https://web.archive.org/web/20110203001601id_/http://movimientodenoticias.com/images/haiti.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "509",
+        "date": "Thu, 03 Feb 2011 00:16:02 GMT",
+        "etag": "W/\"509-1234379090000\"",
+        "last-modified": "Wed, 11 Feb 2009 19:04:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001601/images/haiti.jpg"
+  },
+  "https://web.archive.org/web/20110203001607id_/http://movimientodenoticias.com/images/chile.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "507",
+        "date": "Thu, 03 Feb 2011 00:16:08 GMT",
+        "etag": "W/\"507-1234377530000\"",
+        "last-modified": "Wed, 11 Feb 2009 18:38:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001607/images/chile.jpg"
+  },
+  "https://web.archive.org/web/20110203001613id_/http://movimientodenoticias.com/images/paraguay.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "468",
+        "date": "Thu, 03 Feb 2011 00:16:14 GMT",
+        "etag": "W/\"468-1234377806000\"",
+        "last-modified": "Wed, 11 Feb 2009 18:43:26 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001613/images/paraguay.jpg"
+  },
+  "https://web.archive.org/web/20110203001632id_/http://movimientodenoticias.com/images/republica_dominicana.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "567",
+        "date": "Thu, 03 Feb 2011 00:16:33 GMT",
+        "etag": "W/\"567-1234378920000\"",
+        "last-modified": "Wed, 11 Feb 2009 19:02:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001632/images/republica_dominicana.jpg"
+  },
+  "https://web.archive.org/web/20110203001638id_/http://movimientodenoticias.com/images/costa_rica.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "427",
+        "date": "Thu, 03 Feb 2011 00:16:39 GMT",
+        "etag": "W/\"427-1234378842000\"",
+        "last-modified": "Wed, 11 Feb 2009 19:00:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001638/images/costa_rica.jpg"
+  },
+  "https://web.archive.org/web/20110203001643id_/http://movimientodenoticias.com/images/brasil.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "914",
+        "date": "Thu, 03 Feb 2011 00:16:44 GMT",
+        "etag": "W/\"914-1234377556000\"",
+        "last-modified": "Wed, 11 Feb 2009 18:39:16 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001643/images/brasil.jpg"
+  },
+  "https://web.archive.org/web/20110203001649id_/http://movimientodenoticias.com/images/venezuela.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "621",
+        "date": "Thu, 03 Feb 2011 00:16:50 GMT",
+        "etag": "W/\"621-1234377860000\"",
+        "last-modified": "Wed, 11 Feb 2009 18:44:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001649/images/venezuela.jpg"
+  },
+  "https://web.archive.org/web/20110203001655id_/http://movimientodenoticias.com/images/guatemala.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "526",
+        "date": "Thu, 03 Feb 2011 00:16:56 GMT",
+        "etag": "W/\"526-1234379036000\"",
+        "last-modified": "Wed, 11 Feb 2009 19:03:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001655/images/guatemala.jpg"
+  },
+  "https://web.archive.org/web/20110203001700id_/http://movimientodenoticias.com/images/guadalupe.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "434",
+        "date": "Thu, 03 Feb 2011 00:17:01 GMT",
+        "etag": "W/\"434-1234377588000\"",
+        "last-modified": "Wed, 11 Feb 2009 18:39:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001700/images/guadalupe.jpg"
+  },
+  "https://web.archive.org/web/20110203001706id_/http://movimientodenoticias.com/images/el_salvador.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "539",
+        "date": "Thu, 03 Feb 2011 00:17:07 GMT",
+        "etag": "W/\"539-1234377660000\"",
+        "last-modified": "Wed, 11 Feb 2009 18:41:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001706/images/el_salvador.jpg"
+  },
+  "https://web.archive.org/web/20110203001712id_/http://movimientodenoticias.com/images/mexico.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "537",
+        "date": "Thu, 03 Feb 2011 00:17:13 GMT",
+        "etag": "W/\"537-1234377718000\"",
+        "last-modified": "Wed, 11 Feb 2009 18:41:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001712/images/mexico.jpg"
+  },
+  "https://web.archive.org/web/20110203001718id_/http://movimientodenoticias.com/images/uruguay.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "569",
+        "date": "Thu, 03 Feb 2011 00:17:19 GMT",
+        "etag": "W/\"569-1234377880000\"",
+        "last-modified": "Wed, 11 Feb 2009 18:44:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001718/images/uruguay.jpg"
+  },
+  "https://web.archive.org/web/20110203001726id_/http://movimientodenoticias.com/images/argentina.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "528",
+        "date": "Thu, 03 Feb 2011 00:17:27 GMT",
+        "etag": "W/\"528-1234369128000\"",
+        "last-modified": "Wed, 11 Feb 2009 16:18:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001726/images/argentina.jpg"
+  },
+  "https://web.archive.org/web/20110203001732id_/http://movimientodenoticias.com/images/puerto_rico.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "796",
+        "date": "Thu, 03 Feb 2011 00:17:33 GMT",
+        "etag": "W/\"796-1234377832000\"",
+        "last-modified": "Wed, 11 Feb 2009 18:43:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001732/images/puerto_rico.jpg"
+  },
+  "https://web.archive.org/web/20110203001737id_/http://movimientodenoticias.com/images/ecuador.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "549",
+        "date": "Thu, 03 Feb 2011 00:17:38 GMT",
+        "etag": "W/\"549-1234379004000\"",
+        "last-modified": "Wed, 11 Feb 2009 19:03:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001737/images/ecuador.jpg"
+  },
+  "https://web.archive.org/web/20110203001743id_/http://movimientodenoticias.com/images/honduras.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "448",
+        "date": "Thu, 03 Feb 2011 00:17:44 GMT",
+        "etag": "W/\"448-1234377694000\"",
+        "last-modified": "Wed, 11 Feb 2009 18:41:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001743/images/honduras.jpg"
+  },
+  "https://web.archive.org/web/20110203001748id_/http://movimientodenoticias.com/images/nicaragua.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "717",
+        "date": "Thu, 03 Feb 2011 00:17:49 GMT",
+        "etag": "W/\"717-1234543266000\"",
+        "last-modified": "Fri, 13 Feb 2009 16:41:06 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001748/images/nicaragua.jpg"
+  },
+  "https://web.archive.org/web/20110203001754id_/http://movimientodenoticias.com/images/index_15.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "966",
+        "date": "Thu, 03 Feb 2011 00:17:55 GMT",
+        "etag": "W/\"966-1234289884000\"",
+        "last-modified": "Tue, 10 Feb 2009 18:18:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001754/images/index_15.jpg"
+  },
+  "https://web.archive.org/web/20110203001759id_/http://movimientodenoticias.com/images/over_btms.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "341",
+        "date": "Thu, 03 Feb 2011 00:18:00 GMT",
+        "etag": "W/\"341-1227117364000\"",
+        "last-modified": "Wed, 19 Nov 2008 17:56:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001759/images/over_btms.gif"
+  },
+  "https://web.archive.org/web/20110203001804id_/http://movimientodenoticias.com/images/bkg.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12080",
+        "date": "Thu, 03 Feb 2011 00:18:05 GMT",
+        "etag": "W/\"12080-1234799256000\"",
+        "last-modified": "Mon, 16 Feb 2009 15:47:36 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "movimientodenoticias.com/20110203001804/images/bkg.jpg"
+  }
+}

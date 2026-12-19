@@ -1,0 +1,71 @@
+{
+  "https://web.archive.org/web/20101229062646id_/http://energywrap.net/robots.txt": {
+    "path": "energywrap.net/20101229062646/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Wed, 29 Dec 2010 06:26:47 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229062706id_/http://energywrap.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2735",
+        "date": "Wed, 29 Dec 2010 06:27:06 GMT",
+        "etag": "W/\"2735-1235678193000\"",
+        "last-modified": "Thu, 26 Feb 2009 19:56:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energywrap.net/20101229062706/index.html"
+  },
+  "https://web.archive.org/web/20101229062732id_/http://energywrap.net/home-feeds.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1524",
+        "date": "Wed, 29 Dec 2010 06:27:32 GMT",
+        "etag": "W/\"1524-1236185530000\"",
+        "last-modified": "Wed, 04 Mar 2009 16:52:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energywrap.net/20101229062732/home-feeds.html"
+  },
+  "https://web.archive.org/web/20101229062832id_/http://energywrap.net/energy.js": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8029",
+        "date": "Wed, 29 Dec 2010 06:28:33 GMT",
+        "etag": "W/\"8029-1236117663000\"",
+        "last-modified": "Tue, 03 Mar 2009 22:01:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "energywrap.net/20101229062832/energy.js"
+  },
+  "https://web.archive.org/web/20110925065119id_/http://energywrap.net/robots.txt": {
+    "http": {
+      "headers": {
+        "cache-control": "no-store, no-cache, must-revalidate, post-check=0, pre-check=0",
+        "connection": "close",
+        "date": "Sun, 25 Sep 2011 06:51:16 GMT",
+        "expires": "Thu, 19 Nov 1981 08:52:00 GMT",
+        "pragma": "no-cache",
+        "server": "Apache",
+        "set-cookie": "PHPSESSID=27v29paq74qtfh8lsdamnm6fu6; path=/",
+        "transfer-encoding": "chunked",
+        "x-pingback": "http://energywrap.net/xmlrpc.php",
+        "x-powered-by": "PHP/5.2.6"
+      }
+    },
+    "path": "energywrap.net/20110925065119/robots.txt"
+  }
+}

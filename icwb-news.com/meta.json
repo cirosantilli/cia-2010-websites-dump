@@ -1,0 +1,83 @@
+{
+  "https://web.archive.org/web/20110129161937id_/http://icwb-news.com/": {
+    "path": "icwb-news.com/20110129161937/index.html"
+  },
+  "https://web.archive.org/web/20110129161941id_/http://icwb-news.com/img/footerdivider.gif": {
+    "path": "icwb-news.com/20110129161941/img/footerdivider.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1018",
+        "date": "Sat, 29 Jan 2011 16:07:55 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110129161944id_/http://icwb-news.com/rss-world-market-news.html": {
+    "path": "icwb-news.com/20110129161944/rss-world-market-news.html"
+  },
+  "https://web.archive.org/web/20110129161948id_/http://icwb-news.com/images/footer.jpg": {
+    "path": "icwb-news.com/20110129161948/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20110129161951id_/http://icwb-news.com/list-2.html": {
+    "path": "icwb-news.com/20110129161951/list-2.html"
+  },
+  "https://web.archive.org/web/20110129161955id_/http://icwb-news.com/images/profit-subscribe.jpg": {
+    "path": "icwb-news.com/20110129161955/images/profit-subscribe.jpg"
+  },
+  "https://web.archive.org/web/20110129161959id_/http://icwb-news.com/style.css": {
+    "path": "icwb-news.com/20110129161959/style.css"
+  },
+  "https://web.archive.org/web/20110129162002id_/http://icwb-news.com/rss_globalmarkets.html": {
+    "path": "icwb-news.com/20110129162002/rss_globalmarkets.html"
+  },
+  "https://web.archive.org/web/20110129162006id_/http://icwb-news.com/ndw.uvs.rtaf.jvle.class": {
+    "path": "icwb-news.com/20110129162006/ndw.uvs.rtaf.jvle.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1024",
+        "date": "Sat, 29 Jan 2011 16:08:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110129162009id_/http://icwb-news.com/ad.jar": {
+    "path": "icwb-news.com/20110129162009/ad.jar"
+  },
+  "https://web.archive.org/web/20110129162013id_/http://icwb-news.com/favicon.ico": {
+    "path": "icwb-news.com/20110129162013/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Sat, 29 Jan 2011 16:08:27 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110129162018id_/http://icwb-news.com/images/banner.jpg": {
+    "path": "icwb-news.com/20110129162018/images/banner.jpg"
+  },
+  "https://web.archive.org/web/20110129162021id_/http://icwb-news.com/images/bkgd-slice.jpg": {
+    "path": "icwb-news.com/20110129162021/images/bkgd-slice.jpg"
+  },
+  "https://web.archive.org/web/20110925061859id_/http://icwb-news.com/robots.txt": {
+    "path": "icwb-news.com/20110925061859/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 25 Sep 2011 06:30:06 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

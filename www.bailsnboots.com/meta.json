@@ -1,0 +1,118 @@
+{
+  "https://web.archive.org/web/20110905091246id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20110905091246/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 05 Sep 2011 09:12:45 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20111012072304id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20111012072304/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20120228000045id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20120228000045/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20121217040835id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20121217040835/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 17 Dec 2012 04:08:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121227060013id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20121227060013/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 27 Dec 2012 06:00:13 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130506060627id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20130506060627/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 06 May 2013 06:06:27 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130628221303id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20130628221303/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 28 Jun 2013 22:13:03 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130712103046id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20130712103046/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 12 Jul 2013 10:30:45 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130818044707id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20130818044707/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 18 Aug 2013 04:47:07 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130924182111id_/http://www.bailsnboots.com/robots.txt": {
+    "path": "www.bailsnboots.com/20130924182111/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 24 Sep 2013 18:21:10 GMT",
+        "server": "Apache"
+      }
+    }
+  }
+}

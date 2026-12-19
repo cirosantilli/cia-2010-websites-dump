@@ -1,0 +1,281 @@
+{
+  "https://web.archive.org/web/20070508110156id_/http://subcontinentnews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20130318050319id_/http://www.subcontinentnews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110208112820id_/http://subcontinentnews.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4751",
+        "date": "Tue, 08 Feb 2011 11:28:26 GMT",
+        "etag": "W/\"4751-1284576218000\"",
+        "last-modified": "Wed, 15 Sep 2010 18:43:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208112820/index.html"
+  },
+  "https://web.archive.org/web/20110208112904id_/http://subcontinentnews.com/images/top_all_05.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1223",
+        "date": "Tue, 08 Feb 2011 11:29:03 GMT",
+        "etag": "W/\"1223-1282085902000\"",
+        "last-modified": "Tue, 17 Aug 2010 22:58:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208112904/images/top_all_05.jpg"
+  },
+  "https://web.archive.org/web/20110208112907id_/http://subcontinentnews.com/images/kamair.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5985",
+        "date": "Tue, 08 Feb 2011 11:29:06 GMT",
+        "etag": "W/\"5985-1282679484000\"",
+        "last-modified": "Tue, 24 Aug 2010 19:51:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208112907/images/kamair.jpg"
+  },
+  "https://web.archive.org/web/20110208112911id_/http://subcontinentnews.com/favicon.ico": {
+    "path": "subcontinentnews.com/20110208112911/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Tue, 08 Feb 2011 11:29:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208112920id_/http://subcontinentnews.com/images/top_all_04.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "995",
+        "date": "Tue, 08 Feb 2011 11:29:20 GMT",
+        "etag": "W/\"995-1282085902000\"",
+        "last-modified": "Tue, 17 Aug 2010 22:58:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208112920/images/top_all_04.jpg"
+  },
+  "https://web.archive.org/web/20110208112924id_/http://subcontinentnews.com/images/guardian.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2486",
+        "date": "Tue, 08 Feb 2011 11:29:23 GMT",
+        "etag": "W/\"2486-1282678802000\"",
+        "last-modified": "Tue, 24 Aug 2010 19:40:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208112924/images/guardian.jpg"
+  },
+  "https://web.archive.org/web/20110208112936id_/http://subcontinentnews.com/main-page.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3350",
+        "date": "Tue, 08 Feb 2011 11:29:35 GMT",
+        "etag": "W/\"3350-1284576576000\"",
+        "last-modified": "Wed, 15 Sep 2010 18:49:36 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208112936/main-page.html"
+  },
+  "https://web.archive.org/web/20110208112940id_/http://subcontinentnews.com/images/top_all_06.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1253",
+        "date": "Tue, 08 Feb 2011 11:29:39 GMT",
+        "etag": "W/\"1253-1282085904000\"",
+        "last-modified": "Tue, 17 Aug 2010 22:58:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208112940/images/top_all_06.jpg"
+  },
+  "https://web.archive.org/web/20110208112949id_/http://subcontinentnews.com/images/sos_cv.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7124",
+        "date": "Tue, 08 Feb 2011 11:29:48 GMT",
+        "etag": "W/\"7124-1282679696000\"",
+        "last-modified": "Tue, 24 Aug 2010 19:54:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208112949/images/sos_cv.jpg"
+  },
+  "https://web.archive.org/web/20110208112953id_/http://subcontinentnews.com/images/top_all_07.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "759",
+        "date": "Tue, 08 Feb 2011 11:29:52 GMT",
+        "etag": "W/\"759-1282085904000\"",
+        "last-modified": "Tue, 17 Aug 2010 22:58:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208112953/images/top_all_07.jpg"
+  },
+  "https://web.archive.org/web/20110208112957id_/http://subcontinentnews.com/images/top_all_08.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "878",
+        "date": "Tue, 08 Feb 2011 11:29:56 GMT",
+        "etag": "W/\"878-1282571502000\"",
+        "last-modified": "Mon, 23 Aug 2010 13:51:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208112957/images/top_all_08.jpg"
+  },
+  "https://web.archive.org/web/20110208113006id_/http://subcontinentnews.com/images/fullsail.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10733",
+        "date": "Tue, 08 Feb 2011 11:30:05 GMT",
+        "etag": "W/\"10733-1282680172000\"",
+        "last-modified": "Tue, 24 Aug 2010 20:02:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208113006/images/fullsail.jpg"
+  },
+  "https://web.archive.org/web/20110208113009id_/http://subcontinentnews.com/images/top_all_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "707",
+        "date": "Tue, 08 Feb 2011 11:30:08 GMT",
+        "etag": "W/\"707-1282085902000\"",
+        "last-modified": "Tue, 17 Aug 2010 22:58:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208113009/images/top_all_03.jpg"
+  },
+  "https://web.archive.org/web/20110208113017id_/http://subcontinentnews.com/news.world.regional.newsApplet.class": {
+    "path": "subcontinentnews.com/20110208113017/news.world.regional.newsApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1063",
+        "date": "Tue, 08 Feb 2011 11:30:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208113027id_/http://subcontinentnews.com/mainstyle.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2003",
+        "date": "Tue, 08 Feb 2011 11:30:27 GMT",
+        "etag": "W/\"2003-1282682964000\"",
+        "last-modified": "Tue, 24 Aug 2010 20:49:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208113027/mainstyle.css"
+  },
+  "https://web.archive.org/web/20110208113037id_/http://subcontinentnews.com/images/top_all_09.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "669",
+        "date": "Tue, 08 Feb 2011 11:30:36 GMT",
+        "etag": "W/\"669-1282571672000\"",
+        "last-modified": "Mon, 23 Aug 2010 13:54:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208113037/images/top_all_09.jpg"
+  },
+  "https://web.archive.org/web/20110208113041id_/http://subcontinentnews.com/images/top_all_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "775",
+        "date": "Tue, 08 Feb 2011 11:30:41 GMT",
+        "etag": "W/\"775-1282085902000\"",
+        "last-modified": "Tue, 17 Aug 2010 22:58:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208113041/images/top_all_02.jpg",
+    "status": "recovered-im_",
+    "statusNotes": "id_ returned HTTP 404. The im_ replay for this timestamp matched CDX SHA-1 NKGNM4ERJVF36ZPRWY6YGWHP3BP7J7ZV."
+  },
+  "https://web.archive.org/web/20110208113052id_/http://subcontinentnews.com/images/top_all_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5912",
+        "date": "Tue, 08 Feb 2011 11:30:51 GMT",
+        "etag": "W/\"5912-1282085900000\"",
+        "last-modified": "Tue, 17 Aug 2010 22:58:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208113052/images/top_all_01.jpg"
+  },
+  "https://web.archive.org/web/20110208113056id_/http://subcontinentnews.com/images/bbc_logo.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3243",
+        "date": "Tue, 08 Feb 2011 11:30:55 GMT",
+        "etag": "W/\"3243-1282678642000\"",
+        "last-modified": "Tue, 24 Aug 2010 19:37:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208113056/images/bbc_logo.jpg"
+  },
+  "https://web.archive.org/web/20110208113059id_/http://subcontinentnews.com/ticker.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "150774",
+        "date": "Tue, 08 Feb 2011 11:30:58 GMT",
+        "etag": "W/\"150774-1283445602000\"",
+        "last-modified": "Thu, 02 Sep 2010 16:40:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208113059/ticker.jar"
+  },
+  "https://web.archive.org/web/20110208113108id_/http://subcontinentnews.com/images/top_all_12.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5237",
+        "date": "Tue, 08 Feb 2011 11:31:07 GMT",
+        "etag": "W/\"5237-1282571504000\"",
+        "last-modified": "Mon, 23 Aug 2010 13:51:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "subcontinentnews.com/20110208113108/images/top_all_12.jpg"
+  }
+}

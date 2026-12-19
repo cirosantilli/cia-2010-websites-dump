@@ -1,0 +1,54 @@
+{
+  "https://web.archive.org/web/20110424044637id_/http://www.garanziadellasicurezza.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "16952",
+        "date": "Sun, 24 Apr 2011 04:42:17 GMT",
+        "etag": "W/\"16952-1291901215000\"",
+        "last-modified": "Thu, 09 Dec 2010 13:26:55 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.garanziadellasicurezza.com/20110424044637/index.html"
+  },
+  "https://web.archive.org/web/20110425061336id_/http://www.garanziadellasicurezza.com/news.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1182",
+        "date": "Mon, 25 Apr 2011 06:09:14 GMT",
+        "etag": "W/\"1182-1291399826000\"",
+        "last-modified": "Fri, 03 Dec 2010 18:10:26 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.garanziadellasicurezza.com/20110425061336/news.html"
+  },
+  "https://web.archive.org/web/20110821010846id_/http://www.garanziadellasicurezza.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "16952",
+        "date": "Sun, 21 Aug 2011 01:01:49 GMT",
+        "etag": "W/\"16952-1291901215000\"",
+        "last-modified": "Thu, 09 Dec 2010 13:26:55 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.garanziadellasicurezza.com/20110821010846/index.html"
+  },
+  "https://web.archive.org/web/20110822020341id_/http://www.garanziadellasicurezza.com/news.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1182",
+        "date": "Mon, 22 Aug 2011 01:56:43 GMT",
+        "etag": "W/\"1182-1291399826000\"",
+        "last-modified": "Fri, 03 Dec 2010 18:10:26 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.garanziadellasicurezza.com/20110822020341/news.html"
+  }
+}

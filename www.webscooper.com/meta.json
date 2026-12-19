@@ -1,0 +1,42 @@
+{
+  "https://web.archive.org/web/20030711184059id_/http://www.webscooper.com/robots.txt": {
+    "path": "www.webscooper.com/20030711184059/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "date": "Fri, 11 Jul 2003 16:56:09 GMT",
+        "server": "Apache/1.3.27 (Unix) PHP/4.3.1",
+        "via": "1.1 netcache01 (NetCache NetApp/5.4R1)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1",
+    "location": "http://www.pluslotto.com/DEFAULT.ASP?URLREF=3300001681946/robots.txt"
+  },
+  "https://web.archive.org/web/20030711184100id_/http://www.webscooper.com/": {
+    "path": "www.webscooper.com/20030711184100/index.html",
+    "http": {
+      "status": 302,
+      "headers": {
+        "date": "Fri, 11 Jul 2003 16:52:40 GMT",
+        "server": "Apache/1.3.27 (Unix) PHP/4.3.1",
+        "via": "1.1 netcache01 (NetCache NetApp/5.4R1)",
+        "x-pad": "work around browser bug"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1",
+    "location": "http://www.pluslotto.com/DEFAULT.ASP?URLREF=3300001681946"
+  },
+  "https://web.archive.org/web/20121216234517id_/http://www.webscooper.com/robots.txt": {
+    "path": "www.webscooper.com/20121216234517/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 16 Dec 2012 23:44:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

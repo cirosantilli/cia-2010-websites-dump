@@ -1,0 +1,21 @@
+{
+  "https://web.archive.org/web/20070130235628id_/http://www.travelconnectionsonline.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20050205225207id_/http://www.travelconnectionsonline.com/robots.txt"
+  },
+  "https://web.archive.org/web/20130716204729id_/http://www.travelconnectionsonline.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Tue, 16 Jul 2013 20:47:29 GMT",
+        "expires": "Wed, 17 Jul 2013 02:47:29 GMT",
+        "last-modified": "Mon, 04 Feb 2013 21:49:25 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "www.travelconnectionsonline.com/20130716204729/robots.txt"
+  }
+}

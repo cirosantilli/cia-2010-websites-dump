@@ -1,0 +1,61 @@
+{
+  "https://web.archive.org/web/20110207105027id_/http://thepyramidnews.com/": {
+    "path": "thepyramidnews.com/20110207105027/index.html"
+  },
+  "https://web.archive.org/web/20110207105035id_/http://thepyramidnews.com/blank.html": {
+    "path": "thepyramidnews.com/20110207105035/blank.html"
+  },
+  "https://web.archive.org/web/20110207105041id_/http://thepyramidnews.com/favicon.ico": {
+    "path": "thepyramidnews.com/20110207105041/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Mon, 07 Feb 2011 10:50:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110207105046id_/http://thepyramidnews.com/news.jar": {
+    "path": "thepyramidnews.com/20110207105046/news.jar"
+  },
+  "https://web.archive.org/web/20110207105102id_/http://thepyramidnews.com/js/testscript.js": {
+    "path": "thepyramidnews.com/20110207105102/js/testscript.js"
+  },
+  "https://web.archive.org/web/20110207105109id_/http://thepyramidnews.com/css/style.css": {
+    "path": "thepyramidnews.com/20110207105109/css/style.css"
+  },
+  "https://web.archive.org/web/20110207105116id_/http://thepyramidnews.com/c.a.b.c.class": {
+    "path": "thepyramidnews.com/20110207105116/c.a.b.c.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "994",
+        "date": "Mon, 07 Feb 2011 10:51:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110207105123id_/http://thepyramidnews.com/js/jquery-1.4.2.min.js": {
+    "path": "thepyramidnews.com/20110207105123/js/jquery-1.4.2.min.js"
+  },
+  "https://web.archive.org/web/20110207105142id_/http://thepyramidnews.com/js/iframe.js": {
+    "path": "thepyramidnews.com/20110207105142/js/iframe.js"
+  },
+  "https://web.archive.org/web/20110207105151id_/http://thepyramidnews.com/rimg/1.gif": {
+    "path": "thepyramidnews.com/20110207105151/rimg/1.gif"
+  },
+  "https://web.archive.org/web/20110207105204id_/http://thepyramidnews.com/img/bg.jpg": {
+    "path": "thepyramidnews.com/20110207105204/img/bg.jpg"
+  },
+  "https://web.archive.org/web/20110207105212id_/http://thepyramidnews.com/img/grad.jpg": {
+    "path": "thepyramidnews.com/20110207105212/img/grad.jpg"
+  },
+  "https://web.archive.org/web/20110207105224id_/http://thepyramidnews.com/img/pyr.jpg": {
+    "path": "thepyramidnews.com/20110207105224/img/pyr.jpg"
+  }
+}

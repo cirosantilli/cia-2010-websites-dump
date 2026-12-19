@@ -1,0 +1,15 @@
+{
+  "https://web.archive.org/web/20120511083333id_/http://www.nejadnews.com/robots.txt": {
+    "path": "www.nejadnews.com/20120511083333/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "287",
+        "date": "Fri, 11 May 2012 08:29:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=cultura-digital.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20060101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20080406105354id_/http://cultura-digital.net/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080929202747id_/http://www.cultura-digital.net/robots.txt"
+  },
+  "https://web.archive.org/web/20101229034928id_/http://cultura-digital.net/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5710",
+        "date": "Wed, 29 Dec 2010 03:48:17 GMT",
+        "etag": "\"1d81f-164e-2e1d0540\"",
+        "last-modified": "Thu, 02 Dec 2010 16:47:41 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "cultura-digital.net/20101229034928/index.html"
+  },
+  "https://web.archive.org/web/20101229034932id_/http://cultura-digital.net/images/index_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "23636",
+        "date": "Wed, 29 Dec 2010 03:48:20 GMT",
+        "etag": "\"1d811-5c54-49959000\"",
+        "last-modified": "Fri, 29 Aug 2008 04:00:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "cultura-digital.net/20101229034932/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20101229034956id_/http://cultura-digital.net/styles.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3967",
+        "date": "Wed, 29 Dec 2010 03:48:45 GMT",
+        "etag": "\"1d822-f7f-49959000\"",
+        "last-modified": "Fri, 29 Aug 2008 04:00:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "cultura-digital.net/20101229034956/styles.css"
+  },
+  "https://web.archive.org/web/20101229035000id_/http://cultura-digital.net/images/Logo_40wht.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3845",
+        "date": "Wed, 29 Dec 2010 03:48:48 GMT",
+        "etag": "\"1d819-f05-49959000\"",
+        "last-modified": "Fri, 29 Aug 2008 04:00:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "cultura-digital.net/20101229035000/images/Logo_40wht.gif"
+  },
+  "https://web.archive.org/web/20101229035003id_/http://cultura-digital.net/images/logo_itunes.thumbnail.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2193",
+        "date": "Wed, 29 Dec 2010 03:48:51 GMT",
+        "etag": "\"1d81e-891-9081900\"",
+        "last-modified": "Wed, 16 Jun 2010 18:39:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "cultura-digital.net/20101229035003/images/logo_itunes.thumbnail.gif"
+  },
+  "https://web.archive.org/web/20101229035006id_/http://cultura-digital.net/images/tecnologiaIT.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3524",
+        "date": "Wed, 29 Dec 2010 03:48:54 GMT",
+        "etag": "\"1d812-dc4-49959000\"",
+        "last-modified": "Fri, 29 Aug 2008 04:00:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "cultura-digital.net/20101229035006/images/tecnologiaIT.gif"
+  },
+  "https://web.archive.org/web/20101229035015id_/http://cultura-digital.net/images/index_05.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "524",
+        "date": "Wed, 29 Dec 2010 03:49:03 GMT",
+        "etag": "\"1d81c-20c-49959000\"",
+        "last-modified": "Fri, 29 Aug 2008 04:00:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "cultura-digital.net/20101229035015/images/index_05.jpg"
+  },
+  "https://web.archive.org/web/20101229035021id_/http://cultura-digital.net/images/title_bk.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "148",
+        "date": "Wed, 29 Dec 2010 03:49:10 GMT",
+        "etag": "\"1d81d-94-49959000\"",
+        "last-modified": "Fri, 29 Aug 2008 04:00:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "cultura-digital.net/20101229035021/images/title_bk.gif"
+  },
+  "https://web.archive.org/web/20101229035025id_/http://cultura-digital.net/images/bullet_blue.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "313",
+        "date": "Wed, 29 Dec 2010 03:49:13 GMT",
+        "etag": "\"1d815-139-49959000\"",
+        "last-modified": "Fri, 29 Aug 2008 04:00:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "cultura-digital.net/20101229035025/images/bullet_blue.gif"
+  },
+  "https://web.archive.org/web/20101229035029id_/http://cultura-digital.net/images/index_02.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4301",
+        "date": "Wed, 29 Dec 2010 03:49:17 GMT",
+        "etag": "\"1d814-10cd-49959000\"",
+        "last-modified": "Fri, 29 Aug 2008 04:00:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "cultura-digital.net/20101229035029/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20101229035032id_/http://cultura-digital.net/images/box_bk.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "803",
+        "date": "Wed, 29 Dec 2010 03:49:21 GMT",
+        "etag": "\"1d80c-323-49959000\"",
+        "last-modified": "Fri, 29 Aug 2008 04:00:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "cultura-digital.net/20101229035032/images/box_bk.gif"
+  },
+  "https://web.archive.org/web/20101229035035id_/http://cultura-digital.net/images/index_03.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1278",
+        "date": "Wed, 29 Dec 2010 03:49:24 GMT",
+        "etag": "\"1d816-4fe-49959000\"",
+        "last-modified": "Fri, 29 Aug 2008 04:00:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "cultura-digital.net/20101229035035/images/index_03.gif"
+  }
+}

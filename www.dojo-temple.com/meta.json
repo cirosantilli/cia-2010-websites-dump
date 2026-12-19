@@ -1,0 +1,15 @@
+{
+  "https://web.archive.org/web/20120421015001id_/http://www.dojo-temple.com/robots.txt": {
+    "path": "www.dojo-temple.com/20120421015001/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Sat, 21 Apr 2012 01:50:01 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "https://web.archive.org/web/20110207220642id_/http://conquermstoday.com/": {
+    "path": "conquermstoday.com/20110207220642/index.html"
+  },
+  "https://web.archive.org/web/20110207220655id_/http://conquermstoday.com/images/index_text.jpg": {
+    "path": "conquermstoday.com/20110207220655/images/index_text.jpg"
+  },
+  "https://web.archive.org/web/20110207220709id_/http://conquermstoday.com/images/index_01.jpg": {
+    "path": "conquermstoday.com/20110207220709/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20110207220714id_/http://conquermstoday.com/images/index_header.jpg": {
+    "path": "conquermstoday.com/20110207220714/images/index_header.jpg"
+  },
+  "https://web.archive.org/web/20110207220741id_/http://conquermstoday.com/images/news_btn.jpg": {
+    "path": "conquermstoday.com/20110207220741/images/news_btn.jpg"
+  },
+  "https://web.archive.org/web/20110207220809id_/http://conquermstoday.com/favicon.ico": {
+    "path": "conquermstoday.com/20110207220809/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "293",
+        "date": "Mon, 07 Feb 2011 22:08:10 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207220819id_/http://conquermstoday.com/images/inspir_btn.jpg": {
+    "path": "conquermstoday.com/20110207220819/images/inspir_btn.jpg"
+  },
+  "https://web.archive.org/web/20110207220834id_/http://conquermstoday.com/images/qa_btn.jpg": {
+    "path": "conquermstoday.com/20110207220834/images/qa_btn.jpg"
+  },
+  "https://web.archive.org/web/20111023070238id_/http://conquermstoday.com/robots.txt": {
+    "path": "conquermstoday.com/20111023070238/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Sun, 23 Oct 2011 07:02:38 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120419060526id_/http://conquermstoday.com/robots.txt": {
+    "path": "conquermstoday.com/20120419060526/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Thu, 19 Apr 2012 06:05:26 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

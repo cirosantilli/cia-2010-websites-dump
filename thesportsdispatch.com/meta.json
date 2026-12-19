@@ -1,0 +1,173 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=thesportsdispatch.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110208153615id_/http://thesportsdispatch.com/index_feed1.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "798",
+        "date": "Tue, 08 Feb 2011 15:36:15 GMT",
+        "etag": "\"2a00044-31e-4cc70a1a\"",
+        "last-modified": "Tue, 26 Oct 2010 17:04:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thesportsdispatch.com/20110208153615/index_feed1.html"
+  },
+  "https://web.archive.org/web/20110208153619id_/http://thesportsdispatch.com/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4742",
+        "date": "Tue, 08 Feb 2011 15:36:19 GMT",
+        "etag": "\"2a00050-1286-4cc70a2c\"",
+        "last-modified": "Tue, 26 Oct 2010 17:04:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thesportsdispatch.com/20110208153619/style.css"
+  },
+  "https://web.archive.org/web/20110208153623id_/http://thesportsdispatch.com/images/wta.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4561",
+        "date": "Tue, 08 Feb 2011 15:36:23 GMT",
+        "etag": "\"2bac20d-11d1-4cc70a5b\"",
+        "last-modified": "Tue, 26 Oct 2010 17:05:31 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thesportsdispatch.com/20110208153623/images/wta.jpg"
+  },
+  "https://web.archive.org/web/20110208153629id_/http://thesportsdispatch.com/images/intellicast.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1570",
+        "date": "Tue, 08 Feb 2011 15:36:29 GMT",
+        "etag": "\"2bac215-622-4cc70a95\"",
+        "last-modified": "Tue, 26 Oct 2010 17:06:29 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thesportsdispatch.com/20110208153629/images/intellicast.jpg"
+  },
+  "https://web.archive.org/web/20110208153633id_/http://thesportsdispatch.com/images/background.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "51034",
+        "date": "Tue, 08 Feb 2011 15:36:33 GMT",
+        "etag": "\"2bac214-c75a-4cc70a94\"",
+        "last-modified": "Tue, 26 Oct 2010 17:06:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thesportsdispatch.com/20110208153633/images/background.jpg"
+  },
+  "https://web.archive.org/web/20110208153638id_/http://thesportsdispatch.com/images/eurosport.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1419",
+        "date": "Tue, 08 Feb 2011 15:36:38 GMT",
+        "etag": "\"2bac216-58b-4cc70a97\"",
+        "last-modified": "Tue, 26 Oct 2010 17:06:31 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thesportsdispatch.com/20110208153638/images/eurosport.gif"
+  },
+  "https://web.archive.org/web/20110208153645id_/http://thesportsdispatch.com/sports_feed1.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "742",
+        "date": "Tue, 08 Feb 2011 15:36:44 GMT",
+        "etag": "\"2a0004d-2e6-4cc70a28\"",
+        "last-modified": "Tue, 26 Oct 2010 17:04:40 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thesportsdispatch.com/20110208153645/sports_feed1.html"
+  },
+  "https://web.archive.org/web/20110208153648id_/http://thesportsdispatch.com/images/pgatour.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3485",
+        "date": "Tue, 08 Feb 2011 15:36:48 GMT",
+        "etag": "\"2bac17f-d9d-4cc70a31\"",
+        "last-modified": "Tue, 26 Oct 2010 17:04:49 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thesportsdispatch.com/20110208153648/images/pgatour.jpg"
+  },
+  "https://web.archive.org/web/20110208153652id_/http://thesportsdispatch.com/athletes.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "95382",
+        "date": "Tue, 08 Feb 2011 15:36:51 GMT",
+        "etag": "\"2a0003d-17496-4cc71b38\"",
+        "last-modified": "Tue, 26 Oct 2010 18:17:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thesportsdispatch.com/20110208153652/athletes.jar"
+  },
+  "https://web.archive.org/web/20110208153701id_/http://thesportsdispatch.com/images/tab_feeds4.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2093",
+        "date": "Tue, 08 Feb 2011 15:37:01 GMT",
+        "etag": "\"2bac20e-82d-4cc70a5c\"",
+        "last-modified": "Tue, 26 Oct 2010 17:05:32 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thesportsdispatch.com/20110208153701/images/tab_feeds4.jpg"
+  },
+  "https://web.archive.org/web/20110208153705id_/http://thesportsdispatch.com/images/tab_feeds2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2811",
+        "date": "Tue, 08 Feb 2011 15:37:04 GMT",
+        "etag": "\"2bac213-afb-4cc70a6b\"",
+        "last-modified": "Tue, 26 Oct 2010 17:05:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thesportsdispatch.com/20110208153705/images/tab_feeds2.jpg"
+  },
+  "https://web.archive.org/web/20110208153708id_/http://thesportsdispatch.com/images/nav_bar.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10499",
+        "date": "Tue, 08 Feb 2011 15:37:07 GMT",
+        "etag": "\"2bac211-2903-4cc70a67\"",
+        "last-modified": "Tue, 26 Oct 2010 17:05:43 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thesportsdispatch.com/20110208153708/images/nav_bar.jpg"
+  }
+}

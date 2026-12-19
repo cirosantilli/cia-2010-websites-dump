@@ -1,0 +1,437 @@
+{
+  "https://web.archive.org/web/20070807112104id_/http://www.antique-auto.org/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Tue, 07 Aug 2007 11:21:04 GMT",
+        "client-peer": "68.178.232.100:80",
+        "client-response-num": "1",
+        "content-length": "105",
+        "date": "Tue, 07 Aug 2007 11:21:04 GMT",
+        "etag": "\"0d6f1a1dbd2c71:317\"",
+        "last-modified": "Mon, 30 Jul 2007 18:58:36 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.antique-auto.org/20070807112104/robots.txt"
+  },
+  "https://web.archive.org/web/20070819133749id_/http://www.antique-auto.org/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070807112104id_/http://www.antique-auto.org/robots.txt"
+  },
+  "https://web.archive.org/web/20070819133750id_/http://www.antique-auto.org/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070807112104id_/http://www.antique-auto.org/robots.txt"
+  },
+  "https://web.archive.org/web/20070819133751id_/http://www.antique-auto.org/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070807112104id_/http://www.antique-auto.org/robots.txt"
+  },
+  "https://web.archive.org/web/20070819133752id_/http://www.antique-auto.org/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070807112104id_/http://www.antique-auto.org/robots.txt"
+  },
+  "https://web.archive.org/web/20070916145715id_/http://www.antique-auto.org/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070807112104id_/http://www.antique-auto.org/robots.txt"
+  },
+  "https://web.archive.org/web/20071003133712id_/http://www.antique-auto.org/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070807112104id_/http://www.antique-auto.org/robots.txt"
+  },
+  "https://web.archive.org/web/20071013051945id_/http://www.antique-auto.org/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070807112104id_/http://www.antique-auto.org/robots.txt"
+  },
+  "https://web.archive.org/web/20071031154247id_/http://www.antique-auto.org/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070807112104id_/http://www.antique-auto.org/robots.txt"
+  },
+  "https://web.archive.org/web/20080907225634id_/http://www.antique-auto.org/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2321",
+        "date": "Mon, 08 Sep 2008 05:59:16 GMT",
+        "etag": "\"645ce9-1500-489737ee\"",
+        "last-modified": "Mon, 04 Aug 2008 17:10:06 GMT",
+        "server": "Apache",
+        "x_commoncrawl_crawlno": "1",
+        "x_commoncrawl_fetchtimestamp": "1220853394208",
+        "x_commoncrawl_hostfp": "2952772873392211809",
+        "x_commoncrawl_originalurl": "http://www.antique-auto.org/",
+        "x_commoncrawl_parsesegmentid": "4252",
+        "x_commoncrawl_signature": "9e01a36b0c328adf4747e8a844570ea3",
+        "x_commoncrawl_urlfp": "-2663758952651444371"
+      }
+    },
+    "status": "failed-invalid-gzip",
+    "statusNotes": "HTTP 200 advertised gzip and returned 2,321 bytes of plain HTML ending mid-page. The bytes differ from the CDX digest."
+  },
+  "https://web.archive.org/web/20090709040835id_/http://www.antique-auto.org/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6880",
+        "date": "Thu, 09 Jul 2009 04:08:34 GMT",
+        "etag": "W/\"6880-1239026293000\"",
+        "last-modified": "Mon, 06 Apr 2009 13:58:13 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20090709040835/index.html"
+  },
+  "https://web.archive.org/web/20090709040914id_/http://www.antique-auto.org/links.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7519",
+        "date": "Thu, 09 Jul 2009 04:09:13 GMT",
+        "etag": "W/\"7519-1228928402000\"",
+        "last-modified": "Wed, 10 Dec 2008 17:00:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20090709040914/links.html"
+  },
+  "https://web.archive.org/web/20091213042439id_/http://www.antique-auto.org/autoForum.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6108",
+        "date": "Sun, 13 Dec 2009 04:24:37 GMT",
+        "etag": "W/\"6108-1249580930000\"",
+        "last-modified": "Thu, 06 Aug 2009 17:48:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20091213042439/autoForum.html"
+  },
+  "https://web.archive.org/web/20091213042443id_/http://www.antique-auto.org/index.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6925",
+        "date": "Sun, 13 Dec 2009 04:24:42 GMT",
+        "etag": "W/\"6925-1249587693000\"",
+        "last-modified": "Thu, 06 Aug 2009 19:41:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20091213042443/index.html"
+  },
+  "https://web.archive.org/web/20091214012912id_/http://www.antique-auto.org/antiqueClassics.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9203",
+        "date": "Mon, 14 Dec 2009 01:29:11 GMT",
+        "etag": "W/\"9203-1229017292000\"",
+        "last-modified": "Thu, 11 Dec 2008 17:41:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20091214012912/antiqueClassics.html"
+  },
+  "https://web.archive.org/web/20091214012916id_/http://www.antique-auto.org/autoBlog.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2757",
+        "date": "Mon, 14 Dec 2009 01:29:15 GMT",
+        "etag": "W/\"2757-1229031470000\"",
+        "last-modified": "Thu, 11 Dec 2008 21:37:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20091214012916/autoBlog.html"
+  },
+  "https://web.archive.org/web/20091214012931id_/http://www.antique-auto.org/autoNews.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3210",
+        "date": "Mon, 14 Dec 2009 01:29:31 GMT",
+        "etag": "W/\"3210-1229031596000\"",
+        "last-modified": "Thu, 11 Dec 2008 21:39:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20091214012931/autoNews.html"
+  },
+  "https://web.archive.org/web/20091214012937id_/http://www.antique-auto.org/firstTypes.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12119",
+        "date": "Mon, 14 Dec 2009 01:29:36 GMT",
+        "etag": "W/\"12119-1229019898000\"",
+        "last-modified": "Thu, 11 Dec 2008 18:24:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20091214012937/firstTypes.html"
+  },
+  "https://web.archive.org/web/20091214013009id_/http://www.antique-auto.org/modernClassics.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "15502",
+        "date": "Mon, 14 Dec 2009 01:30:08 GMT",
+        "etag": "W/\"15502-1229031620000\"",
+        "last-modified": "Thu, 11 Dec 2008 21:40:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20091214013009/modernClassics.html"
+  },
+  "https://web.archive.org/web/20091214021836id_/http://www.antique-auto.org/futurecars.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2770",
+        "date": "Mon, 14 Dec 2009 02:18:35 GMT",
+        "etag": "W/\"2770-1229031488000\"",
+        "last-modified": "Thu, 11 Dec 2008 21:38:08 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20091214021836/futurecars.html"
+  },
+  "https://web.archive.org/web/20110101161601id_/http://www.antique-auto.org/links.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7640",
+        "date": "Sat, 01 Jan 2011 16:16:00 GMT",
+        "etag": "W/\"7640-1249579968000\"",
+        "last-modified": "Thu, 06 Aug 2009 17:32:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110101161601/links.html"
+  },
+  "https://web.archive.org/web/20110106170211id_/http://www.antique-auto.org/antiqueClassics.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9203",
+        "date": "Thu, 06 Jan 2011 17:02:10 GMT",
+        "etag": "W/\"9203-1229017292000\"",
+        "last-modified": "Thu, 11 Dec 2008 17:41:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110106170211/antiqueClassics.html"
+  },
+  "https://web.archive.org/web/20110108010603id_/http://www.antique-auto.org/autoBlog.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2757",
+        "date": "Sat, 08 Jan 2011 01:06:02 GMT",
+        "etag": "W/\"2757-1229031470000\"",
+        "last-modified": "Thu, 11 Dec 2008 21:37:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110108010603/autoBlog.html"
+  },
+  "https://web.archive.org/web/20110108010617id_/http://www.antique-auto.org/autoNews.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3210",
+        "date": "Sat, 08 Jan 2011 01:06:16 GMT",
+        "etag": "W/\"3210-1229031596000\"",
+        "last-modified": "Thu, 11 Dec 2008 21:39:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110108010617/autoNews.html"
+  },
+  "https://web.archive.org/web/20110108010623id_/http://www.antique-auto.org/firstTypes.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12119",
+        "date": "Sat, 08 Jan 2011 01:06:22 GMT",
+        "etag": "W/\"12119-1229019898000\"",
+        "last-modified": "Thu, 11 Dec 2008 18:24:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110108010623/firstTypes.html"
+  },
+  "https://web.archive.org/web/20110108010628id_/http://www.antique-auto.org/modernClassics.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "15537",
+        "date": "Sat, 08 Jan 2011 01:06:27 GMT",
+        "etag": "W/\"15537-1272315039000\"",
+        "last-modified": "Mon, 26 Apr 2010 20:50:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110108010628/modernClassics.html"
+  },
+  "https://web.archive.org/web/20110109013547id_/http://www.antique-auto.org/autoBlog.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2757",
+        "date": "Sun, 09 Jan 2011 01:35:46 GMT",
+        "etag": "W/\"2757-1229031470000\"",
+        "last-modified": "Thu, 11 Dec 2008 21:37:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110109013547/autoBlog.html"
+  },
+  "https://web.archive.org/web/20110109013551id_/http://www.antique-auto.org/autoNews.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3210",
+        "date": "Sun, 09 Jan 2011 01:35:50 GMT",
+        "etag": "W/\"3210-1229031596000\"",
+        "last-modified": "Thu, 11 Dec 2008 21:39:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110109013551/autoNews.html"
+  },
+  "https://web.archive.org/web/20110109013612id_/http://www.antique-auto.org/firstTypes.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12119",
+        "date": "Sun, 09 Jan 2011 01:36:11 GMT",
+        "etag": "W/\"12119-1229019898000\"",
+        "last-modified": "Thu, 11 Dec 2008 18:24:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110109013612/firstTypes.html"
+  },
+  "https://web.archive.org/web/20110109013617id_/http://www.antique-auto.org/modernClassics.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "15537",
+        "date": "Sun, 09 Jan 2011 01:36:16 GMT",
+        "etag": "W/\"15537-1272315039000\"",
+        "last-modified": "Mon, 26 Apr 2010 20:50:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110109013617/modernClassics.html"
+  },
+  "https://web.archive.org/web/20110114065704id_/http://www.antique-auto.org/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6925",
+        "date": "Fri, 14 Jan 2011 06:57:02 GMT",
+        "etag": "W/\"6925-1249587693000\"",
+        "last-modified": "Thu, 06 Aug 2009 19:41:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110114065704/index.html"
+  },
+  "https://web.archive.org/web/20110210173201id_/http://www.antique-auto.org/antiqueClassics.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9203",
+        "date": "Thu, 10 Feb 2011 17:32:00 GMT",
+        "etag": "W/\"9203-1229017292000\"",
+        "last-modified": "Thu, 11 Dec 2008 17:41:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110210173201/antiqueClassics.html"
+  },
+  "https://web.archive.org/web/20110303193339id_/http://www.antique-auto.org/index.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6831",
+        "date": "Thu, 03 Mar 2011 19:33:37 GMT",
+        "etag": "W/\"6831-1298415217000\"",
+        "last-modified": "Tue, 22 Feb 2011 22:53:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110303193339/index.html"
+  },
+  "https://web.archive.org/web/20110303214031id_/http://www.antique-auto.org/links.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7519",
+        "date": "Thu, 03 Mar 2011 21:40:30 GMT",
+        "etag": "W/\"7519-1298415219000\"",
+        "last-modified": "Tue, 22 Feb 2011 22:53:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110303214031/links.html"
+  },
+  "https://web.archive.org/web/20110311193515id_/http://www.antique-auto.org/modernClassics.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "15537",
+        "date": "Fri, 11 Mar 2011 19:35:13 GMT",
+        "etag": "W/\"15537-1298415220000\"",
+        "last-modified": "Tue, 22 Feb 2011 22:53:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110311193515/modernClassics.html"
+  },
+  "https://web.archive.org/web/20110311193817id_/http://www.antique-auto.org/autoNews.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3210",
+        "date": "Fri, 11 Mar 2011 19:38:17 GMT",
+        "etag": "W/\"3210-1298415213000\"",
+        "last-modified": "Tue, 22 Feb 2011 22:53:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110311193817/autoNews.html"
+  },
+  "https://web.archive.org/web/20110311194132id_/http://www.antique-auto.org/autoBlog.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2757",
+        "date": "Fri, 11 Mar 2011 19:41:31 GMT",
+        "etag": "W/\"2757-1298415210000\"",
+        "last-modified": "Tue, 22 Feb 2011 22:53:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110311194132/autoBlog.html"
+  },
+  "https://web.archive.org/web/20110311203623id_/http://www.antique-auto.org/firstTypes.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12119",
+        "date": "Fri, 11 Mar 2011 20:36:22 GMT",
+        "etag": "W/\"12119-1298415214000\"",
+        "last-modified": "Tue, 22 Feb 2011 22:53:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.antique-auto.org/20110311203623/firstTypes.html"
+  }
+}

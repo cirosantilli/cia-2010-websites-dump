@@ -1,0 +1,41 @@
+{
+  "https://web.archive.org/web/20100821083035id_/http://www.wineconnaisseur.net/retailers.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "42136",
+        "date": "Sat, 21 Aug 2010 08:30:35 GMT",
+        "etag": "W/\"42136-1279236762000\"",
+        "last-modified": "Thu, 15 Jul 2010 23:32:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.wineconnaisseur.net/20100821083035/retailers.htm"
+  },
+  "https://web.archive.org/web/20100922064053id_/http://www.wineconnaisseur.net/retailers.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "42136",
+        "date": "Wed, 22 Sep 2010 06:40:53 GMT",
+        "etag": "W/\"42136-1279236762000\"",
+        "last-modified": "Thu, 15 Jul 2010 23:32:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.wineconnaisseur.net/20100922064053/retailers.htm"
+  },
+  "https://web.archive.org/web/20100923070511id_/http://www.wineconnaisseur.net/retailers.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "42136",
+        "date": "Thu, 23 Sep 2010 07:05:11 GMT",
+        "etag": "W/\"42136-1279236762000\"",
+        "last-modified": "Thu, 15 Jul 2010 23:32:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.wineconnaisseur.net/20100923070511/retailers.htm"
+  }
+}

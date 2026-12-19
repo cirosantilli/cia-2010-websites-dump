@@ -1,0 +1,428 @@
+{
+  "https://web.archive.org/web/20100513215748id_/http://leactualites.com/robots.txt": {
+    "path": "leactualites.com/20100513215748/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Thu, 13 May 2010 21:57:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20100513215752id_/http://leactualites.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7469",
+        "date": "Thu, 13 May 2010 21:57:53 GMT",
+        "etag": "\"2ac4cb6-1d2d-495a9773\"",
+        "last-modified": "Tue, 30 Dec 2008 21:49:39 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20100513215752/index.html"
+  },
+  "https://web.archive.org/web/20100513215757id_/http://leactualites.com/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6573",
+        "date": "Thu, 13 May 2010 21:57:57 GMT",
+        "etag": "\"2ac4ce1-19ad-495a97cd\"",
+        "last-modified": "Tue, 30 Dec 2008 21:51:09 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20100513215757/style.css"
+  },
+  "https://web.archive.org/web/20100513215801id_/http://leactualites.com/nav.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "548",
+        "date": "Thu, 13 May 2010 21:58:01 GMT",
+        "etag": "\"2ac4ce0-224-495a97cc\"",
+        "last-modified": "Tue, 30 Dec 2008 21:51:08 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20100513215801/nav.css"
+  },
+  "https://web.archive.org/web/20100513215804id_/http://leactualites.com/js/dropdowns.js": {
+    "path": "leactualites.com/20100513215804/js/dropdowns.js",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Thu, 13 May 2010 21:58:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20100513215808id_/http://leactualites.com/images/leadpic.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16873",
+        "date": "Thu, 13 May 2010 21:58:08 GMT",
+        "etag": "\"2ac803d-41e9-495b995b\"",
+        "last-modified": "Wed, 31 Dec 2008 16:10:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20100513215808/images/leadpic.jpg"
+  },
+  "https://web.archive.org/web/20100513215812id_/http://leactualites.com/images/rss.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1030",
+        "date": "Thu, 13 May 2010 21:58:12 GMT",
+        "etag": "\"2ac8eef-406-495b97f3\"",
+        "last-modified": "Wed, 31 Dec 2008 16:04:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20100513215812/images/rss.gif"
+  },
+  "https://web.archive.org/web/20100513215815id_/http://leactualites.com/images/football.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8237",
+        "date": "Thu, 13 May 2010 21:58:15 GMT",
+        "etag": "\"2ac8042-202d-495a980f\"",
+        "last-modified": "Tue, 30 Dec 2008 21:52:15 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20100513215815/images/football.jpg"
+  },
+  "https://web.archive.org/web/20100513215818id_/http://leactualites.com/images/basketball.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "17750",
+        "date": "Thu, 13 May 2010 21:58:18 GMT",
+        "etag": "\"2ac803a-4556-495b9909\"",
+        "last-modified": "Wed, 31 Dec 2008 16:08:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20100513215818/images/basketball.jpg"
+  },
+  "https://web.archive.org/web/20100513215822id_/http://leactualites.com/images/tennis.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9302",
+        "date": "Thu, 13 May 2010 21:58:22 GMT",
+        "etag": "\"2ac8ef1-2456-495b97fa\"",
+        "last-modified": "Wed, 31 Dec 2008 16:04:10 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20100513215822/images/tennis.jpg"
+  },
+  "https://web.archive.org/web/20100513215825id_/http://leactualites.com/images/flags.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5482",
+        "date": "Thu, 13 May 2010 21:58:25 GMT",
+        "etag": "\"2ac8041-156a-495a9807\"",
+        "last-modified": "Tue, 30 Dec 2008 21:52:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20100513215825/images/flags.jpg"
+  },
+  "https://web.archive.org/web/20100513215828id_/http://leactualites.com/images/cellphone.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7344",
+        "date": "Thu, 13 May 2010 21:58:28 GMT",
+        "etag": "\"2ac803f-1cb0-495a97fd\"",
+        "last-modified": "Tue, 30 Dec 2008 21:51:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20100513215828/images/cellphone.jpg"
+  },
+  "https://web.archive.org/web/20100513215833id_/http://leactualites.com/images/celebrity.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15174",
+        "date": "Thu, 13 May 2010 21:58:33 GMT",
+        "etag": "\"2ac803e-3b46-495a97fa\"",
+        "last-modified": "Tue, 30 Dec 2008 21:51:54 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20100513215833/images/celebrity.jpg"
+  },
+  "https://web.archive.org/web/20100513215836id_/http://leactualites.com/images/assur1.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "17159",
+        "date": "Thu, 13 May 2010 21:58:36 GMT",
+        "etag": "\"2ac803c-4307-495a97f6\"",
+        "last-modified": "Tue, 30 Dec 2008 21:51:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20100513215836/images/assur1.gif"
+  },
+  "https://web.archive.org/web/20100513215839id_/http://leactualites.com/images/courr1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10299",
+        "date": "Thu, 13 May 2010 21:58:39 GMT",
+        "etag": "\"2ac8040-283b-495a9805\"",
+        "last-modified": "Tue, 30 Dec 2008 21:52:05 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20100513215839/images/courr1.jpg"
+  },
+  "https://web.archive.org/web/20110202020915id_/http://leactualites.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7469",
+        "date": "Wed, 02 Feb 2011 02:09:15 GMT",
+        "etag": "\"2ac4cb6-1d2d-495a9773\"",
+        "last-modified": "Tue, 30 Dec 2008 21:49:39 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20110202020915/index.html"
+  },
+  "https://web.archive.org/web/20110202020925id_/http://leactualites.com/images/assur1.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "17159",
+        "date": "Wed, 02 Feb 2011 02:09:25 GMT",
+        "etag": "\"2ac803c-4307-495a97f6\"",
+        "last-modified": "Tue, 30 Dec 2008 21:51:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20110202020925/images/assur1.gif"
+  },
+  "https://web.archive.org/web/20110202020928id_/http://leactualites.com/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6573",
+        "date": "Wed, 02 Feb 2011 02:09:28 GMT",
+        "etag": "\"2ac4ce1-19ad-495a97cd\"",
+        "last-modified": "Tue, 30 Dec 2008 21:51:09 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20110202020928/style.css"
+  },
+  "https://web.archive.org/web/20110202020937id_/http://leactualites.com/images/tennis.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9302",
+        "date": "Wed, 02 Feb 2011 02:09:37 GMT",
+        "etag": "\"2ac8ef1-2456-495b97fa\"",
+        "last-modified": "Wed, 31 Dec 2008 16:04:10 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20110202020937/images/tennis.jpg"
+  },
+  "https://web.archive.org/web/20110202020940id_/http://leactualites.com/images/football.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8237",
+        "date": "Wed, 02 Feb 2011 02:09:40 GMT",
+        "etag": "\"2ac8042-202d-495a980f\"",
+        "last-modified": "Tue, 30 Dec 2008 21:52:15 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20110202020940/images/football.jpg"
+  },
+  "https://web.archive.org/web/20110202020950id_/http://leactualites.com/images/leadpic.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16873",
+        "date": "Wed, 02 Feb 2011 02:09:50 GMT",
+        "etag": "\"2ac803d-41e9-495b995b\"",
+        "last-modified": "Wed, 31 Dec 2008 16:10:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20110202020950/images/leadpic.jpg"
+  },
+  "https://web.archive.org/web/20110202020954id_/http://leactualites.com/images/flags.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5482",
+        "date": "Wed, 02 Feb 2011 02:09:53 GMT",
+        "etag": "\"2ac8041-156a-495a9807\"",
+        "last-modified": "Tue, 30 Dec 2008 21:52:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20110202020954/images/flags.jpg"
+  },
+  "https://web.archive.org/web/20110202020958id_/http://leactualites.com/nav.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "548",
+        "date": "Wed, 02 Feb 2011 02:09:58 GMT",
+        "etag": "\"2ac4ce0-224-495a97cc\"",
+        "last-modified": "Tue, 30 Dec 2008 21:51:08 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20110202020958/nav.css"
+  },
+  "https://web.archive.org/web/20110202021007id_/http://leactualites.com/images/cellphone.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7344",
+        "date": "Wed, 02 Feb 2011 02:10:06 GMT",
+        "etag": "\"2ac803f-1cb0-495a97fd\"",
+        "last-modified": "Tue, 30 Dec 2008 21:51:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20110202021007/images/cellphone.jpg"
+  },
+  "https://web.archive.org/web/20110202021010id_/http://leactualites.com/images/courr1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10299",
+        "date": "Wed, 02 Feb 2011 02:10:10 GMT",
+        "etag": "\"2ac8040-283b-495a9805\"",
+        "last-modified": "Tue, 30 Dec 2008 21:52:05 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20110202021010/images/courr1.jpg"
+  },
+  "https://web.archive.org/web/20110202021019id_/http://leactualites.com/images/basketball.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "17750",
+        "date": "Wed, 02 Feb 2011 02:10:19 GMT",
+        "etag": "\"2ac803a-4556-495b9909\"",
+        "last-modified": "Wed, 31 Dec 2008 16:08:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20110202021019/images/basketball.jpg"
+  },
+  "https://web.archive.org/web/20110202021029id_/http://leactualites.com/favicon.ico": {
+    "path": "leactualites.com/20110202021029/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 02 Feb 2011 02:10:29 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202021032id_/http://leactualites.com/images/celebrity.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15174",
+        "date": "Wed, 02 Feb 2011 02:10:32 GMT",
+        "etag": "\"2ac803e-3b46-495a97fa\"",
+        "last-modified": "Tue, 30 Dec 2008 21:51:54 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20110202021032/images/celebrity.jpg"
+  },
+  "https://web.archive.org/web/20110202021041id_/http://leactualites.com/images/rss.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1030",
+        "date": "Wed, 02 Feb 2011 02:10:41 GMT",
+        "etag": "\"2ac8eef-406-495b97f3\"",
+        "last-modified": "Wed, 31 Dec 2008 16:04:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20110202021041/images/rss.gif"
+  },
+  "https://web.archive.org/web/20110202021051id_/http://leactualites.com/js/dropdowns.js": {
+    "path": "leactualites.com/20110202021051/js/dropdowns.js",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 02 Feb 2011 02:10:51 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110319102753id_/http://leactualites.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7469",
+        "date": "Sat, 19 Mar 2011 10:27:52 GMT",
+        "etag": "\"2ac4cb6-1d2d-495a9773\"",
+        "last-modified": "Tue, 30 Dec 2008 21:49:39 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "leactualites.com/20110319102753/index.html"
+  }
+}

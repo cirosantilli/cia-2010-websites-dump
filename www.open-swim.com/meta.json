@@ -1,0 +1,119 @@
+{
+  "https://web.archive.org/web/20120513030004id_/http://www.open-swim.com/robots.txt": {
+    "path": "www.open-swim.com/20120513030004/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "287",
+        "date": "Sun, 13 May 2012 02:52:57 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120727011704id_/http://www.open-swim.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Fri, 27 Jul 2012 01:17:04 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.open-swim.com/20120727011704/robots.txt"
+  },
+  "https://web.archive.org/web/20120728021328id_/http://www.open-swim.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sat, 28 Jul 2012 02:13:28 GMT",
+        "last-modified": "Tue, 27 Mar 2012 08:22:25 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.open-swim.com/20120728021328/robots.txt"
+  },
+  "https://web.archive.org/web/20120927010124id_/http://www.open-swim.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Thu, 27 Sep 2012 01:01:24 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.open-swim.com/20120927010124/robots.txt"
+  },
+  "https://web.archive.org/web/20121026110506id_/http://www.open-swim.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Fri, 26 Oct 2012 11:05:06 GMT",
+        "last-modified": "Tue, 27 Mar 2012 08:22:25 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.open-swim.com/20121026110506/robots.txt"
+  },
+  "https://web.archive.org/web/20121118012329id_/http://www.open-swim.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sun, 18 Nov 2012 01:23:29 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.open-swim.com/20121118012329/robots.txt"
+  },
+  "https://web.archive.org/web/20121125185853id_/http://www.open-swim.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sun, 25 Nov 2012 18:58:53 GMT",
+        "last-modified": "Tue, 27 Mar 2012 08:22:25 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.open-swim.com/20121125185853/robots.txt"
+  },
+  "https://web.archive.org/web/20130304201427id_/http://www.open-swim.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Mon, 04 Mar 2013 20:14:27 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.open-swim.com/20130304201427/robots.txt"
+  },
+  "https://web.archive.org/web/20130311021235id_/http://www.open-swim.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Mon, 11 Mar 2013 02:12:35 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.open-swim.com/20130311021235/robots.txt"
+  }
+}

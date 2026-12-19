@@ -1,0 +1,102 @@
+{
+  "https://web.archive.org/web/20110201122747id_/http://purlicue-news.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10229",
+        "date": "Tue, 01 Feb 2011 12:27:47 GMT",
+        "etag": "\"27f5-4c32cf8d-0\"",
+        "last-modified": "Tue, 06 Jul 2010 06:39:09 GMT",
+        "server": "LiteSpeed"
+      }
+    },
+    "path": "purlicue-news.com/20110201122747/index.html"
+  },
+  "https://web.archive.org/web/20110201122750id_/http://purlicue-news.com/images/purlicue_img_03.jpg": {
+    "path": "purlicue-news.com/20110201122750/images/purlicue_img_03.jpg"
+  },
+  "https://web.archive.org/web/20110201122759id_/http://purlicue-news.com/newsfeed01.html": {
+    "path": "purlicue-news.com/20110201122759/newsfeed01.html"
+  },
+  "https://web.archive.org/web/20110201122811id_/http://purlicue-news.com/mbkh.class": {
+    "path": "purlicue-news.com/20110201122811/mbkh.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "close",
+        "content-length": "389",
+        "date": "Tue, 01 Feb 2011 12:28:11 GMT",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110201122820id_/http://purlicue-news.com/netspeed.jar": {
+    "path": "purlicue-news.com/20110201122820/netspeed.jar"
+  },
+  "https://web.archive.org/web/20110201122824id_/http://purlicue-news.com/style.css": {
+    "path": "purlicue-news.com/20110201122824/style.css"
+  },
+  "https://web.archive.org/web/20110201122833id_/http://purlicue-news.com/images/purlicue_img_01.jpg": {
+    "path": "purlicue-news.com/20110201122833/images/purlicue_img_01.jpg"
+  },
+  "https://web.archive.org/web/20110201122844id_/http://purlicue-news.com/favicon.ico": {
+    "path": "purlicue-news.com/20110201122844/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "close",
+        "content-length": "389",
+        "date": "Tue, 01 Feb 2011 12:28:45 GMT",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110201122848id_/http://purlicue-news.com/images/purlicue_img_04.jpg": {
+    "path": "purlicue-news.com/20110201122848/images/purlicue_img_04.jpg"
+  },
+  "https://web.archive.org/web/20110201122856id_/http://purlicue-news.com/images/purlicue_img_02.jpg": {
+    "path": "purlicue-news.com/20110201122856/images/purlicue_img_02.jpg"
+  },
+  "https://web.archive.org/web/20110201122906id_/http://purlicue-news.com/images/purlicue_img_feedbkgd.jpg": {
+    "path": "purlicue-news.com/20110201122906/images/purlicue_img_feedbkgd.jpg"
+  },
+  "https://web.archive.org/web/20110201122909id_/http://purlicue-news.com/images/purlicue_img_12.jpg": {
+    "path": "purlicue-news.com/20110201122909/images/purlicue_img_12.jpg"
+  },
+  "https://web.archive.org/web/20110201122917id_/http://purlicue-news.com/images/purlicue_img_11.jpg": {
+    "path": "purlicue-news.com/20110201122917/images/purlicue_img_11.jpg"
+  },
+  "https://web.archive.org/web/20110201122926id_/http://purlicue-news.com/images/purlicue_img_07.jpg": {
+    "path": "purlicue-news.com/20110201122926/images/purlicue_img_07.jpg"
+  },
+  "https://web.archive.org/web/20110201122929id_/http://purlicue-news.com/images/purlicue_img_08.jpg": {
+    "path": "purlicue-news.com/20110201122929/images/purlicue_img_08.jpg"
+  },
+  "https://web.archive.org/web/20110201122943id_/http://purlicue-news.com/images/purlicue_img_bkgd.jpg": {
+    "path": "purlicue-news.com/20110201122943/images/purlicue_img_bkgd.jpg"
+  },
+  "https://web.archive.org/web/20110201122946id_/http://purlicue-news.com/images/purlicue_img_06.jpg": {
+    "path": "purlicue-news.com/20110201122946/images/purlicue_img_06.jpg"
+  },
+  "https://web.archive.org/web/20120516141607id_/http://purlicue-news.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "167",
+        "date": "Wed, 16 May 2012 14:16:07 GMT",
+        "etag": "\"df9b2d1f24f7cc1:425\"",
+        "last-modified": "Wed, 29 Feb 2012 20:53:00 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "purlicue-news.com/20120516141607/robots.txt"
+  }
+}

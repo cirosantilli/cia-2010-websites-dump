@@ -1,0 +1,30 @@
+{
+  "https://web.archive.org/web/20110501153849id_/http://www.dailydelivery.info/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "18156",
+        "date": "Sun, 01 May 2011 15:38:48 GMT",
+        "etag": "W/\"18156-1294312272000\"",
+        "last-modified": "Thu, 06 Jan 2011 11:11:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.dailydelivery.info/20110501153849/index.html"
+  },
+  "https://web.archive.org/web/20130714184712id_/http://www.dailydelivery.info/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Sun, 14 Jul 2013 18:47:12 GMT",
+        "expires": "Mon, 15 Jul 2013 00:47:12 GMT",
+        "last-modified": "Thu, 21 Mar 2013 19:16:02 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "www.dailydelivery.info/20130714184712/robots.txt"
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "https://web.archive.org/web/20080108010846id_/http://technologiewissen.com/robots.txt": {
+    "http": {
+      "headers": {
+        "client-date": "Tue, 08 Jan 2008 01:08:46 GMT",
+        "client-peer": "216.40.33.31:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-length": "917",
+        "date": "Tue, 08 Jan 2008 01:08:46 GMT",
+        "server": "Jetty/5.1.10 (Linux/2.6.12 i386 java/1.5.0_05",
+        "x-meta-robots": "NOARCHIVE"
+      }
+    },
+    "path": "technologiewissen.com/20080108010846/robots.txt"
+  },
+  "https://web.archive.org/web/20080108012347id_/http://technologiewissen.com/robots.txt": {
+    "http": {
+      "headers": {
+        "client-date": "Tue, 08 Jan 2008 01:23:47 GMT",
+        "client-peer": "216.40.33.31:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-length": "917",
+        "date": "Tue, 08 Jan 2008 01:23:46 GMT",
+        "server": "Jetty/5.1.10 (Linux/2.6.12 i386 java/1.5.0_05",
+        "x-meta-robots": "NOARCHIVE"
+      }
+    },
+    "path": "technologiewissen.com/20080108012347/robots.txt"
+  },
+  "https://web.archive.org/web/20080217182628id_/http://technologiewissen.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080222042953id_/http://technologiewissen.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080217200115id_/http://technologiewissen.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080222042953id_/http://technologiewissen.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080222042953id_/http://technologiewissen.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Fri, 22 Feb 2008 04:29:53 GMT",
+        "client-peer": "207.189.104.86:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-length": "343",
+        "date": "Fri, 22 Feb 2008 04:29:53 GMT",
+        "etag": "\"6bb54-157-35903a00\"",
+        "last-modified": "Wed, 11 Apr 2007 03:53:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologiewissen.com/20080222042953/robots.txt"
+  },
+  "https://web.archive.org/web/20080222211020id_/http://technologiewissen.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080222042953id_/http://technologiewissen.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080223142121id_/http://technologiewissen.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Sat, 23 Feb 2008 14:21:21 GMT",
+        "client-peer": "207.189.104.86:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-length": "343",
+        "date": "Sat, 23 Feb 2008 14:21:21 GMT",
+        "etag": "\"6bb5c-157-35903a00\"",
+        "last-modified": "Wed, 11 Apr 2007 03:53:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologiewissen.com/20080223142121/robots.txt"
+  },
+  "https://web.archive.org/web/20080224205958id_/http://technologiewissen.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Sun, 24 Feb 2008 20:59:58 GMT",
+        "client-peer": "207.189.104.86:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-length": "343",
+        "date": "Sun, 24 Feb 2008 20:59:58 GMT",
+        "etag": "\"6bb54-157-35903a00\"",
+        "last-modified": "Wed, 11 Apr 2007 03:53:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "technologiewissen.com/20080224205958/robots.txt"
+  },
+  "https://web.archive.org/web/20100422205233id_/http://technologiewissen.com/c_networks.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8813",
+        "date": "Thu, 22 Apr 2010 20:31:32 GMT",
+        "etag": "\"13806-226d-396e8d80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:49:42 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "technologiewissen.com/20100422205233/c_networks.html"
+  },
+  "https://web.archive.org/web/20100424051756id_/http://technologiewissen.com/blogs.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10377",
+        "date": "Sat, 24 Apr 2010 04:56:45 GMT",
+        "etag": "\"13805-2889-396e8d80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:49:42 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "technologiewissen.com/20100424051756/blogs.html"
+  },
+  "https://web.archive.org/web/20100424051801id_/http://technologiewissen.com/downloads.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9399",
+        "date": "Sat, 24 Apr 2010 04:56:50 GMT",
+        "etag": "\"13807-24b7-39500900\"",
+        "last-modified": "Wed, 17 Mar 2010 14:49:40 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "technologiewissen.com/20100424051801/downloads.html"
+  },
+  "https://web.archive.org/web/20100424051806id_/http://technologiewissen.com/index.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "26843",
+        "date": "Sat, 24 Apr 2010 04:56:55 GMT",
+        "etag": "\"13814-68db-192e0d00\"",
+        "last-modified": "Wed, 17 Mar 2010 11:05:56 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "technologiewissen.com/20100424051806/index.html"
+  },
+  "https://web.archive.org/web/20100424051811id_/http://technologiewissen.com/internet.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10357",
+        "date": "Sat, 24 Apr 2010 04:57:00 GMT",
+        "etag": "\"13815-2875-396e8d80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:49:42 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "technologiewissen.com/20100424051811/internet.html"
+  },
+  "https://web.archive.org/web/20100424051816id_/http://technologiewissen.com/key_technologies.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8687",
+        "date": "Sat, 24 Apr 2010 04:57:05 GMT",
+        "etag": "\"13816-21ef-396e8d80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:49:42 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "technologiewissen.com/20100424051816/key_technologies.html"
+  },
+  "https://web.archive.org/web/20100424051821id_/http://technologiewissen.com/software.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4481",
+        "date": "Sat, 24 Apr 2010 04:57:10 GMT",
+        "etag": "\"13817-1181-396e8d80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:49:42 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "technologiewissen.com/20100424051821/software.html"
+  },
+  "https://web.archive.org/web/20100424071339id_/http://technologiewissen.com/fsadfdssdf": {
+    "path": "technologiewissen.com/20100424071339/fsadfdssdf/index.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Sat, 24 Apr 2010 06:52:27 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20100424071344id_/http://technologiewissen.com/nrl.html": {
+    "path": "technologiewissen.com/20100424071344/nrl.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "293",
+        "date": "Sat, 24 Apr 2010 06:52:32 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20100525151010id_/http://technologiewissen.com/c_networks.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8813",
+        "date": "Tue, 25 May 2010 14:45:22 GMT",
+        "etag": "\"13806-226d-396e8d80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:49:42 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "technologiewissen.com/20100525151010/c_networks.html"
+  },
+  "https://web.archive.org/web/20100705124703id_/http://technologiewissen.com/blogs.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10377",
+        "date": "Mon, 05 Jul 2010 12:17:34 GMT",
+        "etag": "\"13805-2889-396e8d80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:49:42 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "technologiewissen.com/20100705124703/blogs.html"
+  },
+  "https://web.archive.org/web/20100707075034id_/http://technologiewissen.com/downloads.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9399",
+        "date": "Wed, 07 Jul 2010 07:20:52 GMT",
+        "etag": "\"13807-24b7-39500900\"",
+        "last-modified": "Wed, 17 Mar 2010 14:49:40 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "technologiewissen.com/20100707075034/downloads.html"
+  },
+  "https://web.archive.org/web/20100707075045id_/http://technologiewissen.com/internet.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10357",
+        "date": "Wed, 07 Jul 2010 07:21:03 GMT",
+        "etag": "\"13815-2875-396e8d80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:49:42 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "technologiewissen.com/20100707075045/internet.html"
+  },
+  "https://web.archive.org/web/20100707075052id_/http://technologiewissen.com/software.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4481",
+        "date": "Wed, 07 Jul 2010 07:21:10 GMT",
+        "etag": "\"13817-1181-396e8d80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:49:42 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "technologiewissen.com/20100707075052/software.html"
+  },
+  "https://web.archive.org/web/20100707075342id_/http://technologiewissen.com/index.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "26843",
+        "date": "Wed, 07 Jul 2010 07:24:00 GMT",
+        "etag": "\"13814-68db-192e0d00\"",
+        "last-modified": "Wed, 17 Mar 2010 11:05:56 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "technologiewissen.com/20100707075342/index.html"
+  },
+  "https://web.archive.org/web/20100707075347id_/http://technologiewissen.com/key_technologies.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8687",
+        "date": "Wed, 07 Jul 2010 07:24:05 GMT",
+        "etag": "\"13816-21ef-396e8d80\"",
+        "last-modified": "Wed, 17 Mar 2010 14:49:42 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "technologiewissen.com/20100707075347/key_technologies.html"
+  },
+  "https://web.archive.org/web/20100707111754id_/http://technologiewissen.com/fsadfdssdf": {
+    "path": "technologiewissen.com/20100707111754/fsadfdssdf/index.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Wed, 07 Jul 2010 10:48:11 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20100707111813id_/http://technologiewissen.com/nrl.html": {
+    "path": "technologiewissen.com/20100707111813/nrl.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "293",
+        "date": "Wed, 07 Jul 2010 10:48:30 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20100810204409id_/http://technologiewissen.com/blogs.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10317",
+        "date": "Tue, 10 Aug 2010 20:44:09 GMT",
+        "etag": "\"13805-284d-5f841e00\"",
+        "last-modified": "Thu, 15 Jul 2010 15:01:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "technologiewissen.com/20100810204409/blogs.html"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "https://web.archive.org/web/20101229082114id_/http://globalnewsreports.net/robots.txt": {
+    "path": "globalnewsreports.net/20101229082114/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "294",
+        "date": "Wed, 29 Dec 2010 08:21:05 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20101229082120id_/http://globalnewsreports.net/": {
+    "path": "globalnewsreports.net/20101229082120/index.html"
+  },
+  "https://web.archive.org/web/20101229082133id_/http://globalnewsreports.net/images/logo.jpg": {
+    "path": "globalnewsreports.net/20101229082133/images/logo.jpg"
+  },
+  "https://web.archive.org/web/20101229082139id_/http://globalnewsreports.net/images/banner_01.jpg": {
+    "path": "globalnewsreports.net/20101229082139/images/banner_01.jpg"
+  },
+  "https://web.archive.org/web/20101229082142id_/http://globalnewsreports.net/newsreports.html": {
+    "path": "globalnewsreports.net/20101229082142/newsreports.html"
+  },
+  "https://web.archive.org/web/20101229082145id_/http://globalnewsreports.net/favicon.ico": {
+    "path": "globalnewsreports.net/20101229082145/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Wed, 29 Dec 2010 08:21:36 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20101229082201id_/http://globalnewsreports.net/style.css": {
+    "path": "globalnewsreports.net/20101229082201/style.css"
+  },
+  "https://web.archive.org/web/20101229082211id_/http://globalnewsreports.net/images/feeds_01.jpg": {
+    "path": "globalnewsreports.net/20101229082211/images/feeds_01.jpg"
+  },
+  "https://web.archive.org/web/20101229082216id_/http://globalnewsreports.net/images/feeds_02.jpg": {
+    "path": "globalnewsreports.net/20101229082216/images/feeds_02.jpg"
+  },
+  "https://web.archive.org/web/20101229082220id_/http://globalnewsreports.net/images/navigation_03.jpg": {
+    "path": "globalnewsreports.net/20101229082220/images/navigation_03.jpg"
+  },
+  "https://web.archive.org/web/20101229082223id_/http://globalnewsreports.net/images/footer_01.jpg": {
+    "path": "globalnewsreports.net/20101229082223/images/footer_01.jpg"
+  },
+  "https://web.archive.org/web/20101229082226id_/http://globalnewsreports.net/images/index_01_01.jpg": {
+    "path": "globalnewsreports.net/20101229082226/images/index_01_01.jpg"
+  },
+  "https://web.archive.org/web/20101229082229id_/http://globalnewsreports.net/images/navigation_01.jpg": {
+    "path": "globalnewsreports.net/20101229082229/images/navigation_01.jpg"
+  },
+  "https://web.archive.org/web/20101229082234id_/http://globalnewsreports.net/images/navigation_02.jpg": {
+    "path": "globalnewsreports.net/20101229082234/images/navigation_02.jpg"
+  },
+  "https://web.archive.org/web/20110925123159id_/http://globalnewsreports.net/robots.txt": {
+    "path": "globalnewsreports.net/20110925123159/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "294",
+        "date": "Sun, 25 Sep 2011 12:31:58 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

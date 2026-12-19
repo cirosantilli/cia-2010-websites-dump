@@ -1,0 +1,229 @@
+{
+  "https://web.archive.org/web/20110201213116id_/http://insightnewsnow.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9435",
+        "date": "Tue, 01 Feb 2011 21:31:22 GMT",
+        "last-modified": "Tue, 13 Jul 2010 19:48:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "insightnewsnow.com/20110201213116/index.html"
+  },
+  "https://web.archive.org/web/20110201213126id_/http://insightnewsnow.com/files/images/01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9351",
+        "date": "Tue, 01 Feb 2011 21:31:33 GMT",
+        "last-modified": "Tue, 13 Jul 2010 19:27:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "insightnewsnow.com/20110201213126/files/images/01.jpg"
+  },
+  "https://web.archive.org/web/20110201213136id_/http://insightnewsnow.com/insight.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "41911",
+        "date": "Tue, 01 Feb 2011 21:31:43 GMT",
+        "last-modified": "Wed, 14 Jul 2010 17:50:17 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "insightnewsnow.com/20110201213136/insight.js"
+  },
+  "https://web.archive.org/web/20110201213146id_/http://insightnewsnow.com/files/images/04.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7153",
+        "date": "Tue, 01 Feb 2011 21:31:53 GMT",
+        "last-modified": "Tue, 13 Jul 2010 19:27:09 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "insightnewsnow.com/20110201213146/files/images/04.jpg"
+  },
+  "https://web.archive.org/web/20110201213156id_/http://insightnewsnow.com/files/css/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5479",
+        "date": "Tue, 01 Feb 2011 21:32:03 GMT",
+        "last-modified": "Tue, 13 Jul 2010 19:29:01 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "insightnewsnow.com/20110201213156/files/css/style.css"
+  },
+  "https://web.archive.org/web/20110201213206id_/http://insightnewsnow.com/favicon.ico": {
+    "path": "insightnewsnow.com/20110201213206/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "328",
+        "date": "Tue, 01 Feb 2011 21:32:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110201213215id_/http://insightnewsnow.com/files/images/05.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5532",
+        "date": "Tue, 01 Feb 2011 21:32:22 GMT",
+        "last-modified": "Tue, 13 Jul 2010 19:27:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "insightnewsnow.com/20110201213215/files/images/05.jpg",
+    "status": "recovered-im_",
+    "statusNotes": "id_ returned HTTP 404. The im_ replay for this timestamp matched CDX SHA-1 6KPV4T25I2SHKNHKBZ4MV74TJMH4S6QC."
+  },
+  "https://web.archive.org/web/20110201213218id_/http://insightnewsnow.com/files/images/bbc.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2689",
+        "date": "Tue, 01 Feb 2011 21:32:31 GMT",
+        "last-modified": "Tue, 13 Jul 2010 19:27:14 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "insightnewsnow.com/20110201213218/files/images/bbc.jpg"
+  },
+  "https://web.archive.org/web/20110201213259id_/http://insightnewsnow.com/files/images/03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6383",
+        "date": "Tue, 01 Feb 2011 21:33:05 GMT",
+        "last-modified": "Tue, 13 Jul 2010 19:27:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "insightnewsnow.com/20110201213259/files/images/03.jpg"
+  },
+  "https://web.archive.org/web/20110201213307id_/http://insightnewsnow.com/files/images/h2.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "46",
+        "date": "Tue, 01 Feb 2011 21:33:13 GMT",
+        "last-modified": "Tue, 13 Jul 2010 19:27:15 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "insightnewsnow.com/20110201213307/files/images/h2.gif"
+  },
+  "https://web.archive.org/web/20110201213316id_/http://insightnewsnow.com/files/images/logo.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "44850",
+        "date": "Tue, 01 Feb 2011 21:33:23 GMT",
+        "last-modified": "Tue, 13 Jul 2010 19:27:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "insightnewsnow.com/20110201213316/files/images/logo.jpg"
+  },
+  "https://web.archive.org/web/20110201213325id_/http://insightnewsnow.com/files/images/navigation.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "46",
+        "date": "Tue, 01 Feb 2011 21:33:32 GMT",
+        "last-modified": "Tue, 13 Jul 2010 19:27:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "insightnewsnow.com/20110201213325/files/images/navigation.gif"
+  },
+  "https://web.archive.org/web/20110201213334id_/http://insightnewsnow.com/files/images/rss.gif": {
+    "path": "insightnewsnow.com/20110201213334/files/images/rss.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "337",
+        "date": "Tue, 01 Feb 2011 21:33:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120428232550id_/http://insightnewsnow.com/robots.txt": {
+    "path": "insightnewsnow.com/20120428232550/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Sat, 28 Apr 2012 23:25:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121223101127id_/http://insightnewsnow.com/robots.txt": {
+    "path": "insightnewsnow.com/20121223101127/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Sun, 23 Dec 2012 10:11:27 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130714055424id_/http://insightnewsnow.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Sun, 14 Jul 2013 05:54:24 GMT",
+        "expires": "Sun, 14 Jul 2013 11:54:24 GMT",
+        "last-modified": "Mon, 11 Feb 2013 17:00:09 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "insightnewsnow.com/20130714055424/robots.txt"
+  },
+  "https://web.archive.org/web/20130821215511id_/http://insightnewsnow.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Wed, 21 Aug 2013 21:55:11 GMT",
+        "expires": "Thu, 22 Aug 2013 03:55:11 GMT",
+        "last-modified": "Thu, 21 Mar 2013 19:16:02 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "insightnewsnow.com/20130821215511/robots.txt"
+  }
+}

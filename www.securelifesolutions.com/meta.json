@@ -1,0 +1,61 @@
+{
+  "https://web.archive.org/web/20070309160235id_/http://www.securelifesolutions.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20130107162129id_/http://securelifesolutions.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070407052125id_/http://www.securelifesolutions.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20130107162129id_/http://securelifesolutions.com/robots.txt"
+  },
+  "https://web.archive.org/web/20071027033537id_/http://www.securelifesolutions.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20130107162129id_/http://securelifesolutions.com/robots.txt"
+  },
+  "https://web.archive.org/web/20130107162129id_/http://www.securelifesolutions.com/robots.txt": {
+    "path": "www.securelifesolutions.com/20130107162129/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20130211214815id_/http://www.securelifesolutions.com/robots.txt": {
+    "http": {
+      "headers": {
+        "date": "Mon, 11 Feb 2013 21:48:14 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "www.securelifesolutions.com/20130211214815/robots.txt"
+  },
+  "https://web.archive.org/web/20130318022932id_/http://www.securelifesolutions.com/robots.txt": {
+    "http": {
+      "headers": {
+        "date": "Mon, 18 Mar 2013 02:29:32 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "www.securelifesolutions.com/20130318022932/robots.txt"
+  },
+  "https://web.archive.org/web/20130514041624id_/http://www.securelifesolutions.com/robots.txt": {
+    "http": {
+      "headers": {
+        "date": "Tue, 14 May 2013 04:16:23 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "www.securelifesolutions.com/20130514041624/robots.txt"
+  },
+  "https://web.archive.org/web/20131016222034id_/http://www.securelifesolutions.com/robots.txt": {
+    "http": {
+      "headers": {
+        "date": "Wed, 16 Oct 2013 22:20:34 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "www.securelifesolutions.com/20131016222034/robots.txt"
+  }
+}

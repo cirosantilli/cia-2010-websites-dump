@@ -1,0 +1,87 @@
+{
+  "https://web.archive.org/web/20110207112452id_/http://todosperuahora.com/": {
+    "path": "todosperuahora.com/20110207112452/index.html"
+  },
+  "https://web.archive.org/web/20110207112530id_/http://todosperuahora.com/style.css": {
+    "path": "todosperuahora.com/20110207112530/style.css"
+  },
+  "https://web.archive.org/web/20110207112607id_/http://todosperuahora.com/images/rssicon.gif": {
+    "path": "todosperuahora.com/20110207112607/images/rssicon.gif"
+  },
+  "https://web.archive.org/web/20110207112651id_/http://todosperuahora.com/images/taek.jpg": {
+    "path": "todosperuahora.com/20110207112651/images/taek.jpg"
+  },
+  "https://web.archive.org/web/20110207112702id_/http://todosperuahora.com/js/dropdowns.js": {
+    "path": "todosperuahora.com/20110207112702/js/dropdowns.js",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "300",
+        "date": "Mon, 07 Feb 2011 11:27:09 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207112740id_/http://todosperuahora.com/favicon.ico": {
+    "path": "todosperuahora.com/20110207112740/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Mon, 07 Feb 2011 11:27:41 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207112819id_/http://todosperuahora.com/images/tour.jpg": {
+    "path": "todosperuahora.com/20110207112819/images/tour.jpg"
+  },
+  "https://web.archive.org/web/20110207112829id_/http://todosperuahora.com/images/volley.jpg": {
+    "path": "todosperuahora.com/20110207112829/images/volley.jpg"
+  },
+  "https://web.archive.org/web/20110207112907id_/http://todosperuahora.com/images/phone.jpg": {
+    "path": "todosperuahora.com/20110207112907/images/phone.jpg"
+  },
+  "https://web.archive.org/web/20110207112952id_/http://todosperuahora.com/images/flag.jpg": {
+    "path": "todosperuahora.com/20110207112952/images/flag.jpg"
+  },
+  "https://web.archive.org/web/20110207113004id_/http://todosperuahora.com/images/fena.gif": {
+    "path": "todosperuahora.com/20110207113004/images/fena.gif"
+  },
+  "https://web.archive.org/web/20110207113042id_/http://todosperuahora.com/nav.css": {
+    "path": "todosperuahora.com/20110207113042/nav.css"
+  },
+  "https://web.archive.org/web/20110207113121id_/http://todosperuahora.com/images/futebol.jpg": {
+    "path": "todosperuahora.com/20110207113121/images/futebol.jpg"
+  },
+  "https://web.archive.org/web/20110207113212id_/http://todosperuahora.com/images/leadpic.jpg": {
+    "path": "todosperuahora.com/20110207113212/images/leadpic.jpg"
+  },
+  "https://web.archive.org/web/20120526192821id_/http://todosperuahora.com/robots.txt": {
+    "path": "todosperuahora.com/20120526192821/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Sat, 26 May 2012 19:28:21 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130625205543id_/http://todosperuahora.com/robots.txt": {
+    "path": "todosperuahora.com/20130625205543/robots.txt"
+  },
+  "https://web.archive.org/web/20130625205547id_/http://todosperuahora.com/": {
+    "http": {
+      "status": 301
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20131209233102id_/http://www.todosperuahora.com/"
+  }
+}

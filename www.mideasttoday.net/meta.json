@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20120913061714id_/http://www.mideasttoday.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "50",
+        "date": "Thu, 13 Sep 2012 07:03:31 GMT",
+        "etag": "\"260395-32-491858d8\"",
+        "last-modified": "Mon, 10 Nov 2008 15:52:56 GMT",
+        "server": "Apache/1.3.41 (Unix) PHP/5.2.9 mod_throttle/3.1.2 mod_psoft_traffic/0.2 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "www.mideasttoday.net/20120913061714/robots.txt"
+  },
+  "https://web.archive.org/web/20121128021501id_/http://www.mideasttoday.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "50",
+        "date": "Wed, 28 Nov 2012 03:16:06 GMT",
+        "etag": "\"260395-32-491858d8\"",
+        "last-modified": "Mon, 10 Nov 2008 15:52:56 GMT",
+        "server": "Apache/1.3.41 (Unix) PHP/5.2.9 mod_throttle/3.1.2 mod_psoft_traffic/0.2 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "www.mideasttoday.net/20121128021501/robots.txt"
+  }
+}

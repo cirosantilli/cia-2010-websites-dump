@@ -1,0 +1,30 @@
+{
+  "https://web.archive.org/web/20121002231259id_/http://www.datacut.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "26",
+        "date": "Tue, 02 Oct 2012 23:12:59 GMT",
+        "etag": "\"1789039-1a-43cb183812700\"",
+        "last-modified": "Wed, 17 Oct 2007 14:57:00 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    },
+    "path": "www.datacut.net/20121002231259/robots.txt"
+  },
+  "https://web.archive.org/web/20121122103450id_/http://www.datacut.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "26",
+        "date": "Thu, 22 Nov 2012 10:35:11 GMT",
+        "etag": "\"b358797-1a-43cb183812700\"",
+        "last-modified": "Wed, 17 Oct 2007 14:57:00 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    },
+    "path": "www.datacut.net/20121122103450/robots.txt"
+  }
+}

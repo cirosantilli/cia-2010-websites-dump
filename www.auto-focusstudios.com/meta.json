@@ -1,0 +1,41 @@
+{
+  "https://web.archive.org/web/20111011204420id_/http://www.auto-focusstudios.com/robots.txt": {
+    "path": "www.auto-focusstudios.com/20111011204420/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "285",
+        "date": "Tue, 11 Oct 2011 20:44:19 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120227005415id_/http://www.auto-focusstudios.com/robots.txt": {
+    "path": "www.auto-focusstudios.com/20120227005415/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "281",
+        "date": "Mon, 27 Feb 2012 00:54:14 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120321101250id_/http://www.auto-focusstudios.com/robots.txt": {
+    "path": "www.auto-focusstudios.com/20120321101250/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "285",
+        "date": "Wed, 21 Mar 2012 10:12:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

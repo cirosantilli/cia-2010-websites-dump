@@ -1,0 +1,84 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=dayenews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20070321054403id_/http://dayenews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20111125192906id_/http://dayenews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070501003306id_/http://dayenews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20111125192906id_/http://dayenews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070503055904id_/http://dayenews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20111125192906id_/http://dayenews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070504115700id_/http://dayenews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20111125192906id_/http://dayenews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110202024036id_/http://dayenews.com/": {
+    "path": "dayenews.com/20110202024036/index.html"
+  },
+  "https://web.archive.org/web/20110202024052id_/http://dayenews.com/global.jar": {
+    "path": "dayenews.com/20110202024052/global.jar"
+  },
+  "https://web.archive.org/web/20110202024105id_/http://dayenews.com/images/ad302.jpg": {
+    "path": "dayenews.com/20110202024105/images/ad302.jpg"
+  },
+  "https://web.archive.org/web/20110202024113id_/http://dayenews.com/images/ad301.jpg": {
+    "path": "dayenews.com/20110202024113/images/ad301.jpg"
+  },
+  "https://web.archive.org/web/20110202024122id_/http://dayenews.com/rssunitednationsnewspics.html": {
+    "path": "dayenews.com/20110202024122/rssunitednationsnewspics.html"
+  },
+  "https://web.archive.org/web/20110202024131id_/http://dayenews.com/images/ad101.jpg": {
+    "path": "dayenews.com/20110202024131/images/ad101.jpg"
+  },
+  "https://web.archive.org/web/20110202024152id_/http://dayenews.com/rssworldnewspics.html": {
+    "path": "dayenews.com/20110202024152/rssworldnewspics.html"
+  },
+  "https://web.archive.org/web/20110202024207id_/http://dayenews.com/images/ad305.jpg": {
+    "path": "dayenews.com/20110202024207/images/ad305.jpg"
+  },
+  "https://web.archive.org/web/20110202024210id_/http://dayenews.com/images/ad304.jpg": {
+    "path": "dayenews.com/20110202024210/images/ad304.jpg"
+  },
+  "https://web.archive.org/web/20110202024216id_/http://dayenews.com/style.css": {
+    "path": "dayenews.com/20110202024216/style.css"
+  },
+  "https://web.archive.org/web/20110202024220id_/http://dayenews.com/images/ad201.jpg": {
+    "path": "dayenews.com/20110202024220/images/ad201.jpg"
+  },
+  "https://web.archive.org/web/20110202024226id_/http://dayenews.com/images/ad102.jpg": {
+    "path": "dayenews.com/20110202024226/images/ad102.jpg"
+  },
+  "https://web.archive.org/web/20110202024231id_/http://dayenews.com/rssglobalsports.html": {
+    "path": "dayenews.com/20110202024231/rssglobalsports.html"
+  },
+  "https://web.archive.org/web/20110202024236id_/http://dayenews.com/images/ad303.jpg": {
+    "path": "dayenews.com/20110202024236/images/ad303.jpg"
+  },
+  "https://web.archive.org/web/20110202024244id_/http://dayenews.com/rss.css": {
+    "path": "dayenews.com/20110202024244/rss.css"
+  },
+  "https://web.archive.org/web/20110202024249id_/http://dayenews.com/images/slim.jpg": {
+    "path": "dayenews.com/20110202024249/images/slim.jpg"
+  },
+  "https://web.archive.org/web/20110202024255id_/http://dayenews.com/images/graybar.jpg": {
+    "path": "dayenews.com/20110202024255/images/graybar.jpg"
+  },
+  "https://web.archive.org/web/20110202024259id_/http://dayenews.com/images/ban1.jpg": {
+    "path": "dayenews.com/20110202024259/images/ban1.jpg"
+  },
+  "https://web.archive.org/web/20110202024307id_/http://dayenews.com/images/ban3.jpg": {
+    "path": "dayenews.com/20110202024307/images/ban3.jpg"
+  },
+  "https://web.archive.org/web/20110202024315id_/http://dayenews.com/images/ban2.jpg": {
+    "path": "dayenews.com/20110202024315/images/ban2.jpg"
+  },
+  "https://web.archive.org/web/20110202024324id_/http://dayenews.com/images/buttons.jpg": {
+    "path": "dayenews.com/20110202024324/images/buttons.jpg"
+  }
+}

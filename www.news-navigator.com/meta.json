@@ -1,0 +1,177 @@
+{
+  "https://web.archive.org/web/20101006154040id_/http://www.news-navigator.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7613",
+        "date": "Wed, 06 Oct 2010 15:40:39 GMT",
+        "etag": "W/\"7613-1280115386000\"",
+        "last-modified": "Mon, 26 Jul 2010 03:36:26 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.news-navigator.com/20101006154040/index.html"
+  },
+  "https://web.archive.org/web/20110605200723id_/http://www.news-navigator.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7613",
+        "date": "Sun, 05 Jun 2011 20:07:21 GMT",
+        "etag": "W/\"7613-1298578243000\"",
+        "last-modified": "Thu, 24 Feb 2011 20:10:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.news-navigator.com/20110605200723/index.html"
+  },
+  "https://web.archive.org/web/20120320112756id_/http://www.news-navigator.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Tue, 20 Mar 2012 11:27:56 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.news-navigator.com/20120320112756/robots.txt"
+  },
+  "https://web.archive.org/web/20120407091337id_/http://www.news-navigator.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sat, 07 Apr 2012 09:13:37 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.news-navigator.com/20120407091337/robots.txt"
+  },
+  "https://web.archive.org/web/20120412184602id_/http://www.news-navigator.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Thu, 12 Apr 2012 18:46:02 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.news-navigator.com/20120412184602/robots.txt"
+  },
+  "https://web.archive.org/web/20120414163749id_/http://www.news-navigator.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sat, 14 Apr 2012 16:37:49 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.news-navigator.com/20120414163749/robots.txt"
+  },
+  "https://web.archive.org/web/20120417203247id_/http://www.news-navigator.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Tue, 17 Apr 2012 20:32:47 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.news-navigator.com/20120417203247/robots.txt"
+  },
+  "https://web.archive.org/web/20120418233953id_/http://www.news-navigator.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Wed, 18 Apr 2012 23:39:53 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.news-navigator.com/20120418233953/robots.txt"
+  },
+  "https://web.archive.org/web/20120424040714id_/http://www.news-navigator.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Tue, 24 Apr 2012 04:07:14 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.news-navigator.com/20120424040714/robots.txt"
+  },
+  "https://web.archive.org/web/20120606000525id_/http://www.news-navigator.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "56",
+        "date": "Wed, 06 Jun 2012 00:05:25 GMT",
+        "p3p": "CP=\"CAO PSA OUR\"",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.8"
+      }
+    },
+    "path": "www.news-navigator.com/20120606000525/robots.txt"
+  },
+  "https://web.archive.org/web/20130302094449id_/http://www.news-navigator.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "149",
+        "date": "Sat, 02 Mar 2013 09:44:49 GMT",
+        "etag": "\"95-4d37fbf70f140\"",
+        "last-modified": "Thu, 17 Jan 2013 17:58:53 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-cache": "MISS from 493375"
+      }
+    },
+    "path": "www.news-navigator.com/20130302094449/robots.txt"
+  },
+  "https://web.archive.org/web/20130522103938id_/http://www.news-navigator.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "567",
+        "date": "Wed, 22 May 2013 10:39:38 GMT",
+        "p3p": "CP=\"CAO PSA OUR\"",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.8"
+      }
+    },
+    "path": "www.news-navigator.com/20130522103938/robots.txt"
+  },
+  "https://web.archive.org/web/20130530184723id_/http://www.news-navigator.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "567",
+        "date": "Thu, 30 May 2013 18:47:23 GMT",
+        "p3p": "CP=\"CAO PSA OUR\"",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.8"
+      }
+    },
+    "path": "www.news-navigator.com/20130530184723/robots.txt"
+  }
+}

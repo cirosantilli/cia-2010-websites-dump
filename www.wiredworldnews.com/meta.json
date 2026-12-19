@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20110921104320id_/http://www.wiredworldnews.com/robots.txt": {
+    "path": "www.wiredworldnews.com/20110921104320/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Wed, 21 Sep 2011 10:32:45 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120107120317id_/http://www.wiredworldnews.com/robots.txt": {
+    "path": "www.wiredworldnews.com/20120107120317/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Sat, 07 Jan 2012 11:49:05 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

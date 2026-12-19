@@ -1,0 +1,280 @@
+{
+  "https://web.archive.org/web/20080214025508id_/http://www.info-news.net/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "56",
+        "date": "Thu, 14 Feb 2008 02:55:08 GMT",
+        "etag": "\"22c146-38-4679d38a\"",
+        "last-modified": "Thu, 21 Jun 2007 01:25:30 GMT",
+        "server": "Apache/1.3.41"
+      }
+    },
+    "path": "www.info-news.net/20080214025508/robots.txt"
+  },
+  "https://web.archive.org/web/20080214025519id_/http://www.info-news.net/about/rugby-world-cup.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Thu, 14 Feb 2008 02:55:09 GMT",
+        "server": "Apache/1.3.41",
+        "x-powered-by": "PHP/5.2.3"
+      }
+    },
+    "path": "www.info-news.net/20080214025519/about/rugby-world-cup.htm"
+  },
+  "https://web.archive.org/web/20080214025932id_/http://www.info-news.net/about/uk-news.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Thu, 14 Feb 2008 02:59:22 GMT",
+        "server": "Apache/1.3.41",
+        "x-powered-by": "PHP/5.2.3"
+      }
+    },
+    "path": "www.info-news.net/20080214025932/about/uk-news.htm"
+  },
+  "https://web.archive.org/web/20080214030809id_/http://www.info-news.net/about/celebrity-news.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Thu, 14 Feb 2008 03:07:59 GMT",
+        "server": "Apache/1.3.41",
+        "x-powered-by": "PHP/5.2.3"
+      }
+    },
+    "path": "www.info-news.net/20080214030809/about/celebrity-news.htm"
+  },
+  "https://web.archive.org/web/20080214033458id_/http://www.info-news.net/about/london-news.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Thu, 14 Feb 2008 03:34:48 GMT",
+        "server": "Apache/1.3.41",
+        "x-powered-by": "PHP/5.2.3"
+      }
+    },
+    "path": "www.info-news.net/20080214033458/about/london-news.htm"
+  },
+  "https://web.archive.org/web/20080302212127id_/http://www.info-news.net/robots.txt": {
+    "http": {
+      "headers": {
+        "client-date": "Sun, 02 Mar 2008 21:21:27 GMT",
+        "client-peer": "213.171.218.168:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-length": "56",
+        "date": "Sun, 02 Mar 2008 21:21:27 GMT",
+        "etag": "\"22c146-38-4679d38a\"",
+        "last-modified": "Thu, 21 Jun 2007 01:25:30 GMT",
+        "server": "Apache/1.3.41"
+      }
+    },
+    "path": "www.info-news.net/20080302212127/robots.txt"
+  },
+  "https://web.archive.org/web/20080306121857id_/http://www.info-news.net/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "56",
+        "date": "Thu, 06 Mar 2008 12:18:58 GMT",
+        "etag": "\"22c146-38-4679d38a\"",
+        "last-modified": "Thu, 21 Jun 2007 01:25:30 GMT",
+        "server": "Apache/1.3.41"
+      }
+    },
+    "path": "www.info-news.net/20080306121857/robots.txt"
+  },
+  "https://web.archive.org/web/20080306121901id_/http://www.info-news.net/about/twitter.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Thu, 06 Mar 2008 12:18:58 GMT",
+        "server": "Apache/1.3.41",
+        "x-powered-by": "PHP/5.2.3"
+      }
+    },
+    "path": "www.info-news.net/20080306121901/about/twitter.htm"
+  },
+  "https://web.archive.org/web/20080508200501id_/http://www.info-news.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Thu, 08 May 2008 19:04:56 GMT",
+        "server": "Apache/1.3.41",
+        "x-powered-by": "PHP/5.2.3"
+      }
+    },
+    "path": "www.info-news.net/20080508200501/index.html"
+  },
+  "https://web.archive.org/web/20080608161346id_/http://www.info-news.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 08 Jun 2008 16:13:43 GMT",
+        "server": "Apache/1.3.41",
+        "x-powered-by": "PHP/5.2.6"
+      }
+    },
+    "path": "www.info-news.net/20080608161346/index.html"
+  },
+  "https://web.archive.org/web/20080706160427id_/http://www.info-news.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 06 Jul 2008 23:04:22 GMT",
+        "server": "Apache/1.3.41",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/5.2.6",
+        "x_commoncrawl_crawlno": "1",
+        "x_commoncrawl_fetchtimestamp": "1215385467163",
+        "x_commoncrawl_hostfp": "4596689518078837508",
+        "x_commoncrawl_originalurl": "http://www.info-news.net/",
+        "x_commoncrawl_parsesegmentid": "3862",
+        "x_commoncrawl_signature": "21853844ff86b9fe5c07c829bd3c049f",
+        "x_commoncrawl_urlfp": "7740342633460356857"
+      }
+    },
+    "path": "www.info-news.net/20080706160427/index.html"
+  },
+  "https://web.archive.org/web/20080926002749id_/http://www.info-news.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 26 Sep 2008 00:27:48 GMT",
+        "server": "Apache/1.3.41",
+        "x-powered-by": "PHP/5.2.6"
+      }
+    },
+    "path": "www.info-news.net/20080926002749/index.html"
+  },
+  "https://web.archive.org/web/20120712193839id_/http://www.info-news.net/robots.txt": {
+    "http": {
+      "headers": {
+        "content-length": "105",
+        "date": "Thu, 12 Jul 2012 19:38:22 GMT",
+        "server": "Apache/2.2.17 (Unix) PHP/5.2.14",
+        "x-pingback": "http://info-news.net/xmlrpc.php",
+        "x-powered-by": "PHP/5.2.14"
+      }
+    },
+    "path": "www.info-news.net/20120712193839/robots.txt"
+  },
+  "https://web.archive.org/web/20120715204107id_/http://www.info-news.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "779",
+        "date": "Sun, 15 Jul 2012 20:40:50 GMT",
+        "etag": "\"518658a-30b-4c4b5d1edf440\"",
+        "last-modified": "Fri, 13 Jul 2012 13:11:37 GMT",
+        "server": "Apache/2.2.15 (Unix)"
+      }
+    },
+    "path": "www.info-news.net/20120715204107/robots.txt"
+  },
+  "https://web.archive.org/web/20120723014743id_/http://www.info-news.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "779",
+        "date": "Mon, 23 Jul 2012 01:47:43 GMT",
+        "last-modified": "Sat, 21 Jul 2012 19:38:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.info-news.net/20120723014743/robots.txt"
+  },
+  "https://web.archive.org/web/20120731220307id_/http://www.info-news.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1230",
+        "date": "Tue, 31 Jul 2012 22:03:07 GMT",
+        "last-modified": "Thu, 26 Jul 2012 19:13:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.info-news.net/20120731220307/robots.txt"
+  },
+  "https://web.archive.org/web/20120803010427id_/http://www.info-news.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1230",
+        "date": "Fri, 03 Aug 2012 01:04:27 GMT",
+        "last-modified": "Thu, 26 Jul 2012 19:13:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.info-news.net/20120803010427/robots.txt"
+  },
+  "https://web.archive.org/web/20120804235900id_/http://www.info-news.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1230",
+        "date": "Sat, 04 Aug 2012 23:59:00 GMT",
+        "last-modified": "Thu, 26 Jul 2012 19:13:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.info-news.net/20120804235900/robots.txt"
+  },
+  "https://web.archive.org/web/20120909080111id_/http://www.info-news.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "693",
+        "date": "Sun, 09 Sep 2012 08:01:11 GMT",
+        "last-modified": "Thu, 16 Aug 2012 20:16:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.info-news.net/20120909080111/robots.txt"
+  },
+  "https://web.archive.org/web/20121010102425id_/http://www.info-news.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "693",
+        "date": "Wed, 10 Oct 2012 10:24:25 GMT",
+        "last-modified": "Thu, 16 Aug 2012 20:16:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.info-news.net/20121010102425/robots.txt"
+  },
+  "https://web.archive.org/web/20130108194903id_/http://www.info-news.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "693",
+        "date": "Tue, 08 Jan 2013 19:49:03 GMT",
+        "last-modified": "Thu, 16 Aug 2012 20:16:44 GMT",
+        "server": "hosting"
+      }
+    },
+    "path": "www.info-news.net/20130108194903/robots.txt"
+  },
+  "https://web.archive.org/web/20130318104403id_/http://www.info-news.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "keep-alive",
+        "content-length": "693",
+        "date": "Mon, 18 Mar 2013 10:44:03 GMT",
+        "last-modified": "Thu, 16 Aug 2012 20:16:44 GMT",
+        "server": "hosting"
+      }
+    },
+    "path": "www.info-news.net/20130318104403/robots.txt"
+  }
+}

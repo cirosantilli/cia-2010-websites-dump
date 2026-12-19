@@ -1,0 +1,67 @@
+{
+  "https://web.archive.org/web/20110201161254id_/http://infosharenews.com/": {
+    "path": "infosharenews.com/20110201161254/index.html"
+  },
+  "https://web.archive.org/web/20110201161302id_/http://infosharenews.com/images/banner2.jpg": {
+    "path": "infosharenews.com/20110201161302/images/banner2.jpg"
+  },
+  "https://web.archive.org/web/20110201161313id_/http://infosharenews.com/livenews.jar": {
+    "path": "infosharenews.com/20110201161313/livenews.jar"
+  },
+  "https://web.archive.org/web/20110201161331id_/http://infosharenews.com/images/newspaper.png": {
+    "path": "infosharenews.com/20110201161331/images/newspaper.png"
+  },
+  "https://web.archive.org/web/20110201161335id_/http://infosharenews.com/images/banner1.jpg": {
+    "path": "infosharenews.com/20110201161335/images/banner1.jpg"
+  },
+  "https://web.archive.org/web/20110201161343id_/http://infosharenews.com/infoshare.world.news.infoshareApplet.class": {
+    "path": "infosharenews.com/20110201161343/infoshare.world.news.infoshareApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1081",
+        "date": "Tue, 01 Feb 2011 16:13:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110201161347id_/http://infosharenews.com/images/index_05.jpg": {
+    "path": "infosharenews.com/20110201161347/images/index_05.jpg"
+  },
+  "https://web.archive.org/web/20110201161357id_/http://infosharenews.com/styles.css": {
+    "path": "infosharenews.com/20110201161357/styles.css"
+  },
+  "https://web.archive.org/web/20110201161406id_/http://infosharenews.com/images/adlinks.jpg": {
+    "path": "infosharenews.com/20110201161406/images/adlinks.jpg"
+  },
+  "https://web.archive.org/web/20110201161417id_/http://infosharenews.com/images/bannerbottom.jpg": {
+    "path": "infosharenews.com/20110201161417/images/bannerbottom.jpg"
+  },
+  "https://web.archive.org/web/20110201161420id_/http://infosharenews.com/world.html": {
+    "path": "infosharenews.com/20110201161420/world.html"
+  },
+  "https://web.archive.org/web/20110201161432id_/http://infosharenews.com/images/accuweather.jpg": {
+    "path": "infosharenews.com/20110201161432/images/accuweather.jpg"
+  },
+  "https://web.archive.org/web/20110201161435id_/http://infosharenews.com/favicon.ico": {
+    "path": "infosharenews.com/20110201161435/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Tue, 01 Feb 2011 16:14:36 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110201161445id_/http://infosharenews.com/images/nav.jpg": {
+    "path": "infosharenews.com/20110201161445/images/nav.jpg"
+  },
+  "https://web.archive.org/web/20110201161448id_/http://infosharenews.com/images/adbottom.jpg": {
+    "path": "infosharenews.com/20110201161448/images/adbottom.jpg"
+  }
+}

@@ -1,0 +1,396 @@
+{
+  "https://web.archive.org/web/20090923234050id_/http://morethanluck.org/index.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9134",
+        "date": "Wed, 23 Sep 2009 23:40:43 GMT",
+        "etag": "\"4c0a36-23ae-5bed1980\"",
+        "last-modified": "Fri, 14 Aug 2009 21:01:42 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "morethanluck.org/20090923234050/index.html"
+  },
+  "https://web.archive.org/web/20090923234055id_/http://morethanluck.org/sports.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7792",
+        "date": "Wed, 23 Sep 2009 23:40:48 GMT",
+        "etag": "\"4c0a38-1e70-826e4700\"",
+        "last-modified": "Fri, 14 Aug 2009 21:12:28 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "morethanluck.org/20090923234055/sports.html"
+  },
+  "https://web.archive.org/web/20091029164715id_/http://morethanluck.org/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9134",
+        "date": "Thu, 29 Oct 2009 16:47:12 GMT",
+        "etag": "\"4c0a36-23ae-5bed1980\"",
+        "last-modified": "Fri, 14 Aug 2009 21:01:42 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "morethanluck.org/20091029164715/index.html"
+  },
+  "https://web.archive.org/web/20110412001335id_/http://morethanluck.org/basics.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "25322",
+        "date": "Tue, 12 Apr 2011 00:13:28 GMT",
+        "etag": "\"4c09e4-62ea-97132c80\"",
+        "last-modified": "Mon, 10 Aug 2009 20:40:02 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "morethanluck.org/20110412001335/basics.html"
+  },
+  "https://web.archive.org/web/20110412001402id_/http://morethanluck.org/online.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7826",
+        "date": "Tue, 12 Apr 2011 00:13:55 GMT",
+        "etag": "\"4c0a37-1e92-64cea8c0\"",
+        "last-modified": "Fri, 14 Aug 2009 21:04:11 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "morethanluck.org/20110412001402/online.html"
+  },
+  "https://web.archive.org/web/20110413172343id_/http://morethanluck.org/login.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1471",
+        "date": "Wed, 13 Apr 2011 17:23:40 GMT",
+        "etag": "\"4c08ef-5bf-a88a1380\"",
+        "last-modified": "Fri, 07 Aug 2009 19:58:22 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "morethanluck.org/20110413172343/login.html"
+  },
+  "https://web.archive.org/web/20110830014146id_/http://morethanluck.org/robots.txt": {
+    "path": "morethanluck.org/20110830014146/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "512",
+        "date": "Tue, 30 Aug 2011 01:41:47 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110830014156id_/http://morethanluck.org/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9822",
+        "date": "Tue, 30 Aug 2011 01:41:56 GMT",
+        "etag": "\"d50050-265e-90c17400\"",
+        "last-modified": "Tue, 03 May 2011 15:12:16 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "morethanluck.org/20110830014156/index.html"
+  },
+  "https://web.archive.org/web/20110830014203id_/http://morethanluck.org/images/banner_02.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "13962",
+        "date": "Tue, 30 Aug 2011 01:42:03 GMT",
+        "etag": "\"d50060-368a-da8bb380\"",
+        "last-modified": "Fri, 07 Aug 2009 19:00:46 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "morethanluck.org/20110830014203/images/banner_02.jpg"
+  },
+  "https://web.archive.org/web/20110830014211id_/http://morethanluck.org/images/banner_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11783",
+        "date": "Tue, 30 Aug 2011 01:42:11 GMT",
+        "etag": "\"d5005f-2e07-d3832a00\"",
+        "last-modified": "Fri, 07 Aug 2009 18:58:48 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "morethanluck.org/20110830014211/images/banner_01.jpg"
+  },
+  "https://web.archive.org/web/20110830014223id_/http://morethanluck.org/gambling_style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3285",
+        "date": "Tue, 30 Aug 2011 01:42:23 GMT",
+        "etag": "\"d5004d-cd5-a34b6f80\"",
+        "last-modified": "Tue, 03 May 2011 16:29:02 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "morethanluck.org/20110830014223/gambling_style.css"
+  },
+  "https://web.archive.org/web/20110830014231id_/http://morethanluck.org/images/Book_maker.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "944",
+        "date": "Tue, 30 Aug 2011 01:42:32 GMT",
+        "etag": "\"d50077-3b0-d589f680\"",
+        "last-modified": "Fri, 07 Aug 2009 18:59:22 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "morethanluck.org/20110830014231/images/Book_maker.gif"
+  },
+  "https://web.archive.org/web/20110830014241id_/http://morethanluck.org/casino.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "41605",
+        "date": "Tue, 30 Aug 2011 01:42:41 GMT",
+        "etag": "\"d50090-a285-36652100\"",
+        "last-modified": "Tue, 03 May 2011 14:47:00 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "morethanluck.org/20110830014241/casino.js"
+  },
+  "https://web.archive.org/web/20110830014246id_/http://morethanluck.org/favicon.ico": {
+    "path": "morethanluck.org/20110830014246/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "513",
+        "date": "Tue, 30 Aug 2011 01:42:47 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110830014251id_/http://morethanluck.org/js/myscripts.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2536",
+        "date": "Tue, 30 Aug 2011 01:42:51 GMT",
+        "etag": "\"d50057-9e8-f900dd80\"",
+        "last-modified": "Mon, 10 Aug 2009 19:55:50 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "morethanluck.org/20110830014251/js/myscripts.js"
+  },
+  "https://web.archive.org/web/20110830014254id_/http://morethanluck.org/images/ga.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4740",
+        "date": "Tue, 30 Aug 2011 01:42:55 GMT",
+        "etag": "\"d5006c-1284-dde23180\"",
+        "last-modified": "Fri, 07 Aug 2009 19:01:42 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "morethanluck.org/20110830014254/images/ga.gif"
+  },
+  "https://web.archive.org/web/20110830014300id_/http://morethanluck.org/images/120x60d-poker.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9754",
+        "date": "Tue, 30 Aug 2011 01:43:01 GMT",
+        "etag": "\"d50074-261a-d2708180\"",
+        "last-modified": "Fri, 07 Aug 2009 18:58:30 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "morethanluck.org/20110830014300/images/120x60d-poker.gif"
+  },
+  "https://web.archive.org/web/20110830014305id_/http://morethanluck.org/gfeed.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6540",
+        "date": "Tue, 30 Aug 2011 01:43:05 GMT",
+        "etag": "\"d5004e-198c-7214680\"",
+        "last-modified": "Fri, 07 Aug 2009 19:13:14 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "morethanluck.org/20110830014305/gfeed.css"
+  },
+  "https://web.archive.org/web/20110830014308id_/http://morethanluck.org/images/golden-palace-casino-logo.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7740",
+        "date": "Tue, 30 Aug 2011 01:43:08 GMT",
+        "etag": "\"d5007b-1e3c-de7ac800\"",
+        "last-modified": "Fri, 07 Aug 2009 19:01:52 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "morethanluck.org/20110830014308/images/golden-palace-casino-logo.jpg"
+  },
+  "https://web.archive.org/web/20110830014312id_/http://morethanluck.org/images/banner_03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "23443",
+        "date": "Tue, 30 Aug 2011 01:43:12 GMT",
+        "etag": "\"d50065-5b93-d4d2db80\"",
+        "last-modified": "Fri, 07 Aug 2009 18:59:10 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "morethanluck.org/20110830014312/images/banner_03.jpg"
+  },
+  "https://web.archive.org/web/20110830014316id_/http://morethanluck.org/images/sbg_global.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "87150",
+        "date": "Tue, 30 Aug 2011 01:43:16 GMT",
+        "etag": "\"d5006b-1546e-efa55000\"",
+        "last-modified": "Fri, 07 Aug 2009 19:06:40 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "morethanluck.org/20110830014316/images/sbg_global.gif"
+  },
+  "https://web.archive.org/web/20110830014321id_/http://morethanluck.org/images/footer.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10361",
+        "date": "Tue, 30 Aug 2011 01:43:21 GMT",
+        "etag": "\"d50067-2879-dd86a400\"",
+        "last-modified": "Fri, 07 Aug 2009 19:01:36 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "morethanluck.org/20110830014321/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20110830014325id_/http://morethanluck.org/images/gradient.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "408",
+        "date": "Tue, 30 Aug 2011 01:43:25 GMT",
+        "etag": "\"d50064-198-de994c80\"",
+        "last-modified": "Fri, 07 Aug 2009 19:01:54 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "morethanluck.org/20110830014325/images/gradient.jpg"
+  },
+  "https://web.archive.org/web/20110830014329id_/http://morethanluck.org/images/bkgrnd.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "413",
+        "date": "Tue, 30 Aug 2011 01:43:29 GMT",
+        "etag": "\"d5006e-19d-d4f16000\"",
+        "last-modified": "Fri, 07 Aug 2009 18:59:12 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "morethanluck.org/20110830014329/images/bkgrnd.jpg"
+  },
+  "https://web.archive.org/web/20111101125917id_/http://morethanluck.org/robots.txt": {
+    "path": "morethanluck.org/20111101125917/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "512",
+        "date": "Tue, 01 Nov 2011 12:59:17 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120113165842id_/http://morethanluck.org/robots.txt": {
+    "path": "morethanluck.org/20120113165842/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "512",
+        "date": "Fri, 13 Jan 2012 16:59:28 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120119202636id_/http://morethanluck.org/robots.txt": {
+    "path": "morethanluck.org/20120119202636/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "512",
+        "date": "Thu, 19 Jan 2012 20:26:36 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120212000214id_/http://morethanluck.org/robots.txt": {
+    "path": "morethanluck.org/20120212000214/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "512",
+        "date": "Sun, 12 Feb 2012 00:02:15 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120214145846id_/http://morethanluck.org/robots.txt": {
+    "path": "morethanluck.org/20120214145846/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "512",
+        "date": "Tue, 14 Feb 2012 14:58:46 GMT",
+        "server": "Apache/2.0.63 (Unix) mod_ssl/2.0.63 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "https://web.archive.org/web/20110201183646id_/http://eurodinsports.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6158",
+        "date": "Tue, 01 Feb 2011 18:36:47 GMT",
+        "etag": "W/\"6158-1252680936000\"",
+        "last-modified": "Fri, 11 Sep 2009 14:55:36 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "eurodinsports.com/20110201183646/index.html"
+  },
+  "https://web.archive.org/web/20110201183655id_/http://eurodinsports.com/images/football1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15252",
+        "date": "Tue, 01 Feb 2011 18:36:56 GMT",
+        "etag": "W/\"15252-1245078632000\"",
+        "last-modified": "Mon, 15 Jun 2009 15:10:32 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201183655/images/football1.jpg"
+  },
+  "https://web.archive.org/web/20110201183705id_/http://eurodinsports.com/images/link_tennis.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3450",
+        "date": "Tue, 01 Feb 2011 18:37:06 GMT",
+        "etag": "W/\"3450-1245078641000\"",
+        "last-modified": "Mon, 15 Jun 2009 15:10:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201183705/images/link_tennis.jpg"
+  },
+  "https://web.archive.org/web/20110201183709id_/http://eurodinsports.com/images/link_football.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4242",
+        "date": "Tue, 01 Feb 2011 18:37:09 GMT",
+        "etag": "W/\"4242-1245078639000\"",
+        "last-modified": "Mon, 15 Jun 2009 15:10:39 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201183709/images/link_football.jpg"
+  },
+  "https://web.archive.org/web/20110201183720id_/http://eurodinsports.com/images/link_basketball.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4659",
+        "date": "Tue, 01 Feb 2011 18:37:20 GMT",
+        "etag": "W/\"4659-1245078637000\"",
+        "last-modified": "Mon, 15 Jun 2009 15:10:37 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201183720/images/link_basketball.jpg"
+  },
+  "https://web.archive.org/web/20110201183725id_/http://eurodinsports.com/images/banner.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10221",
+        "date": "Tue, 01 Feb 2011 18:37:25 GMT",
+        "etag": "W/\"10221-1245077651000\"",
+        "last-modified": "Mon, 15 Jun 2009 14:54:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201183725/images/banner.jpg"
+  },
+  "https://web.archive.org/web/20110201183734id_/http://eurodinsports.com/rss_index.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "774",
+        "date": "Tue, 01 Feb 2011 18:37:35 GMT",
+        "etag": "W/\"774-1252680959000\"",
+        "last-modified": "Fri, 11 Sep 2009 14:55:59 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "eurodinsports.com/20110201183734/rss_index.html"
+  },
+  "https://web.archive.org/web/20110201183738id_/http://eurodinsports.com/favicon.ico": {
+    "path": "eurodinsports.com/20110201183738/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Tue, 01 Feb 2011 18:37:38 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110201183747id_/http://eurodinsports.com/fbstyle.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7829",
+        "date": "Tue, 01 Feb 2011 18:37:48 GMT",
+        "etag": "W/\"7829-1245077543000\"",
+        "last-modified": "Mon, 15 Jun 2009 14:52:23 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "eurodinsports.com/20110201183747/fbstyle.css"
+  },
+  "https://web.archive.org/web/20110201183751id_/http://eurodinsports.com/images/na_01.jpg": {
+    "path": "eurodinsports.com/20110201183751/images/na_01.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1003",
+        "date": "Tue, 01 Feb 2011 18:37:51 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110201183800id_/http://eurodinsports.com/images/fb_05.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1062",
+        "date": "Tue, 01 Feb 2011 18:38:01 GMT",
+        "etag": "W/\"1062-1245077726000\"",
+        "last-modified": "Mon, 15 Jun 2009 14:55:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201183800/images/fb_05.jpg"
+  },
+  "https://web.archive.org/web/20110201183810id_/http://eurodinsports.com/images/fb_02.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16028",
+        "date": "Tue, 01 Feb 2011 18:38:11 GMT",
+        "etag": "W/\"16028-1245077693000\"",
+        "last-modified": "Mon, 15 Jun 2009 14:54:53 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201183810/images/fb_02.jpg"
+  },
+  "https://web.archive.org/web/20110201183814id_/http://eurodinsports.com/images/fb_16.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1230",
+        "date": "Tue, 01 Feb 2011 18:38:15 GMT",
+        "etag": "W/\"1230-1245077756000\"",
+        "last-modified": "Mon, 15 Jun 2009 14:55:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201183814/images/fb_16.jpg"
+  },
+  "https://web.archive.org/web/20110201183824id_/http://eurodinsports.com/images/fb_15.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1111",
+        "date": "Tue, 01 Feb 2011 18:38:24 GMT",
+        "etag": "W/\"1111-1245077753000\"",
+        "last-modified": "Mon, 15 Jun 2009 14:55:53 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201183824/images/fb_15.jpg"
+  },
+  "https://web.archive.org/web/20110201183827id_/http://eurodinsports.com/images/fb_13.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "836",
+        "date": "Tue, 01 Feb 2011 18:38:27 GMT",
+        "etag": "W/\"836-1245077747000\"",
+        "last-modified": "Mon, 15 Jun 2009 14:55:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201183827/images/fb_13.jpg"
+  },
+  "https://web.archive.org/web/20110201183910id_/http://eurodinsports.com/images/fb_19.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1182",
+        "date": "Tue, 01 Feb 2011 18:39:11 GMT",
+        "etag": "W/\"1182-1245078598000\"",
+        "last-modified": "Mon, 15 Jun 2009 15:09:58 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201183910/images/fb_19.jpg"
+  },
+  "https://web.archive.org/web/20110201183923id_/http://eurodinsports.com/images/fb_21.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "559",
+        "date": "Tue, 01 Feb 2011 18:39:23 GMT",
+        "etag": "W/\"559-1245078600000\"",
+        "last-modified": "Mon, 15 Jun 2009 15:10:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201183923/images/fb_21.jpg"
+  },
+  "https://web.archive.org/web/20110201183926id_/http://eurodinsports.com/images/menu1.gif": {
+    "path": "eurodinsports.com/20110201183926/images/menu1.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1003",
+        "date": "Tue, 01 Feb 2011 18:39:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110201183929id_/http://eurodinsports.com/images/fb_18.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1094",
+        "date": "Tue, 01 Feb 2011 18:39:37 GMT",
+        "etag": "W/\"1094-1245078596000\"",
+        "last-modified": "Mon, 15 Jun 2009 15:09:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201183929/images/fb_18.jpg"
+  },
+  "https://web.archive.org/web/20110201184008id_/http://eurodinsports.com/images/fb_17.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1102",
+        "date": "Tue, 01 Feb 2011 18:40:09 GMT",
+        "etag": "W/\"1102-1245077758000\"",
+        "last-modified": "Mon, 15 Jun 2009 14:55:58 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201184008/images/fb_17.jpg"
+  },
+  "https://web.archive.org/web/20110201184018id_/http://eurodinsports.com/images/fb_03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16653",
+        "date": "Tue, 01 Feb 2011 18:40:18 GMT",
+        "etag": "W/\"16653-1245077718000\"",
+        "last-modified": "Mon, 15 Jun 2009 14:55:18 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201184018/images/fb_03.jpg"
+  },
+  "https://web.archive.org/web/20110201184021id_/http://eurodinsports.com/images/fb_11.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1310",
+        "date": "Tue, 01 Feb 2011 18:40:21 GMT",
+        "etag": "W/\"1310-1245077744000\"",
+        "last-modified": "Mon, 15 Jun 2009 14:55:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201184021/images/fb_11.jpg"
+  },
+  "https://web.archive.org/web/20110201184029id_/http://eurodinsports.com/images/fb_07.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "365",
+        "date": "Tue, 01 Feb 2011 18:40:30 GMT",
+        "etag": "W/\"365-1245077728000\"",
+        "last-modified": "Mon, 15 Jun 2009 14:55:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201184029/images/fb_07.jpg"
+  },
+  "https://web.archive.org/web/20110201184039id_/http://eurodinsports.com/images/fb_20.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1102",
+        "date": "Tue, 01 Feb 2011 18:40:39 GMT",
+        "etag": "W/\"1102-1245078599000\"",
+        "last-modified": "Mon, 15 Jun 2009 15:09:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201184039/images/fb_20.jpg"
+  },
+  "https://web.archive.org/web/20110201184042id_/http://eurodinsports.com/images/fb_09.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "365",
+        "date": "Tue, 01 Feb 2011 18:40:44 GMT",
+        "etag": "W/\"365-1245077738000\"",
+        "last-modified": "Mon, 15 Jun 2009 14:55:38 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201184042/images/fb_09.jpg"
+  },
+  "https://web.archive.org/web/20110201184055id_/http://eurodinsports.com/images/nav.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1390",
+        "date": "Tue, 01 Feb 2011 18:40:55 GMT",
+        "etag": "W/\"1390-1245078644000\"",
+        "last-modified": "Mon, 15 Jun 2009 15:10:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201184055/images/nav.jpg"
+  },
+  "https://web.archive.org/web/20110201184058id_/http://eurodinsports.com/images/links.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1334",
+        "date": "Tue, 01 Feb 2011 18:40:59 GMT",
+        "etag": "W/\"1334-1245078633000\"",
+        "last-modified": "Mon, 15 Jun 2009 15:10:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201184058/images/links.jpg"
+  },
+  "https://web.archive.org/web/20110201184108id_/http://eurodinsports.com/images/fb_14.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1100",
+        "date": "Tue, 01 Feb 2011 18:41:08 GMT",
+        "etag": "W/\"1100-1245077750000\"",
+        "last-modified": "Mon, 15 Jun 2009 14:55:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "eurodinsports.com/20110201184108/images/fb_14.jpg"
+  },
+  "https://web.archive.org/web/20130620003835id_/http://eurodinsports.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Thu, 20 Jun 2013 00:38:35 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "eurodinsports.com/20130620003835/robots.txt"
+  },
+  "https://web.archive.org/web/20130703045045id_/http://eurodinsports.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Wed, 03 Jul 2013 04:50:45 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "eurodinsports.com/20130703045045/robots.txt"
+  },
+  "https://web.archive.org/web/20130707152940id_/http://eurodinsports.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sun, 07 Jul 2013 15:29:40 GMT",
+        "last-modified": "Fri, 15 Feb 2013 13:51:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "eurodinsports.com/20130707152940/robots.txt"
+  },
+  "https://web.archive.org/web/20130710184504id_/http://eurodinsports.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Wed, 10 Jul 2013 18:45:04 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "eurodinsports.com/20130710184504/robots.txt"
+  },
+  "https://web.archive.org/web/20130713051049id_/http://eurodinsports.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sat, 13 Jul 2013 05:10:49 GMT",
+        "last-modified": "Thu, 14 Jun 2012 07:53:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "eurodinsports.com/20130713051049/robots.txt"
+  },
+  "https://web.archive.org/web/20130715095951id_/http://eurodinsports.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Mon, 15 Jul 2013 09:59:51 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "eurodinsports.com/20130715095951/robots.txt"
+  },
+  "https://web.archive.org/web/20130726124605id_/http://eurodinsports.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Fri, 26 Jul 2013 12:46:05 GMT",
+        "expires": "Fri, 26 Jul 2013 18:46:05 GMT",
+        "last-modified": "Thu, 21 Mar 2013 19:16:02 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "eurodinsports.com/20130726124605/robots.txt"
+  },
+  "https://web.archive.org/web/20130826164142id_/http://eurodinsports.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Mon, 26 Aug 2013 16:41:42 GMT",
+        "expires": "Mon, 26 Aug 2013 22:41:42 GMT",
+        "last-modified": "Wed, 13 Feb 2013 20:00:54 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "eurodinsports.com/20130826164142/robots.txt"
+  }
+}

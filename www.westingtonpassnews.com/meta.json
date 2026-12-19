@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20120531041051id_/http://www.westingtonpassnews.com/robots.txt": {
+    "path": "www.westingtonpassnews.com/20120531041051/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "300",
+        "date": "Thu, 31 May 2012 04:10:51 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121004164822id_/http://www.westingtonpassnews.com/robots.txt": {
+    "path": "www.westingtonpassnews.com/20121004164822/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "300",
+        "date": "Thu, 04 Oct 2012 16:48:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

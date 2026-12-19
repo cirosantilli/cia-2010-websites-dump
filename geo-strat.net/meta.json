@@ -1,0 +1,53 @@
+{
+  "https://web.archive.org/web/20101229084824id_/http://geo-strat.net/robots.txt": {
+    "path": "geo-strat.net/20101229084824/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Wed, 29 Dec 2010 08:48:25 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229084831id_/http://geo-strat.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "168",
+        "date": "Wed, 29 Dec 2010 08:48:32 GMT",
+        "etag": "W/\"168-1252451403000\"",
+        "last-modified": "Tue, 08 Sep 2009 23:10:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "geo-strat.net/20101229084831/index.html"
+  },
+  "https://web.archive.org/web/20101229084838id_/http://geo-strat.net/favicon.ico": {
+    "path": "geo-strat.net/20101229084838/favicon.ico",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Wed, 29 Dec 2010 08:48:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110925115246id_/http://geo-strat.net/robots.txt": {
+    "path": "geo-strat.net/20110925115246/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 25 Sep 2011 11:52:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  }
+}

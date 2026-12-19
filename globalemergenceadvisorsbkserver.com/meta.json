@@ -1,0 +1,52 @@
+{
+  "https://web.archive.org/web/20110129010611id_/http://globalemergenceadvisorsbkserver.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "169",
+        "date": "Sat, 29 Jan 2011 01:06:12 GMT",
+        "etag": "W/\"169-1252087458000\"",
+        "last-modified": "Fri, 04 Sep 2009 18:04:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "globalemergenceadvisorsbkserver.com/20110129010611/index.html"
+  },
+  "https://web.archive.org/web/20110129010616id_/http://globalemergenceadvisorsbkserver.com/favicon.ico": {
+    "path": "globalemergenceadvisorsbkserver.com/20110129010616/favicon.ico",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Sat, 29 Jan 2011 01:06:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110405144247id_/http://globalemergenceadvisorsbkserver.com/robots.txt": {
+    "path": "globalemergenceadvisorsbkserver.com/20110405144247/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 05 Apr 2011 14:42:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110411122603id_/http://globalemergenceadvisorsbkserver.com/robots.txt": {
+    "path": "globalemergenceadvisorsbkserver.com/20110411122603/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 11 Apr 2011 12:26:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  }
+}

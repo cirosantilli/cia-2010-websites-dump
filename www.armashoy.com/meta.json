@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20111011043302id_/http://www.armashoy.com/robots.txt": {
+    "path": "www.armashoy.com/20111011043302/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 11 Oct 2011 04:33:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120225202917id_/http://www.armashoy.com/robots.txt": {
+    "path": "www.armashoy.com/20120225202917/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 25 Feb 2012 20:29:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

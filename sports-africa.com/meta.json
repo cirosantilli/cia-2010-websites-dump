@@ -1,0 +1,522 @@
+{
+  "https://web.archive.org/web/20110210112158id_/http://sports-africa.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8356",
+        "date": "Thu, 10 Feb 2011 11:21:59 GMT",
+        "last-modified": "Mon, 25 Feb 2008 15:46:21 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112158/index.html"
+  },
+  "https://web.archive.org/web/20110210112219id_/http://sports-africa.com/images/pga.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7100",
+        "date": "Thu, 10 Feb 2011 11:22:20 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:28:13 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112219/images/pga.jpg"
+  },
+  "https://web.archive.org/web/20110210112224id_/http://sports-africa.com/images/sasgam.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7470",
+        "date": "Thu, 10 Feb 2011 11:22:24 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:29:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112224/images/sasgam.jpg"
+  },
+  "https://web.archive.org/web/20110210112244id_/http://sports-africa.com/baseball.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "65009",
+        "date": "Thu, 10 Feb 2011 11:22:45 GMT",
+        "last-modified": "Wed, 19 Mar 2008 20:19:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112244/baseball.js"
+  },
+  "https://web.archive.org/web/20110210112305id_/http://sports-africa.com/favicon.ico": {
+    "path": "sports-africa.com/20110210112305/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "328",
+        "date": "Thu, 10 Feb 2011 11:23:06 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110210112320id_/http://sports-africa.com/news.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5725",
+        "date": "Thu, 10 Feb 2011 11:23:21 GMT",
+        "last-modified": "Mon, 25 Feb 2008 15:46:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112320/news.css"
+  },
+  "https://web.archive.org/web/20110210112328id_/http://sports-africa.com/home.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2057",
+        "date": "Thu, 10 Feb 2011 11:23:29 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:31:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112328/home.html"
+  },
+  "https://web.archive.org/web/20110210112349id_/http://sports-africa.com/Scripts/AC_RunActiveContent.js": {
+    "path": "sports-africa.com/20110210112349/Scripts/AC_RunActiveContent.js",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "347",
+        "date": "Thu, 10 Feb 2011 11:23:49 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110210112409id_/http://sports-africa.com/images/banner_19.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1611",
+        "date": "Thu, 10 Feb 2011 11:24:08 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:32 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112409/images/banner_19.jpg"
+  },
+  "https://web.archive.org/web/20110210112419id_/http://sports-africa.com/images/banner_11.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "552",
+        "date": "Thu, 10 Feb 2011 11:24:18 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112419/images/banner_11.jpg"
+  },
+  "https://web.archive.org/web/20110210112431id_/http://sports-africa.com/images/banner_08.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1527",
+        "date": "Thu, 10 Feb 2011 11:24:31 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:19 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112431/images/banner_08.jpg"
+  },
+  "https://web.archive.org/web/20110210112514id_/http://sports-africa.com/images/banner_14.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1804",
+        "date": "Thu, 10 Feb 2011 11:25:13 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112514/images/banner_14.jpg"
+  },
+  "https://web.archive.org/web/20110210112522id_/http://sports-africa.com/images/banner_23.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1569",
+        "date": "Thu, 10 Feb 2011 11:25:22 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112522/images/banner_23.jpg"
+  },
+  "https://web.archive.org/web/20110210112534id_/http://sports-africa.com/images/lt_blu.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "62",
+        "date": "Thu, 10 Feb 2011 11:25:33 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:28:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112534/images/lt_blu.gif"
+  },
+  "https://web.archive.org/web/20110210112538id_/http://sports-africa.com/images/banner_04.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2240",
+        "date": "Thu, 10 Feb 2011 11:25:37 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:15 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112538/images/banner_04.jpg"
+  },
+  "https://web.archive.org/web/20110210112601id_/http://sports-africa.com/images/banner_17.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1643",
+        "date": "Thu, 10 Feb 2011 11:26:01 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:29 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112601/images/banner_17.jpg"
+  },
+  "https://web.archive.org/web/20110210112608id_/http://sports-africa.com/images/banner_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "983",
+        "date": "Thu, 10 Feb 2011 11:26:07 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112608/images/banner_01.jpg"
+  },
+  "https://web.archive.org/web/20110210112616id_/http://sports-africa.com/images/banner_20.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1916",
+        "date": "Thu, 10 Feb 2011 11:26:15 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:32 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112616/images/banner_20.jpg"
+  },
+  "https://web.archive.org/web/20110210112621id_/http://sports-africa.com/images/banner_13.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1112",
+        "date": "Thu, 10 Feb 2011 11:26:20 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112621/images/banner_13.jpg"
+  },
+  "https://web.archive.org/web/20110210112624id_/http://sports-africa.com/images/banner_22.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2370",
+        "date": "Thu, 10 Feb 2011 11:26:24 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112624/images/banner_22.jpg"
+  },
+  "https://web.archive.org/web/20110210112628id_/http://sports-africa.com/images/banner_10.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1393",
+        "date": "Thu, 10 Feb 2011 11:26:27 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:21 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112628/images/banner_10.jpg"
+  },
+  "https://web.archive.org/web/20110210112632id_/http://sports-africa.com/images/banner_06.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1697",
+        "date": "Thu, 10 Feb 2011 11:26:32 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:17 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112632/images/banner_06.jpg"
+  },
+  "https://web.archive.org/web/20110210112636id_/http://sports-africa.com/images/banner_24.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "446",
+        "date": "Thu, 10 Feb 2011 11:26:36 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:37 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112636/images/banner_24.jpg"
+  },
+  "https://web.archive.org/web/20110210112641id_/http://sports-africa.com/images/bkgd_grn.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "61",
+        "date": "Thu, 10 Feb 2011 11:26:41 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:39 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112641/images/bkgd_grn.gif"
+  },
+  "https://web.archive.org/web/20110210112646id_/http://sports-africa.com/images/banner_07.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1314",
+        "date": "Thu, 10 Feb 2011 11:26:45 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:18 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112646/images/banner_07.jpg"
+  },
+  "https://web.archive.org/web/20110210112649id_/http://sports-africa.com/images/banner_02.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2249",
+        "date": "Thu, 10 Feb 2011 11:26:49 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:14 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112649/images/banner_02.jpg"
+  },
+  "https://web.archive.org/web/20110210112653id_/http://sports-africa.com/images/banner_15.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2079",
+        "date": "Thu, 10 Feb 2011 11:26:53 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:27 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112653/images/banner_15.jpg"
+  },
+  "https://web.archive.org/web/20110210112657id_/http://sports-africa.com/images/banner_21.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1597",
+        "date": "Thu, 10 Feb 2011 11:26:56 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112657/images/banner_21.jpg"
+  },
+  "https://web.archive.org/web/20110210112707id_/http://sports-africa.com/images/bkgd_gold.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "61",
+        "date": "Thu, 10 Feb 2011 11:27:07 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:39 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112707/images/bkgd_gold.gif"
+  },
+  "https://web.archive.org/web/20110210112712id_/http://sports-africa.com/images/banner_16.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1646",
+        "date": "Thu, 10 Feb 2011 11:27:11 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112712/images/banner_16.jpg"
+  },
+  "https://web.archive.org/web/20110210112717id_/http://sports-africa.com/images/banner_25.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "377",
+        "date": "Thu, 10 Feb 2011 11:27:16 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:37 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112717/images/banner_25.jpg"
+  },
+  "https://web.archive.org/web/20110210112721id_/http://sports-africa.com/images/banner_18.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2147",
+        "date": "Thu, 10 Feb 2011 11:27:20 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:30 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112721/images/banner_18.jpg"
+  },
+  "https://web.archive.org/web/20110210112729id_/http://sports-africa.com/images/banner_05.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1523",
+        "date": "Thu, 10 Feb 2011 11:27:28 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112729/images/banner_05.jpg"
+  },
+  "https://web.archive.org/web/20110210112734id_/http://sports-africa.com/images/banner_03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2918",
+        "date": "Thu, 10 Feb 2011 11:27:33 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112734/images/banner_03.jpg"
+  },
+  "https://web.archive.org/web/20110210112737id_/http://sports-africa.com/images/banner_12.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "525",
+        "date": "Thu, 10 Feb 2011 11:27:37 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:23 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112737/images/banner_12.jpg"
+  },
+  "https://web.archive.org/web/20110210112748id_/http://sports-africa.com/images/banner_09.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2187",
+        "date": "Thu, 10 Feb 2011 11:27:47 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112748/images/banner_09.jpg"
+  },
+  "https://web.archive.org/web/20110210112752id_/http://sports-africa.com/images/r4shox.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3647",
+        "date": "Thu, 10 Feb 2011 11:27:52 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:28:15 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112752/images/r4shox.jpg"
+  },
+  "https://web.archive.org/web/20110210112758id_/http://sports-africa.com/pages.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1043",
+        "date": "Thu, 10 Feb 2011 11:27:58 GMT",
+        "last-modified": "Mon, 25 Feb 2008 15:04:40 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112758/pages.css"
+  },
+  "https://web.archive.org/web/20110210112809id_/http://sports-africa.com/images/easports_logo.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2957",
+        "date": "Thu, 10 Feb 2011 11:28:09 GMT",
+        "last-modified": "Tue, 19 Feb 2008 19:27:55 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sports-africa.com/20110210112809/images/easports_logo.jpg"
+  },
+  "https://web.archive.org/web/20110307081125id_/http://sports-africa.com/Scripts/AC_RunActiveContent.js": {
+    "path": "sports-africa.com/20110307081125/Scripts/AC_RunActiveContent.js",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "347",
+        "date": "Mon, 07 Mar 2011 08:11:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

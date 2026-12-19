@@ -1,0 +1,19 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=greek-news.info&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20130714231117id_/http://greek-news.info/": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "date": "Sun, 14 Jul 2013 23:11:17 GMT",
+        "server": "nginx/1.1.19",
+        "set-cookie": "PHPSESSID=v131drjg6lb6at1jid192i00h1; path=/; domain=.archive.org",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/5.3.10-1ubuntu3.2"
+      }
+    },
+    "path": "greek-news.info/20130714231117/index.html",
+    "status": "petabox"
+  }
+}

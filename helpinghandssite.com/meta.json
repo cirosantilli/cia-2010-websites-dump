@@ -1,0 +1,173 @@
+{
+  "https://web.archive.org/web/20070625164350id_/http://helpinghandssite.com/robots.txt": {
+    "path": "helpinghandssite.com/20070625164350/robots.txt"
+  },
+  "https://web.archive.org/web/20070625164352id_/http://helpinghandssite.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Mon, 25 Jun 2007 16:43:52 GMT",
+        "client-peer": "68.178.232.99:80",
+        "client-response-num": "1",
+        "content-length": "69",
+        "date": "Mon, 25 Jun 2007 16:43:51 GMT",
+        "etag": "\"05714e2a19cc71:2af\"",
+        "last-modified": "Tue, 22 May 2007 18:49:10 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "helpinghandssite.com/20070625164352/robots.txt"
+  },
+  "https://web.archive.org/web/20070626134344id_/http://helpinghandssite.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Tue, 26 Jun 2007 13:43:44 GMT",
+        "client-peer": "68.178.232.99:80",
+        "client-response-num": "1",
+        "content-length": "69",
+        "date": "Tue, 26 Jun 2007 13:43:44 GMT",
+        "etag": "\"05714e2a19cc71:314\"",
+        "last-modified": "Tue, 22 May 2007 18:49:10 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "helpinghandssite.com/20070626134344/robots.txt"
+  },
+  "https://web.archive.org/web/20070707043859id_/http://helpinghandssite.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070626134344id_/http://helpinghandssite.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070716041828id_/http://helpinghandssite.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070626134344id_/http://helpinghandssite.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070723074800id_/http://helpinghandssite.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070813042548id_/http://helpinghandssite.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070805174949id_/http://helpinghandssite.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070813042548id_/http://helpinghandssite.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070809154931id_/http://helpinghandssite.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070813042548id_/http://helpinghandssite.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070813042548id_/http://helpinghandssite.com/robots.txt": {
+    "http": {
+      "headers": {
+        "client-date": "Mon, 13 Aug 2007 04:25:48 GMT",
+        "client-peer": "66.116.125.150:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-length": "27",
+        "date": "Mon, 13 Aug 2007 04:25:48 GMT",
+        "server": "Apache/2.0.45 (Unix) mod_jk2/2.0.3-dev"
+      }
+    },
+    "path": "helpinghandssite.com/20070813042548/robots.txt"
+  },
+  "https://web.archive.org/web/20070819131809id_/http://helpinghandssite.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070813042548id_/http://helpinghandssite.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110208042144id_/http://helpinghandssite.com/": {
+    "path": "helpinghandssite.com/20110208042144/index.html"
+  },
+  "https://web.archive.org/web/20110208042148id_/http://helpinghandssite.com/intrel.css": {
+    "path": "helpinghandssite.com/20110208042148/intrel.css"
+  },
+  "https://web.archive.org/web/20110208042152id_/http://helpinghandssite.com/basiccalendar.js": {
+    "path": "helpinghandssite.com/20110208042152/basiccalendar.js"
+  },
+  "https://web.archive.org/web/20110208042200id_/http://helpinghandssite.com/globalization.jar": {
+    "path": "helpinghandssite.com/20110208042200/globalization.jar"
+  },
+  "https://web.archive.org/web/20110208042207id_/http://helpinghandssite.com/home.html": {
+    "path": "helpinghandssite.com/20110208042207/home.html"
+  },
+  "https://web.archive.org/web/20110208042211id_/http://helpinghandssite.com/favicon.ico": {
+    "path": "helpinghandssite.com/20110208042211/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Tue, 08 Feb 2011 04:22:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208042215id_/http://helpinghandssite.com/images/adbygoogle.gif": {
+    "path": "helpinghandssite.com/20110208042215/images/adbygoogle.gif"
+  },
+  "https://web.archive.org/web/20110208042219id_/http://helpinghandssite.com/images/msnlogo2.jpg": {
+    "path": "helpinghandssite.com/20110208042219/images/msnlogo2.jpg"
+  },
+  "https://web.archive.org/web/20110208042223id_/http://helpinghandssite.com/internationalaffairs.academicpolicy.economics.internationalaffairsApplet.class": {
+    "path": "helpinghandssite.com/20110208042223/internationalaffairs.academicpolicy.economics.internationalaffairsApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1189",
+        "date": "Tue, 08 Feb 2011 04:22:23 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208042226id_/http://helpinghandssite.com/images/banner_05.jpg": {
+    "path": "helpinghandssite.com/20110208042226/images/banner_05.jpg"
+  },
+  "https://web.archive.org/web/20110208042229id_/http://helpinghandssite.com/images/banner_01.jpg": {
+    "path": "helpinghandssite.com/20110208042229/images/banner_01.jpg"
+  },
+  "https://web.archive.org/web/20110208042232id_/http://helpinghandssite.com/images/banner_10.jpg": {
+    "path": "helpinghandssite.com/20110208042232/images/banner_10.jpg"
+  },
+  "https://web.archive.org/web/20110208042236id_/http://helpinghandssite.com/images/banner_07.jpg": {
+    "path": "helpinghandssite.com/20110208042236/images/banner_07.jpg"
+  },
+  "https://web.archive.org/web/20110208042239id_/http://helpinghandssite.com/images/bg.gif": {
+    "path": "helpinghandssite.com/20110208042239/images/bg.gif"
+  },
+  "https://web.archive.org/web/20110208042243id_/http://helpinghandssite.com/images/banner_02.jpg": {
+    "path": "helpinghandssite.com/20110208042243/images/banner_02.jpg"
+  },
+  "https://web.archive.org/web/20110208042246id_/http://helpinghandssite.com/images/banner_04.jpg": {
+    "path": "helpinghandssite.com/20110208042246/images/banner_04.jpg"
+  },
+  "https://web.archive.org/web/20110208042250id_/http://helpinghandssite.com/images/banner_06.jpg": {
+    "path": "helpinghandssite.com/20110208042250/images/banner_06.jpg"
+  },
+  "https://web.archive.org/web/20110208042253id_/http://helpinghandssite.com/images/banner_08.jpg": {
+    "path": "helpinghandssite.com/20110208042253/images/banner_08.jpg"
+  },
+  "https://web.archive.org/web/20110208042258id_/http://helpinghandssite.com/images/banner_09.jpg": {
+    "path": "helpinghandssite.com/20110208042258/images/banner_09.jpg"
+  },
+  "https://web.archive.org/web/20110208042318id_/http://helpinghandssite.com/images/banner_03.jpg": {
+    "path": "helpinghandssite.com/20110208042318/images/banner_03.jpg"
+  },
+  "https://web.archive.org/web/20110208042322id_/http://helpinghandssite.com/pages.css": {
+    "path": "helpinghandssite.com/20110208042322/pages.css"
+  },
+  "https://web.archive.org/web/20110302111222id_/http://helpinghandssite.com/internationalaffairs.academicpolicy.economics.internationalaffairsApplet.class": {
+    "path": "helpinghandssite.com/20110302111222/internationalaffairs.academicpolicy.economics.internationalaffairsApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1189",
+        "date": "Wed, 02 Mar 2011 11:12:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

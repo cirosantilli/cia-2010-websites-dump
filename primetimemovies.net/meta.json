@@ -1,0 +1,67 @@
+{
+  "https://web.archive.org/web/20101229215105id_/http://primetimemovies.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5770",
+        "date": "Wed, 29 Dec 2010 21:51:05 GMT",
+        "etag": "W/\"5770-1283793312000\"",
+        "last-modified": "Mon, 06 Sep 2010 17:15:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "primetimemovies.net/20101229215105/index.html"
+  },
+  "https://web.archive.org/web/20101229215117id_/http://primetimemovies.net/style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3165",
+        "date": "Wed, 29 Dec 2010 21:51:18 GMT",
+        "etag": "W/\"3165-1248220252000\"",
+        "last-modified": "Tue, 21 Jul 2009 23:50:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "primetimemovies.net/20101229215117/style.css"
+  },
+  "https://web.archive.org/web/20101229215124id_/http://primetimemovies.net/images/title.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6906",
+        "date": "Wed, 29 Dec 2010 21:51:25 GMT",
+        "etag": "W/\"6906-1248222989000\"",
+        "last-modified": "Wed, 22 Jul 2009 00:36:29 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "primetimemovies.net/20101229215124/images/title.jpg"
+  },
+  "https://web.archive.org/web/20101229215142id_/http://primetimemovies.net/images/rightcurtain.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8190",
+        "date": "Wed, 29 Dec 2010 21:51:42 GMT",
+        "etag": "W/\"8190-1248222991000\"",
+        "last-modified": "Wed, 22 Jul 2009 00:36:31 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "primetimemovies.net/20101229215142/images/rightcurtain.jpg"
+  },
+  "https://web.archive.org/web/20101229215150id_/http://primetimemovies.net/images/audience_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6658",
+        "date": "Wed, 29 Dec 2010 21:51:50 GMT",
+        "etag": "W/\"6658-1248222993000\"",
+        "last-modified": "Wed, 22 Jul 2009 00:36:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "primetimemovies.net/20101229215150/images/audience_02.jpg"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "https://web.archive.org/web/20120504172853id_/https://snare.sport-hunter.com/robots.txt": {
+    "path": "snare.sport-hunter.com/20120504172853/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "297",
+        "date": "Fri, 04 May 2012 17:28:55 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120504172909id_/https://snare.sport-hunter.com/cgi-bin/hunter.cgi": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache, must-revalidate",
+        "connection": "close",
+        "date": "Fri, 04 May 2012 17:29:10 GMT",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "pragma": "nocache",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "snare.sport-hunter.com/20120504172909/cgi-bin/hunter.cgi"
+  },
+  "https://web.archive.org/web/20120505082300id_/https://snare.sport-hunter.com/cgi-bin/hunter.cgi": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache, must-revalidate",
+        "connection": "close",
+        "content-length": "2999",
+        "date": "Sat, 05 May 2012 08:23:00 GMT",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "pragma": "nocache",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "snare.sport-hunter.com/20120505082300/cgi-bin/hunter.cgi"
+  },
+  "https://web.archive.org/web/20120518072521id_/https://snare.sport-hunter.com/robots.txt": {
+    "path": "snare.sport-hunter.com/20120518072521/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "297",
+        "date": "Fri, 18 May 2012 07:25:23 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120518072531id_/https://snare.sport-hunter.com/favicon.ico": {
+    "path": "snare.sport-hunter.com/20120518072531/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "298",
+        "date": "Fri, 18 May 2012 07:25:31 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120518072655id_/https://snare.sport-hunter.com/images/banner.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "28761",
+        "date": "Fri, 18 May 2012 07:26:55 GMT",
+        "etag": "\"701b-7059-244bd200\"",
+        "last-modified": "Tue, 20 Apr 2010 15:58:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "snare.sport-hunter.com/20120518072655/images/banner.jpg"
+  },
+  "https://web.archive.org/web/20120518073351id_/https://snare.sport-hunter.com/hunting.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5665",
+        "date": "Fri, 18 May 2012 07:33:51 GMT",
+        "etag": "\"7018-1621-87651f00\"",
+        "last-modified": "Fri, 23 Apr 2010 02:53:16 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "snare.sport-hunter.com/20120518073351/hunting.css"
+  },
+  "https://web.archive.org/web/20120518074830id_/https://snare.sport-hunter.com/images/home_btn.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "275",
+        "date": "Fri, 18 May 2012 07:48:30 GMT",
+        "etag": "\"7028-113-64777880\"",
+        "last-modified": "Fri, 23 Apr 2010 02:43:30 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "snare.sport-hunter.com/20120518074830/images/home_btn.gif"
+  },
+  "https://web.archive.org/web/20120518075022id_/https://snare.sport-hunter.com/images/button_end.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "242",
+        "date": "Fri, 18 May 2012 07:50:22 GMT",
+        "etag": "\"701e-f2-18a2dd80\"",
+        "last-modified": "Wed, 07 Jul 2010 18:11:18 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "snare.sport-hunter.com/20120518075022/images/button_end.gif"
+  },
+  "https://web.archive.org/web/20120518080646id_/https://snare.sport-hunter.com/images/button_bar2.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "533",
+        "date": "Fri, 18 May 2012 08:06:47 GMT",
+        "etag": "\"701d-215-6a3f92c0\"",
+        "last-modified": "Fri, 23 Apr 2010 02:45:07 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "snare.sport-hunter.com/20120518080646/images/button_bar2.gif"
+  }
+}

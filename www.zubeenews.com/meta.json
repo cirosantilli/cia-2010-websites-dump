@@ -1,0 +1,81 @@
+{
+  "https://web.archive.org/web/20100803161424id_/http://www.zubeenews.com/health.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "14523",
+        "date": "Tue, 03 Aug 2010 16:14:24 GMT",
+        "etag": "W/\"14523-1257519901000\"",
+        "last-modified": "Fri, 06 Nov 2009 15:05:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.zubeenews.com/20100803161424/health.htm"
+  },
+  "https://web.archive.org/web/20100804232015id_/http://www.zubeenews.com/zubeenews/Zubee": {
+    "path": "www.zubeenews.com/20100804232015/zubeenews/Zubee/index.html",
+    "http": {
+      "status": 400,
+      "headers": {
+        "connection": "close",
+        "content-length": "971",
+        "date": "Wed, 04 Aug 2010 23:20:15 GMT",
+        "server": "Apache-Coyote/1.1",
+        "set-cookie": "JSESSIONID=5A87228373F9053A9772B2154D283220; Path=/zubeenews"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20100805042707id_/http://www.zubeenews.com/business.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7938",
+        "date": "Thu, 05 Aug 2010 04:27:07 GMT",
+        "etag": "W/\"7938-1246896892000\"",
+        "last-modified": "Mon, 06 Jul 2009 16:14:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.zubeenews.com/20100805042707/business.htm"
+  },
+  "https://web.archive.org/web/20100805042748id_/http://www.zubeenews.com/index.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12712",
+        "date": "Thu, 05 Aug 2010 04:27:47 GMT",
+        "etag": "W/\"12712-1269385397000\"",
+        "last-modified": "Tue, 23 Mar 2010 23:03:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.zubeenews.com/20100805042748/index.htm"
+  },
+  "https://web.archive.org/web/20100805042903id_/http://www.zubeenews.com/sports.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8124",
+        "date": "Thu, 05 Aug 2010 04:29:02 GMT",
+        "etag": "W/\"8124-1257521058000\"",
+        "last-modified": "Fri, 06 Nov 2009 15:24:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.zubeenews.com/20100805042903/sports.htm"
+  },
+  "https://web.archive.org/web/20100805042929id_/http://www.zubeenews.com/tech.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8152",
+        "date": "Thu, 05 Aug 2010 04:29:29 GMT",
+        "etag": "W/\"8152-1257518819000\"",
+        "last-modified": "Fri, 06 Nov 2009 14:46:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.zubeenews.com/20100805042929/tech.htm"
+  }
+}

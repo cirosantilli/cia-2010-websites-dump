@@ -1,0 +1,76 @@
+{
+  "https://web.archive.org/web/20110927144818id_/http://www.worlddispatch.net/robots.txt": {
+    "path": "www.worlddispatch.net/20110927144818/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 27 Sep 2011 14:48:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111018222716id_/http://www.worlddispatch.net/robots.txt": {
+    "path": "www.worlddispatch.net/20111018222716/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 18 Oct 2011 22:27:16 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120205213103id_/http://www.worlddispatch.net/robots.txt": {
+    "path": "www.worlddispatch.net/20120205213103/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 05 Feb 2012 21:31:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120601075543id_/http://www.worlddispatch.net/robots.txt": {
+    "path": "www.worlddispatch.net/20120601075543/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 01 Jun 2012 07:55:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121128120604id_/http://www.worlddispatch.net/robots.txt": {
+    "path": "www.worlddispatch.net/20121128120604/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 28 Nov 2012 12:05:40 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130625064649id_/http://www.worlddispatch.net/robots.txt": {
+    "path": "www.worlddispatch.net/20130625064649/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 25 Jun 2013 06:46:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

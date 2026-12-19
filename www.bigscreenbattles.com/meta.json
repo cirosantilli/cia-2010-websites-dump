@@ -1,0 +1,39 @@
+{
+  "https://web.archive.org/web/20111013115944id_/http://www.bigscreenbattles.com/robots.txt": {
+    "path": "www.bigscreenbattles.com/20111013115944/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 13 Oct 2011 11:59:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120301175414id_/http://www.bigscreenbattles.com/robots.txt": {
+    "path": "www.bigscreenbattles.com/20120301175414/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 01 Mar 2012 17:54:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121228091750id_/http://www.bigscreenbattles.com/robots.txt": {
+    "path": "www.bigscreenbattles.com/20121228091750/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 28 Dec 2012 09:17:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

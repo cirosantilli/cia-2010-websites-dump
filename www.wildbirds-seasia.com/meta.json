@@ -1,0 +1,27 @@
+{
+  "https://web.archive.org/web/20110921091438id_/http://www.wildbirds-seasia.com/robots.txt": {
+    "path": "www.wildbirds-seasia.com/20110921091438/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Wed, 21 Sep 2011 09:14:37 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120107040413id_/http://www.wildbirds-seasia.com/robots.txt": {
+    "path": "www.wildbirds-seasia.com/20120107040413/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Sat, 07 Jan 2012 04:04:19 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

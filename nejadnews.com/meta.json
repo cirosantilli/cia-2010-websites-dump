@@ -1,0 +1,102 @@
+{
+  "https://web.archive.org/web/20110207210023id_/http://nejadnews.com/": {
+    "path": "nejadnews.com/20110207210023/index.html"
+  },
+  "https://web.archive.org/web/20110207210033id_/http://nejadnews.com/images/ad305.gif": {
+    "path": "nejadnews.com/20110207210033/images/ad305.gif"
+  },
+  "https://web.archive.org/web/20110207210043id_/http://nejadnews.com/a.a.class": {
+    "path": "nejadnews.com/20110207210043/a.a.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "286",
+        "date": "Mon, 07 Feb 2011 21:00:50 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207210055id_/http://nejadnews.com/news_index1.html": {
+    "path": "nejadnews.com/20110207210055/news_index1.html"
+  },
+  "https://web.archive.org/web/20110207210107id_/http://nejadnews.com/bwmeasure.jar": {
+    "path": "nejadnews.com/20110207210107/bwmeasure.jar"
+  },
+  "https://web.archive.org/web/20110207210112id_/http://nejadnews.com/images/ad304.jpg": {
+    "path": "nejadnews.com/20110207210112/images/ad304.jpg"
+  },
+  "https://web.archive.org/web/20110207210122id_/http://nejadnews.com/favicon.ico": {
+    "path": "nejadnews.com/20110207210122/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "288",
+        "date": "Mon, 07 Feb 2011 21:01:29 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207210126id_/http://nejadnews.com/images/ad303.gif": {
+    "path": "nejadnews.com/20110207210126/images/ad303.gif"
+  },
+  "https://web.archive.org/web/20110207210129id_/http://nejadnews.com/style.css": {
+    "path": "nejadnews.com/20110207210129/style.css"
+  },
+  "https://web.archive.org/web/20110207210137id_/http://nejadnews.com/news_index2.html": {
+    "path": "nejadnews.com/20110207210137/news_index2.html"
+  },
+  "https://web.archive.org/web/20110207210141id_/http://nejadnews.com/style_rss.css": {
+    "path": "nejadnews.com/20110207210141/style_rss.css"
+  },
+  "https://web.archive.org/web/20110207210145id_/http://nejadnews.com/images/columnpurple.jpg": {
+    "path": "nejadnews.com/20110207210145/images/columnpurple.jpg"
+  },
+  "https://web.archive.org/web/20110207210228id_/http://nejadnews.com/images/topnav.jpg": {
+    "path": "nejadnews.com/20110207210228/images/topnav.jpg"
+  },
+  "https://web.archive.org/web/20110207210238id_/http://nejadnews.com/images/footer.jpg": {
+    "path": "nejadnews.com/20110207210238/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20110207210242id_/http://nejadnews.com/images/columnblue.jpg": {
+    "path": "nejadnews.com/20110207210242/images/columnblue.jpg"
+  },
+  "https://web.archive.org/web/20110207210246id_/http://nejadnews.com/images/scroller.jpg": {
+    "path": "nejadnews.com/20110207210246/images/scroller.jpg"
+  },
+  "https://web.archive.org/web/20110207210256id_/http://nejadnews.com/images/header.jpg": {
+    "path": "nejadnews.com/20110207210256/images/header.jpg"
+  },
+  "https://web.archive.org/web/20110207210335id_/http://nejadnews.com/images/nav.gif": {
+    "path": "nejadnews.com/20110207210335/images/nav.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "291",
+        "date": "Mon, 07 Feb 2011 21:03:43 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207210339id_/http://nejadnews.com/images/globe.jpg": {
+    "path": "nejadnews.com/20110207210339/images/globe.jpg"
+  },
+  "https://web.archive.org/web/20120511083333id_/http://nejadnews.com/robots.txt": {
+    "path": "nejadnews.com/20120511083333/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "287",
+        "date": "Fri, 11 May 2012 08:29:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

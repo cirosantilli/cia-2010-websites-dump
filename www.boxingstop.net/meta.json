@@ -1,0 +1,50 @@
+{
+  "https://web.archive.org/web/20110911151310id_/http://www.boxingstop.net/robots.txt": {
+    "path": "www.boxingstop.net/20110911151310/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 11 Sep 2011 15:13:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110924132906id_/http://www.boxingstop.net/robots.txt": {
+    "path": "www.boxingstop.net/20110924132906/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 24 Sep 2011 13:29:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120121075213id_/http://www.boxingstop.net/robots.txt": {
+    "path": "www.boxingstop.net/20120121075213/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 21 Jan 2012 07:52:13 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120514112943id_/http://www.boxingstop.net/robots.txt": {
+    "path": "www.boxingstop.net/20120514112943/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 14 May 2012 11:29:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

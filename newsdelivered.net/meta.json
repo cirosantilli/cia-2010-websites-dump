@@ -1,0 +1,882 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=newsdelivered.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20130518235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20101226034628id_/http://newsdelivered.net/robots.txt": {
+    "path": "newsdelivered.net/20101226034628/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "date": "Sun, 26 Dec 2010 03:46:28 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101226034643id_/http://newsdelivered.net/": {
+    "path": "newsdelivered.net/20101226034643/index.html"
+  },
+  "https://web.archive.org/web/20101226034652id_/http://newsdelivered.net/images/msn.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1535",
+        "date": "Sun, 26 Dec 2010 03:46:52 GMT",
+        "etag": "\"2e840bd-5ff-43d290b840ec0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:23 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034652/images/msn.gif"
+  },
+  "https://web.archive.org/web/20101226034655id_/http://newsdelivered.net/images/world_news.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1019",
+        "date": "Sun, 26 Dec 2010 03:46:56 GMT",
+        "etag": "\"2e840d3-3fb-43d29126e13c0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:35:19 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034655/images/world_news.gif"
+  },
+  "https://web.archive.org/web/20101226034704id_/http://newsdelivered.net/images/skynews_logo.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3853",
+        "date": "Sun, 26 Dec 2010 03:47:04 GMT",
+        "etag": "\"2e840c4-f0d-43d290d3e9000\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034704/images/skynews_logo.gif"
+  },
+  "https://web.archive.org/web/20101226034720id_/http://newsdelivered.net/tours.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "102819",
+        "date": "Sun, 26 Dec 2010 03:47:20 GMT",
+        "etag": "\"2e8409e-191a3-43d40ba619040\"",
+        "last-modified": "Wed, 24 Oct 2007 17:48:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034720/tours.jar"
+  },
+  "https://web.archive.org/web/20101226034734id_/http://newsdelivered.net/images/title_sports.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "472",
+        "date": "Sun, 26 Dec 2010 03:47:34 GMT",
+        "etag": "\"2e840cf-1d8-43d2911d57d40\"",
+        "last-modified": "Tue, 23 Oct 2007 13:35:09 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034734/images/title_sports.gif"
+  },
+  "https://web.archive.org/web/20101226034743id_/http://newsdelivered.net/images/title_world.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "439",
+        "date": "Sun, 26 Dec 2010 03:47:44 GMT",
+        "etag": "\"2e840d1-1b7-43d2912128640\"",
+        "last-modified": "Tue, 23 Oct 2007 13:35:13 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034743/images/title_world.gif"
+  },
+  "https://web.archive.org/web/20101226034753id_/http://newsdelivered.net/images/reuterslogo.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1574",
+        "date": "Sun, 26 Dec 2010 03:47:53 GMT",
+        "etag": "\"2e840c3-626-43d290cf244c0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034753/images/reuterslogo.gif"
+  },
+  "https://web.archive.org/web/20101226034757id_/http://newsdelivered.net/images/hd2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10145",
+        "date": "Sun, 26 Dec 2010 03:47:57 GMT",
+        "etag": "\"2e840b5-27a1-43d2906ce9d00\"",
+        "last-modified": "Tue, 23 Oct 2007 13:32:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034757/images/hd2.jpg"
+  },
+  "https://web.archive.org/web/20101226034800id_/http://newsdelivered.net/favicon.ico": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "539",
+        "date": "Sun, 26 Dec 2010 03:48:00 GMT",
+        "etag": "\"2e84095-21b-43cbf3c4de2c0\"",
+        "last-modified": "Thu, 18 Oct 2007 07:19:15 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034800/favicon.ico"
+  },
+  "https://web.archive.org/web/20101226034810id_/http://newsdelivered.net/images/newswires.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "615",
+        "date": "Sun, 26 Dec 2010 03:48:11 GMT",
+        "etag": "\"2e840c1-267-43d290c7832c0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:39 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034810/images/newswires.gif"
+  },
+  "https://web.archive.org/web/20101226034825id_/http://newsdelivered.net/images/title_technology.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "613",
+        "date": "Sun, 26 Dec 2010 03:48:25 GMT",
+        "etag": "\"2e840d0-265-43d2911f401c0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:35:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034825/images/title_technology.gif"
+  },
+  "https://web.archive.org/web/20101226034830id_/http://newsdelivered.net/images/hd3.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14742",
+        "date": "Sun, 26 Dec 2010 03:48:30 GMT",
+        "etag": "\"2e840b6-3996-43d2908891e40\"",
+        "last-modified": "Tue, 23 Oct 2007 13:32:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034830/images/hd3.jpg"
+  },
+  "https://web.archive.org/web/20101226034834id_/http://newsdelivered.net/images/bbcnews.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3451",
+        "date": "Sun, 26 Dec 2010 03:48:34 GMT",
+        "etag": "\"2e840a7-d7b-43d290209e900\"",
+        "last-modified": "Tue, 23 Oct 2007 13:30:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034834/images/bbcnews.gif"
+  },
+  "https://web.archive.org/web/20101226034839id_/http://newsdelivered.net/images/logo.cnn.com.int.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3117",
+        "date": "Sun, 26 Dec 2010 03:48:39 GMT",
+        "etag": "\"2e840bb-c2d-43d290b193f00\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034839/images/logo.cnn.com.int.gif"
+  },
+  "https://web.archive.org/web/20101226034848id_/http://newsdelivered.net/images/aljazeera.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6646",
+        "date": "Sun, 26 Dec 2010 03:48:48 GMT",
+        "etag": "\"2e840a6-19f6-43d2901bd9dc0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:30:39 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034848/images/aljazeera.jpg"
+  },
+  "https://web.archive.org/web/20101226034856id_/http://newsdelivered.net/css/styles.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4222",
+        "date": "Sun, 26 Dec 2010 03:48:57 GMT",
+        "etag": "\"2e840a5-107e-43d2959007bc0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:55:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034856/css/styles.css"
+  },
+  "https://web.archive.org/web/20101226034900id_/http://newsdelivered.net/images/newspapers.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1137",
+        "date": "Sun, 26 Dec 2010 03:49:00 GMT",
+        "etag": "\"2e840c0-471-43d290c59ae40\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:37 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034900/images/newspapers.gif"
+  },
+  "https://web.archive.org/web/20101226034903id_/http://newsdelivered.net/images/news_sources.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "736",
+        "date": "Sun, 26 Dec 2010 03:49:04 GMT",
+        "etag": "\"2e840bf-2e0-43d290ca5f980\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:42 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034903/images/news_sources.gif"
+  },
+  "https://web.archive.org/web/20101226034910id_/http://newsdelivered.net/images/title_business.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "518",
+        "date": "Sun, 26 Dec 2010 03:49:10 GMT",
+        "etag": "\"2e840ce-206-43d2911b6f8c0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:35:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034910/images/title_business.gif"
+  },
+  "https://web.archive.org/web/20101226034927id_/http://newsdelivered.net/readers.Baseline.class": {
+    "path": "newsdelivered.net/20101226034927/readers.Baseline.class",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "date": "Sun, 26 Dec 2010 03:49:27 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101226034932id_/http://newsdelivered.net/images/hd1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5120",
+        "date": "Sun, 26 Dec 2010 03:49:33 GMT",
+        "etag": "\"2e840b4-1400-43d2905da7900\"",
+        "last-modified": "Tue, 23 Oct 2007 13:31:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034932/images/hd1.jpg"
+  },
+  "https://web.archive.org/web/20101226034936id_/http://newsdelivered.net/images/hd4.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "899",
+        "date": "Sun, 26 Dec 2010 03:49:36 GMT",
+        "etag": "\"2e840b7-383-43d2908a7a2c0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:32:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034936/images/hd4.jpg"
+  },
+  "https://web.archive.org/web/20101226034939id_/http://newsdelivered.net/images/linkbk.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "393",
+        "date": "Sun, 26 Dec 2010 03:49:40 GMT",
+        "etag": "\"2e840ba-189-43d290accf3c0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034939/images/linkbk.jpg"
+  },
+  "https://web.archive.org/web/20101226034944id_/http://newsdelivered.net/images/bg/header.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "64",
+        "date": "Sun, 26 Dec 2010 03:49:45 GMT",
+        "etag": "\"2e840d8-40-43d2913bdc540\"",
+        "last-modified": "Tue, 23 Oct 2007 13:35:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034944/images/bg/header.gif"
+  },
+  "https://web.archive.org/web/20101226034950id_/http://newsdelivered.net/images/bg/submenu1.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "46",
+        "date": "Sun, 26 Dec 2010 03:49:50 GMT",
+        "etag": "\"2e840dd-2e-43d2919fff180\"",
+        "last-modified": "Tue, 23 Oct 2007 13:37:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034950/images/bg/submenu1.gif"
+  },
+  "https://web.archive.org/web/20101226034954id_/http://newsdelivered.net/images/hd5.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "13860",
+        "date": "Sun, 26 Dec 2010 03:49:54 GMT",
+        "etag": "\"2e840b8-3624-43d290a8feac0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034954/images/hd5.jpg"
+  },
+  "https://web.archive.org/web/20101226034958id_/http://newsdelivered.net/images/bg/light_body_bl.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7870",
+        "date": "Sun, 26 Dec 2010 03:49:58 GMT",
+        "etag": "\"2e840db-1ebe-43d2919c2e880\"",
+        "last-modified": "Tue, 23 Oct 2007 13:37:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20101226034958/images/bg/light_body_bl.gif"
+  },
+  "https://web.archive.org/web/20110109075024id_/http://newsdelivered.net/robots.txt": {
+    "path": "newsdelivered.net/20110109075024/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "date": "Sun, 09 Jan 2011 07:50:25 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110109075032id_/http://newsdelivered.net/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9250",
+        "date": "Sun, 09 Jan 2011 07:50:33 GMT",
+        "etag": "\"2e84096-2422-43d655b9f4b40\"",
+        "last-modified": "Fri, 26 Oct 2007 13:30:45 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075032/index.html"
+  },
+  "https://web.archive.org/web/20110109075039id_/http://newsdelivered.net/images/title_world.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "439",
+        "date": "Sun, 09 Jan 2011 07:50:39 GMT",
+        "etag": "\"2e840d1-1b7-43d2912128640\"",
+        "last-modified": "Tue, 23 Oct 2007 13:35:13 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075039/images/title_world.gif"
+  },
+  "https://web.archive.org/web/20110109075043id_/http://newsdelivered.net/images/reuterslogo.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1574",
+        "date": "Sun, 09 Jan 2011 07:50:43 GMT",
+        "etag": "\"2e840c3-626-43d290cf244c0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075043/images/reuterslogo.gif"
+  },
+  "https://web.archive.org/web/20110109075047id_/http://newsdelivered.net/images/hd2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10145",
+        "date": "Sun, 09 Jan 2011 07:50:47 GMT",
+        "etag": "\"2e840b5-27a1-43d2906ce9d00\"",
+        "last-modified": "Tue, 23 Oct 2007 13:32:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075047/images/hd2.jpg"
+  },
+  "https://web.archive.org/web/20110109075052id_/http://newsdelivered.net/images/skynews_logo.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3853",
+        "date": "Sun, 09 Jan 2011 07:50:53 GMT",
+        "etag": "\"2e840c4-f0d-43d290d3e9000\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075052/images/skynews_logo.gif"
+  },
+  "https://web.archive.org/web/20110109075113id_/http://newsdelivered.net/tours.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "102819",
+        "date": "Sun, 09 Jan 2011 07:51:13 GMT",
+        "etag": "\"2e8409e-191a3-43d40ba619040\"",
+        "last-modified": "Wed, 24 Oct 2007 17:48:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075113/tours.jar"
+  },
+  "https://web.archive.org/web/20110109075121id_/http://newsdelivered.net/images/title_sports.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "472",
+        "date": "Sun, 09 Jan 2011 07:51:21 GMT",
+        "etag": "\"2e840cf-1d8-43d2911d57d40\"",
+        "last-modified": "Tue, 23 Oct 2007 13:35:09 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075121/images/title_sports.gif"
+  },
+  "https://web.archive.org/web/20110109075125id_/http://newsdelivered.net/images/world_news.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1019",
+        "date": "Sun, 09 Jan 2011 07:51:25 GMT",
+        "etag": "\"2e840d3-3fb-43d29126e13c0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:35:19 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075125/images/world_news.gif"
+  },
+  "https://web.archive.org/web/20110109075128id_/http://newsdelivered.net/images/msn.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1535",
+        "date": "Sun, 09 Jan 2011 07:51:28 GMT",
+        "etag": "\"2e840bd-5ff-43d290b840ec0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:23 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075128/images/msn.gif"
+  },
+  "https://web.archive.org/web/20110109075131id_/http://newsdelivered.net/images/news_sources.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "736",
+        "date": "Sun, 09 Jan 2011 07:51:32 GMT",
+        "etag": "\"2e840bf-2e0-43d290ca5f980\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:42 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075131/images/news_sources.gif"
+  },
+  "https://web.archive.org/web/20110109075135id_/http://newsdelivered.net/images/title_business.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "518",
+        "date": "Sun, 09 Jan 2011 07:51:35 GMT",
+        "etag": "\"2e840ce-206-43d2911b6f8c0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:35:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075135/images/title_business.gif"
+  },
+  "https://web.archive.org/web/20110109075138id_/http://newsdelivered.net/favicon.ico": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "539",
+        "date": "Sun, 09 Jan 2011 07:51:39 GMT",
+        "etag": "\"2e84095-21b-43cbf3c4de2c0\"",
+        "last-modified": "Thu, 18 Oct 2007 07:19:15 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075138/favicon.ico"
+  },
+  "https://web.archive.org/web/20110109075142id_/http://newsdelivered.net/images/hd1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5120",
+        "date": "Sun, 09 Jan 2011 07:51:42 GMT",
+        "etag": "\"2e840b4-1400-43d2905da7900\"",
+        "last-modified": "Tue, 23 Oct 2007 13:31:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075142/images/hd1.jpg"
+  },
+  "https://web.archive.org/web/20110109075148id_/http://newsdelivered.net/images/hd4.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "899",
+        "date": "Sun, 09 Jan 2011 07:51:48 GMT",
+        "etag": "\"2e840b7-383-43d2908a7a2c0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:32:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075148/images/hd4.jpg"
+  },
+  "https://web.archive.org/web/20110109075154id_/http://newsdelivered.net/readers.Baseline.class": {
+    "path": "newsdelivered.net/20110109075154/readers.Baseline.class",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "date": "Sun, 09 Jan 2011 07:51:54 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110109075200id_/http://newsdelivered.net/css/styles.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4222",
+        "date": "Sun, 09 Jan 2011 07:52:00 GMT",
+        "etag": "\"2e840a5-107e-43d2959007bc0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:55:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075200/css/styles.css"
+  },
+  "https://web.archive.org/web/20110109075203id_/http://newsdelivered.net/images/newspapers.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1137",
+        "date": "Sun, 09 Jan 2011 07:52:03 GMT",
+        "etag": "\"2e840c0-471-43d290c59ae40\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:37 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075203/images/newspapers.gif"
+  },
+  "https://web.archive.org/web/20110109075207id_/http://newsdelivered.net/images/hd3.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14742",
+        "date": "Sun, 09 Jan 2011 07:52:07 GMT",
+        "etag": "\"2e840b6-3996-43d2908891e40\"",
+        "last-modified": "Tue, 23 Oct 2007 13:32:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075207/images/hd3.jpg"
+  },
+  "https://web.archive.org/web/20110109075228id_/http://newsdelivered.net/images/bbcnews.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3451",
+        "date": "Sun, 09 Jan 2011 07:52:28 GMT",
+        "etag": "\"2e840a7-d7b-43d290209e900\"",
+        "last-modified": "Tue, 23 Oct 2007 13:30:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075228/images/bbcnews.gif"
+  },
+  "https://web.archive.org/web/20110109075240id_/http://newsdelivered.net/images/logo.cnn.com.int.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3117",
+        "date": "Sun, 09 Jan 2011 07:52:40 GMT",
+        "etag": "\"2e840bb-c2d-43d290b193f00\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075240/images/logo.cnn.com.int.gif"
+  },
+  "https://web.archive.org/web/20110109075247id_/http://newsdelivered.net/images/aljazeera.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6646",
+        "date": "Sun, 09 Jan 2011 07:52:47 GMT",
+        "etag": "\"2e840a6-19f6-43d2901bd9dc0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:30:39 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075247/images/aljazeera.jpg"
+  },
+  "https://web.archive.org/web/20110109075251id_/http://newsdelivered.net/images/newswires.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "615",
+        "date": "Sun, 09 Jan 2011 07:52:51 GMT",
+        "etag": "\"2e840c1-267-43d290c7832c0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:39 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075251/images/newswires.gif"
+  },
+  "https://web.archive.org/web/20110109075254id_/http://newsdelivered.net/images/title_technology.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "613",
+        "date": "Sun, 09 Jan 2011 07:52:55 GMT",
+        "etag": "\"2e840d0-265-43d2911f401c0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:35:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075254/images/title_technology.gif"
+  },
+  "https://web.archive.org/web/20110109075259id_/http://newsdelivered.net/images/linkbk.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "393",
+        "date": "Sun, 09 Jan 2011 07:52:59 GMT",
+        "etag": "\"2e840ba-189-43d290accf3c0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075259/images/linkbk.jpg"
+  },
+  "https://web.archive.org/web/20110109075309id_/http://newsdelivered.net/images/bg/header.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "64",
+        "date": "Sun, 09 Jan 2011 07:53:09 GMT",
+        "etag": "\"2e840d8-40-43d2913bdc540\"",
+        "last-modified": "Tue, 23 Oct 2007 13:35:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075309/images/bg/header.gif"
+  },
+  "https://web.archive.org/web/20110109075318id_/http://newsdelivered.net/images/bg/submenu1.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "46",
+        "date": "Sun, 09 Jan 2011 07:53:18 GMT",
+        "etag": "\"2e840dd-2e-43d2919fff180\"",
+        "last-modified": "Tue, 23 Oct 2007 13:37:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075318/images/bg/submenu1.gif"
+  },
+  "https://web.archive.org/web/20110109075322id_/http://newsdelivered.net/images/hd5.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "13860",
+        "date": "Sun, 09 Jan 2011 07:53:22 GMT",
+        "etag": "\"2e840b8-3624-43d290a8feac0\"",
+        "last-modified": "Tue, 23 Oct 2007 13:33:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075322/images/hd5.jpg"
+  },
+  "https://web.archive.org/web/20110109075325id_/http://newsdelivered.net/images/bg/light_body_bl.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7870",
+        "date": "Sun, 09 Jan 2011 07:53:26 GMT",
+        "etag": "\"2e840db-1ebe-43d2919c2e880\"",
+        "last-modified": "Tue, 23 Oct 2007 13:37:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "newsdelivered.net/20110109075325/images/bg/light_body_bl.gif"
+  },
+  "https://web.archive.org/web/20110113094721id_/http://newsdelivered.net/robots.txt": {
+    "path": "newsdelivered.net/20110113094721/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "date": "Thu, 13 Jan 2011 09:47:21 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110113094724id_/http://newsdelivered.net/readers.Baseline.class": {
+    "path": "newsdelivered.net/20110113094724/readers.Baseline.class",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "date": "Thu, 13 Jan 2011 09:47:24 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110926081626id_/http://newsdelivered.net/robots.txt": {
+    "path": "newsdelivered.net/20110926081626/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "date": "Mon, 26 Sep 2011 08:16:26 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120201054034id_/http://newsdelivered.net/robots.txt": {
+    "path": "newsdelivered.net/20120201054034/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "date": "Wed, 01 Feb 2012 05:40:33 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121128102150id_/http://newsdelivered.net/robots.txt": {
+    "path": "newsdelivered.net/20121128102150/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "date": "Wed, 28 Nov 2012 10:21:50 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121221100502id_/http://newsdelivered.net/robots.txt": {
+    "path": "newsdelivered.net/20121221100502/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "date": "Fri, 21 Dec 2012 10:05:02 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding"
+      }
+    }
+  }
+}

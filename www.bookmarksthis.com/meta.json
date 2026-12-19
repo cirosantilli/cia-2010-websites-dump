@@ -1,0 +1,38 @@
+{
+  "https://web.archive.org/web/20110905033208id_/http://www.bookmarksthis.com/robots.txt": {
+    "path": "www.bookmarksthis.com/20110905033208/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 05 Sep 2011 03:32:08 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111014033830id_/http://www.bookmarksthis.com/robots.txt": {
+    "path": "www.bookmarksthis.com/20111014033830/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 14 Oct 2011 03:38:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120303115056id_/http://www.bookmarksthis.com/robots.txt": {
+    "path": "www.bookmarksthis.com/20120303115056/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 03 Mar 2012 11:50:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

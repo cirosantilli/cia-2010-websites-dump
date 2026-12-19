@@ -1,0 +1,50 @@
+{
+  "https://web.archive.org/web/20101229174821id_/http://middleeastjournal.net/": {
+    "path": "middleeastjournal.net/20101229174821/index.html"
+  },
+  "https://web.archive.org/web/20101229174830id_/http://middleeastjournal.net/images/hed1.gif": {
+    "path": "middleeastjournal.net/20101229174830/images/hed1.gif"
+  },
+  "https://web.archive.org/web/20101229174839id_/http://middleeastjournal.net/journal-style.css": {
+    "path": "middleeastjournal.net/20101229174839/journal-style.css"
+  },
+  "https://web.archive.org/web/20101229174854id_/http://middleeastjournal.net/images/is_logo.gif": {
+    "path": "middleeastjournal.net/20101229174854/images/is_logo.gif"
+  },
+  "https://web.archive.org/web/20101229174859id_/http://middleeastjournal.net/images/banner_02.jpg": {
+    "path": "middleeastjournal.net/20101229174859/images/banner_02.jpg"
+  },
+  "https://web.archive.org/web/20101229175017id_/http://middleeastjournal.net/dynamic.js": {
+    "path": "middleeastjournal.net/20101229175017/dynamic.js"
+  },
+  "https://web.archive.org/web/20101229175026id_/http://middleeastjournal.net/images/bbcarabic_banner.gif": {
+    "path": "middleeastjournal.net/20101229175026/images/bbcarabic_banner.gif"
+  },
+  "https://web.archive.org/web/20101229175048id_/http://middleeastjournal.net/images/anow_logo.gif": {
+    "path": "middleeastjournal.net/20101229175048/images/anow_logo.gif"
+  },
+  "https://web.archive.org/web/20110926043011id_/http://middleeastjournal.net/robots.txt": {
+    "path": "middleeastjournal.net/20110926043011/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 26 Sep 2011 04:30:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120131130304id_/http://middleeastjournal.net/robots.txt": {
+    "path": "middleeastjournal.net/20120131130304/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 31 Jan 2012 13:03:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

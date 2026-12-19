@@ -1,0 +1,27 @@
+{
+  "https://web.archive.org/web/20120518171950id_/http://www.rowleyworldpost.com/robots.txt": {
+    "path": "www.rowleyworldpost.com/20120518171950/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 18 May 2012 17:19:49 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121227223820id_/http://www.rowleyworldpost.com/robots.txt": {
+    "path": "www.rowleyworldpost.com/20121227223820/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 27 Dec 2012 22:38:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

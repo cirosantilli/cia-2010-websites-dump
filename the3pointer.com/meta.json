@@ -1,0 +1,139 @@
+{
+  "https://web.archive.org/web/20071111191932id_/http://the3pointer.com/robots.txt": {
+    "http": {
+      "headers": {
+        "client-date": "Sun, 11 Nov 2007 19:19:32 GMT",
+        "client-peer": "204.251.15.190:80",
+        "client-response-num": "1",
+        "client-transfer-encoding": "chunked",
+        "connection": "close",
+        "date": "Sun, 11 Nov 2007 19:19:31 GMT",
+        "server": "Apache/2.0.50 (Fedora)",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/4.3.4"
+      }
+    },
+    "path": "the3pointer.com/20071111191932/robots.txt"
+  },
+  "https://web.archive.org/web/20071114014406id_/http://the3pointer.com/robots.txt": {
+    "http": {
+      "headers": {
+        "client-date": "Wed, 14 Nov 2007 01:44:06 GMT",
+        "client-peer": "204.251.15.190:80",
+        "client-response-num": "1",
+        "client-transfer-encoding": "chunked",
+        "connection": "close",
+        "date": "Wed, 14 Nov 2007 01:44:05 GMT",
+        "server": "Apache/2.0.50 (Fedora)",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/4.3.4"
+      }
+    },
+    "path": "the3pointer.com/20071114014406/robots.txt"
+  },
+  "https://web.archive.org/web/20071114014407id_/http://the3pointer.com/robots.txt": {
+    "http": {
+      "headers": {
+        "client-date": "Wed, 14 Nov 2007 01:44:07 GMT",
+        "client-peer": "204.251.15.190:80",
+        "client-response-num": "1",
+        "client-transfer-encoding": "chunked",
+        "connection": "close",
+        "date": "Wed, 14 Nov 2007 01:44:06 GMT",
+        "server": "Apache/2.0.50 (Fedora)",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/4.3.4"
+      }
+    },
+    "path": "the3pointer.com/20071114014407/robots.txt"
+  },
+  "https://web.archive.org/web/20071114073916id_/http://the3pointer.com/robots.txt": {
+    "http": {
+      "headers": {
+        "client-date": "Wed, 14 Nov 2007 07:39:16 GMT",
+        "client-peer": "204.251.15.190:80",
+        "client-response-num": "1",
+        "client-transfer-encoding": "chunked",
+        "connection": "close",
+        "date": "Wed, 14 Nov 2007 07:39:14 GMT",
+        "server": "Apache/2.0.49 (Fedora)",
+        "x-powered-by": "PHP/4.3.4"
+      }
+    },
+    "path": "the3pointer.com/20071114073916/robots.txt"
+  },
+  "https://web.archive.org/web/20071224121938id_/http://the3pointer.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20071114073916id_/http://the3pointer.com/robots.txt"
+  },
+  "https://web.archive.org/web/20071224175245id_/http://the3pointer.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20071114073916id_/http://the3pointer.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080119162927id_/http://the3pointer.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20071114073916id_/http://the3pointer.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110410003351id_/http://the3pointer.com/robots.txt": {
+    "path": "the3pointer.com/20110410003351/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 10 Apr 2011 00:34:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110919175853id_/http://the3pointer.com/robots.txt": {
+    "path": "the3pointer.com/20110919175853/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 19 Sep 2011 17:59:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111227062219id_/http://the3pointer.com/robots.txt": {
+    "path": "the3pointer.com/20111227062219/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 27 Dec 2011 06:23:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120204081618id_/http://the3pointer.com/robots.txt": {
+    "path": "the3pointer.com/20120204081618/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 04 Feb 2012 08:17:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130523182934id_/http://the3pointer.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "188",
+        "date": "Thu, 23 May 2013 18:29:34 GMT",
+        "server": "Apache/2.2.22 (Ubuntu)",
+        "set-cookie": "WEB=W4; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.10-1ubuntu3.4"
+      }
+    },
+    "path": "the3pointer.com/20130523182934/robots.txt"
+  }
+}

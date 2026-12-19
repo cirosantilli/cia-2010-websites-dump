@@ -1,0 +1,40 @@
+{
+  "https://web.archive.org/web/20120510220559id_/http://www.myworldlymusic.com/robots.txt": {
+    "path": "www.myworldlymusic.com/20120510220559/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 10 May 2012 22:05:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121230091547id_/http://www.myworldlymusic.com/robots.txt": {
+    "path": "www.myworldlymusic.com/20121230091547/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 30 Dec 2012 09:16:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130611075616id_/http://www.myworldlymusic.com/robots.txt": {
+    "path": "www.myworldlymusic.com/20130611075616/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 11 Jun 2013 07:58:23 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

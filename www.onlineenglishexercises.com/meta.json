@@ -1,0 +1,66 @@
+{
+  "https://web.archive.org/web/20120513002430id_/http://www.onlineenglishexercises.com/robots.txt": {
+    "path": "www.onlineenglishexercises.com/20120513002430/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 13 May 2012 00:24:29 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130207040733id_/http://www.onlineenglishexercises.com/robots.txt": {
+    "path": "www.onlineenglishexercises.com/20130207040733/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 07 Feb 2013 04:07:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130423121114id_/http://www.onlineenglishexercises.com/robots.txt": {
+    "path": "www.onlineenglishexercises.com/20130423121114/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 23 Apr 2013 12:11:15 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130508170701id_/http://www.onlineenglishexercises.com/robots.txt": {
+    "path": "www.onlineenglishexercises.com/20130508170701/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 08 May 2013 17:07:01 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130518012817id_/http://www.onlineenglishexercises.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sat, 18 May 2013 01:28:17 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.onlineenglishexercises.com/20130518012817/robots.txt"
+  }
+}

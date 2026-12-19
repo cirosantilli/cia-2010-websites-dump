@@ -1,0 +1,29 @@
+{
+  "https://web.archive.org/web/20130901052823id_/https://secure.driversinternationalgolf.com/robots.txt": {
+    "path": "secure.driversinternationalgolf.com/20130901052823/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 01 Sep 2013 05:28:24 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130901052827id_/https://secure.driversinternationalgolf.com/cgi-bin/drivers.cgi": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache, must-revalidate",
+        "connection": "close",
+        "content-length": "1424",
+        "date": "Sun, 01 Sep 2013 05:28:27 GMT",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "pragma": "nocache",
+        "server": "Apache"
+      }
+    },
+    "path": "secure.driversinternationalgolf.com/20130901052827/cgi-bin/drivers.cgi"
+  }
+}

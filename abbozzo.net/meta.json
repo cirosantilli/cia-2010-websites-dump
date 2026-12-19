@@ -1,0 +1,627 @@
+{
+  "https://web.archive.org/web/20031119125738id_/http://abbozzo.net/": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20031119125738id_/http://abbozzo.net/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20031216130443id_/http://abbozzo.net/": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20031216130443id_/http://abbozzo.net/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20040328220314id_/http://abbozzo.net/": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20040328220314id_/http://abbozzo.net/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20040520041350id_/http://abbozzo.net/": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20040520041350id_/http://abbozzo.net/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20040828160402id_/http://abbozzo.net/": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20040828160402id_/http://abbozzo.net/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20041127140536id_/http://abbozzo.net/": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20041127140536id_/http://abbozzo.net/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20050206212006id_/http://abbozzo.net/": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20050206212006id_/http://abbozzo.net/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20080201041347id_/http://abbozzo.net/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20101228230638id_/http://abbozzo.net/robots.txt"
+  },
+  "https://web.archive.org/web/20101228230638id_/http://abbozzo.net/robots.txt": {
+    "path": "abbozzo.net/20101228230638/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Tue, 28 Dec 2010 23:06:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101228230643id_/http://abbozzo.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12038",
+        "date": "Tue, 28 Dec 2010 23:06:44 GMT",
+        "etag": "W/\"12038-1274192141000\"",
+        "last-modified": "Tue, 18 May 2010 14:15:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230643/index.html"
+  },
+  "https://web.archive.org/web/20101228230651id_/http://abbozzo.net/feed-2.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "659",
+        "date": "Tue, 28 Dec 2010 23:06:52 GMT",
+        "etag": "W/\"659-1252601140000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230651/feed-2.htm"
+  },
+  "https://web.archive.org/web/20101228230655id_/http://abbozzo.net/images/index_24.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3162",
+        "date": "Tue, 28 Dec 2010 23:06:56 GMT",
+        "etag": "W/\"3162-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230655/images/index_24.jpg"
+  },
+  "https://web.archive.org/web/20101228230659id_/http://abbozzo.net/style-blog.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1334",
+        "date": "Tue, 28 Dec 2010 23:06:59 GMT",
+        "etag": "W/\"1334-1252601141000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230659/style-blog.css"
+  },
+  "https://web.archive.org/web/20101228230702id_/http://abbozzo.net/images/index_20.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "640",
+        "date": "Tue, 28 Dec 2010 23:07:03 GMT",
+        "etag": "W/\"640-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230702/images/index_20.jpg"
+  },
+  "https://web.archive.org/web/20101228230708id_/http://abbozzo.net/images/ads/mixtgoods.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "24834",
+        "date": "Tue, 28 Dec 2010 23:07:09 GMT",
+        "etag": "W/\"24834-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230708/images/ads/mixtgoods.gif"
+  },
+  "https://web.archive.org/web/20101228230718id_/http://abbozzo.net/images/forum.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6762",
+        "date": "Tue, 28 Dec 2010 23:07:19 GMT",
+        "etag": "W/\"6762-1252601141000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230718/images/forum.jpg"
+  },
+  "https://web.archive.org/web/20101228230724id_/http://abbozzo.net/images/index_09.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7167",
+        "date": "Tue, 28 Dec 2010 23:07:24 GMT",
+        "etag": "W/\"7167-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230724/images/index_09.jpg"
+  },
+  "https://web.archive.org/web/20101228230729id_/http://abbozzo.net/images/index_11.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5213",
+        "date": "Tue, 28 Dec 2010 23:07:30 GMT",
+        "etag": "W/\"5213-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230729/images/index_11.jpg"
+  },
+  "https://web.archive.org/web/20101228230737id_/http://abbozzo.net/images/bar-4.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "376",
+        "date": "Tue, 28 Dec 2010 23:07:37 GMT",
+        "etag": "W/\"376-1252601141000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230737/images/bar-4.jpg"
+  },
+  "https://web.archive.org/web/20101228230743id_/http://abbozzo.net/images/index_12.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4378",
+        "date": "Tue, 28 Dec 2010 23:07:44 GMT",
+        "etag": "W/\"4378-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230743/images/index_12.jpg"
+  },
+  "https://web.archive.org/web/20101228230749id_/http://abbozzo.net/images/index_15.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1376",
+        "date": "Tue, 28 Dec 2010 23:07:49 GMT",
+        "etag": "W/\"1376-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230749/images/index_15.jpg"
+  },
+  "https://web.archive.org/web/20101228230752id_/http://abbozzo.net/images/index_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6559",
+        "date": "Tue, 28 Dec 2010 23:07:53 GMT",
+        "etag": "W/\"6559-1252601141000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230752/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20101228230759id_/http://abbozzo.net/images/bar-1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "430",
+        "date": "Tue, 28 Dec 2010 23:07:59 GMT",
+        "etag": "W/\"430-1252601141000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230759/images/bar-1.jpg"
+  },
+  "https://web.archive.org/web/20101228230808id_/http://abbozzo.net/images/index_06.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7305",
+        "date": "Tue, 28 Dec 2010 23:08:08 GMT",
+        "etag": "W/\"7305-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230808/images/index_06.jpg"
+  },
+  "https://web.archive.org/web/20101228230816id_/http://abbozzo.net/images/index_10.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6833",
+        "date": "Tue, 28 Dec 2010 23:08:17 GMT",
+        "etag": "W/\"6833-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230816/images/index_10.jpg"
+  },
+  "https://web.archive.org/web/20101228230821id_/http://abbozzo.net/images/index_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6011",
+        "date": "Tue, 28 Dec 2010 23:08:22 GMT",
+        "etag": "W/\"6011-1252601141000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230821/images/index_03.jpg"
+  },
+  "https://web.archive.org/web/20101228230827id_/http://abbozzo.net/abbozzo.js": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7588",
+        "date": "Tue, 28 Dec 2010 23:08:28 GMT",
+        "etag": "W/\"7588-1252601139000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230827/abbozzo.js"
+  },
+  "https://web.archive.org/web/20101228230837id_/http://abbozzo.net/images/index_05.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7573",
+        "date": "Tue, 28 Dec 2010 23:08:37 GMT",
+        "etag": "W/\"7573-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230837/images/index_05.jpg"
+  },
+  "https://web.archive.org/web/20101228230845id_/http://abbozzo.net/images/index_17.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6357",
+        "date": "Tue, 28 Dec 2010 23:08:45 GMT",
+        "etag": "W/\"6357-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230845/images/index_17.jpg"
+  },
+  "https://web.archive.org/web/20101228230850id_/http://abbozzo.net/images/index_08.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6052",
+        "date": "Tue, 28 Dec 2010 23:08:51 GMT",
+        "etag": "W/\"6052-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230850/images/index_08.jpg"
+  },
+  "https://web.archive.org/web/20101228230857id_/http://abbozzo.net/images/spacer.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Tue, 28 Dec 2010 23:08:58 GMT",
+        "etag": "W/\"43-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230857/images/spacer.gif"
+  },
+  "https://web.archive.org/web/20101228230908id_/http://abbozzo.net/images/index_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7125",
+        "date": "Tue, 28 Dec 2010 23:09:08 GMT",
+        "etag": "W/\"7125-1252601141000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230908/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20101228230915id_/http://abbozzo.net/images/index_14.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "861",
+        "date": "Tue, 28 Dec 2010 23:09:16 GMT",
+        "etag": "W/\"861-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230915/images/index_14.jpg"
+  },
+  "https://web.archive.org/web/20101228230919id_/http://abbozzo.net/images/ads/my-art-space.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1362",
+        "date": "Tue, 28 Dec 2010 23:09:19 GMT",
+        "etag": "W/\"1362-1252601143000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228230919/images/ads/my-art-space.gif"
+  },
+  "https://web.archive.org/web/20101228231009id_/http://abbozzo.net/images/bar-2.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "394",
+        "date": "Tue, 28 Dec 2010 23:10:09 GMT",
+        "etag": "W/\"394-1252601141000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228231009/images/bar-2.jpg"
+  },
+  "https://web.archive.org/web/20101228231014id_/http://abbozzo.net/images/index_18.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "734",
+        "date": "Tue, 28 Dec 2010 23:10:15 GMT",
+        "etag": "W/\"734-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228231014/images/index_18.jpg"
+  },
+  "https://web.archive.org/web/20101228231021id_/http://abbozzo.net/favicon.ico": {
+    "path": "abbozzo.net/20101228231021/favicon.ico",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Tue, 28 Dec 2010 23:10:21 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101228231026id_/http://abbozzo.net/images/bar-3.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "394",
+        "date": "Tue, 28 Dec 2010 23:10:27 GMT",
+        "etag": "W/\"394-1252601141000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228231026/images/bar-3.jpg"
+  },
+  "https://web.archive.org/web/20101228231031id_/http://abbozzo.net/images/ads/blick.bmp": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8278",
+        "date": "Tue, 28 Dec 2010 23:10:32 GMT",
+        "etag": "W/\"8278-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228231031/images/ads/blick.bmp"
+  },
+  "https://web.archive.org/web/20101228231036id_/http://abbozzo.net/appraisers.htm": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2250",
+        "date": "Tue, 28 Dec 2010 23:10:37 GMT",
+        "etag": "W/\"2250-1252601140000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228231036/appraisers.htm"
+  },
+  "https://web.archive.org/web/20101228231045id_/http://abbozzo.net/images/index_07.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5991",
+        "date": "Tue, 28 Dec 2010 23:10:46 GMT",
+        "etag": "W/\"5991-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228231045/images/index_07.jpg"
+  },
+  "https://web.archive.org/web/20101228231058id_/http://abbozzo.net/images/index_16.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "655",
+        "date": "Tue, 28 Dec 2010 23:10:58 GMT",
+        "etag": "W/\"655-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228231058/images/index_16.jpg"
+  },
+  "https://web.archive.org/web/20101228231102id_/http://abbozzo.net/images/ads/art-review-mag1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "46665",
+        "date": "Tue, 28 Dec 2010 23:11:03 GMT",
+        "etag": "W/\"46665-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228231102/images/ads/art-review-mag1.jpg"
+  },
+  "https://web.archive.org/web/20101228231112id_/http://abbozzo.net/images/index_19.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1141",
+        "date": "Tue, 28 Dec 2010 23:11:12 GMT",
+        "etag": "W/\"1141-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228231112/images/index_19.jpg"
+  },
+  "https://web.archive.org/web/20101228231205id_/http://abbozzo.net/images/index_13.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1112",
+        "date": "Tue, 28 Dec 2010 23:12:06 GMT",
+        "etag": "W/\"1112-1252601142000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228231205/images/index_13.jpg"
+  },
+  "https://web.archive.org/web/20101228231209id_/http://abbozzo.net/style-artsy1.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1290",
+        "date": "Tue, 28 Dec 2010 23:12:10 GMT",
+        "etag": "W/\"1290-1252601141000\"",
+        "last-modified": "Thu, 10 Sep 2009 16:45:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "abbozzo.net/20101228231209/style-artsy1.css"
+  },
+  "https://web.archive.org/web/20110923231154id_/http://abbozzo.net/robots.txt": {
+    "path": "abbozzo.net/20110923231154/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 23 Sep 2011 23:11:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120127132718id_/http://abbozzo.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "112",
+        "date": "Fri, 27 Jan 2012 13:27:18 GMT",
+        "etag": "\"70-43359cfc8ec80\"",
+        "last-modified": "Wed, 20 Jun 2007 17:32:18 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-cache": "MISS from 497423"
+      }
+    },
+    "path": "abbozzo.net/20120127132718/robots.txt"
+  },
+  "https://web.archive.org/web/20130717151857id_/http://abbozzo.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Wed, 17 Jul 2013 15:18:57 GMT",
+        "expires": "Wed, 17 Jul 2013 21:18:57 GMT",
+        "last-modified": "Mon, 04 Feb 2013 21:49:25 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "abbozzo.net/20130717151857/robots.txt"
+  }
+}

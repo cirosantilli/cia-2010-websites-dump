@@ -1,0 +1,119 @@
+{
+  "https://web.archive.org/web/20110624203530id_/http://awfaoi.org/robots.txt": {
+    "path": "awfaoi.org/20110624203530/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Fri, 24 Jun 2011 20:35:31 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110624203534id_/http://awfaoi.org/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5458",
+        "date": "Fri, 24 Jun 2011 20:35:35 GMT",
+        "etag": "W/\"5458-1276496652000\"",
+        "last-modified": "Mon, 14 Jun 2010 06:24:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "awfaoi.org/20110624203534/index.html"
+  },
+  "https://web.archive.org/web/20110624203540id_/http://awfaoi.org/favicon.ico": {
+    "path": "awfaoi.org/20110624203540/favicon.ico",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Fri, 24 Jun 2011 20:35:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110624203544id_/http://awfaoi.org/style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2729",
+        "date": "Fri, 24 Jun 2011 20:35:45 GMT",
+        "etag": "W/\"2729-1230059351000\"",
+        "last-modified": "Tue, 23 Dec 2008 19:09:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "awfaoi.org/20110624203544/style.css"
+  },
+  "https://web.archive.org/web/20110624203548id_/http://awfaoi.org/hand.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "329432",
+        "date": "Fri, 24 Jun 2011 20:35:49 GMT",
+        "etag": "W/\"329432-1231188215000\"",
+        "last-modified": "Mon, 05 Jan 2009 20:43:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "awfaoi.org/20110624203548/hand.jar"
+  },
+  "https://web.archive.org/web/20110624203616id_/http://awfaoi.org/vhdd.hjrt.njup.vg.class": {
+    "path": "awfaoi.org/20110624203616/vhdd.hjrt.njup.vg.class",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1024",
+        "date": "Fri, 24 Jun 2011 20:36:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110624203621id_/http://awfaoi.org/reset.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "886",
+        "date": "Fri, 24 Jun 2011 20:36:21 GMT",
+        "etag": "W/\"886-1201895460000\"",
+        "last-modified": "Fri, 01 Feb 2008 19:51:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "awfaoi.org/20110624203621/reset.css"
+  },
+  "https://web.archive.org/web/20110624203626id_/http://awfaoi.org/images/footer.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4513",
+        "date": "Fri, 24 Jun 2011 20:36:26 GMT",
+        "etag": "W/\"4513-1228850138000\"",
+        "last-modified": "Tue, 09 Dec 2008 19:15:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "awfaoi.org/20110624203626/images/footer.gif"
+  },
+  "https://web.archive.org/web/20110624203630id_/http://awfaoi.org/images/hd.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6973",
+        "date": "Fri, 24 Jun 2011 20:36:30 GMT",
+        "etag": "W/\"6973-1229963128000\"",
+        "last-modified": "Mon, 22 Dec 2008 16:25:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "awfaoi.org/20110624203630/images/hd.jpg"
+  }
+}

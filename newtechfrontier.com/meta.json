@@ -1,0 +1,46 @@
+{
+  "https://web.archive.org/web/20110208072235id_/http://newtechfrontier.com/": {
+    "path": "newtechfrontier.com/20110208072235/index.html"
+  },
+  "https://web.archive.org/web/20110208072318id_/http://newtechfrontier.com/1.html": {
+    "path": "newtechfrontier.com/20110208072318/1.html"
+  },
+  "https://web.archive.org/web/20110208072323id_/http://newtechfrontier.com/style.css": {
+    "path": "newtechfrontier.com/20110208072323/style.css"
+  },
+  "https://web.archive.org/web/20110208072327id_/http://newtechfrontier.com/favicon.ico": {
+    "path": "newtechfrontier.com/20110208072327/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "294",
+        "date": "Tue, 08 Feb 2011 07:23:27 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110208072336id_/http://newtechfrontier.com/images/background.jpg": {
+    "path": "newtechfrontier.com/20110208072336/images/background.jpg"
+  },
+  "https://web.archive.org/web/20110208072350id_/http://newtechfrontier.com/images/blue_tab1.jpg": {
+    "path": "newtechfrontier.com/20110208072350/images/blue_tab1.jpg"
+  },
+  "https://web.archive.org/web/20110208072355id_/http://newtechfrontier.com/images/green_tab1.jpg": {
+    "path": "newtechfrontier.com/20110208072355/images/green_tab1.jpg"
+  },
+  "https://web.archive.org/web/20120511160547id_/http://newtechfrontier.com/robots.txt": {
+    "path": "newtechfrontier.com/20120511160547/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "293",
+        "date": "Fri, 11 May 2012 16:05:47 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

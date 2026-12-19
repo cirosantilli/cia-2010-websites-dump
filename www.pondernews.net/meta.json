@@ -1,0 +1,15 @@
+{
+  "https://web.archive.org/web/20110917224107id_/http://www.pondernews.net/robots.txt": {
+    "path": "www.pondernews.net/20110917224107/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Sat, 17 Sep 2011 22:41:07 GMT",
+        "server": "Apache/2.2.9 (Unix) mod_ssl/2.2.9 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

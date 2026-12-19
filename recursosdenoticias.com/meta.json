@@ -1,0 +1,86 @@
+{
+  "https://web.archive.org/web/20110202124725id_/http://recursosdenoticias.com/": {
+    "path": "recursosdenoticias.com/20110202124725/index.html"
+  },
+  "https://web.archive.org/web/20110202124729id_/http://recursosdenoticias.com/images/index_01.jpg": {
+    "path": "recursosdenoticias.com/20110202124729/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20110202124732id_/http://recursosdenoticias.com/news.css": {
+    "path": "recursosdenoticias.com/20110202124732/news.css"
+  },
+  "https://web.archive.org/web/20110202124739id_/http://recursosdenoticias.com/images/index_02.jpg": {
+    "path": "recursosdenoticias.com/20110202124739/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20110202124745id_/http://recursosdenoticias.com/inicio.html": {
+    "path": "recursosdenoticias.com/20110202124745/inicio.html"
+  },
+  "https://web.archive.org/web/20110202124750id_/http://recursosdenoticias.com/images/index_03.jpg": {
+    "path": "recursosdenoticias.com/20110202124750/images/index_03.jpg"
+  },
+  "https://web.archive.org/web/20110202124753id_/http://recursosdenoticias.com/banco.jar": {
+    "path": "recursosdenoticias.com/20110202124753/banco.jar"
+  },
+  "https://web.archive.org/web/20110202124756id_/http://recursosdenoticias.com/agencia.Economica.class": {
+    "path": "recursosdenoticias.com/20110202124756/agencia.Economica.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 02 Feb 2011 12:47:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202124800id_/http://recursosdenoticias.com/aol_rss.html": {
+    "path": "recursosdenoticias.com/20110202124800/aol_rss.html"
+  },
+  "https://web.archive.org/web/20110202124803id_/http://recursosdenoticias.com/favicon.ico": {
+    "path": "recursosdenoticias.com/20110202124803/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 02 Feb 2011 12:48:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202124806id_/http://recursosdenoticias.com/images/index_06.jpg": {
+    "path": "recursosdenoticias.com/20110202124806/images/index_06.jpg"
+  },
+  "https://web.archive.org/web/20110202124809id_/http://recursosdenoticias.com/images/index_13.jpg": {
+    "path": "recursosdenoticias.com/20110202124809/images/index_13.jpg"
+  },
+  "https://web.archive.org/web/20110202124813id_/http://recursosdenoticias.com/images/index_05.jpg": {
+    "path": "recursosdenoticias.com/20110202124813/images/index_05.jpg"
+  },
+  "https://web.archive.org/web/20110202124816id_/http://recursosdenoticias.com/images/index_12.jpg": {
+    "path": "recursosdenoticias.com/20110202124816/images/index_12.jpg"
+  },
+  "https://web.archive.org/web/20110202124819id_/http://recursosdenoticias.com/images/index_07.jpg": {
+    "path": "recursosdenoticias.com/20110202124819/images/index_07.jpg"
+  },
+  "https://web.archive.org/web/20110202124823id_/http://recursosdenoticias.com/images/index_10.jpg": {
+    "path": "recursosdenoticias.com/20110202124823/images/index_10.jpg"
+  },
+  "https://web.archive.org/web/20110202124826id_/http://recursosdenoticias.com/images/index_04.jpg": {
+    "path": "recursosdenoticias.com/20110202124826/images/index_04.jpg"
+  },
+  "https://web.archive.org/web/20110202124832id_/http://recursosdenoticias.com/images/business.jpg": {
+    "path": "recursosdenoticias.com/20110202124832/images/business.jpg"
+  },
+  "https://web.archive.org/web/20120517122907id_/http://recursosdenoticias.com/robots.txt": {
+    "path": "recursosdenoticias.com/20120517122907/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Thu, 17 May 2012 12:29:06 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

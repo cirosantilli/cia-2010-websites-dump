@@ -1,0 +1,50 @@
+{
+  "https://web.archive.org/web/20130711182421id_/http://www.webworldsports.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Thu, 11 Jul 2013 18:24:21 GMT",
+        "expires": "Fri, 12 Jul 2013 00:24:21 GMT",
+        "last-modified": "Wed, 13 Feb 2013 16:33:31 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "www.webworldsports.com/20130711182421/robots.txt"
+  },
+  "https://web.archive.org/web/20130713061459id_/http://www.webworldsports.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Sat, 13 Jul 2013 06:14:59 GMT",
+        "expires": "Sat, 13 Jul 2013 12:14:59 GMT",
+        "last-modified": "Fri, 28 Jun 2013 14:55:36 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "www.webworldsports.com/20130713061459/robots.txt"
+  },
+  "https://web.archive.org/web/20130715033722id_/http://www.webworldsports.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Mon, 15 Jul 2013 03:37:22 GMT",
+        "expires": "Mon, 15 Jul 2013 09:37:22 GMT",
+        "last-modified": "Fri, 28 Jun 2013 14:55:36 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "www.webworldsports.com/20130715033722/robots.txt"
+  },
+  "https://web.archive.org/web/20130727233156id_/http://www.webworldsports.com/robots.txt": {
+    "path": "www.webworldsports.com/20130727233156/robots.txt"
+  }
+}

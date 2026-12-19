@@ -1,0 +1,72 @@
+{
+  "https://web.archive.org/web/20110208065123id_/http://news-latina.com/": {
+    "path": "news-latina.com/20110208065123/index.html"
+  },
+  "https://web.archive.org/web/20110208065133id_/http://news-latina.com/news.jar": {
+    "path": "news-latina.com/20110208065133/news.jar"
+  },
+  "https://web.archive.org/web/20110208065144id_/http://news-latina.com/images/e130x32.gif": {
+    "path": "news-latina.com/20110208065144/images/e130x32.gif"
+  },
+  "https://web.archive.org/web/20110208065148id_/http://news-latina.com/favicon.ico": {
+    "path": "news-latina.com/20110208065148/favicon.ico",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3671",
+        "date": "Tue, 08 Feb 2011 06:51:48 GMT",
+        "etag": "\"13d034c-e57-4911a581\"",
+        "last-modified": "Wed, 05 Nov 2008 13:54:09 GMT",
+        "server": "WebServer",
+        "vary": "*"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208065152id_/http://news-latina.com/newslatina.css": {
+    "path": "news-latina.com/20110208065152/newslatina.css"
+  },
+  "https://web.archive.org/web/20110208065202id_/http://news-latina.com/images/e130x18.jpg": {
+    "path": "news-latina.com/20110208065202/images/e130x18.jpg"
+  },
+  "https://web.archive.org/web/20110208065205id_/http://news-latina.com/images/a130x117.gif": {
+    "path": "news-latina.com/20110208065205/images/a130x117.gif"
+  },
+  "https://web.archive.org/web/20110208065214id_/http://news-latina.com/images/resort%20ad.gif": {
+    "path": "news-latina.com/20110208065214/images/resort%20ad.gif"
+  },
+  "https://web.archive.org/web/20110208065223id_/http://news-latina.com/client.member.Login.class": {
+    "path": "news-latina.com/20110208065223/client.member.Login.class",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3671",
+        "date": "Tue, 08 Feb 2011 06:52:23 GMT",
+        "etag": "\"13d034c-e57-4911a581\"",
+        "last-modified": "Wed, 05 Nov 2008 13:54:09 GMT",
+        "server": "WebServer",
+        "vary": "*"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208065226id_/http://news-latina.com/images/a130x22.gif": {
+    "path": "news-latina.com/20110208065226/images/a130x22.gif"
+  },
+  "https://web.archive.org/web/20110208065236id_/http://news-latina.com/images/leaf.gif": {
+    "path": "news-latina.com/20110208065236/images/leaf.gif"
+  },
+  "https://web.archive.org/web/20110208065239id_/http://news-latina.com/images/bg1.gif": {
+    "path": "news-latina.com/20110208065239/images/bg1.gif"
+  },
+  "https://web.archive.org/web/20110208065248id_/http://news-latina.com/images/bg1b.gif": {
+    "path": "news-latina.com/20110208065248/images/bg1b.gif"
+  },
+  "https://web.archive.org/web/20110208065252id_/http://news-latina.com/images/bg1c.gif": {
+    "path": "news-latina.com/20110208065252/images/bg1c.gif"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "https://web.archive.org/web/20120911024531id_/http://www.edu-child.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "568",
+        "date": "Tue, 11 Sep 2012 02:43:14 GMT",
+        "etag": "\"4eba5fa803ecd1:a762d5\"",
+        "last-modified": "Wed, 30 May 2012 16:26:34 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.0 tesaasst.abc.com (squid/3.0.STABLE20)",
+        "x-cache": "HIT from tesaasst.abc.com",
+        "x-cache-lookup": "HIT from tesaasst.abc.com:80",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.edu-child.com/20120911024531/robots.txt"
+  },
+  "https://web.archive.org/web/20120914185808id_/http://www.edu-child.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "568",
+        "date": "Fri, 14 Sep 2012 18:55:46 GMT",
+        "etag": "\"4eba5fa803ecd1:a7b7ae\"",
+        "last-modified": "Wed, 30 May 2012 16:26:34 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.0 tesaasst.abc.com (squid/3.0.STABLE20)",
+        "x-cache": "HIT from tesaasst.abc.com",
+        "x-cache-lookup": "HIT from tesaasst.abc.com:80",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.edu-child.com/20120914185808/robots.txt"
+  },
+  "https://web.archive.org/web/20130318062404id_/http://www.edu-child.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "568",
+        "date": "Mon, 18 Mar 2013 06:21:20 GMT",
+        "etag": "\"4eba5fa803ecd1:d86125\"",
+        "last-modified": "Wed, 30 May 2012 16:26:34 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "via": "1.0 test.abc.com (squid/3.0.STABLE20)",
+        "x-cache": "MISS from test.abc.com",
+        "x-cache-lookup": "MISS from test.abc.com:80",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.edu-child.com/20130318062404/robots.txt"
+  }
+}

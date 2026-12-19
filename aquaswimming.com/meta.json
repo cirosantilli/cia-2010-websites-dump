@@ -1,0 +1,617 @@
+{
+  "https://web.archive.org/web/20041224142548id_/http://aquaswimming.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070220135922id_/http://aquaswimming.com/robots.txt"
+  },
+  "https://web.archive.org/web/20050623234808id_/http://aquaswimming.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070220135922id_/http://aquaswimming.com/robots.txt"
+  },
+  "https://web.archive.org/web/20050715155220id_/http://aquaswimming.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070220135922id_/http://aquaswimming.com/robots.txt"
+  },
+  "https://web.archive.org/web/20050719113641id_/http://aquaswimming.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070220135922id_/http://aquaswimming.com/robots.txt"
+  },
+  "https://web.archive.org/web/20050728112635id_/http://aquaswimming.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070220135922id_/http://aquaswimming.com/robots.txt"
+  },
+  "https://web.archive.org/web/20050803045457id_/http://aquaswimming.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20070220135922id_/http://aquaswimming.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070220135922id_/http://aquaswimming.com/robots.txt": {
+    "http": {
+      "headers": {
+        "client-date": "Tue, 20 Feb 2007 13:59:22 GMT",
+        "client-peer": "69.25.142.6:80",
+        "client-response-num": "1"
+      }
+    },
+    "path": "aquaswimming.com/20070220135922/robots.txt"
+  },
+  "https://web.archive.org/web/20091023041107id_/http://aquaswimming.com/": {
+    "path": "aquaswimming.com/20091023041107/index.html"
+  },
+  "https://web.archive.org/web/20091025205557id_/http://aquaswimming.com/gear.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9275",
+        "date": "Sun, 25 Oct 2009 20:55:25 GMT",
+        "etag": "W/\"9275-1244648128000\"",
+        "last-modified": "Wed, 10 Jun 2009 15:35:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "aquaswimming.com/20091025205557/gear.html"
+  },
+  "https://web.archive.org/web/20091025205611id_/http://aquaswimming.com/home.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5286",
+        "date": "Sun, 25 Oct 2009 20:55:39 GMT",
+        "etag": "W/\"5286-1244648505000\"",
+        "last-modified": "Wed, 10 Jun 2009 15:41:45 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "aquaswimming.com/20091025205611/home.html"
+  },
+  "https://web.archive.org/web/20091025205616id_/http://aquaswimming.com/news.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5175",
+        "date": "Sun, 25 Oct 2009 20:55:44 GMT",
+        "etag": "W/\"5175-1244648529000\"",
+        "last-modified": "Wed, 10 Jun 2009 15:42:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "aquaswimming.com/20091025205616/news.html"
+  },
+  "https://web.archive.org/web/20091025205637id_/http://aquaswimming.com/orgs.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5930",
+        "date": "Sun, 25 Oct 2009 20:56:05 GMT",
+        "etag": "W/\"5930-1244648172000\"",
+        "last-modified": "Wed, 10 Jun 2009 15:36:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "aquaswimming.com/20091025205637/orgs.html"
+  },
+  "https://web.archive.org/web/20091025205642id_/http://aquaswimming.com/tips.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7299",
+        "date": "Sun, 25 Oct 2009 20:56:10 GMT",
+        "etag": "W/\"7299-1244648172000\"",
+        "last-modified": "Wed, 10 Jun 2009 15:36:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "aquaswimming.com/20091025205642/tips.html"
+  },
+  "https://web.archive.org/web/20091025211425id_/http://aquaswimming.com/events.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11481",
+        "date": "Sun, 25 Oct 2009 21:13:53 GMT",
+        "etag": "W/\"11481-1244648175000\"",
+        "last-modified": "Wed, 10 Jun 2009 15:36:15 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "aquaswimming.com/20091025211425/events.html"
+  },
+  "https://web.archive.org/web/20091025211431id_/http://aquaswimming.com/index.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7654",
+        "date": "Sun, 25 Oct 2009 21:13:58 GMT",
+        "etag": "W/\"7654-1244662662000\"",
+        "last-modified": "Wed, 10 Jun 2009 19:37:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "aquaswimming.com/20091025211431/index.html"
+  },
+  "https://web.archive.org/web/20091025211507id_/http://aquaswimming.com/olympics.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7028",
+        "date": "Sun, 25 Oct 2009 21:14:35 GMT",
+        "etag": "W/\"7028-1244648173000\"",
+        "last-modified": "Wed, 10 Jun 2009 15:36:13 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "aquaswimming.com/20091025211507/olympics.html"
+  },
+  "https://web.archive.org/web/20091025211512id_/http://aquaswimming.com/workouts.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7967",
+        "date": "Sun, 25 Oct 2009 21:14:40 GMT",
+        "etag": "W/\"7967-1255608526000\"",
+        "last-modified": "Thu, 15 Oct 2009 12:08:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "aquaswimming.com/20091025211512/workouts.html"
+  },
+  "https://web.archive.org/web/20110210065153id_/http://aquaswimming.com/workout.jar": {
+    "path": "aquaswimming.com/20110210065153/workout.jar"
+  },
+  "https://web.archive.org/web/20110210065219id_/http://aquaswimming.com/images/photo_spa.jpg": {
+    "path": "aquaswimming.com/20110210065219/images/photo_spa.jpg"
+  },
+  "https://web.archive.org/web/20110210065226id_/http://aquaswimming.com/images/index_08.jpg": {
+    "path": "aquaswimming.com/20110210065226/images/index_08.jpg"
+  },
+  "https://web.archive.org/web/20110210065229id_/http://aquaswimming.com/images/ad_para_swimming.jpg": {
+    "path": "aquaswimming.com/20110210065229/images/ad_para_swimming.jpg"
+  },
+  "https://web.archive.org/web/20110210065239id_/http://aquaswimming.com/images/index_03.jpg": {
+    "path": "aquaswimming.com/20110210065239/images/index_03.jpg"
+  },
+  "https://web.archive.org/web/20110210065242id_/http://aquaswimming.com/images/featured_bkgd.jpg": {
+    "path": "aquaswimming.com/20110210065242/images/featured_bkgd.jpg"
+  },
+  "https://web.archive.org/web/20110210065258id_/http://aquaswimming.com/images/index_01.jpg": {
+    "path": "aquaswimming.com/20110210065258/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20110210065309id_/http://aquaswimming.com/images/index_05.jpg": {
+    "path": "aquaswimming.com/20110210065309/images/index_05.jpg"
+  },
+  "https://web.archive.org/web/20110717230907id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20110717230907/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 17 Jul 2011 23:09:07 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111011002648id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20111011002648/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 11 Oct 2011 00:26:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120225130123id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20120225130123/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 25 Feb 2012 13:01:23 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120415160857id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20120415160857/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 15 Apr 2012 16:08:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120601041257id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20120601041257/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 01 Jun 2012 04:12:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120602183213id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20120602183213/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 02 Jun 2012 18:32:13 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120618180720id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20120618180720/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 18 Jun 2012 18:07:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121029104122id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20121029104122/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 29 Oct 2012 10:41:21 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121218232323id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20121218232323/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 18 Dec 2012 23:21:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121227083721id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20121227083721/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 27 Dec 2012 08:35:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130421081524id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20130421081524/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 21 Apr 2013 08:15:23 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130506174357id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20130506174357/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 06 May 2013 17:43:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130515115442id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20130515115442/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 15 May 2013 11:54:40 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130515115445id_/http://aquaswimming.com/": {
+    "path": "aquaswimming.com/20130515115445/index.html"
+  },
+  "https://web.archive.org/web/20130519223629id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20130519223629/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 19 May 2013 22:36:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130525203144id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20130525203144/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 25 May 2013 20:31:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130613040356id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20130613040356/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 13 Jun 2013 04:03:55 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130710230223id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20130710230223/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 10 Jul 2013 23:02:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130725233827id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20130725233827/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 25 Jul 2013 23:38:27 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130725233831id_/http://aquaswimming.com/images/photo_destinations.jpg": {
+    "path": "aquaswimming.com/20130725233831/images/photo_destinations.jpg"
+  },
+  "https://web.archive.org/web/20130725233834id_/http://aquaswimming.com/images/index_08.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "944",
+        "date": "Thu, 25 Jul 2013 23:38:34 GMT",
+        "etag": "\"36a64-3b0-fa217c40\"",
+        "last-modified": "Thu, 04 Jun 2009 19:42:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "aquaswimming.com/20130725233834/images/index_08.jpg"
+  },
+  "https://web.archive.org/web/20130725233856id_/http://aquaswimming.com/images/logos/logo_fina.gif": {
+    "path": "aquaswimming.com/20130725233856/images/logos/logo_fina.gif"
+  },
+  "https://web.archive.org/web/20130725233900id_/http://aquaswimming.com/images/ad_para_swimming.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8715",
+        "date": "Thu, 25 Jul 2013 23:39:00 GMT",
+        "etag": "\"36a65-220b-d3b7f900\"",
+        "last-modified": "Mon, 08 Jun 2009 16:35:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "aquaswimming.com/20130725233900/images/ad_para_swimming.jpg"
+  },
+  "https://web.archive.org/web/20130725233906id_/http://aquaswimming.com/images/photo_blogs.jpg": {
+    "path": "aquaswimming.com/20130725233906/images/photo_blogs.jpg"
+  },
+  "https://web.archive.org/web/20130725233910id_/http://aquaswimming.com/images/photo_team.jpg": {
+    "path": "aquaswimming.com/20130725233910/images/photo_team.jpg"
+  },
+  "https://web.archive.org/web/20130725233915id_/http://aquaswimming.com/home.php": {
+    "path": "aquaswimming.com/20130725233915/home.php"
+  },
+  "https://web.archive.org/web/20130725233919id_/http://aquaswimming.com/olympics.php": {
+    "path": "aquaswimming.com/20130725233919/olympics.php"
+  },
+  "https://web.archive.org/web/20130725233922id_/http://aquaswimming.com/images/photo_spa.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6456",
+        "date": "Thu, 25 Jul 2013 23:39:22 GMT",
+        "etag": "\"36a3c-1938-482fb940\"",
+        "last-modified": "Fri, 05 Jun 2009 16:21:17 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "aquaswimming.com/20130725233922/images/photo_spa.jpg"
+  },
+  "https://web.archive.org/web/20130725233926id_/http://aquaswimming.com/swimstyleie6.css": {
+    "path": "aquaswimming.com/20130725233926/swimstyleie6.css"
+  },
+  "https://web.archive.org/web/20130725233930id_/http://aquaswimming.com/images/logos/logo_active.jpg": {
+    "path": "aquaswimming.com/20130725233930/images/logos/logo_active.jpg"
+  },
+  "https://web.archive.org/web/20130725233933id_/http://aquaswimming.com/swimstyle.css": {
+    "path": "aquaswimming.com/20130725233933/swimstyle.css"
+  },
+  "https://web.archive.org/web/20130725233937id_/http://aquaswimming.com/images/spa_mag.jpg": {
+    "path": "aquaswimming.com/20130725233937/images/spa_mag.jpg"
+  },
+  "https://web.archive.org/web/20130725233941id_/http://aquaswimming.com/gear.php": {
+    "path": "aquaswimming.com/20130725233941/gear.php"
+  },
+  "https://web.archive.org/web/20130725233945id_/http://aquaswimming.com/orgs.php": {
+    "path": "aquaswimming.com/20130725233945/orgs.php"
+  },
+  "https://web.archive.org/web/20130725233949id_/http://aquaswimming.com/images/photo_swimwear.jpg": {
+    "path": "aquaswimming.com/20130725233949/images/photo_swimwear.jpg"
+  },
+  "https://web.archive.org/web/20130725233953id_/http://aquaswimming.com/swimming.orgs.fina.swimmingApplet.class": {
+    "path": "aquaswimming.com/20130725233953/swimming.orgs.fina.swimmingApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "237",
+        "date": "Thu, 25 Jul 2013 23:39:53 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130725233957id_/http://aquaswimming.com/workout.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "157200",
+        "date": "Thu, 25 Jul 2013 23:39:57 GMT",
+        "etag": "\"36a2c-26610-664f0900\"",
+        "last-modified": "Wed, 10 Jun 2009 19:22:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "aquaswimming.com/20130725233957/workout.jar"
+  },
+  "https://web.archive.org/web/20130725234001id_/http://aquaswimming.com/favicon.ico": {
+    "path": "aquaswimming.com/20130725234001/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "209",
+        "date": "Thu, 25 Jul 2013 23:40:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130725234005id_/http://aquaswimming.com/images/logos/logo_asa.jpg": {
+    "path": "aquaswimming.com/20130725234005/images/logos/logo_asa.jpg"
+  },
+  "https://web.archive.org/web/20130725234009id_/http://aquaswimming.com/images/index_02.jpg": {
+    "path": "aquaswimming.com/20130725234009/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20130725234012id_/http://aquaswimming.com/events.php": {
+    "path": "aquaswimming.com/20130725234012/events.php"
+  },
+  "https://web.archive.org/web/20130725234016id_/http://aquaswimming.com/workouts.php": {
+    "path": "aquaswimming.com/20130725234016/workouts.php"
+  },
+  "https://web.archive.org/web/20130725234020id_/http://aquaswimming.com/index.php": {
+    "path": "aquaswimming.com/20130725234020/index.php"
+  },
+  "https://web.archive.org/web/20130725234024id_/http://aquaswimming.com/tips.php": {
+    "path": "aquaswimming.com/20130725234024/tips.php"
+  },
+  "https://web.archive.org/web/20130725234029id_/http://aquaswimming.com/headlines.php": {
+    "path": "aquaswimming.com/20130725234029/headlines.php"
+  },
+  "https://web.archive.org/web/20130813154326id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20130813154326/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 13 Aug 2013 15:43:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130816060227id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20130816060227/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 16 Aug 2013 06:02:27 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131007034017id_/http://aquaswimming.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "36",
+        "date": "Mon, 07 Oct 2013 03:40:16 GMT",
+        "etag": "\"36a37-24-91722380\"",
+        "last-modified": "Sun, 01 Sep 2013 17:13:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "aquaswimming.com/20131007034017/robots.txt"
+  },
+  "https://web.archive.org/web/20131012063058id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20131012063058/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 12 Oct 2013 06:30:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131016011751id_/http://aquaswimming.com/robots.txt": {
+    "path": "aquaswimming.com/20131016011751/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 16 Oct 2013 01:17:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

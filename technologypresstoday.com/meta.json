@@ -1,0 +1,36 @@
+{
+  "https://web.archive.org/web/20110201212849id_/http://technologypresstoday.com/": {
+    "http": {
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20110201212858id_/http://technologypresstoday.com/favicon.ico": {
+    "http": {
+      "status": 301
+    }
+  },
+  "https://web.archive.org/web/20120326152748id_/http://technologypresstoday.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 26 Mar 2012 15:29:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "technologypresstoday.com/20120326152748/robots.txt",
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120524193734id_/http://technologypresstoday.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 24 May 2012 19:39:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "technologypresstoday.com/20120524193734/robots.txt",
+    "content_type": "text/html;charset=utf-8"
+  }
+}

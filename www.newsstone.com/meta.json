@@ -1,0 +1,106 @@
+{
+  "https://web.archive.org/web/20070509125740id_/http://www.newsstone.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20060221043546id_/http://www.newsstone.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080220233107id_/http://www.newsstone.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20060221043546id_/http://www.newsstone.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110917052738id_/http://www.newsstone.com/robots.txt": {
+    "path": "www.newsstone.com/20110917052738/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 17 Sep 2011 05:27:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111220031957id_/http://www.newsstone.com/robots.txt": {
+    "path": "www.newsstone.com/20111220031957/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 20 Dec 2011 03:19:57 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121215134242id_/http://www.newsstone.com/robots.txt": {
+    "path": "www.newsstone.com/20121215134242/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 15 Dec 2012 13:42:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130722175059id_/http://www.newsstone.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Mon, 22 Jul 2013 17:50:59 GMT",
+        "expires": "Mon, 22 Jul 2013 23:50:59 GMT",
+        "last-modified": "Mon, 11 Feb 2013 17:33:29 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "www.newsstone.com/20130722175059/robots.txt"
+  },
+  "https://web.archive.org/web/20130731204734id_/http://www.newsstone.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Wed, 31 Jul 2013 20:47:34 GMT",
+        "expires": "Thu, 01 Aug 2013 02:47:34 GMT",
+        "last-modified": "Mon, 11 Feb 2013 17:00:09 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "www.newsstone.com/20130731204734/robots.txt"
+  },
+  "https://web.archive.org/web/20130802054232id_/http://www.newsstone.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Fri, 02 Aug 2013 05:42:32 GMT",
+        "expires": "Fri, 02 Aug 2013 11:42:32 GMT",
+        "last-modified": "Thu, 21 Mar 2013 19:16:02 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "www.newsstone.com/20130802054232/robots.txt"
+  },
+  "https://web.archive.org/web/20130823003256id_/http://www.newsstone.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Fri, 23 Aug 2013 00:32:56 GMT",
+        "expires": "Fri, 23 Aug 2013 06:32:56 GMT",
+        "last-modified": "Mon, 11 Feb 2013 17:33:29 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "www.newsstone.com/20130823003256/robots.txt"
+  }
+}

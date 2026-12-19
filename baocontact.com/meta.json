@@ -1,0 +1,118 @@
+{
+  "https://web.archive.org/web/20110202095534id_/http://baocontact.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2127",
+        "date": "Wed, 02 Feb 2011 09:54:55 GMT",
+        "etag": "W/\"2127-1254143830000\"",
+        "last-modified": "Mon, 28 Sep 2009 13:17:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "baocontact.com/20110202095534/index.html"
+  },
+  "https://web.archive.org/web/20110202095546id_/http://baocontact.com/favicon.ico": {
+    "path": "baocontact.com/20110202095546/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Wed, 02 Feb 2011 09:55:06 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110202095555id_/http://baocontact.com/business.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "150267",
+        "date": "Wed, 02 Feb 2011 09:55:16 GMT",
+        "etag": "W/\"150267-1254143830000\"",
+        "last-modified": "Mon, 28 Sep 2009 13:17:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "baocontact.com/20110202095555/business.jar"
+  },
+  "https://web.archive.org/web/20110202095609id_/http://baocontact.com/news.stocks.ticker.newsApplet.class": {
+    "path": "baocontact.com/20110202095609/news.stocks.ticker.newsApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1060",
+        "date": "Wed, 02 Feb 2011 09:55:29 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110224191837id_/http://baocontact.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2127",
+        "date": "Thu, 24 Feb 2011 19:18:24 GMT",
+        "etag": "W/\"2127-1254143830000\"",
+        "last-modified": "Mon, 28 Sep 2009 13:17:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "baocontact.com/20110224191837/index.html"
+  },
+  "https://web.archive.org/web/20110224191840id_/http://baocontact.com/news.stocks.ticker.newsApplet.class": {
+    "path": "baocontact.com/20110224191840/news.stocks.ticker.newsApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1060",
+        "date": "Thu, 24 Feb 2011 19:18:27 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110226093801id_/http://baocontact.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2127",
+        "date": "Sat, 26 Feb 2011 09:37:37 GMT",
+        "etag": "W/\"2127-1254143830000\"",
+        "last-modified": "Mon, 28 Sep 2009 13:17:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "baocontact.com/20110226093801/index.html"
+  },
+  "https://web.archive.org/web/20110226093805id_/http://baocontact.com/news.stocks.ticker.newsApplet.class": {
+    "path": "baocontact.com/20110226093805/news.stocks.ticker.newsApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1060",
+        "date": "Sat, 26 Feb 2011 09:37:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110902125302id_/http://baocontact.com/robots.txt": {
+    "path": "baocontact.com/20110902125302/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 02 Sep 2011 12:52:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

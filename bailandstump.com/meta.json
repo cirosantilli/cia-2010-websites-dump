@@ -1,0 +1,92 @@
+{
+  "https://web.archive.org/web/20110201231706id_/http://bailandstump.com/": {
+    "path": "bailandstump.com/20110201231706/index.html"
+  },
+  "https://web.archive.org/web/20110201231749id_/http://bailandstump.com/home.html": {
+    "path": "bailandstump.com/20110201231749/home.html"
+  },
+  "https://web.archive.org/web/20110201231802id_/http://bailandstump.com/style.css": {
+    "path": "bailandstump.com/20110201231802/style.css"
+  },
+  "https://web.archive.org/web/20110201231805id_/http://bailandstump.com/stump.js": {
+    "path": "bailandstump.com/20110201231805/stump.js"
+  },
+  "https://web.archive.org/web/20110201231816id_/http://bailandstump.com/favicon.ico": {
+    "path": "bailandstump.com/20110201231816/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Tue, 01 Feb 2011 23:18:16 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110201231821id_/http://bailandstump.com/images/rt_bg.gif": {
+    "path": "bailandstump.com/20110201231821/images/rt_bg.gif"
+  },
+  "https://web.archive.org/web/20110201231831id_/http://bailandstump.com/images/top_image.jpg": {
+    "path": "bailandstump.com/20110201231831/images/top_image.jpg"
+  },
+  "https://web.archive.org/web/20110201231837id_/http://bailandstump.com/images/lt_bg.gif": {
+    "path": "bailandstump.com/20110201231837/images/lt_bg.gif"
+  },
+  "https://web.archive.org/web/20110201231849id_/http://bailandstump.com/images/events/lft1.jpg": {
+    "path": "bailandstump.com/20110201231849/images/events/lft1.jpg"
+  },
+  "https://web.archive.org/web/20110201231853id_/http://bailandstump.com/images/events/rt1.jpg": {
+    "path": "bailandstump.com/20110201231853/images/events/rt1.jpg"
+  },
+  "https://web.archive.org/web/20110224174823id_/http://bailandstump.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1018",
+        "date": "Thu, 24 Feb 2011 17:48:22 GMT",
+        "etag": "W/\"1018-1285603685000\"",
+        "last-modified": "Mon, 27 Sep 2010 16:08:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "bailandstump.com/20110224174823/index.html"
+  },
+  "https://web.archive.org/web/20110226080029id_/http://bailandstump.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1018",
+        "date": "Sat, 26 Feb 2011 08:00:29 GMT",
+        "etag": "W/\"1018-1285603685000\"",
+        "last-modified": "Mon, 27 Sep 2010 16:08:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "bailandstump.com/20110226080029/index.html"
+  },
+  "https://web.archive.org/web/20111012071338id_/http://bailandstump.com/robots.txt": {
+    "path": "bailandstump.com/20111012071338/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 12 Oct 2011 07:24:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120227233853id_/http://bailandstump.com/robots.txt": {
+    "path": "bailandstump.com/20120227233853/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 27 Feb 2012 23:38:53 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "https://web.archive.org/web/20110805090942id_/http://www.entreman.com/robots.txt": {
+    "path": "www.entreman.com/20110805090942/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "286",
+        "date": "Fri, 05 Aug 2011 09:03:06 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

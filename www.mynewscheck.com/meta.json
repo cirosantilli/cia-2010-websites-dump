@@ -1,0 +1,19 @@
+{
+  "https://web.archive.org/web/20080215180439id_/http://www.mynewscheck.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20130902224842id_/http://mynewscheck.com/robots.txt"
+  },
+  "https://web.archive.org/web/20130927204420id_/http://www.mynewscheck.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Fri, 27 Sep 2013 20:44:20 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.mynewscheck.com/20130927204420/robots.txt"
+  }
+}

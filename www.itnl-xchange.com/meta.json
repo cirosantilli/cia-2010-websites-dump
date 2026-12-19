@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20120429134041id_/http://www.itnl-xchange.com/robots.txt": {
+    "path": "www.itnl-xchange.com/20120429134041/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "290",
+        "date": "Sun, 29 Apr 2012 13:40:40 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121220151931id_/http://www.itnl-xchange.com/robots.txt": {
+    "path": "www.itnl-xchange.com/20121220151931/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "294",
+        "date": "Thu, 20 Dec 2012 15:19:30 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

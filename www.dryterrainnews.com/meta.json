@@ -1,0 +1,77 @@
+{
+  "https://web.archive.org/web/20110209155938id_/http://www.dryterrainnews.com/dryfeeds//feeds.php?src=http%3A%2F%2Fafraf.oxfordjournals.org%2Frss%2Fcurrent.xml&desc=1&targ=y&utf=y": {
+    "path": "www.dryterrainnews.com/20110209155938/dryfeeds/feeds.php?src=http%3A%2F%2Fafraf.oxfordjournals.org%2Frss%2Fcurrent.xml&desc=1&targ=y&utf=y"
+  },
+  "https://web.archive.org/web/20120421090139id_/http://www.dryterrainnews.com/robots.txt": {
+    "path": "www.dryterrainnews.com/20120421090139/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Sat, 21 Apr 2012 09:01:38 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121223041719id_/http://www.dryterrainnews.com/robots.txt": {
+    "path": "www.dryterrainnews.com/20121223041719/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Sun, 23 Dec 2012 04:17:18 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130818021454id_/http://www.dryterrainnews.com/robots.txt": {
+    "path": "www.dryterrainnews.com/20130818021454/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Sun, 18 Aug 2013 02:14:54 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130916073817id_/http://www.dryterrainnews.com/robots.txt": {
+    "path": "www.dryterrainnews.com/20130916073817/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Mon, 16 Sep 2013 07:38:17 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130923142359id_/http://www.dryterrainnews.com/robots.txt": {
+    "path": "www.dryterrainnews.com/20130923142359/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Mon, 23 Sep 2013 14:23:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131019124951id_/http://www.dryterrainnews.com/robots.txt": {
+    "path": "www.dryterrainnews.com/20131019124951/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Sat, 19 Oct 2013 12:49:51 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

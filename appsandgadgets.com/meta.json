@@ -1,0 +1,337 @@
+{
+  "https://web.archive.org/web/20110210051131id_/http://appsandgadgets.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4330",
+        "date": "Thu, 10 Feb 2011 05:11:29 GMT",
+        "etag": "\"1e028-10ea-97500\"",
+        "last-modified": "Mon, 13 Dec 2010 06:41:56 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "appsandgadgets.com/20110210051131/index.html"
+  },
+  "https://web.archive.org/web/20110210051134id_/http://appsandgadgets.com/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3966",
+        "date": "Thu, 10 Feb 2011 05:11:33 GMT",
+        "etag": "\"1e02f-f7e-39477f00\"",
+        "last-modified": "Tue, 03 Aug 2010 14:35:08 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "appsandgadgets.com/20110210051134/style.css"
+  },
+  "https://web.archive.org/web/20110210051142id_/http://appsandgadgets.com/favicon.ico": {
+    "path": "appsandgadgets.com/20110210051142/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "293",
+        "date": "Thu, 10 Feb 2011 05:11:40 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110210051146id_/http://appsandgadgets.com/nav.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5776",
+        "date": "Thu, 10 Feb 2011 05:11:45 GMT",
+        "etag": "\"1e02c-1690-8facc180\"",
+        "last-modified": "Mon, 02 Aug 2010 19:53:58 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "appsandgadgets.com/20110210051146/nav.html"
+  },
+  "https://web.archive.org/web/20110210051152id_/http://appsandgadgets.com/images/inded_02.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "32476",
+        "date": "Thu, 10 Feb 2011 05:11:50 GMT",
+        "etag": "\"1e023-7edc-c1a3dd80\"",
+        "last-modified": "Wed, 14 Jul 2010 12:02:14 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "appsandgadgets.com/20110210051152/images/inded_02.jpg"
+  },
+  "https://web.archive.org/web/20110210051155id_/http://appsandgadgets.com/images/bg-wrap.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7684",
+        "date": "Thu, 10 Feb 2011 05:11:53 GMT",
+        "etag": "\"1e017-1e04-eb2fbd80\"",
+        "last-modified": "Wed, 14 Jul 2010 13:25:26 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "appsandgadgets.com/20110210051155/images/bg-wrap.jpg"
+  },
+  "https://web.archive.org/web/20110210051209id_/http://appsandgadgets.com/images/inded_13.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1393",
+        "date": "Thu, 10 Feb 2011 05:12:07 GMT",
+        "etag": "\"1e00e-571-c1a3dd80\"",
+        "last-modified": "Wed, 14 Jul 2010 12:02:14 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "appsandgadgets.com/20110210051209/images/inded_13.jpg"
+  },
+  "https://web.archive.org/web/20110210051212id_/http://appsandgadgets.com/images/icon_link.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "585",
+        "date": "Thu, 10 Feb 2011 05:12:10 GMT",
+        "etag": "\"1e01d-249-c2f68d80\"",
+        "last-modified": "Wed, 14 Jul 2010 19:12:06 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "appsandgadgets.com/20110210051212/images/icon_link.png"
+  },
+  "https://web.archive.org/web/20110210051219id_/http://appsandgadgets.com/images/icon_package.png": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1126",
+        "date": "Thu, 10 Feb 2011 05:12:17 GMT",
+        "etag": "\"1e01b-466-22549d80\"",
+        "last-modified": "Wed, 14 Jul 2010 19:38:46 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "appsandgadgets.com/20110210051219/images/icon_package.png"
+  },
+  "https://web.archive.org/web/20110210051222id_/http://appsandgadgets.com/images/inded_08.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1038",
+        "date": "Thu, 10 Feb 2011 05:12:20 GMT",
+        "etag": "\"1e026-40e-c1a3dd80\"",
+        "last-modified": "Wed, 14 Jul 2010 12:02:14 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "appsandgadgets.com/20110210051222/images/inded_08.jpg"
+  },
+  "https://web.archive.org/web/20110210051225id_/http://appsandgadgets.com/images/inded_06.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "899",
+        "date": "Thu, 10 Feb 2011 05:12:23 GMT",
+        "etag": "\"1e019-383-c1a3dd80\"",
+        "last-modified": "Wed, 14 Jul 2010 12:02:14 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "appsandgadgets.com/20110210051225/images/inded_06.jpg"
+  },
+  "https://web.archive.org/web/20110210051228id_/http://appsandgadgets.com/images/inded_09.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "903",
+        "date": "Thu, 10 Feb 2011 05:12:26 GMT",
+        "etag": "\"1e01f-387-c1a3dd80\"",
+        "last-modified": "Wed, 14 Jul 2010 12:02:14 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "appsandgadgets.com/20110210051228/images/inded_09.jpg"
+  },
+  "https://web.archive.org/web/20110210051231id_/http://appsandgadgets.com/images/inded_04.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "891",
+        "date": "Thu, 10 Feb 2011 05:12:30 GMT",
+        "etag": "\"1e022-37b-c1a3dd80\"",
+        "last-modified": "Wed, 14 Jul 2010 12:02:14 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "appsandgadgets.com/20110210051231/images/inded_04.jpg"
+  },
+  "https://web.archive.org/web/20110210051238id_/http://appsandgadgets.com/images/inded_07.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1268",
+        "date": "Thu, 10 Feb 2011 05:12:36 GMT",
+        "etag": "\"1e018-4f4-c1a3dd80\"",
+        "last-modified": "Wed, 14 Jul 2010 12:02:14 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "appsandgadgets.com/20110210051238/images/inded_07.jpg"
+  },
+  "https://web.archive.org/web/20110210051245id_/http://appsandgadgets.com/images/inded_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1835",
+        "date": "Thu, 10 Feb 2011 05:12:44 GMT",
+        "etag": "\"1e01c-72b-c1a3dd80\"",
+        "last-modified": "Wed, 14 Jul 2010 12:02:14 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "appsandgadgets.com/20110210051245/images/inded_01.jpg"
+  },
+  "https://web.archive.org/web/20110912025216id_/http://appsandgadgets.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "28",
+        "date": "Mon, 12 Sep 2011 02:52:16 GMT",
+        "etag": "\"458816b-1c-48a7eb99673c0\"",
+        "last-modified": "Sat, 03 Jul 2010 17:06:31 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    },
+    "path": "appsandgadgets.com/20110912025216/robots.txt"
+  },
+  "https://web.archive.org/web/20110919072100id_/http://appsandgadgets.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "28",
+        "date": "Mon, 19 Sep 2011 07:20:59 GMT",
+        "etag": "\"1bb81d6-1c-48a7eb99673c0\"",
+        "last-modified": "Sat, 03 Jul 2010 17:06:31 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    },
+    "path": "appsandgadgets.com/20110919072100/robots.txt"
+  },
+  "https://web.archive.org/web/20111010231648id_/http://appsandgadgets.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "28",
+        "date": "Mon, 10 Oct 2011 23:16:48 GMT",
+        "etag": "\"458816b-1c-48a7eb99673c0\"",
+        "last-modified": "Sat, 03 Jul 2010 17:06:31 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    },
+    "path": "appsandgadgets.com/20111010231648/robots.txt"
+  },
+  "https://web.archive.org/web/20111019044758id_/http://appsandgadgets.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "28",
+        "date": "Wed, 19 Oct 2011 04:47:57 GMT",
+        "etag": "\"1bb81d6-1c-48a7eb99673c0\"",
+        "last-modified": "Sat, 03 Jul 2010 17:06:31 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    },
+    "path": "appsandgadgets.com/20111019044758/robots.txt"
+  },
+  "https://web.archive.org/web/20111118043445id_/http://appsandgadgets.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "28",
+        "date": "Fri, 18 Nov 2011 04:34:43 GMT",
+        "etag": "\"1bb81d6-1c-48a7eb99673c0\"",
+        "last-modified": "Sat, 03 Jul 2010 17:06:31 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    },
+    "path": "appsandgadgets.com/20111118043445/robots.txt"
+  },
+  "https://web.archive.org/web/20111205162844id_/http://appsandgadgets.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "28",
+        "date": "Mon, 05 Dec 2011 16:28:42 GMT",
+        "etag": "\"1bb81d6-1c-48a7eb99673c0\"",
+        "last-modified": "Sat, 03 Jul 2010 17:06:31 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    },
+    "path": "appsandgadgets.com/20111205162844/robots.txt"
+  },
+  "https://web.archive.org/web/20120205012414id_/http://appsandgadgets.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "28",
+        "date": "Sun, 05 Feb 2012 01:24:14 GMT",
+        "etag": "\"458816b-1c-48a7eb99673c0\"",
+        "last-modified": "Sat, 03 Jul 2010 17:06:31 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    },
+    "path": "appsandgadgets.com/20120205012414/robots.txt"
+  },
+  "https://web.archive.org/web/20120210100204id_/http://appsandgadgets.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "28",
+        "date": "Fri, 10 Feb 2012 10:02:00 GMT",
+        "etag": "\"1bb81d6-1c-48a7eb99673c0\"",
+        "last-modified": "Sat, 03 Jul 2010 17:06:31 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    },
+    "path": "appsandgadgets.com/20120210100204/robots.txt"
+  },
+  "https://web.archive.org/web/20120225110730id_/http://appsandgadgets.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "28",
+        "date": "Sat, 25 Feb 2012 11:07:26 GMT",
+        "etag": "\"1bb81d6-1c-48a7eb99673c0\"",
+        "last-modified": "Sat, 03 Jul 2010 17:06:31 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    },
+    "path": "appsandgadgets.com/20120225110730/robots.txt"
+  }
+}

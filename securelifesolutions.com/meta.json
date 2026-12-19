@@ -1,0 +1,224 @@
+{
+  "https://web.archive.org/web/20070309173117id_/http://securelifesolutions.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20130107162129id_/http://securelifesolutions.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070309234022id_/http://securelifesolutions.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20130107162129id_/http://securelifesolutions.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070310041913id_/http://securelifesolutions.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20130107162129id_/http://securelifesolutions.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070311012209id_/http://securelifesolutions.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20130107162129id_/http://securelifesolutions.com/robots.txt"
+  },
+  "https://web.archive.org/web/20070311012210id_/http://securelifesolutions.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20130107162129id_/http://securelifesolutions.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110130203142id_/http://securelifesolutions.com/sls.js": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6773",
+        "date": "Sun, 30 Jan 2011 20:31:43 GMT",
+        "etag": "W/\"6773-1269977256000\"",
+        "last-modified": "Tue, 30 Mar 2010 19:27:36 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "securelifesolutions.com/20110130203142/sls.js"
+  },
+  "https://web.archive.org/web/20110130203205id_/http://securelifesolutions.com/images/pic7.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10741",
+        "date": "Sun, 30 Jan 2011 20:32:05 GMT",
+        "etag": "W/\"10741-1251998496000\"",
+        "last-modified": "Thu, 03 Sep 2009 17:21:36 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "securelifesolutions.com/20110130203205/images/pic7.jpg"
+  },
+  "https://web.archive.org/web/20110130203346id_/http://securelifesolutions.com/images/banner_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3386",
+        "date": "Sun, 30 Jan 2011 20:33:47 GMT",
+        "etag": "W/\"3386-1251998494000\"",
+        "last-modified": "Thu, 03 Sep 2009 17:21:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "securelifesolutions.com/20110130203346/images/banner_02.jpg"
+  },
+  "https://web.archive.org/web/20110130203400id_/http://securelifesolutions.com/images/banner_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2287",
+        "date": "Sun, 30 Jan 2011 20:34:01 GMT",
+        "etag": "W/\"2287-1251998494000\"",
+        "last-modified": "Thu, 03 Sep 2009 17:21:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "securelifesolutions.com/20110130203400/images/banner_01.jpg"
+  },
+  "https://web.archive.org/web/20110130203407id_/http://securelifesolutions.com/images/banner_10.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2980",
+        "date": "Sun, 30 Jan 2011 20:34:08 GMT",
+        "etag": "W/\"2980-1251998494000\"",
+        "last-modified": "Thu, 03 Sep 2009 17:21:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "securelifesolutions.com/20110130203407/images/banner_10.jpg"
+  },
+  "https://web.archive.org/web/20110130203417id_/http://securelifesolutions.com/images/banner_08.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5580",
+        "date": "Sun, 30 Jan 2011 20:34:18 GMT",
+        "etag": "W/\"5580-1251998494000\"",
+        "last-modified": "Thu, 03 Sep 2009 17:21:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "securelifesolutions.com/20110130203417/images/banner_08.jpg"
+  },
+  "https://web.archive.org/web/20130107162129id_/http://securelifesolutions.com/robots.txt": {
+    "path": "securelifesolutions.com/20130107162129/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Mon, 07 Jan 2013 16:21:29 GMT",
+        "p3p": "CP=\"NOI ADM DEV PSAi COM NAV OUR OTRo STP IND DEM\"",
+        "server": "Apache",
+        "set-cookie": "CAKEPHP=1cb37edb49c30ef83a111370074bfa72; expires=Thu, 07-Jan-2038 22:21:29 GMT; path=/, CAKEPHP=1cb37edb49c30ef83a111370074bfa72; path=/, CAKEPHP=1cb37edb49c30ef83a111370074bfa72; path=/",
+        "transfer-encoding": "chunked"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130622184800id_/http://securelifesolutions.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 22 Jun 2013 18:48:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "securelifesolutions.com/20130622184800/robots.txt"
+  },
+  "https://web.archive.org/web/20130622184803id_/http://securelifesolutions.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 22 Jun 2013 18:48:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "securelifesolutions.com/20130622184803/index.html"
+  },
+  "https://web.archive.org/web/20130701184225id_/http://securelifesolutions.com/robots.txt": {
+    "http": {
+      "headers": {
+        "date": "Mon, 01 Jul 2013 18:42:25 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "securelifesolutions.com/20130701184225/robots.txt"
+  },
+  "https://web.archive.org/web/20130819022350id_/http://securelifesolutions.com/robots.txt": {
+    "http": {
+      "headers": {
+        "date": "Mon, 19 Aug 2013 02:23:47 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "securelifesolutions.com/20130819022350/robots.txt"
+  },
+  "https://web.archive.org/web/20130821053421id_/http://securelifesolutions.com/robots.txt": {
+    "http": {
+      "headers": {
+        "date": "Wed, 21 Aug 2013 05:34:21 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "securelifesolutions.com/20130821053421/robots.txt"
+  },
+  "https://web.archive.org/web/20130826031736id_/http://securelifesolutions.com/robots.txt": {
+    "http": {
+      "headers": {
+        "date": "Mon, 26 Aug 2013 03:17:36 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "securelifesolutions.com/20130826031736/robots.txt"
+  },
+  "https://web.archive.org/web/20130904215858id_/http://securelifesolutions.com/robots.txt": {
+    "http": {
+      "headers": {
+        "date": "Wed, 04 Sep 2013 21:58:58 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "securelifesolutions.com/20130904215858/robots.txt"
+  },
+  "https://web.archive.org/web/20131016222024id_/http://securelifesolutions.com/robots.txt": {
+    "http": {
+      "headers": {
+        "date": "Wed, 16 Oct 2013 22:20:24 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "securelifesolutions.com/20131016222024/robots.txt"
+  },
+  "https://web.archive.org/web/20131127031301id_/http://securelifesolutions.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "377",
+        "date": "Wed, 27 Nov 2013 03:13:01 GMT",
+        "keep-alive": "timeout=5, max=122",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "securelifesolutions.com/20131127031301/robots.txt"
+  },
+  "https://web.archive.org/web/20131127031305id_/http://securelifesolutions.com/favicon.ico": {
+    "path": "securelifesolutions.com/20131127031305/favicon.ico",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "10",
+        "date": "Wed, 27 Nov 2013 03:13:05 GMT",
+        "keep-alive": "timeout=5, max=126",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding"
+      }
+    }
+  }
+}

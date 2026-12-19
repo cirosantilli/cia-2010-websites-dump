@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20111009224802id_/http://www.altworldnews.com/robots.txt": {
+    "path": "www.altworldnews.com/20111009224802/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "290",
+        "date": "Sun, 09 Oct 2011 22:48:02 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120223153807id_/http://www.altworldnews.com/robots.txt": {
+    "path": "www.altworldnews.com/20120223153807/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "290",
+        "date": "Thu, 23 Feb 2012 15:38:08 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

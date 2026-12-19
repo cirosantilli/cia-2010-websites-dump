@@ -1,0 +1,1071 @@
+{
+  "https://web.archive.org/web/20040215161125id_/http://easytraveleurope.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040519092520id_/http://easytraveleurope.com/robots.txt"
+  },
+  "https://web.archive.org/web/20040519092520id_/http://easytraveleurope.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "74",
+        "date": "Wed, 19 May 2004 09:09:57 GMT",
+        "etag": "\"304d4b-4a-408fa60d\"",
+        "last-modified": "Wed, 28 Apr 2004 12:39:41 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "path": "easytraveleurope.com/20040519092520/index.html"
+  },
+  "https://web.archive.org/web/20040519092520id_/http://easytraveleurope.com/robots.txt": {
+    "path": "easytraveleurope.com/20040519092520/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 19 May 2004 09:09:57 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20040824090344id_/http://easytraveleurope.com/robots.txt": {
+    "path": "easytraveleurope.com/20040824090344/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 24 Aug 2004 09:03:11 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20040824090345id_/http://easytraveleurope.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5046",
+        "date": "Tue, 24 Aug 2004 09:03:11 GMT",
+        "etag": "\"304d4b-13b6-40acb8b6\"",
+        "last-modified": "Thu, 20 May 2004 13:55:02 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "path": "easytraveleurope.com/20040824090345/index.html"
+  },
+  "https://web.archive.org/web/20040824200814id_/http://easytraveleurope.com/robots.txt": {
+    "path": "easytraveleurope.com/20040824200814/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 24 Aug 2004 20:07:39 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20040824200815id_/http://easytraveleurope.com/favorite.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10286",
+        "date": "Tue, 24 Aug 2004 20:07:39 GMT",
+        "etag": "\"30405d-282e-40acb8b4\"",
+        "last-modified": "Thu, 20 May 2004 13:55:00 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "path": "easytraveleurope.com/20040824200815/favorite.html"
+  },
+  "https://web.archive.org/web/20040824201105id_/http://easytraveleurope.com/links.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10988",
+        "date": "Tue, 24 Aug 2004 20:10:29 GMT",
+        "etag": "\"30405e-2aec-40acb8b9\"",
+        "last-modified": "Thu, 20 May 2004 13:55:05 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "path": "easytraveleurope.com/20040824201105/links.html"
+  },
+  "https://web.archive.org/web/20040825044828id_/http://easytraveleurope.com/robots.txt": {
+    "path": "easytraveleurope.com/20040825044828/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 25 Aug 2004 04:47:51 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20040825044842id_/http://easytraveleurope.com/index.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5046",
+        "date": "Wed, 25 Aug 2004 04:47:51 GMT",
+        "etag": "\"304d4b-13b6-40acb8b6\"",
+        "last-modified": "Thu, 20 May 2004 13:55:02 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "path": "easytraveleurope.com/20040825044842/index.html"
+  },
+  "https://web.archive.org/web/20040920155145id_/http://easytraveleurope.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5046",
+        "date": "Mon, 20 Sep 2004 15:49:19 GMT",
+        "etag": "\"304d4b-13b6-4143f939\"",
+        "last-modified": "Sun, 12 Sep 2004 07:22:33 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "path": "easytraveleurope.com/20040920155145/index.html"
+  },
+  "https://web.archive.org/web/20040920155145id_/http://easytraveleurope.com/robots.txt": {
+    "path": "easytraveleurope.com/20040920155145/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 20 Sep 2004 15:49:19 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20041014032853id_/http://easytraveleurope.com/favorite.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10286",
+        "date": "Thu, 14 Oct 2004 03:24:45 GMT",
+        "etag": "\"30405d-282e-40acb8b4\"",
+        "last-modified": "Thu, 20 May 2004 13:55:00 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "path": "easytraveleurope.com/20041014032853/favorite.html"
+  },
+  "https://web.archive.org/web/20041014032853id_/http://easytraveleurope.com/robots.txt": {
+    "path": "easytraveleurope.com/20041014032853/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Thu, 14 Oct 2004 03:24:45 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20041014033658id_/http://easytraveleurope.com/links.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10988",
+        "date": "Thu, 14 Oct 2004 03:32:49 GMT",
+        "etag": "\"30405e-2aec-40acb8b9\"",
+        "last-modified": "Thu, 20 May 2004 13:55:05 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "path": "easytraveleurope.com/20041014033658/links.html"
+  },
+  "https://web.archive.org/web/20041030104900id_/http://easytraveleurope.com/images/beau-rivage.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11606",
+        "date": "Sat, 30 Oct 2004 10:43:41 GMT",
+        "etag": "\"1583e3-2d56-40acb8e5\"",
+        "last-modified": "Thu, 20 May 2004 13:55:49 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "path": "easytraveleurope.com/20041030104900/images/beau-rivage.jpg"
+  },
+  "https://web.archive.org/web/20041030104900id_/http://easytraveleurope.com/robots.txt": {
+    "path": "easytraveleurope.com/20041030104900/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 30 Oct 2004 10:43:41 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20041204210704id_/http://easytraveleurope.com/robots.txt": {
+    "path": "easytraveleurope.com/20041204210704/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 04 Dec 2004 20:59:13 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20041204210705id_/http://easytraveleurope.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5046",
+        "date": "Sat, 04 Dec 2004 20:59:13 GMT",
+        "etag": "\"304d4b-13b6-4143f939\"",
+        "last-modified": "Sun, 12 Sep 2004 07:22:33 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "path": "easytraveleurope.com/20041204210705/index.html"
+  },
+  "https://web.archive.org/web/20041205022608id_/http://easytraveleurope.com/favorite.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10286",
+        "date": "Sun, 05 Dec 2004 02:18:15 GMT",
+        "etag": "\"30405d-282e-40acb8b4\"",
+        "last-modified": "Thu, 20 May 2004 13:55:00 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "path": "easytraveleurope.com/20041205022608/favorite.html"
+  },
+  "https://web.archive.org/web/20041205022608id_/http://easytraveleurope.com/robots.txt": {
+    "path": "easytraveleurope.com/20041205022608/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 05 Dec 2004 02:18:15 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20041205024344id_/http://easytraveleurope.com/links.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10988",
+        "date": "Sun, 05 Dec 2004 02:35:52 GMT",
+        "etag": "\"30405e-2aec-40acb8b9\"",
+        "last-modified": "Thu, 20 May 2004 13:55:05 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "path": "easytraveleurope.com/20041205024344/links.html"
+  },
+  "https://web.archive.org/web/20041205150316id_/http://easytraveleurope.com/index.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5046",
+        "date": "Sun, 05 Dec 2004 14:55:19 GMT",
+        "etag": "\"304d4b-13b6-4143f939\"",
+        "last-modified": "Sun, 12 Sep 2004 07:22:33 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "path": "easytraveleurope.com/20041205150316/index.html"
+  },
+  "https://web.archive.org/web/20041205150316id_/http://easytraveleurope.com/robots.txt": {
+    "path": "easytraveleurope.com/20041205150316/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 05 Dec 2004 14:55:19 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20050129043236id_/http://easytraveleurope.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5046",
+        "date": "Sat, 29 Jan 2005 04:26:42 GMT",
+        "etag": "\"304d4b-13b6-4143f939\"",
+        "last-modified": "Sun, 12 Sep 2004 07:22:33 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "path": "easytraveleurope.com/20050129043236/index.html"
+  },
+  "https://web.archive.org/web/20050129043236id_/http://easytraveleurope.com/robots.txt": {
+    "path": "easytraveleurope.com/20050129043236/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 29 Jan 2005 04:26:42 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20050207012901id_/http://easytraveleurope.com/favorite.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10289",
+        "date": "Mon, 07 Feb 2005 01:22:29 GMT",
+        "etag": "\"3040c0-2831-41c854ac\"",
+        "last-modified": "Tue, 21 Dec 2004 16:51:56 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "path": "easytraveleurope.com/20050207012901/favorite.html"
+  },
+  "https://web.archive.org/web/20050207012901id_/http://easytraveleurope.com/robots.txt": {
+    "path": "easytraveleurope.com/20050207012901/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 07 Feb 2005 01:22:28 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20050207013118id_/http://easytraveleurope.com/links.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10988",
+        "date": "Mon, 07 Feb 2005 01:24:44 GMT",
+        "etag": "\"30405e-2aec-40acb8b9\"",
+        "last-modified": "Thu, 20 May 2004 13:55:05 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "path": "easytraveleurope.com/20050207013118/links.html"
+  },
+  "https://web.archive.org/web/20050213103325id_/http://easytraveleurope.com/index.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5046",
+        "date": "Sun, 13 Feb 2005 10:26:26 GMT",
+        "etag": "\"304d4b-13b6-4143f939\"",
+        "last-modified": "Sun, 12 Sep 2004 07:22:33 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "path": "easytraveleurope.com/20050213103325/index.html"
+  },
+  "https://web.archive.org/web/20050213103325id_/http://easytraveleurope.com/robots.txt": {
+    "path": "easytraveleurope.com/20050213103325/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 13 Feb 2005 10:26:26 GMT",
+        "server": "Apache/1.3.26 (Unix)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20080220220550id_/http://easytraveleurope.com/robots.txt": {
+    "path": "easytraveleurope.com/20080220220550/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "client-date": "Wed, 20 Feb 2008 22:05:50 GMT",
+        "client-peer": "64.119.183.106:80",
+        "client-response-num": "1",
+        "client-transfer-encoding": "chunked",
+        "connection": "close",
+        "date": "Wed, 20 Feb 2008 22:05:50 GMT",
+        "server": "Apache/1.3.39 (Unix) mod_auth_passthrough/1.8 mod_log_bytes/1.2 mod_bwlimited/1.4 FrontPage/5.0.2.2635.SR1.2 mod_ssl/2.8.30 OpenSSL/0.9.7a PHP-CGI/0.1b",
+        "title": "HTTP 404 Not Found"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20100318060705id_/http://easytraveleurope.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10988",
+        "date": "Thu, 18 Mar 2010 06:02:29 GMT",
+        "etag": "\"1b086-2aec-4fe16100\"",
+        "last-modified": "Wed, 30 Sep 2009 20:24:04 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20100318060705/index.html"
+  },
+  "https://web.archive.org/web/20100323094421id_/http://easytraveleurope.com/austria.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10822",
+        "date": "Tue, 23 Mar 2010 09:39:46 GMT",
+        "etag": "\"1b005-2a46-cd9c8200\"",
+        "last-modified": "Mon, 20 Jul 2009 13:06:16 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20100323094421/austria.html"
+  },
+  "https://web.archive.org/web/20100323094425id_/http://easytraveleurope.com/france.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10485",
+        "date": "Tue, 23 Mar 2010 09:39:50 GMT",
+        "etag": "\"1b007-28f5-b4c80a80\"",
+        "last-modified": "Wed, 16 Apr 2008 14:55:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20100323094425/france.html"
+  },
+  "https://web.archive.org/web/20100323094430id_/http://easytraveleurope.com/germany.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10732",
+        "date": "Tue, 23 Mar 2010 09:39:55 GMT",
+        "etag": "\"1b008-29ec-42120800\"",
+        "last-modified": "Sun, 10 Jun 2007 17:04:32 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20100323094430/germany.html"
+  },
+  "https://web.archive.org/web/20100323094505id_/http://easytraveleurope.com/italy.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10814",
+        "date": "Tue, 23 Mar 2010 09:40:30 GMT",
+        "etag": "\"1b087-2a3e-48dd8880\"",
+        "last-modified": "Sun, 10 Jun 2007 17:06:26 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20100323094505/italy.html"
+  },
+  "https://web.archive.org/web/20100323094616id_/http://easytraveleurope.com/england.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10757",
+        "date": "Tue, 23 Mar 2010 09:41:40 GMT",
+        "etag": "\"1b006-2a05-57d65380\"",
+        "last-modified": "Fri, 31 Mar 2006 18:09:34 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20100323094616/england.html"
+  },
+  "https://web.archive.org/web/20100323094635id_/http://easytraveleurope.com/greece.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10783",
+        "date": "Tue, 23 Mar 2010 09:41:59 GMT",
+        "etag": "\"1b009-2a1f-4e6c6f80\"",
+        "last-modified": "Fri, 31 Mar 2006 20:30:06 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20100323094635/greece.html"
+  },
+  "https://web.archive.org/web/20100323094641id_/http://easytraveleurope.com/links.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11233",
+        "date": "Tue, 23 Mar 2010 09:42:05 GMT",
+        "etag": "\"1b088-2be1-4cc13080\"",
+        "last-modified": "Fri, 31 Mar 2006 20:29:38 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20100323094641/links.html"
+  },
+  "https://web.archive.org/web/20100323094710id_/http://easytraveleurope.com/switzerland.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10731",
+        "date": "Tue, 23 Mar 2010 09:42:35 GMT",
+        "etag": "\"1b089-29eb-8b1f9080\"",
+        "last-modified": "Fri, 20 Mar 2009 04:42:26 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20100323094710/switzerland.html"
+  },
+  "https://web.archive.org/web/20100821103520id_/http://easytraveleurope.com/links.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11233",
+        "date": "Sat, 21 Aug 2010 10:28:54 GMT",
+        "etag": "\"1b088-2be1-4cc13080\"",
+        "last-modified": "Fri, 31 Mar 2006 20:29:38 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20100821103520/links.html"
+  },
+  "https://web.archive.org/web/20100823061713id_/http://easytraveleurope.com/austria.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10822",
+        "date": "Mon, 23 Aug 2010 06:10:47 GMT",
+        "etag": "\"1b005-2a46-cd9c8200\"",
+        "last-modified": "Mon, 20 Jul 2009 13:06:16 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20100823061713/austria.html"
+  },
+  "https://web.archive.org/web/20100823061717id_/http://easytraveleurope.com/england.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10757",
+        "date": "Mon, 23 Aug 2010 06:10:51 GMT",
+        "etag": "\"1b006-2a05-57d65380\"",
+        "last-modified": "Fri, 31 Mar 2006 18:09:34 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20100823061717/england.html"
+  },
+  "https://web.archive.org/web/20100823061722id_/http://easytraveleurope.com/france.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10485",
+        "date": "Mon, 23 Aug 2010 06:10:56 GMT",
+        "etag": "\"1b007-28f5-b4c80a80\"",
+        "last-modified": "Wed, 16 Apr 2008 14:55:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20100823061722/france.html"
+  },
+  "https://web.archive.org/web/20100823061737id_/http://easytraveleurope.com/germany.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10732",
+        "date": "Mon, 23 Aug 2010 06:11:11 GMT",
+        "etag": "\"1b008-29ec-42120800\"",
+        "last-modified": "Sun, 10 Jun 2007 17:04:32 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20100823061737/germany.html"
+  },
+  "https://web.archive.org/web/20100823061742id_/http://easytraveleurope.com/italy.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10814",
+        "date": "Mon, 23 Aug 2010 06:11:16 GMT",
+        "etag": "\"1b087-2a3e-48dd8880\"",
+        "last-modified": "Sun, 10 Jun 2007 17:06:26 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20100823061742/italy.html"
+  },
+  "https://web.archive.org/web/20100823061752id_/http://easytraveleurope.com/switzerland.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10731",
+        "date": "Mon, 23 Aug 2010 06:11:26 GMT",
+        "etag": "\"1b089-29eb-8b1f9080\"",
+        "last-modified": "Fri, 20 Mar 2009 04:42:26 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20100823061752/switzerland.html"
+  },
+  "https://web.archive.org/web/20100823061921id_/http://easytraveleurope.com/greece.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10783",
+        "date": "Mon, 23 Aug 2010 06:12:55 GMT",
+        "etag": "\"1b009-2a1f-4e6c6f80\"",
+        "last-modified": "Fri, 31 Mar 2006 20:30:06 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20100823061921/greece.html"
+  },
+  "https://web.archive.org/web/20110207173447id_/http://easytraveleurope.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10988",
+        "date": "Mon, 07 Feb 2011 17:34:48 GMT",
+        "etag": "\"1b086-2aec-4fe16100\"",
+        "last-modified": "Wed, 30 Sep 2009 20:24:04 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173447/index.html"
+  },
+  "https://web.archive.org/web/20110207173457id_/http://easytraveleurope.com/images/all/greece.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1055",
+        "date": "Mon, 07 Feb 2011 17:34:57 GMT",
+        "etag": "\"1b015-41f-f87b7d00\"",
+        "last-modified": "Wed, 26 Oct 2005 11:58:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173457/images/all/greece.jpg"
+  },
+  "https://web.archive.org/web/20110207173501id_/http://easytraveleurope.com/images/all/switzerland.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1411",
+        "date": "Mon, 07 Feb 2011 17:35:02 GMT",
+        "etag": "\"1b020-583-f87b7d00\"",
+        "last-modified": "Wed, 26 Oct 2005 11:58:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173501/images/all/switzerland.jpg"
+  },
+  "https://web.archive.org/web/20110207173506id_/http://easytraveleurope.com/images/all/spacer.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "43",
+        "date": "Mon, 07 Feb 2011 17:35:07 GMT",
+        "etag": "\"1b01a-2b-f89a0180\"",
+        "last-modified": "Wed, 26 Oct 2005 11:58:14 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173506/images/all/spacer.gif"
+  },
+  "https://web.archive.org/web/20110207173510id_/http://easytraveleurope.com/images/home/links_list.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "27985",
+        "date": "Mon, 07 Feb 2011 17:35:11 GMT",
+        "etag": "\"1b07a-6d51-59681f00\"",
+        "last-modified": "Tue, 01 Nov 2005 18:44:44 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173510/images/home/links_list.jpg"
+  },
+  "https://web.archive.org/web/20110207173520id_/http://easytraveleurope.com/images/home/austria.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1067",
+        "date": "Mon, 07 Feb 2011 17:35:20 GMT",
+        "etag": "\"1b079-42b-71d83980\"",
+        "last-modified": "Tue, 01 Nov 2005 18:51:34 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173520/images/home/austria.jpg"
+  },
+  "https://web.archive.org/web/20110207173534id_/http://easytraveleurope.com/images/all/italy.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "875",
+        "date": "Mon, 07 Feb 2011 17:35:34 GMT",
+        "etag": "\"1b022-36b-f87b7d00\"",
+        "last-modified": "Wed, 26 Oct 2005 11:58:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173534/images/all/italy.jpg"
+  },
+  "https://web.archive.org/web/20110207173538id_/http://easytraveleurope.com/c.a.class": {
+    "path": "easytraveleurope.com/20110207173538/c.a.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "293",
+        "date": "Mon, 07 Feb 2011 17:35:39 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207173543id_/http://easytraveleurope.com/images/all/vertical_box1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1292",
+        "date": "Mon, 07 Feb 2011 17:35:44 GMT",
+        "etag": "\"1b017-50c-f87b7d00\"",
+        "last-modified": "Wed, 26 Oct 2005 11:58:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173543/images/all/vertical_box1.jpg"
+  },
+  "https://web.archive.org/web/20110207173551id_/http://easytraveleurope.com/images/all/background.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2652",
+        "date": "Mon, 07 Feb 2011 17:35:52 GMT",
+        "etag": "\"1b00d-a5c-1a37f680\"",
+        "last-modified": "Wed, 26 Oct 2005 12:07:38 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173551/images/all/background.jpg"
+  },
+  "https://web.archive.org/web/20110207173557id_/http://easytraveleurope.com/images/all/france.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1051",
+        "date": "Mon, 07 Feb 2011 17:35:58 GMT",
+        "etag": "\"1b019-41b-f87b7d00\"",
+        "last-modified": "Wed, 26 Oct 2005 11:58:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173557/images/all/france.jpg"
+  },
+  "https://web.archive.org/web/20110207173603id_/http://easytraveleurope.com/images/home/links.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2334",
+        "date": "Mon, 07 Feb 2011 17:36:04 GMT",
+        "etag": "\"1b074-91e-71d83980\"",
+        "last-modified": "Tue, 01 Nov 2005 18:51:34 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173603/images/home/links.jpg"
+  },
+  "https://web.archive.org/web/20110207173608id_/http://easytraveleurope.com/images/all/title.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "24328",
+        "date": "Mon, 07 Feb 2011 17:36:09 GMT",
+        "etag": "\"1b01d-5f08-f87b7d00\"",
+        "last-modified": "Wed, 26 Oct 2005 11:58:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173608/images/all/title.jpg"
+  },
+  "https://web.archive.org/web/20110207173618id_/http://easytraveleurope.com/images/all/text.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "23368",
+        "date": "Mon, 07 Feb 2011 17:36:18 GMT",
+        "etag": "\"1b012-5b48-f89a0180\"",
+        "last-modified": "Wed, 26 Oct 2005 11:58:14 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173618/images/all/text.jpg"
+  },
+  "https://web.archive.org/web/20110207173627id_/http://easytraveleurope.com/images/all/vertical_box3.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3662",
+        "date": "Mon, 07 Feb 2011 17:36:27 GMT",
+        "etag": "\"1b01f-e4e-f89a0180\"",
+        "last-modified": "Wed, 26 Oct 2005 11:58:14 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173627/images/all/vertical_box3.jpg"
+  },
+  "https://web.archive.org/web/20110207173631id_/http://easytraveleurope.com/images/home/image_large.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "54720",
+        "date": "Mon, 07 Feb 2011 17:36:32 GMT",
+        "etag": "\"1b075-d5c0-59681f00\"",
+        "last-modified": "Tue, 01 Nov 2005 18:44:44 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173631/images/home/image_large.jpg"
+  },
+  "https://web.archive.org/web/20110207173643id_/http://easytraveleurope.com/images/all/quote.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11396",
+        "date": "Mon, 07 Feb 2011 17:36:43 GMT",
+        "etag": "\"1b01e-2c84-b7be3780\"",
+        "last-modified": "Fri, 31 Mar 2006 19:47:58 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173643/images/all/quote.jpg"
+  },
+  "https://web.archive.org/web/20110207173653id_/http://easytraveleurope.com/images/home/country.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7567",
+        "date": "Mon, 07 Feb 2011 17:36:53 GMT",
+        "etag": "\"1b078-1d8f-59499a80\"",
+        "last-modified": "Tue, 01 Nov 2005 18:44:42 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173653/images/home/country.jpg"
+  },
+  "https://web.archive.org/web/20110207173659id_/http://easytraveleurope.com/images/all/title3.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2157",
+        "date": "Mon, 07 Feb 2011 17:37:00 GMT",
+        "etag": "\"1b01c-86d-110c100\"",
+        "last-modified": "Wed, 26 Oct 2005 12:00:36 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173659/images/all/title3.jpg"
+  },
+  "https://web.archive.org/web/20110207173704id_/http://easytraveleurope.com/images/all/vertical_box2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1659",
+        "date": "Mon, 07 Feb 2011 17:37:05 GMT",
+        "etag": "\"1b013-67b-f87b7d00\"",
+        "last-modified": "Wed, 26 Oct 2005 11:58:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173704/images/all/vertical_box2.jpg"
+  },
+  "https://web.archive.org/web/20110207173709id_/http://easytraveleurope.com/images/home/title2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8454",
+        "date": "Mon, 07 Feb 2011 17:37:10 GMT",
+        "etag": "\"1b076-2106-7e1f8900\"",
+        "last-modified": "Tue, 01 Nov 2005 18:55:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173709/images/home/title2.jpg"
+  },
+  "https://web.archive.org/web/20110207173716id_/http://easytraveleurope.com/images/all/england.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1119",
+        "date": "Mon, 07 Feb 2011 17:37:17 GMT",
+        "etag": "\"1b00e-45f-f87b7d00\"",
+        "last-modified": "Wed, 26 Oct 2005 11:58:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173716/images/all/england.jpg"
+  },
+  "https://web.archive.org/web/20110207173721id_/http://easytraveleurope.com/favicon.ico": {
+    "path": "easytraveleurope.com/20110207173721/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Mon, 07 Feb 2011 17:37:21 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207173726id_/http://easytraveleurope.com/images/all/germany.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1148",
+        "date": "Mon, 07 Feb 2011 17:37:27 GMT",
+        "etag": "\"1b010-47c-f87b7d00\"",
+        "last-modified": "Wed, 26 Oct 2005 11:58:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173726/images/all/germany.jpg"
+  },
+  "https://web.archive.org/web/20110207173731id_/http://easytraveleurope.com/TravelApp.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "24122",
+        "date": "Mon, 07 Feb 2011 17:37:32 GMT",
+        "etag": "\"1b08a-5e3a-271c5e00\"",
+        "last-modified": "Wed, 30 Sep 2009 20:12:40 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173731/TravelApp.jar"
+  },
+  "https://web.archive.org/web/20110207173742id_/http://easytraveleurope.com/images/home/pictures.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "24909",
+        "date": "Mon, 07 Feb 2011 17:37:43 GMT",
+        "etag": "\"1b072-614d-cd6db580\"",
+        "last-modified": "Wed, 02 Nov 2005 14:22:30 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "easytraveleurope.com/20110207173742/images/home/pictures.jpg"
+  },
+  "https://web.archive.org/web/20110921151919id_/http://easytraveleurope.com/robots.txt": {
+    "path": "easytraveleurope.com/20110921151919/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "294",
+        "date": "Wed, 21 Sep 2011 15:19:19 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20111221180201id_/http://easytraveleurope.com/robots.txt": {
+    "path": "easytraveleurope.com/20111221180201/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "294",
+        "date": "Wed, 21 Dec 2011 18:02:01 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120322011458id_/http://easytraveleurope.com/robots.txt": {
+    "path": "easytraveleurope.com/20120322011458/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "294",
+        "date": "Thu, 22 Mar 2012 01:14:58 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130728021730id_/http://easytraveleurope.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Sun, 28 Jul 2013 02:17:30 GMT",
+        "expires": "Sun, 28 Jul 2013 08:17:30 GMT",
+        "last-modified": "Mon, 11 Feb 2013 17:33:29 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "easytraveleurope.com/20130728021730/robots.txt"
+  }
+}

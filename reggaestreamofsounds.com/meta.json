@@ -1,0 +1,151 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=reggaestreamofsounds.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20130619235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110202155725id_/http://reggaestreamofsounds.com/images/veoh.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3170",
+        "date": "Wed, 02 Feb 2011 15:57:25 GMT",
+        "etag": "W/\"3170-1278615502000\"",
+        "last-modified": "Thu, 08 Jul 2010 18:58:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "reggaestreamofsounds.com/20110202155725/images/veoh.jpg"
+  },
+  "https://web.archive.org/web/20110202155730id_/http://reggaestreamofsounds.com/images/index_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "21579",
+        "date": "Wed, 02 Feb 2011 15:57:30 GMT",
+        "etag": "W/\"21579-1278615502000\"",
+        "last-modified": "Thu, 08 Jul 2010 18:58:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "reggaestreamofsounds.com/20110202155730/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20110202155744id_/http://reggaestreamofsounds.com/images/tv_links.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3469",
+        "date": "Wed, 02 Feb 2011 15:57:44 GMT",
+        "etag": "W/\"3469-1278615502000\"",
+        "last-modified": "Thu, 08 Jul 2010 18:58:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "reggaestreamofsounds.com/20110202155744/images/tv_links.jpg"
+  },
+  "https://web.archive.org/web/20110202155755id_/http://reggaestreamofsounds.com/images/tvcom.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2701",
+        "date": "Wed, 02 Feb 2011 15:57:55 GMT",
+        "etag": "W/\"2701-1278615502000\"",
+        "last-modified": "Thu, 08 Jul 2010 18:58:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "reggaestreamofsounds.com/20110202155755/images/tvcom.jpg"
+  },
+  "https://web.archive.org/web/20110202155825id_/http://reggaestreamofsounds.com/itunes.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "150696",
+        "date": "Wed, 02 Feb 2011 15:58:25 GMT",
+        "etag": "W/\"150696-1278615487000\"",
+        "last-modified": "Thu, 08 Jul 2010 18:58:07 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "reggaestreamofsounds.com/20110202155825/itunes.jar"
+  },
+  "https://web.archive.org/web/20110202155859id_/http://reggaestreamofsounds.com/images/mondomix_1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4300",
+        "date": "Wed, 02 Feb 2011 15:59:00 GMT",
+        "etag": "W/\"4300-1278615502000\"",
+        "last-modified": "Thu, 08 Jul 2010 18:58:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "reggaestreamofsounds.com/20110202155859/images/mondomix_1.jpg"
+  },
+  "https://web.archive.org/web/20110202155914id_/http://reggaestreamofsounds.com/images/keyboard.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10664",
+        "date": "Wed, 02 Feb 2011 15:59:14 GMT",
+        "etag": "W/\"10664-1278615502000\"",
+        "last-modified": "Thu, 08 Jul 2010 18:58:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "reggaestreamofsounds.com/20110202155914/images/keyboard.jpg"
+  },
+  "https://web.archive.org/web/20110202155920id_/http://reggaestreamofsounds.com/images/r_fusion.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4062",
+        "date": "Wed, 02 Feb 2011 15:59:20 GMT",
+        "etag": "W/\"4062-1278615502000\"",
+        "last-modified": "Thu, 08 Jul 2010 18:58:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "reggaestreamofsounds.com/20110202155920/images/r_fusion.jpg"
+  },
+  "https://web.archive.org/web/20120906170839id_/http://reggaestreamofsounds.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "167",
+        "date": "Thu, 06 Sep 2012 17:08:39 GMT",
+        "etag": "\"df9b2d1f24f7cc1:5b3\"",
+        "last-modified": "Wed, 29 Feb 2012 20:53:00 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "reggaestreamofsounds.com/20120906170839/robots.txt"
+  },
+  "https://web.archive.org/web/20120908204325id_/http://reggaestreamofsounds.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "167",
+        "date": "Sat, 08 Sep 2012 20:43:25 GMT",
+        "etag": "\"df9b2d1f24f7cc1:317\"",
+        "last-modified": "Wed, 29 Feb 2012 20:53:00 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "reggaestreamofsounds.com/20120908204325/robots.txt"
+  },
+  "https://web.archive.org/web/20130617015726id_/http://reggaestreamofsounds.com/robots.txt": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "188",
+        "date": "Mon, 17 Jun 2013 01:57:25 GMT",
+        "server": "Apache/2.2.22 (Ubuntu)",
+        "set-cookie": "WEB=W2; path=/",
+        "vary": "Accept-Encoding",
+        "x-powered-by": "PHP/5.3.10-1ubuntu3.4"
+      }
+    },
+    "path": "reggaestreamofsounds.com/20130617015726/robots.txt"
+  }
+}

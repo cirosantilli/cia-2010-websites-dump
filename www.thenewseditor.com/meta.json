@@ -1,0 +1,52 @@
+{
+  "https://web.archive.org/web/20120525222656id_/http://www.thenewseditor.com/robots.txt": {
+    "path": "www.thenewseditor.com/20120525222656/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 25 May 2012 22:26:55 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121222123806id_/http://www.thenewseditor.com/robots.txt": {
+    "path": "www.thenewseditor.com/20121222123806/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 22 Dec 2012 12:38:06 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20131008165726id_/http://www.thenewseditor.com/robots.txt": {
+    "path": "www.thenewseditor.com/20131008165726/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 08 Oct 2013 16:57:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131012071505id_/http://www.thenewseditor.com/robots.txt": {
+    "path": "www.thenewseditor.com/20131012071505/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 12 Oct 2013 07:15:05 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

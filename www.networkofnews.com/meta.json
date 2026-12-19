@@ -1,0 +1,27 @@
+{
+  "https://web.archive.org/web/20120511112052id_/http://www.networkofnews.com/robots.txt": {
+    "path": "www.networkofnews.com/20120511112052/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 11 May 2012 11:20:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121222010452id_/http://www.networkofnews.com/robots.txt": {
+    "path": "www.networkofnews.com/20121222010452/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 22 Dec 2012 01:02:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

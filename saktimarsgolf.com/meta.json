@@ -1,0 +1,92 @@
+{
+  "https://web.archive.org/web/20080628184206id_/http://saktimarsgolf.com/golf_06.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10570",
+        "date": "Sat, 28 Jun 2008 18:42:05 GMT",
+        "etag": "W/\"10570-1212177104000\"",
+        "last-modified": "Fri, 30 May 2008 19:51:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "saktimarsgolf.com/20080628184206/golf_06.html"
+  },
+  "https://web.archive.org/web/20080926081546id_/http://saktimarsgolf.com/golf_06.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10486",
+        "date": "Fri, 26 Sep 2008 08:15:44 GMT",
+        "etag": "W/\"10486-1221498363000\"",
+        "last-modified": "Mon, 15 Sep 2008 17:06:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "saktimarsgolf.com/20080926081546/golf_06.html"
+  },
+  "https://web.archive.org/web/20081029003955id_/http://saktimarsgolf.com/golf_06.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10486",
+        "date": "Wed, 29 Oct 2008 00:39:54 GMT",
+        "etag": "W/\"10486-1221498363000\"",
+        "last-modified": "Mon, 15 Sep 2008 17:06:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "saktimarsgolf.com/20081029003955/golf_06.html"
+  },
+  "https://web.archive.org/web/20081031060207id_/http://saktimarsgolf.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2336",
+        "date": "Fri, 31 Oct 2008 06:02:07 GMT",
+        "etag": "W/\"2336-1189599018000\"",
+        "last-modified": "Wed, 12 Sep 2007 12:10:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "saktimarsgolf.com/20081031060207/index.html"
+  },
+  "https://web.archive.org/web/20081202070949id_/http://saktimarsgolf.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2336",
+        "date": "Tue, 02 Dec 2008 07:09:48 GMT",
+        "etag": "W/\"2336-1189599018000\"",
+        "last-modified": "Wed, 12 Sep 2007 12:10:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "saktimarsgolf.com/20081202070949/index.html"
+  },
+  "https://web.archive.org/web/20081202071020id_/http://saktimarsgolf.com/golf_06.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10486",
+        "date": "Tue, 02 Dec 2008 07:10:19 GMT",
+        "etag": "W/\"10486-1221498363000\"",
+        "last-modified": "Mon, 15 Sep 2008 17:06:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "saktimarsgolf.com/20081202071020/golf_06.html"
+  },
+  "https://web.archive.org/web/20120519040812id_/http://saktimarsgolf.com/robots.txt": {
+    "path": "saktimarsgolf.com/20120519040812/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 19 May 2012 04:08:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20120511160343id_/http://www.newsworldsite.com/robots.txt": {
+    "path": "www.newsworldsite.com/20120511160343/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "327",
+        "date": "Fri, 11 May 2012 16:03:43 GMT",
+        "server": "nginx admin"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121222011604id_/http://www.newsworldsite.com/robots.txt": {
+    "path": "www.newsworldsite.com/20121222011604/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "327",
+        "date": "Sat, 22 Dec 2012 01:16:04 GMT",
+        "server": "nginx admin"
+      }
+    }
+  }
+}

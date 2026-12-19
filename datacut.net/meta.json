@@ -1,0 +1,593 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=datacut.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20130531235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20101222134443id_/http://datacut.net/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5195",
+        "date": "Wed, 22 Dec 2010 13:44:43 GMT",
+        "etag": "\"1c86c-144b-786c8680\"",
+        "last-modified": "Mon, 08 Feb 2010 21:27:38 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101222134443/index.html"
+  },
+  "https://web.archive.org/web/20101222134446id_/http://datacut.net/images/ad_images/xtech.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7347",
+        "date": "Wed, 22 Dec 2010 13:44:46 GMT",
+        "etag": "\"1c837-1cb3-7cb1f080\"",
+        "last-modified": "Fri, 17 Dec 2004 15:33:06 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101222134446/images/ad_images/xtech.jpg"
+  },
+  "https://web.archive.org/web/20101222134450id_/http://datacut.net/images/ad_images/net.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3073",
+        "date": "Wed, 22 Dec 2010 13:44:50 GMT",
+        "etag": "\"1c82f-c01-42ff6e80\"",
+        "last-modified": "Fri, 17 Dec 2004 15:16:58 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101222134450/images/ad_images/net.jpg"
+  },
+  "https://web.archive.org/web/20101222134453id_/http://datacut.net/images/bottom_bar.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3734",
+        "date": "Wed, 22 Dec 2010 13:44:53 GMT",
+        "etag": "\"1c83e-e96-2426bb00\"",
+        "last-modified": "Mon, 13 Dec 2004 19:16:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101222134453/images/bottom_bar.gif"
+  },
+  "https://web.archive.org/web/20101222134456id_/http://datacut.net/itnewsfeed.htm": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "736",
+        "date": "Wed, 22 Dec 2010 13:44:56 GMT",
+        "etag": "\"1c841-2e0-4c31100\"",
+        "last-modified": "Fri, 05 Feb 2010 02:15:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101222134456/itnewsfeed.htm"
+  },
+  "https://web.archive.org/web/20101222134500id_/http://datacut.net/images/top_stories.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5701",
+        "date": "Wed, 22 Dec 2010 13:45:00 GMT",
+        "etag": "\"1c80e-1645-2426bb00\"",
+        "last-modified": "Mon, 13 Dec 2004 19:16:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101222134500/images/top_stories.gif"
+  },
+  "https://web.archive.org/web/20101222134510id_/http://datacut.net/images/ad_images/pcmag.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8456",
+        "date": "Wed, 22 Dec 2010 13:45:10 GMT",
+        "etag": "\"1c83d-2108-8dfafd00\"",
+        "last-modified": "Fri, 17 Dec 2004 15:37:56 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101222134510/images/ad_images/pcmag.jpg"
+  },
+  "https://web.archive.org/web/20101222134513id_/http://datacut.net/technews.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "24075",
+        "date": "Wed, 22 Dec 2010 13:45:13 GMT",
+        "etag": "\"1c86d-5e0b-b6882f00\"",
+        "last-modified": "Mon, 08 Feb 2010 21:45:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101222134513/technews.jar"
+  },
+  "https://web.archive.org/web/20101222134516id_/http://datacut.net/images/lft_bkgnd.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "128",
+        "date": "Wed, 22 Dec 2010 13:45:17 GMT",
+        "etag": "\"1c813-80-2426bb00\"",
+        "last-modified": "Mon, 13 Dec 2004 19:16:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101222134516/images/lft_bkgnd.gif"
+  },
+  "https://web.archive.org/web/20101222134520id_/http://datacut.net/images/index_13.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "713",
+        "date": "Wed, 22 Dec 2010 13:45:20 GMT",
+        "etag": "\"1c823-2c9-2426bb00\"",
+        "last-modified": "Mon, 13 Dec 2004 19:16:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101222134520/images/index_13.gif"
+  },
+  "https://web.archive.org/web/20101222134523id_/http://datacut.net/images/index_16.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "489",
+        "date": "Wed, 22 Dec 2010 13:45:24 GMT",
+        "etag": "\"1c816-1e9-2426bb00\"",
+        "last-modified": "Mon, 13 Dec 2004 19:16:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101222134523/images/index_16.gif"
+  },
+  "https://web.archive.org/web/20101222134527id_/http://datacut.net/techie.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "392",
+        "date": "Wed, 22 Dec 2010 13:45:27 GMT",
+        "etag": "\"1c84e-188-b8ffb400\"",
+        "last-modified": "Fri, 21 Jan 2005 05:00:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101222134527/techie.css"
+  },
+  "https://web.archive.org/web/20101222134530id_/http://datacut.net/images/topbar_01.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "64142",
+        "date": "Wed, 22 Dec 2010 13:45:31 GMT",
+        "etag": "\"1c818-fa8e-d0991d00\"",
+        "last-modified": "Wed, 15 Dec 2004 15:01:40 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101222134530/images/topbar_01.gif"
+  },
+  "https://web.archive.org/web/20101222134556id_/http://datacut.net/cnewsfeed.htm": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "708",
+        "date": "Wed, 22 Dec 2010 13:45:56 GMT",
+        "etag": "\"1c807-2c4-4c31100\"",
+        "last-modified": "Fri, 05 Feb 2010 02:15:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101222134556/cnewsfeed.htm"
+  },
+  "https://web.archive.org/web/20101225083313id_/http://datacut.net/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5195",
+        "date": "Sat, 25 Dec 2010 08:33:13 GMT",
+        "etag": "\"1c86c-144b-786c8680\"",
+        "last-modified": "Mon, 08 Feb 2010 21:27:38 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101225083313/index.html"
+  },
+  "https://web.archive.org/web/20101225083317id_/http://datacut.net/images/top_stories.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5701",
+        "date": "Sat, 25 Dec 2010 08:33:17 GMT",
+        "etag": "\"1c80e-1645-2426bb00\"",
+        "last-modified": "Mon, 13 Dec 2004 19:16:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101225083317/images/top_stories.gif"
+  },
+  "https://web.archive.org/web/20101225083320id_/http://datacut.net/itnewsfeed.htm": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "736",
+        "date": "Sat, 25 Dec 2010 08:33:20 GMT",
+        "etag": "\"1c841-2e0-4c31100\"",
+        "last-modified": "Fri, 05 Feb 2010 02:15:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101225083320/itnewsfeed.htm"
+  },
+  "https://web.archive.org/web/20101225083323id_/http://datacut.net/images/bottom_bar.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3734",
+        "date": "Sat, 25 Dec 2010 08:33:23 GMT",
+        "etag": "\"1c83e-e96-2426bb00\"",
+        "last-modified": "Mon, 13 Dec 2004 19:16:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101225083323/images/bottom_bar.gif"
+  },
+  "https://web.archive.org/web/20101225083327id_/http://datacut.net/images/ad_images/net.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3073",
+        "date": "Sat, 25 Dec 2010 08:33:27 GMT",
+        "etag": "\"1c82f-c01-42ff6e80\"",
+        "last-modified": "Fri, 17 Dec 2004 15:16:58 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101225083327/images/ad_images/net.jpg"
+  },
+  "https://web.archive.org/web/20101225083330id_/http://datacut.net/images/ad_images/xtech.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7347",
+        "date": "Sat, 25 Dec 2010 08:33:30 GMT",
+        "etag": "\"1c837-1cb3-7cb1f080\"",
+        "last-modified": "Fri, 17 Dec 2004 15:33:06 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101225083330/images/ad_images/xtech.jpg"
+  },
+  "https://web.archive.org/web/20101225083333id_/http://datacut.net/cnewsfeed.htm": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "708",
+        "date": "Sat, 25 Dec 2010 08:33:34 GMT",
+        "etag": "\"1c807-2c4-4c31100\"",
+        "last-modified": "Fri, 05 Feb 2010 02:15:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101225083333/cnewsfeed.htm"
+  },
+  "https://web.archive.org/web/20101225083337id_/http://datacut.net/images/topbar_01.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "64142",
+        "date": "Sat, 25 Dec 2010 08:33:37 GMT",
+        "etag": "\"1c818-fa8e-d0991d00\"",
+        "last-modified": "Wed, 15 Dec 2004 15:01:40 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101225083337/images/topbar_01.gif"
+  },
+  "https://web.archive.org/web/20101225083340id_/http://datacut.net/images/index_16.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "489",
+        "date": "Sat, 25 Dec 2010 08:33:40 GMT",
+        "etag": "\"1c816-1e9-2426bb00\"",
+        "last-modified": "Mon, 13 Dec 2004 19:16:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101225083340/images/index_16.gif"
+  },
+  "https://web.archive.org/web/20101225083343id_/http://datacut.net/images/index_13.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "713",
+        "date": "Sat, 25 Dec 2010 08:33:44 GMT",
+        "etag": "\"1c823-2c9-2426bb00\"",
+        "last-modified": "Mon, 13 Dec 2004 19:16:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101225083343/images/index_13.gif"
+  },
+  "https://web.archive.org/web/20101225083347id_/http://datacut.net/techie.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "392",
+        "date": "Sat, 25 Dec 2010 08:33:47 GMT",
+        "etag": "\"1c84e-188-b8ffb400\"",
+        "last-modified": "Fri, 21 Jan 2005 05:00:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101225083347/techie.css"
+  },
+  "https://web.archive.org/web/20101225083350id_/http://datacut.net/technews.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "24075",
+        "date": "Sat, 25 Dec 2010 08:33:50 GMT",
+        "etag": "\"1c86d-5e0b-b6882f00\"",
+        "last-modified": "Mon, 08 Feb 2010 21:45:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101225083350/technews.jar"
+  },
+  "https://web.archive.org/web/20101225083354id_/http://datacut.net/images/lft_bkgnd.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "128",
+        "date": "Sat, 25 Dec 2010 08:33:54 GMT",
+        "etag": "\"1c813-80-2426bb00\"",
+        "last-modified": "Mon, 13 Dec 2004 19:16:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101225083354/images/lft_bkgnd.gif"
+  },
+  "https://web.archive.org/web/20101225083357id_/http://datacut.net/images/ad_images/pcmag.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8456",
+        "date": "Sat, 25 Dec 2010 08:33:57 GMT",
+        "etag": "\"1c83d-2108-8dfafd00\"",
+        "last-modified": "Fri, 17 Dec 2004 15:37:56 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20101225083357/images/ad_images/pcmag.jpg"
+  },
+  "https://web.archive.org/web/20110108120910id_/http://datacut.net/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5195",
+        "date": "Sat, 08 Jan 2011 12:09:11 GMT",
+        "etag": "\"1c86c-144b-786c8680\"",
+        "last-modified": "Mon, 08 Feb 2010 21:27:38 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20110108120910/index.html"
+  },
+  "https://web.archive.org/web/20110108120915id_/http://datacut.net/technews.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "24075",
+        "date": "Sat, 08 Jan 2011 12:09:15 GMT",
+        "etag": "\"1c86d-5e0b-b6882f00\"",
+        "last-modified": "Mon, 08 Feb 2010 21:45:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20110108120915/technews.jar"
+  },
+  "https://web.archive.org/web/20110108120920id_/http://datacut.net/images/lft_bkgnd.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "128",
+        "date": "Sat, 08 Jan 2011 12:09:20 GMT",
+        "etag": "\"1c813-80-2426bb00\"",
+        "last-modified": "Mon, 13 Dec 2004 19:16:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20110108120920/images/lft_bkgnd.gif"
+  },
+  "https://web.archive.org/web/20110108120924id_/http://datacut.net/images/ad_images/pcmag.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8456",
+        "date": "Sat, 08 Jan 2011 12:09:24 GMT",
+        "etag": "\"1c83d-2108-8dfafd00\"",
+        "last-modified": "Fri, 17 Dec 2004 15:37:56 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20110108120924/images/ad_images/pcmag.jpg"
+  },
+  "https://web.archive.org/web/20110108120931id_/http://datacut.net/cnewsfeed.htm": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "708",
+        "date": "Sat, 08 Jan 2011 12:09:31 GMT",
+        "etag": "\"1c807-2c4-4c31100\"",
+        "last-modified": "Fri, 05 Feb 2010 02:15:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20110108120931/cnewsfeed.htm"
+  },
+  "https://web.archive.org/web/20110108120934id_/http://datacut.net/images/topbar_01.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "64142",
+        "date": "Sat, 08 Jan 2011 12:09:35 GMT",
+        "etag": "\"1c818-fa8e-d0991d00\"",
+        "last-modified": "Wed, 15 Dec 2004 15:01:40 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20110108120934/images/topbar_01.gif"
+  },
+  "https://web.archive.org/web/20110108120940id_/http://datacut.net/images/index_13.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "713",
+        "date": "Sat, 08 Jan 2011 12:09:40 GMT",
+        "etag": "\"1c823-2c9-2426bb00\"",
+        "last-modified": "Mon, 13 Dec 2004 19:16:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20110108120940/images/index_13.gif"
+  },
+  "https://web.archive.org/web/20110108120946id_/http://datacut.net/images/index_16.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "489",
+        "date": "Sat, 08 Jan 2011 12:09:46 GMT",
+        "etag": "\"1c816-1e9-2426bb00\"",
+        "last-modified": "Mon, 13 Dec 2004 19:16:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20110108120946/images/index_16.gif"
+  },
+  "https://web.archive.org/web/20110108120952id_/http://datacut.net/techie.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "392",
+        "date": "Sat, 08 Jan 2011 12:09:52 GMT",
+        "etag": "\"1c84e-188-b8ffb400\"",
+        "last-modified": "Fri, 21 Jan 2005 05:00:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20110108120952/techie.css"
+  },
+  "https://web.archive.org/web/20110108120957id_/http://datacut.net/images/ad_images/net.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3073",
+        "date": "Sat, 08 Jan 2011 12:09:58 GMT",
+        "etag": "\"1c82f-c01-42ff6e80\"",
+        "last-modified": "Fri, 17 Dec 2004 15:16:58 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20110108120957/images/ad_images/net.jpg"
+  },
+  "https://web.archive.org/web/20110108121002id_/http://datacut.net/images/ad_images/xtech.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7347",
+        "date": "Sat, 08 Jan 2011 12:10:02 GMT",
+        "etag": "\"1c837-1cb3-7cb1f080\"",
+        "last-modified": "Fri, 17 Dec 2004 15:33:06 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20110108121002/images/ad_images/xtech.jpg"
+  },
+  "https://web.archive.org/web/20110108121006id_/http://datacut.net/images/top_stories.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5701",
+        "date": "Sat, 08 Jan 2011 12:10:07 GMT",
+        "etag": "\"1c80e-1645-2426bb00\"",
+        "last-modified": "Mon, 13 Dec 2004 19:16:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20110108121006/images/top_stories.gif"
+  },
+  "https://web.archive.org/web/20110108121010id_/http://datacut.net/itnewsfeed.htm": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "736",
+        "date": "Sat, 08 Jan 2011 12:10:10 GMT",
+        "etag": "\"1c841-2e0-4c31100\"",
+        "last-modified": "Fri, 05 Feb 2010 02:15:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20110108121010/itnewsfeed.htm"
+  },
+  "https://web.archive.org/web/20110108121016id_/http://datacut.net/images/bottom_bar.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3734",
+        "date": "Sat, 08 Jan 2011 12:10:17 GMT",
+        "etag": "\"1c83e-e96-2426bb00\"",
+        "last-modified": "Mon, 13 Dec 2004 19:16:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "datacut.net/20110108121016/images/bottom_bar.gif"
+  }
+}

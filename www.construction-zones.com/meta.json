@@ -1,0 +1,39 @@
+{
+  "https://web.archive.org/web/20091001211418id_/http://www.construction-zones.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "82873",
+        "date": "Thu, 01 Oct 2009 21:14:17 GMT",
+        "etag": "W/\"82873-1243443804000\"",
+        "last-modified": "Wed, 27 May 2009 17:03:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.construction-zones.com/20091001211418/index.html"
+  },
+  "https://web.archive.org/web/20111023091155id_/http://www.construction-zones.com/robots.txt": {
+    "path": "www.construction-zones.com/20111023091155/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 23 Oct 2011 09:11:55 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120419063516id_/http://www.construction-zones.com/robots.txt": {
+    "path": "www.construction-zones.com/20120419063516/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 19 Apr 2012 06:35:15 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

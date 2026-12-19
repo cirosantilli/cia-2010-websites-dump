@@ -1,0 +1,93 @@
+{
+  "https://web.archive.org/web/20100909201457id_/http://www.socialbuzzz.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3250",
+        "date": "Thu, 09 Sep 2010 20:14:57 GMT",
+        "etag": "W/\"3250-1238080114000\"",
+        "last-modified": "Thu, 26 Mar 2009 15:08:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.socialbuzzz.net/20100909201457/index.html"
+  },
+  "https://web.archive.org/web/20100910103355id_/http://www.socialbuzzz.net/links.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1837",
+        "date": "Fri, 10 Sep 2010 10:33:52 GMT",
+        "etag": "W/\"1837-1238078425000\"",
+        "last-modified": "Thu, 26 Mar 2009 14:40:25 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.socialbuzzz.net/20100910103355/links.html"
+  },
+  "https://web.archive.org/web/20100910105528id_/http://www.socialbuzzz.net/links2.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1616",
+        "date": "Fri, 10 Sep 2010 10:55:24 GMT",
+        "etag": "W/\"1616-1238080130000\"",
+        "last-modified": "Thu, 26 Mar 2009 15:08:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.socialbuzzz.net/20100910105528/links2.html"
+  },
+  "https://web.archive.org/web/20100910105532id_/http://www.socialbuzzz.net/rssfeeds.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1245",
+        "date": "Fri, 10 Sep 2010 10:55:30 GMT",
+        "etag": "W/\"1245-1238438488000\"",
+        "last-modified": "Mon, 30 Mar 2009 18:41:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.socialbuzzz.net/20100910105532/rssfeeds.html"
+  },
+  "https://web.archive.org/web/20101010071342id_/http://www.socialbuzzz.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3250",
+        "date": "Sun, 10 Oct 2010 07:13:42 GMT",
+        "etag": "W/\"3250-1238080114000\"",
+        "last-modified": "Thu, 26 Mar 2009 15:08:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.socialbuzzz.net/20101010071342/index.html"
+  },
+  "https://web.archive.org/web/20101110051530id_/http://www.socialbuzzz.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3250",
+        "date": "Wed, 10 Nov 2010 05:15:29 GMT",
+        "etag": "W/\"3250-1238080114000\"",
+        "last-modified": "Thu, 26 Mar 2009 15:08:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.socialbuzzz.net/20101110051530/index.html"
+  },
+  "https://web.archive.org/web/20101210182544id_/http://www.socialbuzzz.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3250",
+        "date": "Fri, 10 Dec 2010 18:25:43 GMT",
+        "etag": "W/\"3250-1238080114000\"",
+        "last-modified": "Thu, 26 Mar 2009 15:08:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.socialbuzzz.net/20101210182544/index.html"
+  }
+}

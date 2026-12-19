@@ -1,0 +1,530 @@
+{
+  "https://web.archive.org/web/20110128180250id_/http://24hoursprimenews.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11239",
+        "date": "Fri, 28 Jan 2011 18:02:50 GMT",
+        "etag": "\"c04e4-2be7-4a082718\"",
+        "last-modified": "Mon, 11 May 2009 13:24:40 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180250/index.html"
+  },
+  "https://web.archive.org/web/20110128180257id_/http://24hoursprimenews.com/images/health_btn.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2125",
+        "date": "Fri, 28 Jan 2011 18:02:57 GMT",
+        "etag": "\"198013-84d-4a008233\"",
+        "last-modified": "Tue, 05 May 2009 18:15:15 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180257/images/health_btn.jpg"
+  },
+  "https://web.archive.org/web/20110128180302id_/http://24hoursprimenews.com/images/travel_btn.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1776",
+        "date": "Fri, 28 Jan 2011 18:03:03 GMT",
+        "etag": "\"198039-6f0-4a00836f\"",
+        "last-modified": "Tue, 05 May 2009 18:20:31 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180302/images/travel_btn.jpg"
+  },
+  "https://web.archive.org/web/20110128180307id_/http://24hoursprimenews.com/favicon.ico": {
+    "path": "24hoursprimenews.com/20110128180307/favicon.ico",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 28 Jan 2011 18:03:08 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110128180311id_/http://24hoursprimenews.com/images/index_02.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2386",
+        "date": "Fri, 28 Jan 2011 18:03:11 GMT",
+        "etag": "\"198016-952-4a008242\"",
+        "last-modified": "Tue, 05 May 2009 18:15:30 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180311/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20110128180315id_/http://24hoursprimenews.com/images/newspapers_btn.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2316",
+        "date": "Fri, 28 Jan 2011 18:03:15 GMT",
+        "etag": "\"19802f-90c-4a0082e2\"",
+        "last-modified": "Tue, 05 May 2009 18:18:10 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180315/images/newspapers_btn.jpg"
+  },
+  "https://web.archive.org/web/20110128180319id_/http://24hoursprimenews.com/images/world-stock-exchange.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5574",
+        "date": "Fri, 28 Jan 2011 18:03:19 GMT",
+        "etag": "\"19803c-15c6-4a00837c\"",
+        "last-modified": "Tue, 05 May 2009 18:20:44 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180319/images/world-stock-exchange.jpg"
+  },
+  "https://web.archive.org/web/20110128180323id_/http://24hoursprimenews.com/stories.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "102003",
+        "date": "Fri, 28 Jan 2011 18:03:23 GMT",
+        "etag": "\"9b410a-18e73-4c9ba0fd\"",
+        "last-modified": "Thu, 23 Sep 2010 18:48:29 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180323/stories.jar"
+  },
+  "https://web.archive.org/web/20110128180328id_/http://24hoursprimenews.com/images/bbc_logo.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4055",
+        "date": "Fri, 28 Jan 2011 18:03:28 GMT",
+        "etag": "\"19800a-fd7-4a00821d\"",
+        "last-modified": "Tue, 05 May 2009 18:14:53 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180328/images/bbc_logo.jpg"
+  },
+  "https://web.archive.org/web/20110128180332id_/http://24hoursprimenews.com/images/index_08.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11895",
+        "date": "Fri, 28 Jan 2011 18:03:32 GMT",
+        "etag": "\"19801c-2e77-4a008264\"",
+        "last-modified": "Tue, 05 May 2009 18:16:04 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180332/images/index_08.jpg"
+  },
+  "https://web.archive.org/web/20110128180337id_/http://24hoursprimenews.com/images/index_09.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11409",
+        "date": "Fri, 28 Jan 2011 18:03:37 GMT",
+        "etag": "\"19801d-2c91-4a008270\"",
+        "last-modified": "Tue, 05 May 2009 18:16:16 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180337/images/index_09.jpg"
+  },
+  "https://web.archive.org/web/20110128180342id_/http://24hoursprimenews.com/images/reuters_logo.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4551",
+        "date": "Fri, 28 Jan 2011 18:03:42 GMT",
+        "etag": "\"198032-11c7-4a0082f2\"",
+        "last-modified": "Tue, 05 May 2009 18:18:26 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180342/images/reuters_logo.jpg"
+  },
+  "https://web.archive.org/web/20110128180348id_/http://24hoursprimenews.com/images/a-world.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12128",
+        "date": "Fri, 28 Jan 2011 18:03:48 GMT",
+        "etag": "\"198008-2f60-4a008217\"",
+        "last-modified": "Tue, 05 May 2009 18:14:47 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180348/images/a-world.jpg"
+  },
+  "https://web.archive.org/web/20110128180352id_/http://24hoursprimenews.com/images/index_20.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "759",
+        "date": "Fri, 28 Jan 2011 18:03:52 GMT",
+        "etag": "\"198028-2f7-4a00829b\"",
+        "last-modified": "Tue, 05 May 2009 18:16:59 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180352/images/index_20.jpg"
+  },
+  "https://web.archive.org/web/20110128180356id_/http://24hoursprimenews.com/images/world_btn.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2042",
+        "date": "Fri, 28 Jan 2011 18:03:56 GMT",
+        "etag": "\"19803d-7fa-4a00837f\"",
+        "last-modified": "Tue, 05 May 2009 18:20:47 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180356/images/world_btn.jpg"
+  },
+  "https://web.archive.org/web/20110128180401id_/http://24hoursprimenews.com/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6254",
+        "date": "Fri, 28 Jan 2011 18:04:01 GMT",
+        "etag": "\"c00ce-186e-4a081b23\"",
+        "last-modified": "Mon, 11 May 2009 12:33:39 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180401/style.css"
+  },
+  "https://web.archive.org/web/20110128180406id_/http://24hoursprimenews.com/images/index_06.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1702",
+        "date": "Fri, 28 Jan 2011 18:04:06 GMT",
+        "etag": "\"19801a-6a6-4a00824e\"",
+        "last-modified": "Tue, 05 May 2009 18:15:42 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180406/images/index_06.jpg"
+  },
+  "https://web.archive.org/web/20110128180410id_/http://24hoursprimenews.com/images/index_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5357",
+        "date": "Fri, 28 Jan 2011 18:04:10 GMT",
+        "etag": "\"198015-14ed-4a00823e\"",
+        "last-modified": "Tue, 05 May 2009 18:15:26 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180410/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20110128180417id_/http://24hoursprimenews.com/images/business_btn.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1852",
+        "date": "Fri, 28 Jan 2011 18:04:17 GMT",
+        "etag": "\"19800f-73c-4a008226\"",
+        "last-modified": "Tue, 05 May 2009 18:15:02 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180417/images/business_btn.jpg"
+  },
+  "https://web.archive.org/web/20110128180420id_/http://24hoursprimenews.com/images/index_10.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7815",
+        "date": "Fri, 28 Jan 2011 18:04:20 GMT",
+        "etag": "\"19801e-1e87-4a008278\"",
+        "last-modified": "Tue, 05 May 2009 18:16:24 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180420/images/index_10.jpg"
+  },
+  "https://web.archive.org/web/20110128180424id_/http://24hoursprimenews.com/world_news.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6353",
+        "date": "Fri, 28 Jan 2011 18:04:25 GMT",
+        "etag": "\"c04e2-18d1-4a081d96\"",
+        "last-modified": "Mon, 11 May 2009 12:44:06 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180424/world_news.html"
+  },
+  "https://web.archive.org/web/20110128180429id_/http://24hoursprimenews.com/latest.News.class": {
+    "path": "24hoursprimenews.com/20110128180429/latest.News.class",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 28 Jan 2011 18:04:29 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110128180441id_/http://24hoursprimenews.com/images/index_04.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2440",
+        "date": "Fri, 28 Jan 2011 18:04:41 GMT",
+        "etag": "\"198018-988-4a008248\"",
+        "last-modified": "Tue, 05 May 2009 18:15:36 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180441/images/index_04.jpg"
+  },
+  "https://web.archive.org/web/20110128180448id_/http://24hoursprimenews.com/images/index_03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2216",
+        "date": "Fri, 28 Jan 2011 18:04:48 GMT",
+        "etag": "\"198017-8a8-4a008245\"",
+        "last-modified": "Tue, 05 May 2009 18:15:33 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180448/images/index_03.jpg"
+  },
+  "https://web.archive.org/web/20110128180452id_/http://24hoursprimenews.com/images/epi-logo.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6749",
+        "date": "Fri, 28 Jan 2011 18:04:52 GMT",
+        "etag": "\"198012-1a5d-4a008230\"",
+        "last-modified": "Tue, 05 May 2009 18:15:12 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180452/images/epi-logo.jpg"
+  },
+  "https://web.archive.org/web/20110128180501id_/http://24hoursprimenews.com/images/index_05.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "622",
+        "date": "Fri, 28 Jan 2011 18:05:01 GMT",
+        "etag": "\"198019-26e-4a00824b\"",
+        "last-modified": "Tue, 05 May 2009 18:15:39 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180501/images/index_05.jpg"
+  },
+  "https://web.archive.org/web/20110128180508id_/http://24hoursprimenews.com/images/index_07.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9159",
+        "date": "Fri, 28 Jan 2011 18:05:08 GMT",
+        "etag": "\"19801b-23c7-4a008257\"",
+        "last-modified": "Tue, 05 May 2009 18:15:51 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180508/images/index_07.jpg"
+  },
+  "https://web.archive.org/web/20110128180512id_/http://24hoursprimenews.com/images/technology_btn.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2010",
+        "date": "Fri, 28 Jan 2011 18:05:12 GMT",
+        "etag": "\"198035-7da-4a0082fd\"",
+        "last-modified": "Tue, 05 May 2009 18:18:37 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180512/images/technology_btn.jpg"
+  },
+  "https://web.archive.org/web/20110128180516id_/http://24hoursprimenews.com/images/world_movies_logo.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6764",
+        "date": "Fri, 28 Jan 2011 18:05:16 GMT",
+        "etag": "\"19803f-1a6c-4a00838b\"",
+        "last-modified": "Tue, 05 May 2009 18:20:59 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180516/images/world_movies_logo.jpg"
+  },
+  "https://web.archive.org/web/20110128180520id_/http://24hoursprimenews.com/images/sports_btn.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2058",
+        "date": "Fri, 28 Jan 2011 18:05:20 GMT",
+        "etag": "\"198033-80a-4a0082f6\"",
+        "last-modified": "Tue, 05 May 2009 18:18:30 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180520/images/sports_btn.jpg"
+  },
+  "https://web.archive.org/web/20110128180525id_/http://24hoursprimenews.com/images/index_11.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8455",
+        "date": "Fri, 28 Jan 2011 18:05:26 GMT",
+        "etag": "\"19801f-2107-4a008282\"",
+        "last-modified": "Tue, 05 May 2009 18:16:34 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180525/images/index_11.jpg"
+  },
+  "https://web.archive.org/web/20110128180529id_/http://24hoursprimenews.com/images/index_21.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5105",
+        "date": "Fri, 28 Jan 2011 18:05:29 GMT",
+        "etag": "\"198029-13f1-4a0082a0\"",
+        "last-modified": "Tue, 05 May 2009 18:17:04 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180529/images/index_21.jpg"
+  },
+  "https://web.archive.org/web/20110128180533id_/http://24hoursprimenews.com/images/lower_left_image.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11859",
+        "date": "Fri, 28 Jan 2011 18:05:33 GMT",
+        "etag": "\"19802e-2e53-4a0082df\"",
+        "last-modified": "Tue, 05 May 2009 18:18:07 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180533/images/lower_left_image.jpg"
+  },
+  "https://web.archive.org/web/20110128180536id_/http://24hoursprimenews.com/images/index_12.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2035",
+        "date": "Fri, 28 Jan 2011 18:05:36 GMT",
+        "etag": "\"198020-7f3-4a008285\"",
+        "last-modified": "Tue, 05 May 2009 18:16:37 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180536/images/index_12.jpg"
+  },
+  "https://web.archive.org/web/20110128180540id_/http://24hoursprimenews.com/images/over_btms.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "135",
+        "date": "Fri, 28 Jan 2011 18:05:40 GMT",
+        "etag": "\"198031-87-4a0082ec\"",
+        "last-modified": "Tue, 05 May 2009 18:18:20 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180540/images/over_btms.gif"
+  },
+  "https://web.archive.org/web/20110128180543id_/http://24hoursprimenews.com/images/index_23.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9349",
+        "date": "Fri, 28 Jan 2011 18:05:43 GMT",
+        "etag": "\"19802b-2485-4a0082ba\"",
+        "last-modified": "Tue, 05 May 2009 18:17:30 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180543/images/index_23.jpg"
+  },
+  "https://web.archive.org/web/20110128180546id_/http://24hoursprimenews.com/images/lower_banner.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11433",
+        "date": "Fri, 28 Jan 2011 18:05:46 GMT",
+        "etag": "\"19802d-2ca9-4a0082d3\"",
+        "last-modified": "Tue, 05 May 2009 18:17:55 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180546/images/lower_banner.jpg"
+  },
+  "https://web.archive.org/web/20110128180550id_/http://24hoursprimenews.com/images/top_left_image.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11739",
+        "date": "Fri, 28 Jan 2011 18:05:50 GMT",
+        "etag": "\"198038-2ddb-4a00836c\"",
+        "last-modified": "Tue, 05 May 2009 18:20:28 GMT",
+        "server": "Apache/1.3.42 (Unix) PHP/4.4.9 mod_jk/1.2.28 mod_log_bytes/1.2 mod_bwlimited/1.4 mod_auth_passthrough/1.8 FrontPage/5.0.2.2635 mod_ssl/2.8.31 OpenSSL/0.9.7a"
+      }
+    },
+    "path": "24hoursprimenews.com/20110128180550/images/top_left_image.jpg"
+  }
+}

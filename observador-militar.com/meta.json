@@ -1,0 +1,79 @@
+{
+  "https://web.archive.org/web/20130328032853id_/http://observador-militar.com/": {
+    "http": {
+      "headers": {
+        "content-length": "271",
+        "date": "Thu, 28 Mar 2013 03:28:53 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.21"
+      }
+    },
+    "path": "observador-militar.com/20130328032853/index.html"
+  },
+  "https://web.archive.org/web/20130602043211id_/http://observador-militar.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sun, 02 Jun 2013 04:32:11 GMT",
+        "last-modified": "Thu, 14 Jun 2012 07:53:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "observador-militar.com/20130602043211/robots.txt"
+  },
+  "https://web.archive.org/web/20130618205520id_/http://observador-militar.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Tue, 18 Jun 2013 20:55:20 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "observador-militar.com/20130618205520/robots.txt"
+  },
+  "https://web.archive.org/web/20130725013354id_/http://observador-militar.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Thu, 25 Jul 2013 01:33:54 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "observador-militar.com/20130725013354/robots.txt"
+  },
+  "https://web.archive.org/web/20130830092912id_/http://observador-militar.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Fri, 30 Aug 2013 09:29:12 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "observador-militar.com/20130830092912/robots.txt"
+  },
+  "https://web.archive.org/web/20130908232150id_/http://observador-militar.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sun, 08 Sep 2013 23:21:50 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "observador-militar.com/20130908232150/robots.txt"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=middle-east-newstoday.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20100517070603id_/http://middle-east-newstoday.com/": {
+    "path": "middle-east-newstoday.com/20100517070603/index.html"
+  },
+  "https://web.archive.org/web/20100517070610id_/http://middle-east-newstoday.com/style.css": {
+    "path": "middle-east-newstoday.com/20100517070610/style.css"
+  },
+  "https://web.archive.org/web/20100517070625id_/http://middle-east-newstoday.com/kurds.js": {
+    "path": "middle-east-newstoday.com/20100517070625/kurds.js"
+  },
+  "https://web.archive.org/web/20100517070631id_/http://middle-east-newstoday.com/images/header04.jpg": {
+    "path": "middle-east-newstoday.com/20100517070631/images/header04.jpg"
+  },
+  "https://web.archive.org/web/20100517070646id_/http://middle-east-newstoday.com/images/header02.jpg": {
+    "path": "middle-east-newstoday.com/20100517070646/images/header02.jpg"
+  },
+  "https://web.archive.org/web/20100517070709id_/http://middle-east-newstoday.com/images/header06.jpg": {
+    "path": "middle-east-newstoday.com/20100517070709/images/header06.jpg"
+  },
+  "https://web.archive.org/web/20100517070715id_/http://middle-east-newstoday.com/images/header05.jpg": {
+    "path": "middle-east-newstoday.com/20100517070715/images/header05.jpg"
+  },
+  "https://web.archive.org/web/20100517070720id_/http://middle-east-newstoday.com/images/header12.jpg": {
+    "path": "middle-east-newstoday.com/20100517070720/images/header12.jpg"
+  },
+  "https://web.archive.org/web/20100517070725id_/http://middle-east-newstoday.com/images/header11.jpg": {
+    "path": "middle-east-newstoday.com/20100517070725/images/header11.jpg"
+  },
+  "https://web.archive.org/web/20100517070736id_/http://middle-east-newstoday.com/images/header10.jpg": {
+    "path": "middle-east-newstoday.com/20100517070736/images/header10.jpg"
+  },
+  "https://web.archive.org/web/20100517070742id_/http://middle-east-newstoday.com/images/header09.jpg": {
+    "path": "middle-east-newstoday.com/20100517070742/images/header09.jpg"
+  },
+  "https://web.archive.org/web/20100517070748id_/http://middle-east-newstoday.com/images/buttons02.jpg": {
+    "path": "middle-east-newstoday.com/20100517070748/images/buttons02.jpg"
+  },
+  "https://web.archive.org/web/20100517070755id_/http://middle-east-newstoday.com/images/buttons5.jpg": {
+    "path": "middle-east-newstoday.com/20100517070755/images/buttons5.jpg"
+  },
+  "https://web.archive.org/web/20100517070800id_/http://middle-east-newstoday.com/images/col1-1.jpg": {
+    "path": "middle-east-newstoday.com/20100517070800/images/col1-1.jpg"
+  },
+  "https://web.archive.org/web/20100517070804id_/http://middle-east-newstoday.com/images/col1-2.jpg": {
+    "path": "middle-east-newstoday.com/20100517070804/images/col1-2.jpg"
+  },
+  "https://web.archive.org/web/20100517070810id_/http://middle-east-newstoday.com/images/col1-3.jpg": {
+    "path": "middle-east-newstoday.com/20100517070810/images/col1-3.jpg"
+  },
+  "https://web.archive.org/web/20100517070815id_/http://middle-east-newstoday.com/rss-index1.html": {
+    "path": "middle-east-newstoday.com/20100517070815/rss-index1.html"
+  },
+  "https://web.archive.org/web/20100517070822id_/http://middle-east-newstoday.com/images/col4-2.jpg": {
+    "path": "middle-east-newstoday.com/20100517070822/images/col4-2.jpg"
+  },
+  "https://web.archive.org/web/20100517070829id_/http://middle-east-newstoday.com/images/col4-3.jpg": {
+    "path": "middle-east-newstoday.com/20100517070829/images/col4-3.jpg"
+  },
+  "https://web.archive.org/web/20100517070835id_/http://middle-east-newstoday.com/images/footer1.jpg": {
+    "path": "middle-east-newstoday.com/20100517070835/images/footer1.jpg"
+  },
+  "https://web.archive.org/web/20100517070841id_/http://middle-east-newstoday.com/images/Advertising.gif": {
+    "path": "middle-east-newstoday.com/20100517070841/images/Advertising.gif"
+  },
+  "https://web.archive.org/web/20100517070848id_/http://middle-east-newstoday.com/images/footer2.jpg": {
+    "path": "middle-east-newstoday.com/20100517070848/images/footer2.jpg"
+  },
+  "https://web.archive.org/web/20100829004127id_/http://middle-east-newstoday.com/omktf/uirl.php?ok=461128": {
+    "path": "middle-east-newstoday.com/20100829004127/omktf/uirl.php?ok=461128"
+  },
+  "https://web.archive.org/web/20110728134458id_/http://middle-east-newstoday.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12161",
+        "date": "Thu, 28 Jul 2011 13:44:58 GMT",
+        "etag": "\"8edc8c-2f81-498623e6058b0\"",
+        "last-modified": "Mon, 27 Dec 2010 11:00:27 GMT",
+        "server": "Apache/2.2.9 (Unix) mod_ssl/2.2.9 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "middle-east-newstoday.com/20110728134458/index.html"
+  },
+  "https://web.archive.org/web/20110810153428id_/http://middle-east-newstoday.com/images/header07.jpg": {
+    "path": "middle-east-newstoday.com/20110810153428/images/header07.jpg"
+  },
+  "https://web.archive.org/web/20110811115129id_/http://middle-east-newstoday.com/rss-index3.html": {
+    "path": "middle-east-newstoday.com/20110811115129/rss-index3.html"
+  },
+  "https://web.archive.org/web/20110811163401id_/http://middle-east-newstoday.com/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3836",
+        "date": "Thu, 11 Aug 2011 16:34:02 GMT",
+        "etag": "\"8f1b47-efc-458adb47510c0\"",
+        "last-modified": "Tue, 07 Oct 2008 18:09:47 GMT",
+        "server": "Apache/2.2.9 (Unix) mod_ssl/2.2.9 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "middle-east-newstoday.com/20110811163401/style.css"
+  },
+  "https://web.archive.org/web/20110811184450id_/http://middle-east-newstoday.com/images/header08.jpg": {
+    "path": "middle-east-newstoday.com/20110811184450/images/header08.jpg"
+  },
+  "https://web.archive.org/web/20110811213835id_/http://middle-east-newstoday.com/images/col4-3.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1212",
+        "date": "Thu, 11 Aug 2011 21:38:35 GMT",
+        "etag": "\"8f1b61-4bc-458adf5f67980\"",
+        "last-modified": "Tue, 07 Oct 2008 18:28:06 GMT",
+        "server": "Apache/2.2.9 (Unix) mod_ssl/2.2.9 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "middle-east-newstoday.com/20110811213835/images/col4-3.jpg"
+  },
+  "https://web.archive.org/web/20110812012432id_/http://middle-east-newstoday.com/images/Advertising.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15768",
+        "date": "Fri, 12 Aug 2011 01:24:32 GMT",
+        "etag": "\"8f1b4e-3d98-458adf2fb8900\"",
+        "last-modified": "Tue, 07 Oct 2008 18:27:16 GMT",
+        "server": "Apache/2.2.9 (Unix) mod_ssl/2.2.9 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "middle-east-newstoday.com/20110812012432/images/Advertising.gif"
+  },
+  "https://web.archive.org/web/20110812014248id_/http://middle-east-newstoday.com/index.html": {
+    "path": "middle-east-newstoday.com/20110812014248/index.html"
+  },
+  "https://web.archive.org/web/20110812134420id_/http://middle-east-newstoday.com/images/header04.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3254",
+        "date": "Fri, 12 Aug 2011 13:44:20 GMT",
+        "etag": "\"8f1b68-cb6-458adf6bcd6c0\"",
+        "last-modified": "Tue, 07 Oct 2008 18:28:19 GMT",
+        "server": "Apache/2.2.9 (Unix) mod_ssl/2.2.9 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "path": "middle-east-newstoday.com/20110812134420/images/header04.jpg"
+  },
+  "https://web.archive.org/web/20110813154943id_/http://middle-east-newstoday.com/images/header01.jpg": {
+    "path": "middle-east-newstoday.com/20110813154943/images/header01.jpg"
+  },
+  "https://web.archive.org/web/20110821171616id_/http://middle-east-newstoday.com/images/col4-1.jpg": {
+    "path": "middle-east-newstoday.com/20110821171616/images/col4-1.jpg"
+  },
+  "https://web.archive.org/web/20110822011426id_/http://middle-east-newstoday.com/images/tableft1.gif": {
+    "path": "middle-east-newstoday.com/20110822011426/images/tableft1.gif"
+  },
+  "https://web.archive.org/web/20111119073625id_/http://middle-east-newstoday.com/": {
+    "path": "middle-east-newstoday.com/20111119073625/index.html"
+  },
+  "https://web.archive.org/web/20111219201831id_/http://middle-east-newstoday.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 19 Dec 2011 20:18:31 GMT",
+        "server": "Apache/2.2.9 (Unix) mod_ssl/2.2.9 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635",
+        "x-pad": "avoid browser bug",
+        "x-powered-by": "PHP/5.2.6"
+      }
+    },
+    "path": "middle-east-newstoday.com/20111219201831/index.html"
+  },
+  "https://web.archive.org/web/20120119171023id_/http://middle-east-newstoday.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Thu, 19 Jan 2012 17:10:23 GMT",
+        "server": "Apache/2.2.21 (Unix) mod_ssl/2.2.21 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "middle-east-newstoday.com/20120119171023/index.html"
+  }
+}

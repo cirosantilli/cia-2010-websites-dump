@@ -1,0 +1,15 @@
+{
+  "https://web.archive.org/web/20120511160546id_/http://www.newtechfrontier.com/robots.txt": {
+    "path": "www.newtechfrontier.com/20120511160546/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "297",
+        "date": "Fri, 11 May 2012 16:05:46 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

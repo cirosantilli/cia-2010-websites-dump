@@ -1,0 +1,118 @@
+{
+  "https://web.archive.org/web/20050602194721id_/http://nuestrasfinanzas.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20120512084129id_/http://www.nuestrasfinanzas.com/robots.txt"
+  },
+  "https://web.archive.org/web/20050617012028id_/http://nuestrasfinanzas.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20120512084129id_/http://www.nuestrasfinanzas.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110128201657id_/http://nuestrasfinanzas.com/": {
+    "path": "nuestrasfinanzas.com/20110128201657/index.html"
+  },
+  "https://web.archive.org/web/20110128201702id_/http://nuestrasfinanzas.com/ads.jar": {
+    "path": "nuestrasfinanzas.com/20110128201702/ads.jar"
+  },
+  "https://web.archive.org/web/20110128201723id_/http://nuestrasfinanzas.com/favicon.ico": {
+    "path": "nuestrasfinanzas.com/20110128201723/favicon.ico",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Fri, 28 Jan 2011 20:17:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110128201727id_/http://nuestrasfinanzas.com/images/invest.jpg": {
+    "path": "nuestrasfinanzas.com/20110128201727/images/invest.jpg"
+  },
+  "https://web.archive.org/web/20110128201808id_/http://nuestrasfinanzas.com/uher.jyn.tzx.xq.class": {
+    "path": "nuestrasfinanzas.com/20110128201808/uher.jyn.tzx.xq.class",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1018",
+        "date": "Fri, 28 Jan 2011 20:18:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110128201812id_/http://nuestrasfinanzas.com/style.css": {
+    "path": "nuestrasfinanzas.com/20110128201812/style.css"
+  },
+  "https://web.archive.org/web/20110128201818id_/http://nuestrasfinanzas.com/consej.html": {
+    "path": "nuestrasfinanzas.com/20110128201818/consej.html"
+  },
+  "https://web.archive.org/web/20110128201824id_/http://nuestrasfinanzas.com/images/arrow.jpg": {
+    "path": "nuestrasfinanzas.com/20110128201824/images/arrow.jpg",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1003",
+        "date": "Fri, 28 Jan 2011 20:18:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110128201828id_/http://nuestrasfinanzas.com/images/folder.jpg": {
+    "path": "nuestrasfinanzas.com/20110128201828/images/folder.jpg",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1006",
+        "date": "Fri, 28 Jan 2011 20:18:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110128201840id_/http://nuestrasfinanzas.com/images/main_bgd.gif": {
+    "path": "nuestrasfinanzas.com/20110128201840/images/main_bgd.gif",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1012",
+        "date": "Fri, 28 Jan 2011 20:18:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110128201844id_/http://nuestrasfinanzas.com/images/bullet.jpg": {
+    "path": "nuestrasfinanzas.com/20110128201844/images/bullet.jpg"
+  },
+  "https://web.archive.org/web/20110128201847id_/http://nuestrasfinanzas.com/)": {
+    "path": "nuestrasfinanzas.com/20110128201847/)/index.html",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "958",
+        "date": "Fri, 28 Jan 2011 20:18:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120512084130id_/http://nuestrasfinanzas.com/robots.txt": {
+    "path": "nuestrasfinanzas.com/20120512084130/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 12 May 2012 08:41:29 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  }
+}

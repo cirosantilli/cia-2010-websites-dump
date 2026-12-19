@@ -1,0 +1,39 @@
+{
+  "https://web.archive.org/web/20111008115015id_/http://www.al-ashak-news-me.com/robots.txt": {
+    "path": "www.al-ashak-news-me.com/20111008115015/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 08 Oct 2011 11:50:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120222105319id_/http://www.al-ashak-news-me.com/robots.txt": {
+    "path": "www.al-ashak-news-me.com/20120222105319/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 22 Feb 2012 10:53:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130927191705id_/http://www.al-ashak-news-me.com/robots.txt": {
+    "path": "www.al-ashak-news-me.com/20130927191705/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 27 Sep 2013 20:09:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

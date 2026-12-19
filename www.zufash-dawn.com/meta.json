@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20110922050712id_/http://www.zufash-dawn.com/robots.txt": {
+    "path": "www.zufash-dawn.com/20110922050712/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Thu, 22 Sep 2011 05:07:04 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120114133026id_/http://www.zufash-dawn.com/robots.txt": {
+    "path": "www.zufash-dawn.com/20120114133026/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Sat, 14 Jan 2012 13:30:25 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

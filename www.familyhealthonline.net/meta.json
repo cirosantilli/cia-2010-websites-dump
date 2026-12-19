@@ -1,0 +1,54 @@
+{
+  "https://web.archive.org/web/20110925083002id_/http://www.familyhealthonline.net/robots.txt": {
+    "path": "www.familyhealthonline.net/20110925083002/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Sun, 25 Sep 2011 08:31:06 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20111102162425id_/http://www.familyhealthonline.net/robots.txt": {
+    "path": "www.familyhealthonline.net/20111102162425/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "300",
+        "date": "Wed, 02 Nov 2011 16:25:36 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120913104336id_/http://www.familyhealthonline.net/robots.txt": {
+    "path": "www.familyhealthonline.net/20120913104336/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Thu, 13 Sep 2012 10:45:00 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121129045818id_/http://www.familyhealthonline.net/robots.txt": {
+    "path": "www.familyhealthonline.net/20121129045818/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 29 Nov 2012 04:59:46 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

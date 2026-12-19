@@ -1,0 +1,22 @@
+{
+  "https://web.archive.org/web/20070510004350id_/http://www.venabucear.com/robots.txt": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20071031053124id_/http://www.venabucear.com/robots.txt": {
+    "status": "missing-http-404"
+  },
+  "https://web.archive.org/web/20110225012514id_/http://www.venabucear.com/resorts.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14270",
+        "date": "Fri, 25 Feb 2011 01:25:13 GMT",
+        "etag": "\"8c64-37be-471c1100\"",
+        "last-modified": "Thu, 24 Feb 2011 20:44:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.venabucear.com/20110225012514/resorts.html"
+  }
+}

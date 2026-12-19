@@ -1,0 +1,111 @@
+{
+  "https://web.archive.org/web/20111225161315id_/http://www.sport-hunter.com/robots.txt": {
+    "path": "www.sport-hunter.com/20111225161315/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "290",
+        "date": "Sun, 25 Dec 2011 16:13:15 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120518072936id_/http://www.sport-hunter.com/robots.txt": {
+    "path": "www.sport-hunter.com/20120518072936/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "294",
+        "date": "Fri, 18 May 2012 07:29:36 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120518072941id_/http://www.sport-hunter.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11325",
+        "date": "Fri, 18 May 2012 07:29:41 GMT",
+        "etag": "\"7012-2c3d-f1937140\"",
+        "last-modified": "Fri, 03 Jun 2011 14:55:25 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.sport-hunter.com/20120518072941/index.html"
+  },
+  "https://web.archive.org/web/20120816204304id_/http://www.sport-hunter.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "103",
+        "date": "Thu, 16 Aug 2012 20:43:11 GMT",
+        "etag": "\"36e96437bdcacc1:0\"",
+        "last-modified": "Wed, 04 Jan 2012 08:45:31 GMT",
+        "server": "Microsoft-IIS/7.5"
+      }
+    },
+    "path": "www.sport-hunter.com/20120816204304/robots.txt"
+  },
+  "https://web.archive.org/web/20120904093531id_/http://www.sport-hunter.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "136",
+        "date": "Tue, 04 Sep 2012 09:35:31 GMT",
+        "etag": "\"30d47d6-88-4ba1ee3c4959a\"",
+        "last-modified": "Wed, 29 Feb 2012 18:55:39 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.sport-hunter.com/20120904093531/robots.txt"
+  },
+  "https://web.archive.org/web/20121209104030id_/http://www.sport-hunter.com/robots.txt": {
+    "path": "www.sport-hunter.com/20121209104030/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "752",
+        "keep-alive": "timeout=3, max=96",
+        "server": "Oversee Turing v1.0.0"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://spi.domainsponsor.com/ds_robots.txt"
+  },
+  "https://web.archive.org/web/20130126211847id_/http://www.sport-hunter.com/robots.txt": {
+    "path": "www.sport-hunter.com/20130126211847/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "752",
+        "keep-alive": "timeout=3, max=96",
+        "server": "Oversee Turing v1.0.0"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://spi.domainsponsor.com/ds_robots.txt"
+  },
+  "https://web.archive.org/web/20130318014620id_/http://www.sport-hunter.com/robots.txt": {
+    "path": "www.sport-hunter.com/20130318014620/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "752",
+        "keep-alive": "timeout=3, max=92",
+        "server": "Oversee Turing v1.0.0"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://spi.domainsponsor.com/ds_robots.txt"
+  }
+}

@@ -1,0 +1,690 @@
+{
+  "https://web.archive.org/web/20101230040247id_/http://the-meridian.net/robots.txt": {
+    "path": "the-meridian.net/20101230040247/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Thu, 30 Dec 2010 04:02:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101230040257id_/http://the-meridian.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "14529",
+        "date": "Thu, 30 Dec 2010 04:02:58 GMT",
+        "etag": "W/\"14529-1279758065000\"",
+        "last-modified": "Thu, 22 Jul 2010 00:21:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040257/index.html"
+  },
+  "https://web.archive.org/web/20101230040309id_/http://the-meridian.net/images/spanish_btm.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3914",
+        "date": "Thu, 30 Dec 2010 04:03:10 GMT",
+        "etag": "W/\"3914-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040309/images/spanish_btm.jpg"
+  },
+  "https://web.archive.org/web/20101230040333id_/http://the-meridian.net/images/tecnology_btm.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3212",
+        "date": "Thu, 30 Dec 2010 04:03:34 GMT",
+        "etag": "W/\"3212-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040333/images/tecnology_btm.jpg"
+  },
+  "https://web.archive.org/web/20101230040345id_/http://the-meridian.net/images/s_america_btm.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4347",
+        "date": "Thu, 30 Dec 2010 04:03:46 GMT",
+        "etag": "W/\"4347-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040345/images/s_america_btm.jpg"
+  },
+  "https://web.archive.org/web/20101230040352id_/http://the-meridian.net/images/neweuropelogo.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12064",
+        "date": "Thu, 30 Dec 2010 04:03:53 GMT",
+        "etag": "W/\"12064-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040352/images/neweuropelogo.jpg"
+  },
+  "https://web.archive.org/web/20101230040417id_/http://the-meridian.net/images/index_42.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9616",
+        "date": "Thu, 30 Dec 2010 04:04:18 GMT",
+        "etag": "W/\"9616-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040417/images/index_42.jpg"
+  },
+  "https://web.archive.org/web/20101230040426id_/http://the-meridian.net/images/index_20.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "551",
+        "date": "Thu, 30 Dec 2010 04:04:27 GMT",
+        "etag": "W/\"551-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040426/images/index_20.jpg"
+  },
+  "https://web.archive.org/web/20101230040451id_/http://the-meridian.net/images/index_07.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5315",
+        "date": "Thu, 30 Dec 2010 04:04:52 GMT",
+        "etag": "W/\"5315-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040451/images/index_07.jpg"
+  },
+  "https://web.archive.org/web/20101230040504id_/http://the-meridian.net/images/index_35.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8770",
+        "date": "Thu, 30 Dec 2010 04:05:05 GMT",
+        "etag": "W/\"8770-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040504/images/index_35.jpg"
+  },
+  "https://web.archive.org/web/20101230040515id_/http://the-meridian.net/images/nytimes.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3842",
+        "date": "Thu, 30 Dec 2010 04:05:16 GMT",
+        "etag": "W/\"3842-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040515/images/nytimes.jpg"
+  },
+  "https://web.archive.org/web/20101230040534id_/http://the-meridian.net/iframe.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1250",
+        "date": "Thu, 30 Dec 2010 04:05:35 GMT",
+        "etag": "W/\"1250-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040534/iframe.html"
+  },
+  "https://web.archive.org/web/20101230040541id_/http://the-meridian.net/images/index_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11024",
+        "date": "Thu, 30 Dec 2010 04:05:42 GMT",
+        "etag": "W/\"11024-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040541/images/index_03.jpg"
+  },
+  "https://web.archive.org/web/20101230040606id_/http://the-meridian.net/images/search_area_02_02_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9972",
+        "date": "Thu, 30 Dec 2010 04:06:07 GMT",
+        "etag": "W/\"9972-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040606/images/search_area_02_02_03.jpg"
+  },
+  "https://web.archive.org/web/20101230040616id_/http://the-meridian.net/images/search_area_02_01_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5105",
+        "date": "Thu, 30 Dec 2010 04:06:17 GMT",
+        "etag": "W/\"5105-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040616/images/search_area_02_01_01.jpg"
+  },
+  "https://web.archive.org/web/20101230040631id_/http://the-meridian.net/favicon.ico": {
+    "path": "the-meridian.net/20101230040631/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Thu, 30 Dec 2010 04:06:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101230040644id_/http://the-meridian.net/images/index_28.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "451",
+        "date": "Thu, 30 Dec 2010 04:06:45 GMT",
+        "etag": "W/\"451-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040644/images/index_28.jpg"
+  },
+  "https://web.archive.org/web/20101230040652id_/http://the-meridian.net/images/search_area_01_01_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7566",
+        "date": "Thu, 30 Dec 2010 04:06:53 GMT",
+        "etag": "W/\"7566-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040652/images/search_area_01_01_03.jpg"
+  },
+  "https://web.archive.org/web/20101230040714id_/http://the-meridian.net/images/index_38.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11824",
+        "date": "Thu, 30 Dec 2010 04:07:15 GMT",
+        "etag": "W/\"11824-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040714/images/index_38.jpg"
+  },
+  "https://web.archive.org/web/20101230040726id_/http://the-meridian.net/images/search_area_01_02_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5493",
+        "date": "Thu, 30 Dec 2010 04:07:27 GMT",
+        "etag": "W/\"5493-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040726/images/search_area_01_02_01.jpg"
+  },
+  "https://web.archive.org/web/20101230040748id_/http://the-meridian.net/images/index_25.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4959",
+        "date": "Thu, 30 Dec 2010 04:07:49 GMT",
+        "etag": "W/\"4959-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040748/images/index_25.jpg"
+  },
+  "https://web.archive.org/web/20101230040758id_/http://the-meridian.net/images/index_34.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "384",
+        "date": "Thu, 30 Dec 2010 04:07:59 GMT",
+        "etag": "W/\"384-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040758/images/index_34.jpg"
+  },
+  "https://web.archive.org/web/20101230040809id_/http://the-meridian.net/images/politics_btm.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3115",
+        "date": "Thu, 30 Dec 2010 04:08:10 GMT",
+        "etag": "W/\"3115-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040809/images/politics_btm.jpg"
+  },
+  "https://web.archive.org/web/20101230040821id_/http://the-meridian.net/images/index_26.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7369",
+        "date": "Thu, 30 Dec 2010 04:08:22 GMT",
+        "etag": "W/\"7369-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040821/images/index_26.jpg"
+  },
+  "https://web.archive.org/web/20101230040834id_/http://the-meridian.net/images/index_31.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "346",
+        "date": "Thu, 30 Dec 2010 04:08:35 GMT",
+        "etag": "W/\"346-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040834/images/index_31.jpg"
+  },
+  "https://web.archive.org/web/20101230040851id_/http://the-meridian.net/images/search_area_01_02_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6799",
+        "date": "Thu, 30 Dec 2010 04:08:52 GMT",
+        "etag": "W/\"6799-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040851/images/search_area_01_02_02.jpg"
+  },
+  "https://web.archive.org/web/20101230040904id_/http://the-meridian.net/images/search_area_01_01_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7662",
+        "date": "Thu, 30 Dec 2010 04:09:05 GMT",
+        "etag": "W/\"7662-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040904/images/search_area_01_01_02.jpg"
+  },
+  "https://web.archive.org/web/20101230040921id_/http://the-meridian.net/images/n_america_btm.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4623",
+        "date": "Thu, 30 Dec 2010 04:09:22 GMT",
+        "etag": "W/\"4623-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040921/images/n_america_btm.jpg"
+  },
+  "https://web.archive.org/web/20101230040929id_/http://the-meridian.net/images/spacer.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 30 Dec 2010 04:09:30 GMT",
+        "etag": "W/\"43-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040929/images/spacer.gif"
+  },
+  "https://web.archive.org/web/20101230040952id_/http://the-meridian.net/images/index_36.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9937",
+        "date": "Thu, 30 Dec 2010 04:09:53 GMT",
+        "etag": "W/\"9937-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230040952/images/index_36.jpg"
+  },
+  "https://web.archive.org/web/20101230041003id_/http://the-meridian.net/images/index_30.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "379",
+        "date": "Thu, 30 Dec 2010 04:10:04 GMT",
+        "etag": "W/\"379-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041003/images/index_30.jpg"
+  },
+  "https://web.archive.org/web/20101230041010id_/http://the-meridian.net/images/search_area_01_01_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3074",
+        "date": "Thu, 30 Dec 2010 04:10:11 GMT",
+        "etag": "W/\"3074-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041010/images/search_area_01_01_01.jpg"
+  },
+  "https://web.archive.org/web/20101230041056id_/http://the-meridian.net/images/index_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6472",
+        "date": "Thu, 30 Dec 2010 04:10:57 GMT",
+        "etag": "W/\"6472-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041056/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20101230041107id_/http://the-meridian.net/images/economy_btm.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3242",
+        "date": "Thu, 30 Dec 2010 04:11:08 GMT",
+        "etag": "W/\"3242-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041107/images/economy_btm.jpg"
+  },
+  "https://web.archive.org/web/20101230041124id_/http://the-meridian.net/images/worldnews_btm.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3272",
+        "date": "Thu, 30 Dec 2010 04:11:25 GMT",
+        "etag": "W/\"3272-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041124/images/worldnews_btm.jpg"
+  },
+  "https://web.archive.org/web/20101230041138id_/http://the-meridian.net/images/index_22.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3121",
+        "date": "Thu, 30 Dec 2010 04:11:39 GMT",
+        "etag": "W/\"3121-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041138/images/index_22.jpg"
+  },
+  "https://web.archive.org/web/20101230041147id_/http://the-meridian.net/images/index_05.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "307",
+        "date": "Thu, 30 Dec 2010 04:11:48 GMT",
+        "etag": "W/\"307-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041147/images/index_05.jpg"
+  },
+  "https://web.archive.org/web/20101230041155id_/http://the-meridian.net/images/reuters.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5308",
+        "date": "Thu, 30 Dec 2010 04:11:56 GMT",
+        "etag": "W/\"5308-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041155/images/reuters.jpg"
+  },
+  "https://web.archive.org/web/20101230041220id_/http://the-meridian.net/images/index_13.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5677",
+        "date": "Thu, 30 Dec 2010 04:12:21 GMT",
+        "etag": "W/\"5677-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041220/images/index_13.jpg"
+  },
+  "https://web.archive.org/web/20101230041238id_/http://the-meridian.net/images/index_32.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "384",
+        "date": "Thu, 30 Dec 2010 04:12:39 GMT",
+        "etag": "W/\"384-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041238/images/index_32.jpg"
+  },
+  "https://web.archive.org/web/20101230041245id_/http://the-meridian.net/images/behind.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10531",
+        "date": "Thu, 30 Dec 2010 04:12:46 GMT",
+        "etag": "W/\"10531-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041245/images/behind.jpg"
+  },
+  "https://web.archive.org/web/20101230041311id_/http://the-meridian.net/images/index_24.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10247",
+        "date": "Thu, 30 Dec 2010 04:13:12 GMT",
+        "etag": "W/\"10247-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041311/images/index_24.jpg"
+  },
+  "https://web.archive.org/web/20101230041321id_/http://the-meridian.net/images/index_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11552",
+        "date": "Thu, 30 Dec 2010 04:13:22 GMT",
+        "etag": "W/\"11552-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041321/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20101230041336id_/http://the-meridian.net/images/index_33.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "384",
+        "date": "Thu, 30 Dec 2010 04:13:37 GMT",
+        "etag": "W/\"384-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041336/images/index_33.jpg"
+  },
+  "https://web.archive.org/web/20101230041343id_/http://the-meridian.net/images/index_37.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4638",
+        "date": "Thu, 30 Dec 2010 04:13:44 GMT",
+        "etag": "W/\"4638-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041343/images/index_37.jpg"
+  },
+  "https://web.archive.org/web/20101230041351id_/http://the-meridian.net/images/search_area_01_02_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6400",
+        "date": "Thu, 30 Dec 2010 04:13:52 GMT",
+        "etag": "W/\"6400-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041351/images/search_area_01_02_03.jpg"
+  },
+  "https://web.archive.org/web/20101230041415id_/http://the-meridian.net/world.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2849",
+        "date": "Thu, 30 Dec 2010 04:14:16 GMT",
+        "etag": "W/\"2849-1290441129000\"",
+        "last-modified": "Mon, 22 Nov 2010 15:52:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041415/world.html"
+  },
+  "https://web.archive.org/web/20101230041422id_/http://the-meridian.net/servlet/Logo": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache, must revalidate",
+        "connection": "close",
+        "content-length": "0",
+        "date": "Thu, 30 Dec 2010 04:14:23 GMT",
+        "last-modified": "Thu, 30 Dec 2010 04:14:23 GMT",
+        "server": "Apache-Coyote/1.1",
+        "set-cookie": "JSESSIONID=D700072D7142F3E191BFE051ADE2E8D0; Path=/servlet"
+      }
+    },
+    "path": "the-meridian.net/20101230041422/servlet/Logo/index.html"
+  },
+  "https://web.archive.org/web/20101230041439id_/http://the-meridian.net/the-meridian.swf": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "20921",
+        "date": "Thu, 30 Dec 2010 04:14:40 GMT",
+        "etag": "W/\"20921-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041439/the-meridian.swf"
+  },
+  "https://web.archive.org/web/20101230041452id_/http://the-meridian.net/images/separator.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "601",
+        "date": "Thu, 30 Dec 2010 04:14:53 GMT",
+        "etag": "W/\"601-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041452/images/separator.jpg"
+  },
+  "https://web.archive.org/web/20101230041515id_/http://the-meridian.net/mainnav.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1922",
+        "date": "Thu, 30 Dec 2010 04:15:16 GMT",
+        "etag": "W/\"1922-1267452832000\"",
+        "last-modified": "Mon, 01 Mar 2010 14:13:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "the-meridian.net/20101230041515/mainnav.css"
+  },
+  "https://web.archive.org/web/20110927063313id_/http://the-meridian.net/robots.txt": {
+    "path": "the-meridian.net/20110927063313/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 27 Sep 2011 06:33:13 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120204114154id_/http://the-meridian.net/robots.txt": {
+    "path": "the-meridian.net/20120204114154/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 04 Feb 2012 11:41:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

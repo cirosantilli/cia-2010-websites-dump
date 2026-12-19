@@ -1,0 +1,64 @@
+{
+  "https://web.archive.org/web/20120205213805id_/http://www.worldnewscenter.net/robots.txt": {
+    "path": "www.worldnewscenter.net/20120205213805/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 05 Feb 2012 21:38:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120601084322id_/http://www.worldnewscenter.net/robots.txt": {
+    "path": "www.worldnewscenter.net/20120601084322/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 01 Jun 2012 08:43:21 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120912231233id_/http://www.worldnewscenter.net/robots.txt": {
+    "path": "www.worldnewscenter.net/20120912231233/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 12 Sep 2012 23:12:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130403203136id_/http://www.worldnewscenter.net/robots.txt": {
+    "path": "www.worldnewscenter.net/20130403203136/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "281",
+        "date": "Wed, 03 Apr 2013 20:31:36 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130711034635id_/http://www.worldnewscenter.net/robots.txt": {
+    "path": "www.worldnewscenter.net/20130711034635/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "281",
+        "date": "Thu, 11 Jul 2013 03:46:34 GMT",
+        "server": "Apache"
+      }
+    }
+  }
+}

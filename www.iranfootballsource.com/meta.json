@@ -1,0 +1,35 @@
+{
+  "https://web.archive.org/web/20120429082354id_/http://www.iranfootballsource.com/robots.txt": {
+    "path": "www.iranfootballsource.com/20120429082354/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 29 Apr 2012 08:23:54 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130105222652id_/http://www.iranfootballsource.com/robots.txt": {
+    "path": "www.iranfootballsource.com/20130105222652/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 05 Jan 2013 22:26:52 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130731075512id_/http://www.iranfootballsource.com/robots.txt": {
+    "path": "www.iranfootballsource.com/20130731075512/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404
+    }
+  }
+}

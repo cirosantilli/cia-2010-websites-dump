@@ -1,0 +1,79 @@
+{
+  "https://web.archive.org/web/20110203051145id_/http://multinews-33.com/img/favicon.ico": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "894",
+        "date": "Thu, 03 Feb 2011 05:11:46 GMT",
+        "etag": "W/\"894-1166387400000\"",
+        "last-modified": "Sun, 17 Dec 2006 20:30:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "multinews-33.com/20110203051145/img/favicon.ico"
+  },
+  "https://web.archive.org/web/20110203051151id_/http://multinews-33.com/MultiNews.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "150504",
+        "date": "Thu, 03 Feb 2011 05:11:52 GMT",
+        "etag": "W/\"150504-1233849754000\"",
+        "last-modified": "Thu, 05 Feb 2009 16:02:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "multinews-33.com/20110203051151/MultiNews.jar"
+  },
+  "https://web.archive.org/web/20110203051234id_/http://multinews-33.com/favicon.ico": {
+    "path": "multinews-33.com/20110203051234/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Thu, 03 Feb 2011 05:12:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110203051309id_/http://multinews-33.com/img/flags_small.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1652",
+        "date": "Thu, 03 Feb 2011 05:13:10 GMT",
+        "etag": "W/\"1652-1233679783000\"",
+        "last-modified": "Tue, 03 Feb 2009 16:49:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "multinews-33.com/20110203051309/img/flags_small.gif"
+  },
+  "https://web.archive.org/web/20110203051348id_/http://multinews-33.com/img/bg_main_withnav.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "419",
+        "date": "Thu, 03 Feb 2011 05:13:50 GMT",
+        "etag": "W/\"419-1162148700000\"",
+        "last-modified": "Sun, 29 Oct 2006 19:05:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "multinews-33.com/20110203051348/img/bg_main_withnav.jpg"
+  },
+  "https://web.archive.org/web/20120510052218id_/http://multinews-33.com/robots.txt": {
+    "path": "multinews-33.com/20120510052218/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 10 May 2012 05:22:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

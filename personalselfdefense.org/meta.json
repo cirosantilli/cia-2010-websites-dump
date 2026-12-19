@@ -1,0 +1,151 @@
+{
+  "https://web.archive.org/web/20110903035601id_/http://personalselfdefense.org/robots.txt": {
+    "path": "personalselfdefense.org/20110903035601/robots.txt",
+    "http": {
+      "status": 400,
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 03 Sep 2011 03:56:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110903035605id_/http://personalselfdefense.org/": {
+    "path": "personalselfdefense.org/20110903035605/index.html",
+    "http": {
+      "status": 400,
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 03 Sep 2011 03:56:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130318110601id_/http://personalselfdefense.org/robots.txt": {
+    "path": "personalselfdefense.org/20130318110601/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Mon, 18 Mar 2013 11:06:01 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130620223928id_/http://personalselfdefense.org/robots.txt": {
+    "path": "personalselfdefense.org/20130620223928/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Thu, 20 Jun 2013 22:39:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130620223932id_/http://personalselfdefense.org/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "203",
+        "date": "Thu, 20 Jun 2013 22:39:32 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "personalselfdefense.org/20130620223932/index.html"
+  },
+  "https://web.archive.org/web/20131010230110id_/http://personalselfdefense.org/robots.txt": {
+    "path": "personalselfdefense.org/20131010230110/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "240",
+        "date": "Thu, 10 Oct 2013 23:01:10 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1",
+    "location": "http://personalselfdefense.org/cgi-sys/suspendedpage.cgi"
+  },
+  "https://web.archive.org/web/20131126031108id_/http://personalselfdefense.org/robots.txt": {
+    "path": "personalselfdefense.org/20131126031108/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "240",
+        "date": "Tue, 26 Nov 2013 03:11:09 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1",
+    "location": "http://personalselfdefense.org/cgi-sys/suspendedpage.cgi"
+  },
+  "https://web.archive.org/web/20131126031112id_/http://personalselfdefense.org/favicon.ico": {
+    "path": "personalselfdefense.org/20131126031112/favicon.ico",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "240",
+        "date": "Tue, 26 Nov 2013 03:11:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1",
+    "location": "http://personalselfdefense.org/cgi-sys/suspendedpage.cgi"
+  },
+  "https://web.archive.org/web/20131126031116id_/http://personalselfdefense.org/cgi-sys/suspendedpage.cgi": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 26 Nov 2013 03:11:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "personalselfdefense.org/20131126031116/cgi-sys/suspendedpage.cgi"
+  },
+  "https://web.archive.org/web/20131126031427id_/http://personalselfdefense.org/robots.txt": {
+    "path": "personalselfdefense.org/20131126031427/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "240",
+        "date": "Tue, 26 Nov 2013 03:14:27 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1",
+    "location": "http://personalselfdefense.org/cgi-sys/suspendedpage.cgi"
+  },
+  "https://web.archive.org/web/20131126031430id_/http://personalselfdefense.org/cgi-sys/suspendedpage.cgi": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 26 Nov 2013 03:14:30 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "personalselfdefense.org/20131126031430/cgi-sys/suspendedpage.cgi"
+  },
+  "https://web.archive.org/web/20131126031433id_/http://personalselfdefense.org/cgi-bin/": {
+    "path": "personalselfdefense.org/20131126031433/cgi-bin/index.html",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "240",
+        "date": "Tue, 26 Nov 2013 03:14:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1",
+    "location": "http://personalselfdefense.org/cgi-sys/suspendedpage.cgi"
+  }
+}

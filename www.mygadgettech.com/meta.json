@@ -1,0 +1,53 @@
+{
+  "https://web.archive.org/web/20091229181141id_/http://www.mygadgettech.com/": {
+    "path": "www.mygadgettech.com/20091229181141/index.html"
+  },
+  "https://web.archive.org/web/20120908190728id_/http://www.mygadgettech.com/robots.txt": {
+    "path": "www.mygadgettech.com/20120908190728/robots.txt",
+    "http": {
+      "status": 301,
+      "headers": {
+        "cache-control": "private",
+        "content-length": "0",
+        "date": "Sat, 08 Sep 2012 19:07:27 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-aspnet-version": "2.0.50727",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "location": "http://xequiptech.wix.com/gadgettech#!home/mainPage/robots.txt"
+  },
+  "https://web.archive.org/web/20121220065515id_/http://www.mygadgettech.com/robots.txt": {
+    "path": "www.mygadgettech.com/20121220065515/robots.txt",
+    "http": {
+      "status": 301,
+      "headers": {
+        "cache-control": "private",
+        "content-length": "0",
+        "date": "Thu, 20 Dec 2012 06:55:15 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-aspnet-version": "2.0.50727",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "location": "http://xequiptech.wix.com/gadgettech#!home/mainPage/robots.txt"
+  },
+  "https://web.archive.org/web/20130318120644id_/http://www.mygadgettech.com/robots.txt": {
+    "path": "www.mygadgettech.com/20130318120644/robots.txt",
+    "http": {
+      "status": 301,
+      "headers": {
+        "age": "0",
+        "cache-control": "max-age=900",
+        "connection": "keep-alive",
+        "content-length": "0",
+        "date": "Mon, 18 Mar 2013 12:06:44 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-aspnet-version": "4.0.30319",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://xequiptech.wix.com/gadgettech#!home/mainPage/robots.txt"
+  }
+}

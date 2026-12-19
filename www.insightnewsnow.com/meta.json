@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20120428232550id_/http://www.insightnewsnow.com/robots.txt": {
+    "path": "www.insightnewsnow.com/20120428232550/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Sat, 28 Apr 2012 23:25:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121223101127id_/http://www.insightnewsnow.com/robots.txt": {
+    "path": "www.insightnewsnow.com/20121223101127/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Sun, 23 Dec 2012 10:11:27 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "https://web.archive.org/web/20120511155536id_/http://www.newspoliticssource.com/robots.txt": {
+    "path": "www.newspoliticssource.com/20120511155536/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 11 May 2012 15:55:36 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130106040443id_/http://www.newspoliticssource.com/robots.txt": {
+    "path": "www.newspoliticssource.com/20130106040443/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 06 Jan 2013 04:04:43 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130714134146id_/http://www.newspoliticssource.com/robots.txt": {
+    "path": "www.newspoliticssource.com/20130714134146/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 14 Jul 2013 13:41:45 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

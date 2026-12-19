@@ -1,0 +1,718 @@
+{
+  "https://web.archive.org/web/20110128131557id_/http://cricketgazette.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6440",
+        "date": "Fri, 28 Jan 2011 13:15:57 GMT",
+        "etag": "W/\"6440-1239024698000\"",
+        "last-modified": "Mon, 06 Apr 2009 13:31:38 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "cricketgazette.com/20110128131557/index.html"
+  },
+  "https://web.archive.org/web/20110128131601id_/http://cricketgazette.com/images/background.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4290",
+        "date": "Fri, 28 Jan 2011 13:16:01 GMT",
+        "etag": "W/\"4290-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131601/images/background.jpg"
+  },
+  "https://web.archive.org/web/20110128131604id_/http://cricketgazette.com/images/welcome_title.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "882",
+        "date": "Fri, 28 Jan 2011 13:16:04 GMT",
+        "etag": "W/\"882-1172759354000\"",
+        "last-modified": "Thu, 01 Mar 2007 14:29:14 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131604/images/welcome_title.gif"
+  },
+  "https://web.archive.org/web/20110128131607id_/http://cricketgazette.com/images/links_off.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1100",
+        "date": "Fri, 28 Jan 2011 13:16:08 GMT",
+        "etag": "W/\"1100-1173119566000\"",
+        "last-modified": "Mon, 05 Mar 2007 18:32:46 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131607/images/links_off.jpg"
+  },
+  "https://web.archive.org/web/20110128131611id_/http://cricketgazette.com/images/layo008.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "586",
+        "date": "Fri, 28 Jan 2011 13:16:11 GMT",
+        "etag": "W/\"586-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131611/images/layo008.jpg"
+  },
+  "https://web.archive.org/web/20110128131614id_/http://cricketgazette.com/main.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1531",
+        "date": "Fri, 28 Jan 2011 13:16:14 GMT",
+        "etag": "W/\"1531-1173030144000\"",
+        "last-modified": "Sun, 04 Mar 2007 17:42:24 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "cricketgazette.com/20110128131614/main.css"
+  },
+  "https://web.archive.org/web/20110128131630id_/http://cricketgazette.com/images/guy_middle.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1195",
+        "date": "Fri, 28 Jan 2011 13:16:30 GMT",
+        "etag": "W/\"1195-1172758592000\"",
+        "last-modified": "Thu, 01 Mar 2007 14:16:32 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131630/images/guy_middle.jpg"
+  },
+  "https://web.archive.org/web/20110128131633id_/http://cricketgazette.com/images/sub_off.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1250",
+        "date": "Fri, 28 Jan 2011 13:16:34 GMT",
+        "etag": "W/\"1250-1173119582000\"",
+        "last-modified": "Mon, 05 Mar 2007 18:33:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131633/images/sub_off.jpg"
+  },
+  "https://web.archive.org/web/20110128131639id_/http://cricketgazette.com/images/layo011.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "982",
+        "date": "Fri, 28 Jan 2011 13:16:39 GMT",
+        "etag": "W/\"982-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131639/images/layo011.jpg"
+  },
+  "https://web.archive.org/web/20110128131646id_/http://cricketgazette.com/images/login_off.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1120",
+        "date": "Fri, 28 Jan 2011 13:16:46 GMT",
+        "etag": "W/\"1120-1173119702000\"",
+        "last-modified": "Mon, 05 Mar 2007 18:35:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131646/images/login_off.jpg"
+  },
+  "https://web.archive.org/web/20110128131655id_/http://cricketgazette.com/images/title.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3960",
+        "date": "Fri, 28 Jan 2011 13:16:55 GMT",
+        "etag": "W/\"3960-1172759434000\"",
+        "last-modified": "Thu, 01 Mar 2007 14:30:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131655/images/title.gif"
+  },
+  "https://web.archive.org/web/20110128131701id_/http://cricketgazette.com/images/top_back.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2493",
+        "date": "Fri, 28 Jan 2011 13:17:02 GMT",
+        "etag": "W/\"2493-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131701/images/top_back.jpg"
+  },
+  "https://web.archive.org/web/20110128131710id_/http://cricketgazette.com/images/layo012.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "329",
+        "date": "Fri, 28 Jan 2011 13:17:10 GMT",
+        "etag": "W/\"329-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131710/images/layo012.jpg"
+  },
+  "https://web.archive.org/web/20110128131717id_/http://cricketgazette.com/images/layo017.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1381",
+        "date": "Fri, 28 Jan 2011 13:17:18 GMT",
+        "etag": "W/\"1381-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131717/images/layo017.jpg"
+  },
+  "https://web.archive.org/web/20110128131722id_/http://cricketgazette.com/images/about_off.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1216",
+        "date": "Fri, 28 Jan 2011 13:17:22 GMT",
+        "etag": "W/\"1216-1173119654000\"",
+        "last-modified": "Mon, 05 Mar 2007 18:34:14 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131722/images/about_off.jpg"
+  },
+  "https://web.archive.org/web/20110128131726id_/http://cricketgazette.com/images/layo013.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1170",
+        "date": "Fri, 28 Jan 2011 13:17:26 GMT",
+        "etag": "W/\"1170-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131726/images/layo013.jpg"
+  },
+  "https://web.archive.org/web/20110128131731id_/http://cricketgazette.com/images/guy_top.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3029",
+        "date": "Fri, 28 Jan 2011 13:17:31 GMT",
+        "etag": "W/\"3029-1172758490000\"",
+        "last-modified": "Thu, 01 Mar 2007 14:14:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131731/images/guy_top.jpg"
+  },
+  "https://web.archive.org/web/20110128131735id_/http://cricketgazette.com/images/guy_bottom.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3108",
+        "date": "Fri, 28 Jan 2011 13:17:35 GMT",
+        "etag": "W/\"3108-1172758640000\"",
+        "last-modified": "Thu, 01 Mar 2007 14:17:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131735/images/guy_bottom.jpg"
+  },
+  "https://web.archive.org/web/20110128131738id_/http://cricketgazette.com/images/layo018.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "579",
+        "date": "Fri, 28 Jan 2011 13:17:38 GMT",
+        "etag": "W/\"579-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131738/images/layo018.jpg"
+  },
+  "https://web.archive.org/web/20110128131741id_/http://cricketgazette.com/images/layo006.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "596",
+        "date": "Fri, 28 Jan 2011 13:17:42 GMT",
+        "etag": "W/\"596-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131741/images/layo006.jpg"
+  },
+  "https://web.archive.org/web/20110128131745id_/http://cricketgazette.com/images/home_off.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1110",
+        "date": "Fri, 28 Jan 2011 13:17:45 GMT",
+        "etag": "W/\"1110-1173120136000\"",
+        "last-modified": "Mon, 05 Mar 2007 18:42:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131745/images/home_off.jpg"
+  },
+  "https://web.archive.org/web/20110128131748id_/http://cricketgazette.com/images/terms_off.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1109",
+        "date": "Fri, 28 Jan 2011 13:17:48 GMT",
+        "etag": "W/\"1109-1173119638000\"",
+        "last-modified": "Mon, 05 Mar 2007 18:33:58 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131748/images/terms_off.jpg"
+  },
+  "https://web.archive.org/web/20110128131751id_/http://cricketgazette.com/images/layo007.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1420",
+        "date": "Fri, 28 Jan 2011 13:17:51 GMT",
+        "etag": "W/\"1420-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131751/images/layo007.jpg"
+  },
+  "https://web.archive.org/web/20110128131754id_/http://cricketgazette.com/favicon.ico": {
+    "path": "cricketgazette.com/20110128131754/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Fri, 28 Jan 2011 13:18:03 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128131833id_/http://cricketgazette.com/images/layo016.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "551",
+        "date": "Fri, 28 Jan 2011 13:18:34 GMT",
+        "etag": "W/\"551-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110128131833/images/layo016.jpg"
+  },
+  "https://web.archive.org/web/20110129170904id_/http://cricketgazette.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6440",
+        "date": "Sat, 29 Jan 2011 17:09:04 GMT",
+        "etag": "W/\"6440-1239024698000\"",
+        "last-modified": "Mon, 06 Apr 2009 13:31:38 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "cricketgazette.com/20110129170904/index.html"
+  },
+  "https://web.archive.org/web/20110129170908id_/http://cricketgazette.com/images/layo016.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "551",
+        "date": "Sat, 29 Jan 2011 17:09:08 GMT",
+        "etag": "W/\"551-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129170908/images/layo016.jpg"
+  },
+  "https://web.archive.org/web/20110129170913id_/http://cricketgazette.com/images/layo007.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1420",
+        "date": "Sat, 29 Jan 2011 17:09:13 GMT",
+        "etag": "W/\"1420-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129170913/images/layo007.jpg"
+  },
+  "https://web.archive.org/web/20110129170916id_/http://cricketgazette.com/images/home_off.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1110",
+        "date": "Sat, 29 Jan 2011 17:09:16 GMT",
+        "etag": "W/\"1110-1173120136000\"",
+        "last-modified": "Mon, 05 Mar 2007 18:42:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129170916/images/home_off.jpg"
+  },
+  "https://web.archive.org/web/20110129170919id_/http://cricketgazette.com/images/terms_off.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1109",
+        "date": "Sat, 29 Jan 2011 17:09:20 GMT",
+        "etag": "W/\"1109-1173119638000\"",
+        "last-modified": "Mon, 05 Mar 2007 18:33:58 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129170919/images/terms_off.jpg"
+  },
+  "https://web.archive.org/web/20110129170923id_/http://cricketgazette.com/images/guy_bottom.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3108",
+        "date": "Sat, 29 Jan 2011 17:09:23 GMT",
+        "etag": "W/\"3108-1172758640000\"",
+        "last-modified": "Thu, 01 Mar 2007 14:17:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129170923/images/guy_bottom.jpg"
+  },
+  "https://web.archive.org/web/20110129170926id_/http://cricketgazette.com/images/layo018.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "579",
+        "date": "Sat, 29 Jan 2011 17:09:26 GMT",
+        "etag": "W/\"579-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129170926/images/layo018.jpg"
+  },
+  "https://web.archive.org/web/20110129170929id_/http://cricketgazette.com/images/layo006.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "596",
+        "date": "Sat, 29 Jan 2011 17:09:29 GMT",
+        "etag": "W/\"596-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129170929/images/layo006.jpg"
+  },
+  "https://web.archive.org/web/20110129170934id_/http://cricketgazette.com/favicon.ico": {
+    "path": "cricketgazette.com/20110129170934/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Sat, 29 Jan 2011 17:09:34 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110129170938id_/http://cricketgazette.com/images/guy_top.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3029",
+        "date": "Sat, 29 Jan 2011 17:09:38 GMT",
+        "etag": "W/\"3029-1172758490000\"",
+        "last-modified": "Thu, 01 Mar 2007 14:14:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129170938/images/guy_top.jpg"
+  },
+  "https://web.archive.org/web/20110129170941id_/http://cricketgazette.com/images/layo013.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1170",
+        "date": "Sat, 29 Jan 2011 17:09:41 GMT",
+        "etag": "W/\"1170-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129170941/images/layo013.jpg"
+  },
+  "https://web.archive.org/web/20110129170945id_/http://cricketgazette.com/images/layo017.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1381",
+        "date": "Sat, 29 Jan 2011 17:09:45 GMT",
+        "etag": "W/\"1381-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129170945/images/layo017.jpg"
+  },
+  "https://web.archive.org/web/20110129170948id_/http://cricketgazette.com/images/about_off.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1216",
+        "date": "Sat, 29 Jan 2011 17:09:48 GMT",
+        "etag": "W/\"1216-1173119654000\"",
+        "last-modified": "Mon, 05 Mar 2007 18:34:14 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129170948/images/about_off.jpg"
+  },
+  "https://web.archive.org/web/20110129171002id_/http://cricketgazette.com/images/layo012.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "329",
+        "date": "Sat, 29 Jan 2011 17:10:03 GMT",
+        "etag": "W/\"329-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129171002/images/layo012.jpg"
+  },
+  "https://web.archive.org/web/20110129171006id_/http://cricketgazette.com/images/top_back.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2493",
+        "date": "Sat, 29 Jan 2011 17:10:06 GMT",
+        "etag": "W/\"2493-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129171006/images/top_back.jpg"
+  },
+  "https://web.archive.org/web/20110129171011id_/http://cricketgazette.com/images/guy_middle.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1195",
+        "date": "Sat, 29 Jan 2011 17:10:11 GMT",
+        "etag": "W/\"1195-1172758592000\"",
+        "last-modified": "Thu, 01 Mar 2007 14:16:32 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129171011/images/guy_middle.jpg"
+  },
+  "https://web.archive.org/web/20110129171016id_/http://cricketgazette.com/images/sub_off.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1250",
+        "date": "Sat, 29 Jan 2011 17:10:16 GMT",
+        "etag": "W/\"1250-1173119582000\"",
+        "last-modified": "Mon, 05 Mar 2007 18:33:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129171016/images/sub_off.jpg"
+  },
+  "https://web.archive.org/web/20110129171020id_/http://cricketgazette.com/images/layo011.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "982",
+        "date": "Sat, 29 Jan 2011 17:10:20 GMT",
+        "etag": "W/\"982-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129171020/images/layo011.jpg"
+  },
+  "https://web.archive.org/web/20110129171025id_/http://cricketgazette.com/images/login_off.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1120",
+        "date": "Sat, 29 Jan 2011 17:10:25 GMT",
+        "etag": "W/\"1120-1173119702000\"",
+        "last-modified": "Mon, 05 Mar 2007 18:35:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129171025/images/login_off.jpg"
+  },
+  "https://web.archive.org/web/20110129171028id_/http://cricketgazette.com/images/title.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3960",
+        "date": "Sat, 29 Jan 2011 17:10:28 GMT",
+        "etag": "W/\"3960-1172759434000\"",
+        "last-modified": "Thu, 01 Mar 2007 14:30:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129171028/images/title.gif"
+  },
+  "https://web.archive.org/web/20110129171031id_/http://cricketgazette.com/images/welcome_title.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "882",
+        "date": "Sat, 29 Jan 2011 17:10:32 GMT",
+        "etag": "W/\"882-1172759354000\"",
+        "last-modified": "Thu, 01 Mar 2007 14:29:14 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129171031/images/welcome_title.gif"
+  },
+  "https://web.archive.org/web/20110129171035id_/http://cricketgazette.com/images/links_off.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1100",
+        "date": "Sat, 29 Jan 2011 17:10:35 GMT",
+        "etag": "W/\"1100-1173119566000\"",
+        "last-modified": "Mon, 05 Mar 2007 18:32:46 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129171035/images/links_off.jpg"
+  },
+  "https://web.archive.org/web/20110129171039id_/http://cricketgazette.com/images/layo008.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "586",
+        "date": "Sat, 29 Jan 2011 17:10:39 GMT",
+        "etag": "W/\"586-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129171039/images/layo008.jpg"
+  },
+  "https://web.archive.org/web/20110129171042id_/http://cricketgazette.com/main.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1531",
+        "date": "Sat, 29 Jan 2011 17:10:44 GMT",
+        "etag": "W/\"1531-1173030144000\"",
+        "last-modified": "Sun, 04 Mar 2007 17:42:24 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "cricketgazette.com/20110129171042/main.css"
+  },
+  "https://web.archive.org/web/20110129171054id_/http://cricketgazette.com/images/background.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4290",
+        "date": "Sat, 29 Jan 2011 17:10:55 GMT",
+        "etag": "W/\"4290-1016516520000\"",
+        "last-modified": "Tue, 19 Mar 2002 05:42:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20110129171054/images/background.jpg"
+  },
+  "https://web.archive.org/web/20130529122033id_/http://cricketgazette.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "47",
+        "date": "Wed, 29 May 2013 12:20:33 GMT",
+        "last-modified": "Mon, 18 Mar 2013 19:58:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "cricketgazette.com/20130529122033/robots.txt"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "https://web.archive.org/web/20100902031149id_/http://www.t12travel.com/travelogues.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "22597",
+        "date": "Thu, 02 Sep 2010 03:11:49 GMT",
+        "etag": "W/\"22597-1278521949000\"",
+        "last-modified": "Wed, 07 Jul 2010 16:59:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.t12travel.com/20100902031149/travelogues.html"
+  },
+  "https://web.archive.org/web/20120107190508id_/http://www.t12travel.com/robots.txt": {
+    "path": "www.t12travel.com/20120107190508/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 07 Jan 2012 19:05:08 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121215190135id_/http://www.t12travel.com/robots.txt": {
+    "path": "www.t12travel.com/20121215190135/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 15 Dec 2012 19:00:05 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121221155455id_/http://www.t12travel.com/robots.txt": {
+    "path": "www.t12travel.com/20121221155455/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 21 Dec 2012 15:53:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130208023826id_/http://www.t12travel.com/robots.txt": {
+    "path": "www.t12travel.com/20130208023826/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 08 Feb 2013 02:38:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130423063430id_/http://www.t12travel.com/robots.txt": {
+    "path": "www.t12travel.com/20130423063430/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 23 Apr 2013 06:34:30 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130510165619id_/http://www.t12travel.com/robots.txt": {
+    "path": "www.t12travel.com/20130510165619/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 10 May 2013 16:56:18 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130515092541id_/http://www.t12travel.com/robots.txt": {
+    "path": "www.t12travel.com/20130515092541/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 15 May 2013 09:25:40 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130623021956id_/http://www.t12travel.com/robots.txt": {
+    "path": "www.t12travel.com/20130623021956/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 23 Jun 2013 02:19:55 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

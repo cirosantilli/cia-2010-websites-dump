@@ -1,0 +1,712 @@
+{
+  "https://web.archive.org/web/20051218125526id_/http://hienglish.net/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20051221214915id_/http://hienglish.net/robots.txt"
+  },
+  "https://web.archive.org/web/20051221214915id_/http://hienglish.net/robots.txt": {
+    "path": "hienglish.net/20051221214915/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "client-date": "Thu, 22 Dec 2005 05:49:15 GMT",
+        "client-peer": "211.53.209.116:80",
+        "content-length": "111",
+        "date": "Thu, 22 Dec 2005 05:52:55 GMT",
+        "server": "Microsoft-IIS/5.0",
+        "title": "Site Not Found"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20070214003254id_/http://hienglish.net/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20051221214915id_/http://hienglish.net/robots.txt"
+  },
+  "https://web.archive.org/web/20101230040150id_/http://hienglish.net/robots.txt": {
+    "path": "hienglish.net/20101230040150/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Thu, 30 Dec 2010 04:01:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101230040154id_/http://hienglish.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11644",
+        "date": "Thu, 30 Dec 2010 04:01:55 GMT",
+        "etag": "W/\"11644-1280259659000\"",
+        "last-modified": "Tue, 27 Jul 2010 19:40:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040154/index.html"
+  },
+  "https://web.archive.org/web/20101230040159id_/http://hienglish.net/images/index_32.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "199",
+        "date": "Thu, 30 Dec 2010 04:01:59 GMT",
+        "etag": "W/\"199-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040159/images/index_32.gif"
+  },
+  "https://web.archive.org/web/20101230040204id_/http://hienglish.net/images/spacer.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "43",
+        "date": "Thu, 30 Dec 2010 04:02:04 GMT",
+        "etag": "W/\"43-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040204/images/spacer.gif"
+  },
+  "https://web.archive.org/web/20101230040208id_/http://hienglish.net/images/index_39.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "445",
+        "date": "Thu, 30 Dec 2010 04:02:08 GMT",
+        "etag": "W/\"445-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040208/images/index_39.jpg"
+  },
+  "https://web.archive.org/web/20101230040211id_/http://hienglish.net/images/index_17.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3822",
+        "date": "Thu, 30 Dec 2010 04:02:12 GMT",
+        "etag": "W/\"3822-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040211/images/index_17.jpg"
+  },
+  "https://web.archive.org/web/20101230040215id_/http://hienglish.net/images/index_01.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1333",
+        "date": "Thu, 30 Dec 2010 04:02:15 GMT",
+        "etag": "W/\"1333-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040215/images/index_01.gif"
+  },
+  "https://web.archive.org/web/20101230040218id_/http://hienglish.net/images/index_26.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1587",
+        "date": "Thu, 30 Dec 2010 04:02:18 GMT",
+        "etag": "W/\"1587-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040218/images/index_26.jpg"
+  },
+  "https://web.archive.org/web/20101230040222id_/http://hienglish.net/images/index_03.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1559",
+        "date": "Thu, 30 Dec 2010 04:02:23 GMT",
+        "etag": "W/\"1559-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040222/images/index_03.gif"
+  },
+  "https://web.archive.org/web/20101230040226id_/http://hienglish.net/images/index_12.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3068",
+        "date": "Thu, 30 Dec 2010 04:02:26 GMT",
+        "etag": "W/\"3068-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040226/images/index_12.jpg"
+  },
+  "https://web.archive.org/web/20101230040249id_/http://hienglish.net/images/index_37.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "450",
+        "date": "Thu, 30 Dec 2010 04:02:50 GMT",
+        "etag": "W/\"450-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040249/images/index_37.jpg"
+  },
+  "https://web.archive.org/web/20101230040253id_/http://hienglish.net/images/index_11.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1690",
+        "date": "Thu, 30 Dec 2010 04:02:54 GMT",
+        "etag": "W/\"1690-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040253/images/index_11.jpg"
+  },
+  "https://web.archive.org/web/20101230040257id_/http://hienglish.net/images/index_18.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2305",
+        "date": "Thu, 30 Dec 2010 04:02:57 GMT",
+        "etag": "W/\"2305-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040257/images/index_18.jpg"
+  },
+  "https://web.archive.org/web/20101230040301id_/http://hienglish.net/images/index_09.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "196",
+        "date": "Thu, 30 Dec 2010 04:03:01 GMT",
+        "etag": "W/\"196-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040301/images/index_09.gif"
+  },
+  "https://web.archive.org/web/20101230040305id_/http://hienglish.net/images/index_05.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1624",
+        "date": "Thu, 30 Dec 2010 04:03:05 GMT",
+        "etag": "W/\"1624-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040305/images/index_05.gif"
+  },
+  "https://web.archive.org/web/20101230040309id_/http://hienglish.net/images/index_06.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1207",
+        "date": "Thu, 30 Dec 2010 04:03:09 GMT",
+        "etag": "W/\"1207-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040309/images/index_06.gif"
+  },
+  "https://web.archive.org/web/20101230040312id_/http://hienglish.net/images/index_15.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "851",
+        "date": "Thu, 30 Dec 2010 04:03:12 GMT",
+        "etag": "W/\"851-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040312/images/index_15.jpg"
+  },
+  "https://web.archive.org/web/20101230040316id_/http://hienglish.net/images/index_33.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "419",
+        "date": "Thu, 30 Dec 2010 04:03:16 GMT",
+        "etag": "W/\"419-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040316/images/index_33.jpg"
+  },
+  "https://web.archive.org/web/20101230040320id_/http://hienglish.net/images/index_08.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1742",
+        "date": "Thu, 30 Dec 2010 04:03:21 GMT",
+        "etag": "W/\"1742-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040320/images/index_08.jpg"
+  },
+  "https://web.archive.org/web/20101230040325id_/http://hienglish.net/banner.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "326659",
+        "date": "Thu, 30 Dec 2010 04:03:26 GMT",
+        "etag": "W/\"326659-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040325/banner.jar"
+  },
+  "https://web.archive.org/web/20101230040340id_/http://hienglish.net/images/index_20.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "499",
+        "date": "Thu, 30 Dec 2010 04:03:41 GMT",
+        "etag": "W/\"499-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040340/images/index_20.jpg"
+  },
+  "https://web.archive.org/web/20101230040344id_/http://hienglish.net/images/index_02.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1669",
+        "date": "Thu, 30 Dec 2010 04:03:44 GMT",
+        "etag": "W/\"1669-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040344/images/index_02.gif"
+  },
+  "https://web.archive.org/web/20101230040348id_/http://hienglish.net/hi_upd.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2775",
+        "date": "Thu, 30 Dec 2010 04:03:48 GMT",
+        "etag": "W/\"2775-1280259482000\"",
+        "last-modified": "Tue, 27 Jul 2010 19:38:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040348/hi_upd.html"
+  },
+  "https://web.archive.org/web/20101230040352id_/http://hienglish.net/images/index_22.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "520",
+        "date": "Thu, 30 Dec 2010 04:03:52 GMT",
+        "etag": "W/\"520-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040352/images/index_22.jpg"
+  },
+  "https://web.archive.org/web/20101230040355id_/http://hienglish.net/images/index_25.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1190",
+        "date": "Thu, 30 Dec 2010 04:03:56 GMT",
+        "etag": "W/\"1190-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040355/images/index_25.jpg"
+  },
+  "https://web.archive.org/web/20101230040359id_/http://hienglish.net/images/index_23.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "509",
+        "date": "Thu, 30 Dec 2010 04:03:59 GMT",
+        "etag": "W/\"509-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040359/images/index_23.jpg"
+  },
+  "https://web.archive.org/web/20101230040402id_/http://hienglish.net/images/index_36.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "765",
+        "date": "Thu, 30 Dec 2010 04:04:03 GMT",
+        "etag": "W/\"765-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040402/images/index_36.jpg"
+  },
+  "https://web.archive.org/web/20101230040406id_/http://hienglish.net/images/index_27.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1402",
+        "date": "Thu, 30 Dec 2010 04:04:06 GMT",
+        "etag": "W/\"1402-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040406/images/index_27.jpg"
+  },
+  "https://web.archive.org/web/20101230040409id_/http://hienglish.net/images/index_40.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1759",
+        "date": "Thu, 30 Dec 2010 04:04:10 GMT",
+        "etag": "W/\"1759-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040409/images/index_40.gif"
+  },
+  "https://web.archive.org/web/20101230040413id_/http://hienglish.net/images/index_07.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1783",
+        "date": "Thu, 30 Dec 2010 04:04:13 GMT",
+        "etag": "W/\"1783-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040413/images/index_07.gif"
+  },
+  "https://web.archive.org/web/20101230040416id_/http://hienglish.net/images/index_35.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1019",
+        "date": "Thu, 30 Dec 2010 04:04:17 GMT",
+        "etag": "W/\"1019-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040416/images/index_35.jpg"
+  },
+  "https://web.archive.org/web/20101230040420id_/http://hienglish.net/images/index_30.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2214",
+        "date": "Thu, 30 Dec 2010 04:04:20 GMT",
+        "etag": "W/\"2214-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040420/images/index_30.jpg"
+  },
+  "https://web.archive.org/web/20101230040423id_/http://hienglish.net/images/index_14.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3037",
+        "date": "Thu, 30 Dec 2010 04:04:24 GMT",
+        "etag": "W/\"3037-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040423/images/index_14.gif"
+  },
+  "https://web.archive.org/web/20101230040427id_/http://hienglish.net/images/index_10.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1581",
+        "date": "Thu, 30 Dec 2010 04:04:27 GMT",
+        "etag": "W/\"1581-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040427/images/index_10.jpg"
+  },
+  "https://web.archive.org/web/20101230040430id_/http://hienglish.net/images/index_21.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "537",
+        "date": "Thu, 30 Dec 2010 04:04:31 GMT",
+        "etag": "W/\"537-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040430/images/index_21.jpg"
+  },
+  "https://web.archive.org/web/20101230040434id_/http://hienglish.net/images/index_19.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "549",
+        "date": "Thu, 30 Dec 2010 04:04:35 GMT",
+        "etag": "W/\"549-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040434/images/index_19.gif"
+  },
+  "https://web.archive.org/web/20101230040438id_/http://hienglish.net/images/index_24.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "458",
+        "date": "Thu, 30 Dec 2010 04:04:38 GMT",
+        "etag": "W/\"458-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040438/images/index_24.jpg"
+  },
+  "https://web.archive.org/web/20101230040441id_/http://hienglish.net/favicon.ico": {
+    "path": "hienglish.net/20101230040441/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Thu, 30 Dec 2010 04:04:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101230040445id_/http://hienglish.net/images/index_04.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1451",
+        "date": "Thu, 30 Dec 2010 04:04:45 GMT",
+        "etag": "W/\"1451-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040445/images/index_04.gif"
+  },
+  "https://web.archive.org/web/20101230040448id_/http://hienglish.net/images/index_34.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "765",
+        "date": "Thu, 30 Dec 2010 04:04:49 GMT",
+        "etag": "W/\"765-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040448/images/index_34.jpg"
+  },
+  "https://web.archive.org/web/20101230040452id_/http://hienglish.net/images/index_31.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "14221",
+        "date": "Thu, 30 Dec 2010 04:04:52 GMT",
+        "etag": "W/\"14221-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040452/images/index_31.gif"
+  },
+  "https://web.archive.org/web/20101230040456id_/http://hienglish.net/images/index_16.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1836",
+        "date": "Thu, 30 Dec 2010 04:04:57 GMT",
+        "etag": "W/\"1836-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040456/images/index_16.jpg"
+  },
+  "https://web.archive.org/web/20101230040500id_/http://hienglish.net/images/index_29.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2451",
+        "date": "Thu, 30 Dec 2010 04:05:00 GMT",
+        "etag": "W/\"2451-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040500/images/index_29.jpg"
+  },
+  "https://web.archive.org/web/20101230040503id_/http://hienglish.net/images/index_13.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2946",
+        "date": "Thu, 30 Dec 2010 04:05:04 GMT",
+        "etag": "W/\"2946-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040503/images/index_13.gif"
+  },
+  "https://web.archive.org/web/20101230040507id_/http://hienglish.net/english.learn.classes.bannerApplet.class": {
+    "path": "hienglish.net/20101230040507/english.learn.classes.bannerApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1075",
+        "date": "Thu, 30 Dec 2010 04:05:07 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101230040510id_/http://hienglish.net/images/updates_34.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "481",
+        "date": "Thu, 30 Dec 2010 04:05:11 GMT",
+        "etag": "W/\"481-1258563282000\"",
+        "last-modified": "Wed, 18 Nov 2009 16:54:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "hienglish.net/20101230040510/images/updates_34.gif"
+  },
+  "https://web.archive.org/web/20101230040514id_/http://hienglish.net/)": {
+    "path": "hienglish.net/20101230040514/)/index.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "958",
+        "date": "Thu, 30 Dec 2010 04:05:15 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110729103400id_/http://hienglish.net/robots.txt": {
+    "path": "hienglish.net/20110729103400/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 29 Jul 2011 10:33:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110925152302id_/http://hienglish.net/robots.txt": {
+    "path": "hienglish.net/20110925152302/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 25 Sep 2011 15:23:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120128221411id_/http://hienglish.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "103",
+        "date": "Sat, 28 Jan 2012 22:14:09 GMT",
+        "etag": "\"806f195b573fcc1:0\"",
+        "last-modified": "Sun, 10 Jul 2011 23:16:11 GMT",
+        "server": "Microsoft-IIS/7.5"
+      }
+    },
+    "path": "hienglish.net/20120128221411/robots.txt"
+  },
+  "https://web.archive.org/web/20120129023148id_/http://hienglish.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "103",
+        "date": "Sun, 29 Jan 2012 02:31:46 GMT",
+        "etag": "\"806f195b573fcc1:0\"",
+        "last-modified": "Sun, 10 Jul 2011 23:16:11 GMT",
+        "server": "Microsoft-IIS/7.5"
+      }
+    },
+    "path": "hienglish.net/20120129023148/robots.txt"
+  },
+  "https://web.archive.org/web/20120130111016id_/http://hienglish.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "103",
+        "date": "Mon, 30 Jan 2012 11:10:17 GMT",
+        "etag": "\"806f195b573fcc1:0\"",
+        "last-modified": "Sun, 10 Jul 2011 23:16:11 GMT",
+        "server": "Microsoft-IIS/7.5"
+      }
+    },
+    "path": "hienglish.net/20120130111016/robots.txt"
+  },
+  "https://web.archive.org/web/20120212104352id_/http://hienglish.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "103",
+        "date": "Sun, 12 Feb 2012 10:43:51 GMT",
+        "etag": "\"806f195b573fcc1:0\"",
+        "last-modified": "Sun, 10 Jul 2011 23:16:11 GMT",
+        "server": "Microsoft-IIS/7.5"
+      }
+    },
+    "path": "hienglish.net/20120212104352/robots.txt"
+  }
+}

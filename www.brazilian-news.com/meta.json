@@ -1,0 +1,84 @@
+{
+  "https://web.archive.org/web/20090925180821id_/http://www.brazilian-news.com/negocios-news07.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "804",
+        "date": "Fri, 25 Sep 2009 18:08:17 GMT",
+        "etag": "\"48190f-324-9216bfc0\"",
+        "last-modified": "Thu, 02 Apr 2009 16:03:19 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "www.brazilian-news.com/20090925180821/negocios-news07.html"
+  },
+  "https://web.archive.org/web/20091126010150id_/http://www.brazilian-news.com/negocios-news07.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "804",
+        "date": "Thu, 26 Nov 2009 01:01:43 GMT",
+        "etag": "\"48190f-324-9216bfc0\"",
+        "last-modified": "Thu, 02 Apr 2009 16:03:19 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "www.brazilian-news.com/20091126010150/negocios-news07.html"
+  },
+  "https://web.archive.org/web/20091230122305id_/http://www.brazilian-news.com/negocios-news07.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "804",
+        "date": "Wed, 30 Dec 2009 12:23:04 GMT",
+        "etag": "\"48190f-324-9216bfc0\"",
+        "last-modified": "Thu, 02 Apr 2009 16:03:19 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "www.brazilian-news.com/20091230122305/negocios-news07.html"
+  },
+  "https://web.archive.org/web/20100204053149id_/http://www.brazilian-news.com/negocios-news07.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "804",
+        "date": "Thu, 04 Feb 2010 05:31:40 GMT",
+        "etag": "\"48190f-324-9216bfc0\"",
+        "last-modified": "Thu, 02 Apr 2009 16:03:19 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "www.brazilian-news.com/20100204053149/negocios-news07.html"
+  },
+  "https://web.archive.org/web/20130327052248id_/http://www.brazilian-news.com/robots.txt": {
+    "path": "www.brazilian-news.com/20130327052248/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "1245",
+        "date": "Wed, 27 Mar 2013 05:22:47 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130404030456id_/http://www.brazilian-news.com/robots.txt": {
+    "path": "www.brazilian-news.com/20130404030456/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "1245",
+        "date": "Thu, 04 Apr 2013 03:04:53 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "content_type": "text/html"
+  }
+}

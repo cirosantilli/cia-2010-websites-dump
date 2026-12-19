@@ -1,0 +1,33 @@
+{
+  "https://web.archive.org/web/20120514002727id_/http://www.pars-technews.com/robots.txt": {
+    "path": "www.pars-technews.com/20120514002727/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "date": "Mon, 14 May 2012 00:27:26 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121219155913id_/http://www.pars-technews.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-length": "168",
+        "date": "Wed, 19 Dec 2012 15:59:13 GMT",
+        "etag": "\"b87cca56beedcc1:0\"",
+        "last-modified": "Fri, 17 Feb 2012 21:51:44 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.pars-technews.com/20121219155913/robots.txt"
+  }
+}

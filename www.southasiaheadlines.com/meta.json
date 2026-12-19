@@ -1,0 +1,92 @@
+{
+  "https://web.archive.org/web/20120522065815id_/http://www.southasiaheadlines.com/robots.txt": {
+    "path": "www.southasiaheadlines.com/20120522065815/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 22 May 2012 06:58:15 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130514064501id_/http://www.southasiaheadlines.com/robots.txt": {
+    "path": "www.southasiaheadlines.com/20130514064501/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 14 May 2013 06:45:01 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130818223214id_/http://www.southasiaheadlines.com/robots.txt": {
+    "path": "www.southasiaheadlines.com/20130818223214/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 18 Aug 2013 22:32:13 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130819140016id_/http://www.southasiaheadlines.com/robots.txt": {
+    "path": "www.southasiaheadlines.com/20130819140016/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 19 Aug 2013 14:00:15 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130820114951id_/http://www.southasiaheadlines.com/robots.txt": {
+    "path": "www.southasiaheadlines.com/20130820114951/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 20 Aug 2013 11:49:49 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130927193242id_/http://www.southasiaheadlines.com/robots.txt": {
+    "path": "www.southasiaheadlines.com/20130927193242/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 27 Sep 2013 19:32:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131018154327id_/http://www.southasiaheadlines.com/robots.txt": {
+    "path": "www.southasiaheadlines.com/20131018154327/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 18 Oct 2013 15:43:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

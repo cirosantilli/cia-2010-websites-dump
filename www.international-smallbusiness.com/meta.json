@@ -1,0 +1,56 @@
+{
+  "https://web.archive.org/web/20120114080103id_/http://www.international-smallbusiness.com/sa.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8982",
+        "date": "Sat, 14 Jan 2012 08:00:53 GMT",
+        "etag": "\"7dd4-2316-86400e80\"",
+        "last-modified": "Thu, 07 Aug 2008 14:30:02 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "path": "www.international-smallbusiness.com/20120114080103/sa.html"
+  },
+  "https://web.archive.org/web/20120225112643id_/http://www.international-smallbusiness.com/sa.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8982",
+        "date": "Sat, 25 Feb 2012 11:26:32 GMT",
+        "etag": "\"7dd4-2316-86400e80\"",
+        "last-modified": "Thu, 07 Aug 2008 14:30:02 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "path": "www.international-smallbusiness.com/20120225112643/sa.html"
+  },
+  "https://web.archive.org/web/20120429025316id_/http://www.international-smallbusiness.com/robots.txt": {
+    "path": "www.international-smallbusiness.com/20120429025316/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "312",
+        "date": "Sun, 29 Apr 2012 02:53:12 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131012055918id_/http://www.international-smallbusiness.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sat, 12 Oct 2013 05:59:18 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.international-smallbusiness.com/20131012055918/robots.txt"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "https://web.archive.org/web/20111010115645id_/http://www.amishkanews.com/robots.txt": {
+    "path": "www.amishkanews.com/20111010115645/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 10 Oct 2011 11:56:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121217020213id_/http://www.amishkanews.com/robots.txt": {
+    "path": "www.amishkanews.com/20121217020213/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 17 Dec 2012 02:02:13 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131002061456id_/http://www.amishkanews.com/robots.txt": {
+    "path": "www.amishkanews.com/20131002061456/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 02 Oct 2013 06:14:55 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

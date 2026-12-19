@@ -1,0 +1,403 @@
+{
+  "https://web.archive.org/web/20050609203700id_/http://tech-stop.org/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20110905182137id_/http://tech-stop.org/robots.txt"
+  },
+  "https://web.archive.org/web/20050630022345id_/http://tech-stop.org/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20110905182137id_/http://tech-stop.org/robots.txt"
+  },
+  "https://web.archive.org/web/20110905182137id_/http://tech-stop.org/robots.txt": {
+    "path": "tech-stop.org/20110905182137/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Mon, 05 Sep 2011 18:21:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110905182141id_/http://tech-stop.org/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4327",
+        "date": "Mon, 05 Sep 2011 18:21:41 GMT",
+        "etag": "W/\"4327-1256741524000\"",
+        "last-modified": "Wed, 28 Oct 2009 14:52:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20110905182141/index.html"
+  },
+  "https://web.archive.org/web/20110905182145id_/http://tech-stop.org/favicon.ico": {
+    "path": "tech-stop.org/20110905182145/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Mon, 05 Sep 2011 18:21:45 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110905182148id_/http://tech-stop.org/tech-style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3441",
+        "date": "Mon, 05 Sep 2011 18:21:49 GMT",
+        "etag": "W/\"3441-1256740318000\"",
+        "last-modified": "Wed, 28 Oct 2009 14:31:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20110905182148/tech-style.css"
+  },
+  "https://web.archive.org/web/20110905182152id_/http://tech-stop.org/newsfeed.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "758",
+        "date": "Mon, 05 Sep 2011 18:21:52 GMT",
+        "etag": "W/\"758-1256650582000\"",
+        "last-modified": "Tue, 27 Oct 2009 13:36:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20110905182152/newsfeed.html"
+  },
+  "https://web.archive.org/web/20110905182156id_/http://tech-stop.org/images/top_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8445",
+        "date": "Mon, 05 Sep 2011 18:21:56 GMT",
+        "etag": "W/\"8445-1256593605000\"",
+        "last-modified": "Mon, 26 Oct 2009 21:46:45 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20110905182156/images/top_02.jpg"
+  },
+  "https://web.archive.org/web/20110905182202id_/http://tech-stop.org/images/top_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4533",
+        "date": "Mon, 05 Sep 2011 18:22:02 GMT",
+        "etag": "W/\"4533-1256593605000\"",
+        "last-modified": "Mon, 26 Oct 2009 21:46:45 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20110905182202/images/top_01.jpg"
+  },
+  "https://web.archive.org/web/20110905182208id_/http://tech-stop.org/techlinks.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5183",
+        "date": "Mon, 05 Sep 2011 18:22:09 GMT",
+        "etag": "W/\"5183-1300371816000\"",
+        "last-modified": "Thu, 17 Mar 2011 14:23:36 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20110905182208/techlinks.html"
+  },
+  "https://web.archive.org/web/20110905182215id_/http://tech-stop.org/images/centerimg_04.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12050",
+        "date": "Mon, 05 Sep 2011 18:22:16 GMT",
+        "etag": "W/\"12050-1256593612000\"",
+        "last-modified": "Mon, 26 Oct 2009 21:46:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20110905182215/images/centerimg_04.jpg"
+  },
+  "https://web.archive.org/web/20110905182224id_/http://tech-stop.org/images/top_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8825",
+        "date": "Mon, 05 Sep 2011 18:22:24 GMT",
+        "etag": "W/\"8825-1256593606000\"",
+        "last-modified": "Mon, 26 Oct 2009 21:46:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20110905182224/images/top_03.jpg"
+  },
+  "https://web.archive.org/web/20110905182229id_/http://tech-stop.org/images/centerimg_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12202",
+        "date": "Mon, 05 Sep 2011 18:22:30 GMT",
+        "etag": "W/\"12202-1256593609000\"",
+        "last-modified": "Mon, 26 Oct 2009 21:46:49 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20110905182229/images/centerimg_02.jpg"
+  },
+  "https://web.archive.org/web/20110905182236id_/http://tech-stop.org/techmags.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6814",
+        "date": "Mon, 05 Sep 2011 18:22:36 GMT",
+        "etag": "W/\"6814-1309176397000\"",
+        "last-modified": "Mon, 27 Jun 2011 12:06:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20110905182236/techmags.html"
+  },
+  "https://web.archive.org/web/20110905182242id_/http://tech-stop.org/images/centerimg_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12124",
+        "date": "Mon, 05 Sep 2011 18:22:42 GMT",
+        "etag": "W/\"12124-1256593609000\"",
+        "last-modified": "Mon, 26 Oct 2009 21:46:49 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20110905182242/images/centerimg_01.jpg"
+  },
+  "https://web.archive.org/web/20110905182251id_/http://tech-stop.org/images/centerimg_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9787",
+        "date": "Mon, 05 Sep 2011 18:22:52 GMT",
+        "etag": "W/\"9787-1256593611000\"",
+        "last-modified": "Mon, 26 Oct 2009 21:46:51 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20110905182251/images/centerimg_03.jpg"
+  },
+  "https://web.archive.org/web/20110905182257id_/http://tech-stop.org/images/top_04.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4523",
+        "date": "Mon, 05 Sep 2011 18:22:57 GMT",
+        "etag": "W/\"4523-1256593607000\"",
+        "last-modified": "Mon, 26 Oct 2009 21:46:47 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20110905182257/images/top_04.jpg"
+  },
+  "https://web.archive.org/web/20110905182300id_/http://tech-stop.org/images/back.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3572",
+        "date": "Mon, 05 Sep 2011 18:23:01 GMT",
+        "etag": "W/\"3572-1256659554000\"",
+        "last-modified": "Tue, 27 Oct 2009 16:05:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20110905182300/images/back.jpg"
+  },
+  "https://web.archive.org/web/20110905182305id_/http://tech-stop.org/images/ads/reuterslogo.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1574",
+        "date": "Mon, 05 Sep 2011 18:23:05 GMT",
+        "etag": "W/\"1574-1155226350000\"",
+        "last-modified": "Thu, 10 Aug 2006 16:12:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20110905182305/images/ads/reuterslogo.gif"
+  },
+  "https://web.archive.org/web/20110905182310id_/http://tech-stop.org/images/ads/msnlogo.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "628",
+        "date": "Mon, 05 Sep 2011 18:23:10 GMT",
+        "etag": "W/\"628-1239769266000\"",
+        "last-modified": "Wed, 15 Apr 2009 04:21:06 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20110905182310/images/ads/msnlogo.gif"
+  },
+  "https://web.archive.org/web/20110905182313id_/http://tech-stop.org/images/ads/cnet_logo.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "625",
+        "date": "Mon, 05 Sep 2011 18:23:14 GMT",
+        "etag": "W/\"625-1239750380000\"",
+        "last-modified": "Tue, 14 Apr 2009 23:06:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20110905182313/images/ads/cnet_logo.gif"
+  },
+  "https://web.archive.org/web/20130212020925id_/http://tech-stop.org/robots.txt": {
+    "path": "tech-stop.org/20130212020925/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 12 Feb 2013 02:09:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130422115019id_/http://tech-stop.org/robots.txt": {
+    "path": "tech-stop.org/20130422115019/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 22 Apr 2013 11:50:19 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130514063458id_/http://tech-stop.org/robots.txt": {
+    "path": "tech-stop.org/20130514063458/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 14 May 2013 06:34:57 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130626003320id_/http://tech-stop.org/robots.txt": {
+    "path": "tech-stop.org/20130626003320/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Wed, 26 Jun 2013 00:33:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130626003324id_/http://tech-stop.org/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4329",
+        "date": "Wed, 26 Jun 2013 00:33:24 GMT",
+        "etag": "W/\"4329-1355841921000\"",
+        "last-modified": "Tue, 18 Dec 2012 14:45:21 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20130626003324/index.html"
+  },
+  "https://web.archive.org/web/20130701163248id_/http://tech-stop.org/robots.txt": {
+    "path": "tech-stop.org/20130701163248/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 01 Jul 2013 16:32:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130814011430id_/http://tech-stop.org/robots.txt": {
+    "path": "tech-stop.org/20130814011430/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 14 Aug 2013 01:14:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130822211727id_/http://tech-stop.org/robots.txt": {
+    "path": "tech-stop.org/20130822211727/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 22 Aug 2013 21:17:27 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130825110710id_/http://tech-stop.org/robots.txt": {
+    "path": "tech-stop.org/20130825110710/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 25 Aug 2013 11:07:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130828115203id_/http://tech-stop.org/robots.txt": {
+    "path": "tech-stop.org/20130828115203/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 28 Aug 2013 11:52:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130904104218id_/http://tech-stop.org/robots.txt": {
+    "path": "tech-stop.org/20130904104218/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 04 Sep 2013 10:42:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20131016210227id_/http://tech-stop.org/robots.txt": {
+    "http": {
+      "headers": {
+        "content-length": "33",
+        "date": "Wed, 16 Oct 2013 21:02:26 GMT",
+        "etag": "W/\"33-1378920300000\"",
+        "last-modified": "Wed, 11 Sep 2013 17:25:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "tech-stop.org/20131016210227/robots.txt"
+  }
+}

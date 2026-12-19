@@ -1,0 +1,89 @@
+{
+  "https://web.archive.org/web/20040425151823id_/http://lasthournews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040401140335id_/http://lasthournews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20041130081022id_/http://lasthournews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040401140335id_/http://lasthournews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20050625215616id_/http://lasthournews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040401140335id_/http://lasthournews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080521130817id_/http://lasthournews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20100513182619id_/http://lasthournews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20100513182619id_/http://lasthournews.com/robots.txt": {
+    "path": "lasthournews.com/20100513182619/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "545",
+        "date": "Thu, 13 May 2010 18:26:19 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20100513182623id_/http://lasthournews.com/": {
+    "path": "lasthournews.com/20100513182623/index.html"
+  },
+  "https://web.archive.org/web/20100513182626id_/http://lasthournews.com/style.css": {
+    "path": "lasthournews.com/20100513182626/style.css"
+  },
+  "https://web.archive.org/web/20100513182630id_/http://lasthournews.com/images/topbanner_01.jpg": {
+    "path": "lasthournews.com/20100513182630/images/topbanner_01.jpg"
+  },
+  "https://web.archive.org/web/20100513182633id_/http://lasthournews.com/images/topbanner_02.jpg": {
+    "path": "lasthournews.com/20100513182633/images/topbanner_02.jpg"
+  },
+  "https://web.archive.org/web/20100513182638id_/http://lasthournews.com/images/topbanner_03.jpg": {
+    "path": "lasthournews.com/20100513182638/images/topbanner_03.jpg"
+  },
+  "https://web.archive.org/web/20100513182641id_/http://lasthournews.com/images/title1.jpg": {
+    "path": "lasthournews.com/20100513182641/images/title1.jpg"
+  },
+  "https://web.archive.org/web/20100513182645id_/http://lasthournews.com/images/title2.jpg": {
+    "path": "lasthournews.com/20100513182645/images/title2.jpg"
+  },
+  "https://web.archive.org/web/20100513182651id_/http://lasthournews.com/images/title3.jpg": {
+    "path": "lasthournews.com/20100513182651/images/title3.jpg"
+  },
+  "https://web.archive.org/web/20100513182656id_/http://lasthournews.com/images/index_03.jpg": {
+    "path": "lasthournews.com/20100513182656/images/index_03.jpg"
+  },
+  "https://web.archive.org/web/20100513182700id_/http://lasthournews.com/pakistan.html": {
+    "path": "lasthournews.com/20100513182700/pakistan.html"
+  },
+  "https://web.archive.org/web/20100513182705id_/http://lasthournews.com/images/aalmiakhbar_logo.jpg": {
+    "path": "lasthournews.com/20100513182705/images/aalmiakhbar_logo.jpg"
+  },
+  "https://web.archive.org/web/20100513182710id_/http://lasthournews.com/images/khabrain-logo.jpg": {
+    "path": "lasthournews.com/20100513182710/images/khabrain-logo.jpg"
+  },
+  "https://web.archive.org/web/20100513182715id_/http://lasthournews.com/images/search.jpg": {
+    "path": "lasthournews.com/20100513182715/images/search.jpg"
+  },
+  "https://web.archive.org/web/20100513182720id_/http://lasthournews.com/images/live-chat.jpg": {
+    "path": "lasthournews.com/20100513182720/images/live-chat.jpg"
+  },
+  "https://web.archive.org/web/20100513182724id_/http://lasthournews.com/recent.jar": {
+    "path": "lasthournews.com/20100513182724/recent.jar"
+  },
+  "https://web.archive.org/web/20100513182729id_/http://lasthournews.com/bulletin.News.class": {
+    "path": "lasthournews.com/20100513182729/bulletin.News.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "554",
+        "date": "Thu, 13 May 2010 18:27:29 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

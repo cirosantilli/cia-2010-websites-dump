@@ -1,0 +1,35 @@
+{
+  "https://web.archive.org/web/20101101072007id_/http://www.mythriftytrip.com/": {
+    "path": "www.mythriftytrip.com/20101101072007/index.html"
+  },
+  "https://web.archive.org/web/20101103044147id_/http://www.mythriftytrip.com/news.html": {
+    "path": "www.mythriftytrip.com/20101103044147/news.html"
+  },
+  "https://web.archive.org/web/20101201202810id_/http://www.mythriftytrip.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12377",
+        "date": "Wed, 01 Dec 2010 20:28:09 GMT",
+        "etag": "\"1b02b-3059-d2740d80\"",
+        "last-modified": "Fri, 16 Jul 2010 03:29:10 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.mythriftytrip.com/20101201202810/index.html"
+  },
+  "https://web.archive.org/web/20120510205952id_/http://www.mythriftytrip.com/robots.txt": {
+    "path": "www.mythriftytrip.com/20120510205952/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Thu, 10 May 2012 20:59:52 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

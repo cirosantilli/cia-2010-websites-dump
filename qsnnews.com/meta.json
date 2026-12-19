@@ -1,0 +1,126 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=qsnnews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20050618074344id_/http://qsnnews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20141218043710id_/http://qsnnews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110201191728id_/http://qsnnews.com/images/rotate2_1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "691",
+        "date": "Tue, 01 Feb 2011 19:17:29 GMT",
+        "etag": "W/\"691-1282734424000\"",
+        "last-modified": "Wed, 25 Aug 2010 11:07:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "qsnnews.com/20110201191728/images/rotate2_1.jpg"
+  },
+  "https://web.archive.org/web/20110201191746id_/http://qsnnews.com/style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5138",
+        "date": "Tue, 01 Feb 2011 19:17:47 GMT",
+        "etag": "W/\"5138-1282921374000\"",
+        "last-modified": "Fri, 27 Aug 2010 15:02:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "qsnnews.com/20110201191746/style.css"
+  },
+  "https://web.archive.org/web/20110201191751id_/http://qsnnews.com/images/index2.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "19690",
+        "date": "Tue, 01 Feb 2011 19:17:52 GMT",
+        "etag": "W/\"19690-1282734388000\"",
+        "last-modified": "Wed, 25 Aug 2010 11:06:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "qsnnews.com/20110201191751/images/index2.jpg"
+  },
+  "https://web.archive.org/web/20110201191802id_/http://qsnnews.com/home.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "816",
+        "date": "Tue, 01 Feb 2011 19:18:02 GMT",
+        "etag": "W/\"816-1282912970000\"",
+        "last-modified": "Fri, 27 Aug 2010 12:42:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "qsnnews.com/20110201191802/home.html"
+  },
+  "https://web.archive.org/web/20110201191808id_/http://qsnnews.com/headlines.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "31753",
+        "date": "Tue, 01 Feb 2011 19:18:09 GMT",
+        "etag": "W/\"31753-1283184114000\"",
+        "last-modified": "Mon, 30 Aug 2010 16:01:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "qsnnews.com/20110201191808/headlines.jar"
+  },
+  "https://web.archive.org/web/20110201191826id_/http://qsnnews.com/images/ads/98.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2135",
+        "date": "Tue, 01 Feb 2011 19:18:26 GMT",
+        "etag": "W/\"2135-1217593418000\"",
+        "last-modified": "Fri, 01 Aug 2008 12:23:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "qsnnews.com/20110201191826/images/ads/98.jpg"
+  },
+  "https://web.archive.org/web/20110201191923id_/http://qsnnews.com/images/ads/1496.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1419",
+        "date": "Tue, 01 Feb 2011 19:19:23 GMT",
+        "etag": "W/\"1419-1182187334000\"",
+        "last-modified": "Mon, 18 Jun 2007 17:22:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "qsnnews.com/20110201191923/images/ads/1496.gif"
+  },
+  "https://web.archive.org/web/20110201191928id_/http://qsnnews.com/images/rss.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "505",
+        "date": "Tue, 01 Feb 2011 19:19:28 GMT",
+        "etag": "W/\"505-1282757944000\"",
+        "last-modified": "Wed, 25 Aug 2010 17:39:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "qsnnews.com/20110201191928/images/rss.gif"
+  },
+  "https://web.archive.org/web/20110201191946id_/http://qsnnews.com/images/web.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "540",
+        "date": "Tue, 01 Feb 2011 19:19:46 GMT",
+        "etag": "W/\"540-1282761132000\"",
+        "last-modified": "Wed, 25 Aug 2010 18:32:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "qsnnews.com/20110201191946/images/web.gif"
+  }
+}

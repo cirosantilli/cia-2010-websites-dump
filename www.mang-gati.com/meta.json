@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20090930012154id_/http://www.mang-gati.com/securitypage_02.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5395",
+        "date": "Wed, 30 Sep 2009 01:21:53 GMT",
+        "etag": "W/\"5395-1201121514000\"",
+        "last-modified": "Wed, 23 Jan 2008 20:51:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.mang-gati.com/20090930012154/securitypage_02.html"
+  },
+  "https://web.archive.org/web/20091030234415id_/http://www.mang-gati.com/securitypage_02.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5395",
+        "date": "Fri, 30 Oct 2009 23:44:14 GMT",
+        "etag": "W/\"5395-1201121514000\"",
+        "last-modified": "Wed, 23 Jan 2008 20:51:54 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.mang-gati.com/20091030234415/securitypage_02.html"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "https://web.archive.org/web/20110202110033id_/http://www.theblueskyforecast.com//reader/feeds.php?src=http%3A%2F%2Ffarsi.wunderground.com%2Fauto%2Frss_full%2Fglobal%2Fstations%2F40990.xml%3Funits%3Dboth&desc=1&targ=y&utf=y": {
+    "path": "www.theblueskyforecast.com/20110202110033/reader/feeds.php?src=http%3A%2F%2Ffarsi.wunderground.com%2Fauto%2Frss_full%2Fglobal%2Fstations%2F40990.xml%3Funits%3Dboth&desc=1&targ=y&utf=y"
+  },
+  "https://web.archive.org/web/20110203022417id_/http://www.theblueskyforecast.com//reader/feeds.php?src=http%3A%2F%2Fnews.parseek.com%2Frss%2F%3Ftype%3DWORLD&desc=1&targ=y&utf=y": {
+    "path": "www.theblueskyforecast.com/20110203022417/reader/feeds.php?src=http%3A%2F%2Fnews.parseek.com%2Frss%2F%3Ftype%3DWORLD&desc=1&targ=y&utf=y"
+  },
+  "https://web.archive.org/web/20110223061940id_/http://www.theblueskyforecast.com//reader/feeds.php?src=http%3A%2F%2Ffarsi.wunderground.com%2Fauto%2Frss_full%2Fglobal%2Fstations%2F40990.xml%3Funits%3Dboth&desc=1&targ=y&utf=y": {
+    "path": "www.theblueskyforecast.com/20110223061940/reader/feeds.php?src=http%3A%2F%2Ffarsi.wunderground.com%2Fauto%2Frss_full%2Fglobal%2Fstations%2F40990.xml%3Funits%3Dboth&desc=1&targ=y&utf=y"
+  },
+  "https://web.archive.org/web/20110223062020id_/http://www.theblueskyforecast.com//reader/feeds.php?src=http%3A%2F%2Fnews.parseek.com%2Frss%2F%3Ftype%3DWORLD&desc=1&targ=y&utf=y": {
+    "path": "www.theblueskyforecast.com/20110223062020/reader/feeds.php?src=http%3A%2F%2Fnews.parseek.com%2Frss%2F%3Ftype%3DWORLD&desc=1&targ=y&utf=y"
+  },
+  "https://web.archive.org/web/20120525095134id_/http://www.theblueskyforecast.com/robots.txt": {
+    "path": "www.theblueskyforecast.com/20120525095134/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Fri, 25 May 2012 09:51:34 GMT",
+        "server": "Apache/1.3.29 (Unix) mod_ssl/2.8.16 OpenSSL/0.9.6c FrontPage/5.0.2.2623 PHP-CGI/0.1b",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130523120844id_/http://www.theblueskyforecast.com/robots.txt": {
+    "path": "www.theblueskyforecast.com/20130523120844/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Thu, 23 May 2013 12:08:44 GMT",
+        "server": "Apache/1.3.29 (Unix) mod_ssl/2.8.16 OpenSSL/0.9.7m PHP-CGI/0.1b",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130731080852id_/http://www.theblueskyforecast.com/robots.txt": {
+    "path": "www.theblueskyforecast.com/20130731080852/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Wed, 31 Jul 2013 08:08:51 GMT",
+        "server": "Apache/1.3.29 (Unix) mod_ssl/2.8.16 OpenSSL/0.9.7m PHP-CGI/0.1b",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

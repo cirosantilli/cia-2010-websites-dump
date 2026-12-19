@@ -1,0 +1,106 @@
+{
+  "https://web.archive.org/web/20100412000213id_/http://www.realestateinsideronline.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6867",
+        "date": "Mon, 12 Apr 2010 00:02:12 GMT",
+        "etag": "W/\"6867-1257772557000\"",
+        "last-modified": "Mon, 09 Nov 2009 13:15:57 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.realestateinsideronline.com/20100412000213/index.html"
+  },
+  "https://web.archive.org/web/20120303012715id_/http://www.realestateinsideronline.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sat, 03 Mar 2012 01:27:15 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.realestateinsideronline.com/20120303012715/robots.txt"
+  },
+  "https://web.archive.org/web/20120303183918id_/http://www.realestateinsideronline.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sat, 03 Mar 2012 18:39:18 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.realestateinsideronline.com/20120303183918/robots.txt"
+  },
+  "https://web.archive.org/web/20120316085715id_/http://www.realestateinsideronline.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Fri, 16 Mar 2012 08:57:15 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.realestateinsideronline.com/20120316085715/robots.txt"
+  },
+  "https://web.archive.org/web/20120321221449id_/http://www.realestateinsideronline.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Wed, 21 Mar 2012 22:14:49 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.realestateinsideronline.com/20120321221449/robots.txt"
+  },
+  "https://web.archive.org/web/20120323173050id_/http://www.realestateinsideronline.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Fri, 23 Mar 2012 17:30:50 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.realestateinsideronline.com/20120323173050/robots.txt"
+  },
+  "https://web.archive.org/web/20120326104228id_/http://www.realestateinsideronline.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Mon, 26 Mar 2012 10:42:28 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.realestateinsideronline.com/20120326104228/robots.txt"
+  },
+  "https://web.archive.org/web/20120331152847id_/http://www.realestateinsideronline.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sat, 31 Mar 2012 15:28:47 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.realestateinsideronline.com/20120331152847/robots.txt"
+  }
+}

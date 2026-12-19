@@ -1,0 +1,449 @@
+{
+  "https://web.archive.org/web/20040802124710id_/http://www.pakisports.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040123223609id_/http://www.pakisports.com/robots.txt"
+  },
+  "https://web.archive.org/web/20041004153457id_/http://www.pakisports.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040123223609id_/http://www.pakisports.com/robots.txt"
+  },
+  "https://web.archive.org/web/20120513182615id_/http://www.pakisports.com/robots.txt": {
+    "path": "www.pakisports.com/20120513182615/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 13 May 2012 18:26:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121127233019id_/http://www.pakisports.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 27 Nov 2012 23:30:18 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121127233019/index.html"
+  },
+  "https://web.archive.org/web/20121128110640id_/http://www.pakisports.com/index.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 28 Nov 2012 11:06:40 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121128110640/index.php"
+  },
+  "https://web.archive.org/web/20121129190641id_/http://www.pakisports.com/isports01.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1224",
+        "date": "Thu, 29 Nov 2012 19:06:37 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121129190641/isports01.php"
+  },
+  "https://web.archive.org/web/20121130011737id_/http://www.pakisports.com/basketball01.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1463",
+        "date": "Fri, 30 Nov 2012 01:17:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130011737/basketball01.php"
+  },
+  "https://web.archive.org/web/20121130011750id_/http://www.pakisports.com/basketball02.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 30 Nov 2012 01:17:42 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130011750/basketball02.php"
+  },
+  "https://web.archive.org/web/20121130011800id_/http://www.pakisports.com/basketball03.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2040",
+        "date": "Fri, 30 Nov 2012 01:17:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130011800/basketball03.php"
+  },
+  "https://web.archive.org/web/20121130011826id_/http://www.pakisports.com/basketball04.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1993",
+        "date": "Fri, 30 Nov 2012 01:18:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130011826/basketball04.php"
+  },
+  "https://web.archive.org/web/20121130011827id_/http://www.pakisports.com/basketball05.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1408",
+        "date": "Fri, 30 Nov 2012 01:18:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130011827/basketball05.php"
+  },
+  "https://web.archive.org/web/20121130011842id_/http://www.pakisports.com/basketball08.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1638",
+        "date": "Fri, 30 Nov 2012 01:18:32 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130011842/basketball08.php"
+  },
+  "https://web.archive.org/web/20121130011844id_/http://www.pakisports.com/basketball09.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2863",
+        "date": "Fri, 30 Nov 2012 01:18:42 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130011844/basketball09.php"
+  },
+  "https://web.archive.org/web/20121130011951id_/http://www.pakisports.com/cricket03.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "311",
+        "date": "Fri, 30 Nov 2012 01:19:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130011951/cricket03.php"
+  },
+  "https://web.archive.org/web/20121130012000id_/http://www.pakisports.com/cricket04.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "302",
+        "date": "Fri, 30 Nov 2012 01:19:55 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012000/cricket04.php"
+  },
+  "https://web.archive.org/web/20121130012007id_/http://www.pakisports.com/cricket05.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 30 Nov 2012 01:20:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012007/cricket05.php"
+  },
+  "https://web.archive.org/web/20121130012016id_/http://www.pakisports.com/fieldhockey01.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "322",
+        "date": "Fri, 30 Nov 2012 01:20:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012016/fieldhockey01.php"
+  },
+  "https://web.archive.org/web/20121130012018id_/http://www.pakisports.com/football01.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 30 Nov 2012 01:20:17 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012018/football01.php"
+  },
+  "https://web.archive.org/web/20121130012036id_/http://www.pakisports.com/football02.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "308",
+        "date": "Fri, 30 Nov 2012 01:20:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012036/football02.php"
+  },
+  "https://web.archive.org/web/20121130012037id_/http://www.pakisports.com/football03.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3754",
+        "date": "Fri, 30 Nov 2012 01:20:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012037/football03.php"
+  },
+  "https://web.archive.org/web/20121130012053id_/http://www.pakisports.com/football04.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3376",
+        "date": "Fri, 30 Nov 2012 01:20:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012053/football04.php"
+  },
+  "https://web.archive.org/web/20121130012057id_/http://www.pakisports.com/football05.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 30 Nov 2012 01:20:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012057/football05.php"
+  },
+  "https://web.archive.org/web/20121130012104id_/http://www.pakisports.com/football06.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 30 Nov 2012 01:20:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012104/football06.php"
+  },
+  "https://web.archive.org/web/20121130012104id_/http://www.pakisports.com/iframe.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1249",
+        "date": "Fri, 30 Nov 2012 01:21:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012104/iframe.php"
+  },
+  "https://web.archive.org/web/20121130012116id_/http://www.pakisports.com/isports02.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2684",
+        "date": "Fri, 30 Nov 2012 01:21:09 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012116/isports02.php"
+  },
+  "https://web.archive.org/web/20121130012137id_/http://www.pakisports.com/isports03.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2574",
+        "date": "Fri, 30 Nov 2012 01:21:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012137/isports03.php"
+  },
+  "https://web.archive.org/web/20121130012201id_/http://www.pakisports.com/isports04.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "314",
+        "date": "Fri, 30 Nov 2012 01:21:38 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012201/isports04.php"
+  },
+  "https://web.archive.org/web/20121130012305id_/http://www.pakisports.com/isports06.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3464",
+        "date": "Fri, 30 Nov 2012 01:22:43 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012305/isports06.php"
+  },
+  "https://web.archive.org/web/20121130012306id_/http://www.pakisports.com/isports07.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1745",
+        "date": "Fri, 30 Nov 2012 01:23:05 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012306/isports07.php"
+  },
+  "https://web.archive.org/web/20121130012312id_/http://www.pakisports.com/isports08.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1997",
+        "date": "Fri, 30 Nov 2012 01:23:10 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012312/isports08.php"
+  },
+  "https://web.archive.org/web/20121130012321id_/http://www.pakisports.com/isports09.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5371",
+        "date": "Fri, 30 Nov 2012 01:23:15 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012321/isports09.php"
+  },
+  "https://web.archive.org/web/20121130012346id_/http://www.pakisports.com/isports10.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3007",
+        "date": "Fri, 30 Nov 2012 01:23:45 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121130012346/isports10.php"
+  },
+  "https://web.archive.org/web/20121201120957id_/http://www.pakisports.com/isports05.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "309",
+        "date": "Sat, 01 Dec 2012 12:09:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.pakisports.com/20121201120957/isports05.php"
+  },
+  "https://web.archive.org/web/20121216161731id_/http://www.pakisports.com/robots.txt": {
+    "path": "www.pakisports.com/20121216161731/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 16 Dec 2012 16:17:30 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130129153736id_/http://www.pakisports.com/robots.txt": {
+    "path": "www.pakisports.com/20130129153736/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 29 Jan 2013 15:37:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130411092537id_/http://www.pakisports.com/robots.txt": {
+    "path": "www.pakisports.com/20130411092537/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 11 Apr 2013 09:25:37 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130507025944id_/http://www.pakisports.com/robots.txt": {
+    "path": "www.pakisports.com/20130507025944/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 07 May 2013 02:59:43 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130701064538id_/http://www.pakisports.com/robots.txt": {
+    "path": "www.pakisports.com/20130701064538/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 01 Jul 2013 06:45:37 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130819052920id_/http://www.pakisports.com/robots.txt": {
+    "path": "www.pakisports.com/20130819052920/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 19 Aug 2013 05:29:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130826114417id_/http://www.pakisports.com/robots.txt": {
+    "path": "www.pakisports.com/20130826114417/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 26 Aug 2013 11:44:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131016032502id_/http://www.pakisports.com/robots.txt": {
+    "path": "www.pakisports.com/20131016032502/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 16 Oct 2013 03:25:01 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

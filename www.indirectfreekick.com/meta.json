@@ -1,0 +1,27 @@
+{
+  "https://web.archive.org/web/20111016075946id_/http://www.indirectfreekick.com/robots.txt": {
+    "path": "www.indirectfreekick.com/20111016075946/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 16 Oct 2011 07:59:45 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130920214413id_/http://www.indirectfreekick.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Fri, 20 Sep 2013 21:44:13 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.indirectfreekick.com/20130920214413/robots.txt"
+  }
+}

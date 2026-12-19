@@ -1,0 +1,38 @@
+{
+  "https://web.archive.org/web/20110924064754id_/http://www.athletepro.net/robots.txt": {
+    "path": "www.athletepro.net/20110924064754/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 24 Sep 2011 06:47:53 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120120134905id_/http://www.athletepro.net/robots.txt": {
+    "path": "www.athletepro.net/20120120134905/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 20 Jan 2012 13:49:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120604032603id_/http://www.athletepro.net/robots.txt": {
+    "path": "www.athletepro.net/20120604032603/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 04 Jun 2012 03:26:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

@@ -1,0 +1,528 @@
+{
+  "https://web.archive.org/web/20091029093110id_/http://www.everythingcricket.org/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5493",
+        "date": "Thu, 29 Oct 2009 09:31:10 GMT",
+        "etag": "\"c9e0fab-1575-4719483223c00\"",
+        "last-modified": "Thu, 20 Aug 2009 15:36:16 GMT",
+        "server": "Apache/2.2.13 (Unix) mod_ssl/2.2.13 OpenSSL/0.9.8e-fips-rhel5 mod_mono/2.4 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_jk/1.2.25 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "www.everythingcricket.org/20091029093110/index.html"
+  },
+  "https://web.archive.org/web/20091029093118id_/http://www.everythingcricket.org/assoc.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9874",
+        "date": "Thu, 29 Oct 2009 09:31:18 GMT",
+        "etag": "\"c9e0fa9-2692-471948298e7c0\"",
+        "last-modified": "Thu, 20 Aug 2009 15:36:07 GMT",
+        "server": "Apache/2.2.13 (Unix) mod_ssl/2.2.13 OpenSSL/0.9.8e-fips-rhel5 mod_mono/2.4 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_jk/1.2.25 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "www.everythingcricket.org/20091029093118/assoc.html"
+  },
+  "https://web.archive.org/web/20091029093123id_/http://www.everythingcricket.org/history.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8448",
+        "date": "Thu, 29 Oct 2009 09:31:23 GMT",
+        "etag": "\"c9e0faa-2100-4719482e53300\"",
+        "last-modified": "Thu, 20 Aug 2009 15:36:12 GMT",
+        "server": "Apache/2.2.13 (Unix) mod_ssl/2.2.13 OpenSSL/0.9.8e-fips-rhel5 mod_mono/2.4 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_jk/1.2.25 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "www.everythingcricket.org/20091029093123/history.html"
+  },
+  "https://web.archive.org/web/20091029093139id_/http://www.everythingcricket.org/laws.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7284",
+        "date": "Thu, 29 Oct 2009 09:31:39 GMT",
+        "etag": "\"c9e0fac-1c74-471948340c080\"",
+        "last-modified": "Thu, 20 Aug 2009 15:36:18 GMT",
+        "server": "Apache/2.2.13 (Unix) mod_ssl/2.2.13 OpenSSL/0.9.8e-fips-rhel5 mod_mono/2.4 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_jk/1.2.25 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "www.everythingcricket.org/20091029093139/laws.html"
+  },
+  "https://web.archive.org/web/20091029093159id_/http://www.everythingcricket.org/links.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8528",
+        "date": "Thu, 29 Oct 2009 09:31:59 GMT",
+        "etag": "\"c9e0fad-2150-47194836e8740\"",
+        "last-modified": "Thu, 20 Aug 2009 15:36:21 GMT",
+        "server": "Apache/2.2.13 (Unix) mod_ssl/2.2.13 OpenSSL/0.9.8e-fips-rhel5 mod_mono/2.4 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_jk/1.2.25 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "www.everythingcricket.org/20091029093159/links.html"
+  },
+  "https://web.archive.org/web/20091029093200id_/http://www.everythingcricket.org/login.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1114",
+        "date": "Thu, 29 Oct 2009 09:31:59 GMT",
+        "etag": "\"c9e0fae-45a-47194838d0bc0\"",
+        "last-modified": "Thu, 20 Aug 2009 15:36:23 GMT",
+        "server": "Apache/2.2.13 (Unix) mod_ssl/2.2.13 OpenSSL/0.9.8e-fips-rhel5 mod_mono/2.4 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_jk/1.2.25 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "www.everythingcricket.org/20091029093200/login.html"
+  },
+  "https://web.archive.org/web/20091030071020id_/http://www.everythingcricket.org/servlet": {
+    "path": "www.everythingcricket.org/20091030071020/servlet/index.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1030",
+        "date": "Fri, 30 Oct 2009 07:10:20 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20091129074904id_/http://www.everythingcricket.org/assoc.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9874",
+        "date": "Sun, 29 Nov 2009 07:49:04 GMT",
+        "etag": "W/\"9874-1256825972000\"",
+        "last-modified": "Thu, 29 Oct 2009 14:19:32 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "www.everythingcricket.org/20091129074904/assoc.html"
+  },
+  "https://web.archive.org/web/20091129074909id_/http://www.everythingcricket.org/history.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8448",
+        "date": "Sun, 29 Nov 2009 07:49:08 GMT",
+        "etag": "W/\"8448-1256825976000\"",
+        "last-modified": "Thu, 29 Oct 2009 14:19:36 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "www.everythingcricket.org/20091129074909/history.html"
+  },
+  "https://web.archive.org/web/20091129080956id_/http://www.everythingcricket.org/login.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1114",
+        "date": "Sun, 29 Nov 2009 08:09:56 GMT",
+        "etag": "W/\"1114-1256826005000\"",
+        "last-modified": "Thu, 29 Oct 2009 14:20:05 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "www.everythingcricket.org/20091129080956/login.html"
+  },
+  "https://web.archive.org/web/20091129082238id_/http://www.everythingcricket.org/links.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8528",
+        "date": "Sun, 29 Nov 2009 08:22:38 GMT",
+        "etag": "W/\"8528-1256826003000\"",
+        "last-modified": "Thu, 29 Oct 2009 14:20:03 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "www.everythingcricket.org/20091129082238/links.html"
+  },
+  "https://web.archive.org/web/20091129084206id_/http://www.everythingcricket.org/laws.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7284",
+        "date": "Sun, 29 Nov 2009 08:42:06 GMT",
+        "etag": "W/\"7284-1256826001000\"",
+        "last-modified": "Thu, 29 Oct 2009 14:20:01 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "www.everythingcricket.org/20091129084206/laws.html"
+  },
+  "https://web.archive.org/web/20091130111852id_/http://www.everythingcricket.org/servlet": {
+    "path": "www.everythingcricket.org/20091130111852/servlet/index.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1030",
+        "date": "Mon, 30 Nov 2009 11:18:52 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20091229233120id_/http://www.everythingcricket.org/assoc.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9874",
+        "date": "Tue, 29 Dec 2009 23:31:20 GMT",
+        "etag": "W/\"9874-1256825972000\"",
+        "last-modified": "Thu, 29 Oct 2009 14:19:32 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "www.everythingcricket.org/20091229233120/assoc.html"
+  },
+  "https://web.archive.org/web/20091229233125id_/http://www.everythingcricket.org/history.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8448",
+        "date": "Tue, 29 Dec 2009 23:31:24 GMT",
+        "etag": "W/\"8448-1256825976000\"",
+        "last-modified": "Thu, 29 Oct 2009 14:19:36 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "www.everythingcricket.org/20091229233125/history.html"
+  },
+  "https://web.archive.org/web/20091229235646id_/http://www.everythingcricket.org/links.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8528",
+        "date": "Tue, 29 Dec 2009 23:56:46 GMT",
+        "etag": "W/\"8528-1256826003000\"",
+        "last-modified": "Thu, 29 Oct 2009 14:20:03 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "www.everythingcricket.org/20091229235646/links.html"
+  },
+  "https://web.archive.org/web/20091230000142id_/http://www.everythingcricket.org/login.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1114",
+        "date": "Wed, 30 Dec 2009 00:01:42 GMT",
+        "etag": "W/\"1114-1256826005000\"",
+        "last-modified": "Thu, 29 Oct 2009 14:20:05 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "www.everythingcricket.org/20091230000142/login.html"
+  },
+  "https://web.archive.org/web/20091230075702id_/http://www.everythingcricket.org/laws.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7284",
+        "date": "Wed, 30 Dec 2009 07:57:02 GMT",
+        "etag": "W/\"7284-1256826001000\"",
+        "last-modified": "Thu, 29 Oct 2009 14:20:01 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "path": "www.everythingcricket.org/20091230075702/laws.html"
+  },
+  "https://web.archive.org/web/20091231093530id_/http://www.everythingcricket.org/servlet": {
+    "path": "www.everythingcricket.org/20091231093530/servlet/index.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1030",
+        "date": "Thu, 31 Dec 2009 10:35:29 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110704090103id_/http://www.everythingcricket.org/robots.txt": {
+    "path": "www.everythingcricket.org/20110704090103/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Mon, 04 Jul 2011 09:01:51 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110704090116id_/http://www.everythingcricket.org/menu_style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "872",
+        "date": "Mon, 04 Jul 2011 09:02:04 GMT",
+        "etag": "W/\"872-1294157186000\"",
+        "last-modified": "Tue, 04 Jan 2011 16:06:26 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.everythingcricket.org/20110704090116/menu_style.css"
+  },
+  "https://web.archive.org/web/20110704090124id_/http://www.everythingcricket.org/images/banner_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12001",
+        "date": "Mon, 04 Jul 2011 09:02:12 GMT",
+        "etag": "W/\"12001-1294155395000\"",
+        "last-modified": "Tue, 04 Jan 2011 15:36:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.everythingcricket.org/20110704090124/images/banner_02.jpg"
+  },
+  "https://web.archive.org/web/20110704090131id_/http://www.everythingcricket.org/images/banner_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11473",
+        "date": "Mon, 04 Jul 2011 09:02:19 GMT",
+        "etag": "W/\"11473-1294155395000\"",
+        "last-modified": "Tue, 04 Jan 2011 15:36:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.everythingcricket.org/20110704090131/images/banner_01.jpg"
+  },
+  "https://web.archive.org/web/20110704090136id_/http://www.everythingcricket.org/cricket.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "334054",
+        "date": "Mon, 04 Jul 2011 09:02:24 GMT",
+        "etag": "W/\"334054-1294187505000\"",
+        "last-modified": "Wed, 05 Jan 2011 00:31:45 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.everythingcricket.org/20110704090136/cricket.jar"
+  },
+  "https://web.archive.org/web/20110704090145id_/http://www.everythingcricket.org/pz.jkbe.mi.lzbk.class": {
+    "path": "www.everythingcricket.org/20110704090145/pz.jkbe.mi.lzbk.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1018",
+        "date": "Mon, 04 Jul 2011 09:02:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110704090151id_/http://www.everythingcricket.org/960gs12col.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4687",
+        "date": "Mon, 04 Jul 2011 09:02:39 GMT",
+        "etag": "W/\"4687-1294153381000\"",
+        "last-modified": "Tue, 04 Jan 2011 15:03:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.everythingcricket.org/20110704090151/960gs12col.css"
+  },
+  "https://web.archive.org/web/20110704090155id_/http://www.everythingcricket.org/favicon.ico": {
+    "path": "www.everythingcricket.org/20110704090155/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Mon, 04 Jul 2011 09:02:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110704090202id_/http://www.everythingcricket.org/styles.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3904",
+        "date": "Mon, 04 Jul 2011 09:02:49 GMT",
+        "etag": "W/\"3904-1294169671000\"",
+        "last-modified": "Tue, 04 Jan 2011 19:34:31 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.everythingcricket.org/20110704090202/styles.css"
+  },
+  "https://web.archive.org/web/20110704090207id_/http://www.everythingcricket.org/images/nav_bg.png": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "808",
+        "date": "Mon, 04 Jul 2011 09:02:55 GMT",
+        "etag": "W/\"808-1294157719000\"",
+        "last-modified": "Tue, 04 Jan 2011 16:15:19 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.everythingcricket.org/20110704090207/images/nav_bg.png"
+  },
+  "https://web.archive.org/web/20110910052730id_/http://www.everythingcricket.org/robots.txt": {
+    "path": "www.everythingcricket.org/20110910052730/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Sat, 10 Sep 2011 05:28:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110910052734id_/http://www.everythingcricket.org/960gs12col.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4687",
+        "date": "Sat, 10 Sep 2011 05:28:36 GMT",
+        "etag": "W/\"4687-1294153381000\"",
+        "last-modified": "Tue, 04 Jan 2011 15:03:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.everythingcricket.org/20110910052734/960gs12col.css"
+  },
+  "https://web.archive.org/web/20110910052738id_/http://www.everythingcricket.org/cricket.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "334054",
+        "date": "Sat, 10 Sep 2011 05:28:40 GMT",
+        "etag": "W/\"334054-1294187505000\"",
+        "last-modified": "Wed, 05 Jan 2011 00:31:45 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.everythingcricket.org/20110910052738/cricket.jar"
+  },
+  "https://web.archive.org/web/20110910052745id_/http://www.everythingcricket.org/favicon.ico": {
+    "path": "www.everythingcricket.org/20110910052745/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Sat, 10 Sep 2011 05:28:47 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110910052748id_/http://www.everythingcricket.org/images/banner_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11473",
+        "date": "Sat, 10 Sep 2011 05:28:50 GMT",
+        "etag": "W/\"11473-1294155395000\"",
+        "last-modified": "Tue, 04 Jan 2011 15:36:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.everythingcricket.org/20110910052748/images/banner_01.jpg"
+  },
+  "https://web.archive.org/web/20110910052754id_/http://www.everythingcricket.org/images/banner_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12001",
+        "date": "Sat, 10 Sep 2011 05:28:56 GMT",
+        "etag": "W/\"12001-1294155395000\"",
+        "last-modified": "Tue, 04 Jan 2011 15:36:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.everythingcricket.org/20110910052754/images/banner_02.jpg"
+  },
+  "https://web.archive.org/web/20110910052801id_/http://www.everythingcricket.org/menu_style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "872",
+        "date": "Sat, 10 Sep 2011 05:29:03 GMT",
+        "etag": "W/\"872-1294157186000\"",
+        "last-modified": "Tue, 04 Jan 2011 16:06:26 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.everythingcricket.org/20110910052801/menu_style.css"
+  },
+  "https://web.archive.org/web/20110910052808id_/http://www.everythingcricket.org/pz.jkbe.mi.lzbk.class": {
+    "path": "www.everythingcricket.org/20110910052808/pz.jkbe.mi.lzbk.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1018",
+        "date": "Sat, 10 Sep 2011 05:29:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110910052813id_/http://www.everythingcricket.org/styles.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3904",
+        "date": "Sat, 10 Sep 2011 05:29:15 GMT",
+        "etag": "W/\"3904-1294169671000\"",
+        "last-modified": "Tue, 04 Jan 2011 19:34:31 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.everythingcricket.org/20110910052813/styles.css"
+  },
+  "https://web.archive.org/web/20110910052816id_/http://www.everythingcricket.org/images/nav_bg.png": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "808",
+        "date": "Sat, 10 Sep 2011 05:29:18 GMT",
+        "etag": "W/\"808-1294157719000\"",
+        "last-modified": "Tue, 04 Jan 2011 16:15:19 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.everythingcricket.org/20110910052816/images/nav_bg.png"
+  }
+}

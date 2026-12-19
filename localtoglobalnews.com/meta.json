@@ -1,0 +1,207 @@
+{
+  "https://web.archive.org/web/20100514160024id_/http://localtoglobalnews.com/robots.txt": {
+    "path": "localtoglobalnews.com/20100514160024/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Fri, 14 May 2010 16:00:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20100514160029id_/http://localtoglobalnews.com/": {
+    "path": "localtoglobalnews.com/20100514160029/index.html"
+  },
+  "https://web.archive.org/web/20100514160035id_/http://localtoglobalnews.com/style.css": {
+    "path": "localtoglobalnews.com/20100514160035/style.css"
+  },
+  "https://web.archive.org/web/20100514160040id_/http://localtoglobalnews.com/images/news_01.jpg": {
+    "path": "localtoglobalnews.com/20100514160040/images/news_01.jpg"
+  },
+  "https://web.archive.org/web/20100514160045id_/http://localtoglobalnews.com/images/news_02.jpg": {
+    "path": "localtoglobalnews.com/20100514160045/images/news_02.jpg"
+  },
+  "https://web.archive.org/web/20100514160051id_/http://localtoglobalnews.com/images/news_03.jpg": {
+    "path": "localtoglobalnews.com/20100514160051/images/news_03.jpg"
+  },
+  "https://web.archive.org/web/20100514160056id_/http://localtoglobalnews.com/images/news_04.jpg": {
+    "path": "localtoglobalnews.com/20100514160056/images/news_04.jpg"
+  },
+  "https://web.archive.org/web/20100514160102id_/http://localtoglobalnews.com/news.jar": {
+    "path": "localtoglobalnews.com/20100514160102/news.jar"
+  },
+  "https://web.archive.org/web/20100514160121id_/http://localtoglobalnews.com/zw.fih.nxi.lzf.class": {
+    "path": "localtoglobalnews.com/20100514160121/zw.fih.nxi.lzf.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1015",
+        "date": "Fri, 14 May 2010 16:01:21 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20100514160126id_/http://localtoglobalnews.com/weather.html": {
+    "path": "localtoglobalnews.com/20100514160126/weather.html"
+  },
+  "https://web.archive.org/web/20100514160131id_/http://localtoglobalnews.com/home_frame.html": {
+    "path": "localtoglobalnews.com/20100514160131/home_frame.html"
+  },
+  "https://web.archive.org/web/20110203005510id_/http://localtoglobalnews.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2064",
+        "date": "Thu, 03 Feb 2011 00:55:10 GMT",
+        "etag": "W/\"2064-1255010808000\"",
+        "last-modified": "Thu, 08 Oct 2009 14:06:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "localtoglobalnews.com/20110203005510/index.html"
+  },
+  "https://web.archive.org/web/20110203005514id_/http://localtoglobalnews.com/images/news_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5614",
+        "date": "Thu, 03 Feb 2011 00:55:15 GMT",
+        "etag": "W/\"5614-1251722534000\"",
+        "last-modified": "Mon, 31 Aug 2009 12:42:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "localtoglobalnews.com/20110203005514/images/news_01.jpg"
+  },
+  "https://web.archive.org/web/20110203005520id_/http://localtoglobalnews.com/news.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "330986",
+        "date": "Thu, 03 Feb 2011 00:55:21 GMT",
+        "etag": "W/\"330986-1253628685000\"",
+        "last-modified": "Tue, 22 Sep 2009 14:11:25 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "localtoglobalnews.com/20110203005520/news.jar"
+  },
+  "https://web.archive.org/web/20110203005540id_/http://localtoglobalnews.com/images/news_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6337",
+        "date": "Thu, 03 Feb 2011 00:55:41 GMT",
+        "etag": "W/\"6337-1251722534000\"",
+        "last-modified": "Mon, 31 Aug 2009 12:42:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "localtoglobalnews.com/20110203005540/images/news_03.jpg"
+  },
+  "https://web.archive.org/web/20110203005547id_/http://localtoglobalnews.com/images/news_04.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3901",
+        "date": "Thu, 03 Feb 2011 00:55:48 GMT",
+        "etag": "W/\"3901-1251722534000\"",
+        "last-modified": "Mon, 31 Aug 2009 12:42:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "localtoglobalnews.com/20110203005547/images/news_04.jpg"
+  },
+  "https://web.archive.org/web/20110203005552id_/http://localtoglobalnews.com/weather.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "803",
+        "date": "Thu, 03 Feb 2011 00:55:52 GMT",
+        "etag": "W/\"803-1252922086000\"",
+        "last-modified": "Mon, 14 Sep 2009 09:54:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "localtoglobalnews.com/20110203005552/weather.html"
+  },
+  "https://web.archive.org/web/20110203005557id_/http://localtoglobalnews.com/style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2458",
+        "date": "Thu, 03 Feb 2011 00:55:57 GMT",
+        "etag": "W/\"2458-1252921956000\"",
+        "last-modified": "Mon, 14 Sep 2009 09:52:36 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "localtoglobalnews.com/20110203005557/style.css"
+  },
+  "https://web.archive.org/web/20110203005603id_/http://localtoglobalnews.com/zw.fih.nxi.lzf.class": {
+    "path": "localtoglobalnews.com/20110203005603/zw.fih.nxi.lzf.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1015",
+        "date": "Thu, 03 Feb 2011 00:56:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110203005608id_/http://localtoglobalnews.com/images/news_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6915",
+        "date": "Thu, 03 Feb 2011 00:56:09 GMT",
+        "etag": "W/\"6915-1251722534000\"",
+        "last-modified": "Mon, 31 Aug 2009 12:42:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "localtoglobalnews.com/20110203005608/images/news_02.jpg"
+  },
+  "https://web.archive.org/web/20110203005615id_/http://localtoglobalnews.com/favicon.ico": {
+    "path": "localtoglobalnews.com/20110203005615/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Thu, 03 Feb 2011 00:56:16 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110203005620id_/http://localtoglobalnews.com/home_frame.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "831",
+        "date": "Thu, 03 Feb 2011 00:56:21 GMT",
+        "etag": "W/\"831-1252674765000\"",
+        "last-modified": "Fri, 11 Sep 2009 13:12:45 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "localtoglobalnews.com/20110203005620/home_frame.html"
+  },
+  "https://web.archive.org/web/20110203005626id_/http://localtoglobalnews.com/images/footer.jpg": {
+    "path": "localtoglobalnews.com/20110203005626/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20110203005632id_/http://localtoglobalnews.com/images/news_06.jpg": {
+    "path": "localtoglobalnews.com/20110203005632/images/news_06.jpg"
+  },
+  "https://web.archive.org/web/20110203005638id_/http://localtoglobalnews.com/images/header_bg.jpg": {
+    "path": "localtoglobalnews.com/20110203005638/images/header_bg.jpg"
+  }
+}

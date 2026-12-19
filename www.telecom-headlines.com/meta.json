@@ -1,0 +1,63 @@
+{
+  "https://web.archive.org/web/20120326154430id_/http://www.telecom-headlines.com/robots.txt": {
+    "path": "www.telecom-headlines.com/20120326154430/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 26 Mar 2012 15:44:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120524220957id_/http://www.telecom-headlines.com/robots.txt": {
+    "path": "www.telecom-headlines.com/20120524220957/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 24 May 2012 22:09:57 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120601091038id_/http://www.telecom-headlines.com/robots.txt": {
+    "path": "www.telecom-headlines.com/20120601091038/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 01 Jun 2012 09:10:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120712000503id_/http://www.telecom-headlines.com/robots.txt": {
+    "path": "www.telecom-headlines.com/20120712000503/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 12 Jul 2012 00:05:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130306182841id_/http://www.telecom-headlines.com/robots.txt": {
+    "path": "www.telecom-headlines.com/20130306182841/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 06 Mar 2013 18:28:41 GMT",
+        "server": "Apache"
+      }
+    }
+  }
+}

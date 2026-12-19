@@ -1,0 +1,359 @@
+{
+  "https://web.archive.org/web/20071010004102id_/http://mynepalnews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20071016102127id_/http://mynepalnews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20071010130906id_/http://mynepalnews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20071016102127id_/http://mynepalnews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20071010171434id_/http://mynepalnews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20071016102127id_/http://mynepalnews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20071012024530id_/http://mynepalnews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20071016102127id_/http://mynepalnews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20071016102127id_/http://mynepalnews.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Tue, 16 Oct 2007 10:21:27 GMT",
+        "client-peer": "207.189.104.86:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-length": "343",
+        "date": "Tue, 16 Oct 2007 10:21:27 GMT",
+        "etag": "\"6bb56-157-35903a00\"",
+        "last-modified": "Wed, 11 Apr 2007 03:53:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mynepalnews.com/20071016102127/robots.txt"
+  },
+  "https://web.archive.org/web/20110203000411id_/http://mynepalnews.com/": {
+    "path": "mynepalnews.com/20110203000411/index.html"
+  },
+  "https://web.archive.org/web/20110203000536id_/http://mynepalnews.com/stats/usage_200904.html": {
+    "path": "mynepalnews.com/20110203000536/stats/usage_200904.html"
+  },
+  "https://web.archive.org/web/20110204070116id_/http://mynepalnews.com/home.html": {
+    "path": "mynepalnews.com/20110204070116/home.html"
+  },
+  "https://web.archive.org/web/20110204070120id_/http://mynepalnews.com/business.html": {
+    "path": "mynepalnews.com/20110204070120/business.html"
+  },
+  "https://web.archive.org/web/20110204070136id_/http://mynepalnews.com/entertainment.html": {
+    "path": "mynepalnews.com/20110204070136/entertainment.html"
+  },
+  "https://web.archive.org/web/20110204070141id_/http://mynepalnews.com/regional.html": {
+    "path": "mynepalnews.com/20110204070141/regional.html"
+  },
+  "https://web.archive.org/web/20110204070201id_/http://mynepalnews.com/sports.html": {
+    "path": "mynepalnews.com/20110204070201/sports.html"
+  },
+  "https://web.archive.org/web/20110204070246id_/http://mynepalnews.com/technology.html": {
+    "path": "mynepalnews.com/20110204070246/technology.html"
+  },
+  "https://web.archive.org/web/20110204095351id_/http://mynepalnews.com/cgi-bin/check.cgi": {
+    "path": "mynepalnews.com/20110204095351/cgi-bin/check.cgi"
+  },
+  "https://web.archive.org/web/20110204095403id_/http://mynepalnews.com/servlet/release": {
+    "path": "mynepalnews.com/20110204095403/servlet/release/index.html"
+  },
+  "https://web.archive.org/web/20110204095411id_/http://mynepalnews.com/stats/usage_200903.html": {
+    "path": "mynepalnews.com/20110204095411/stats/usage_200903.html"
+  },
+  "https://web.archive.org/web/20110204095753id_/http://mynepalnews.com/cgi-bin/check.cgi/": {
+    "path": "mynepalnews.com/20110204095753/cgi-bin/check.cgi/index.html"
+  },
+  "https://web.archive.org/web/20110204095758id_/http://mynepalnews.com/servlet/SnoopServlet": {
+    "path": "mynepalnews.com/20110204095758/servlet/SnoopServlet/index.html"
+  },
+  "https://web.archive.org/web/20110204095803id_/http://mynepalnews.com/stats/": {
+    "path": "mynepalnews.com/20110204095803/stats/index.html"
+  },
+  "https://web.archive.org/web/20110204095809id_/http://mynepalnews.com/stats/usage_200805.html": {
+    "path": "mynepalnews.com/20110204095809/stats/usage_200805.html"
+  },
+  "https://web.archive.org/web/20110204095815id_/http://mynepalnews.com/stats/usage_200806.html": {
+    "path": "mynepalnews.com/20110204095815/stats/usage_200806.html"
+  },
+  "https://web.archive.org/web/20110204095848id_/http://mynepalnews.com/stats/usage_200901.html": {
+    "path": "mynepalnews.com/20110204095848/stats/usage_200901.html"
+  },
+  "https://web.archive.org/web/20110204143500id_/http://mynepalnews.com/nepali.jar": {
+    "path": "mynepalnews.com/20110204143500/nepali.jar"
+  },
+  "https://web.archive.org/web/20110208203025id_/http://mynepalnews.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7087",
+        "date": "Tue, 08 Feb 2011 20:30:25 GMT",
+        "etag": "W/\"7087-1260298529000\"",
+        "last-modified": "Tue, 08 Dec 2009 18:55:29 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mynepalnews.com/20110208203025/index.html"
+  },
+  "https://web.archive.org/web/20110208203032id_/http://mynepalnews.com/images/msnlogo2.jpg": {
+    "path": "mynepalnews.com/20110208203032/images/msnlogo2.jpg"
+  },
+  "https://web.archive.org/web/20110208203042id_/http://mynepalnews.com/home.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "943",
+        "date": "Tue, 08 Feb 2011 20:30:42 GMT",
+        "etag": "W/\"943-1208870621000\"",
+        "last-modified": "Tue, 22 Apr 2008 13:23:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mynepalnews.com/20110208203042/home.html"
+  },
+  "https://web.archive.org/web/20110208203046id_/http://mynepalnews.com/images/col2_btm.jpg": {
+    "path": "mynepalnews.com/20110208203046/images/col2_btm.jpg"
+  },
+  "https://web.archive.org/web/20110208203054id_/http://mynepalnews.com/nepali.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "338229",
+        "date": "Tue, 08 Feb 2011 20:30:54 GMT",
+        "etag": "W/\"338229-1209555219000\"",
+        "last-modified": "Wed, 30 Apr 2008 11:33:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mynepalnews.com/20110208203054/nepali.jar"
+  },
+  "https://web.archive.org/web/20110208203103id_/http://mynepalnews.com/irf.gnh.aw.vycw.class": {
+    "path": "mynepalnews.com/20110208203103/irf.gnh.aw.vycw.class",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1018",
+        "date": "Tue, 08 Feb 2011 20:31:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208203107id_/http://mynepalnews.com/favicon.ico": {
+    "path": "mynepalnews.com/20110208203107/favicon.ico",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Tue, 08 Feb 2011 20:31:07 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208203118id_/http://mynepalnews.com/Scripts/AC_RunActiveContent.js": {
+    "path": "mynepalnews.com/20110208203118/Scripts/AC_RunActiveContent.js",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1045",
+        "date": "Tue, 08 Feb 2011 20:31:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208203126id_/http://mynepalnews.com/news.css": {
+    "path": "mynepalnews.com/20110208203126/news.css"
+  },
+  "https://web.archive.org/web/20110208203132id_/http://mynepalnews.com/images/col1_btm.jpg": {
+    "path": "mynepalnews.com/20110208203132/images/col1_btm.jpg"
+  },
+  "https://web.archive.org/web/20110208203142id_/http://mynepalnews.com/images/divavillage.jpg": {
+    "path": "mynepalnews.com/20110208203142/images/divavillage.jpg"
+  },
+  "https://web.archive.org/web/20110208203148id_/http://mynepalnews.com/images/adbygoogle.gif": {
+    "path": "mynepalnews.com/20110208203148/images/adbygoogle.gif"
+  },
+  "https://web.archive.org/web/20110208203155id_/http://mynepalnews.com/pages.css": {
+    "path": "mynepalnews.com/20110208203155/pages.css"
+  },
+  "https://web.archive.org/web/20110208203202id_/http://mynepalnews.com/images/banner_10.jpg": {
+    "path": "mynepalnews.com/20110208203202/images/banner_10.jpg"
+  },
+  "https://web.archive.org/web/20110208203207id_/http://mynepalnews.com/images/sulekha_09.jpg": {
+    "path": "mynepalnews.com/20110208203207/images/sulekha_09.jpg"
+  },
+  "https://web.archive.org/web/20110208203211id_/http://mynepalnews.com/images/sulekha_07.jpg": {
+    "path": "mynepalnews.com/20110208203211/images/sulekha_07.jpg"
+  },
+  "https://web.archive.org/web/20110208203216id_/http://mynepalnews.com/images/banner_02.jpg": {
+    "path": "mynepalnews.com/20110208203216/images/banner_02.jpg"
+  },
+  "https://web.archive.org/web/20110208203220id_/http://mynepalnews.com/images/sulekha_01.jpg": {
+    "path": "mynepalnews.com/20110208203220/images/sulekha_01.jpg"
+  },
+  "https://web.archive.org/web/20110208203224id_/http://mynepalnews.com/images/banner_05.jpg": {
+    "path": "mynepalnews.com/20110208203224/images/banner_05.jpg"
+  },
+  "https://web.archive.org/web/20110208203229id_/http://mynepalnews.com/images/banner_08.jpg": {
+    "path": "mynepalnews.com/20110208203229/images/banner_08.jpg"
+  },
+  "https://web.archive.org/web/20110208203232id_/http://mynepalnews.com/images/banner_07.jpg": {
+    "path": "mynepalnews.com/20110208203232/images/banner_07.jpg"
+  },
+  "https://web.archive.org/web/20110208203236id_/http://mynepalnews.com/images/sulekha_03.jpg": {
+    "path": "mynepalnews.com/20110208203236/images/sulekha_03.jpg"
+  },
+  "https://web.archive.org/web/20110208203239id_/http://mynepalnews.com/images/sulekha_05.jpg": {
+    "path": "mynepalnews.com/20110208203239/images/sulekha_05.jpg"
+  },
+  "https://web.archive.org/web/20110208203242id_/http://mynepalnews.com/images/sulekha_02.jpg": {
+    "path": "mynepalnews.com/20110208203242/images/sulekha_02.jpg"
+  },
+  "https://web.archive.org/web/20110208203245id_/http://mynepalnews.com/images/banner_01.jpg": {
+    "path": "mynepalnews.com/20110208203245/images/banner_01.jpg"
+  },
+  "https://web.archive.org/web/20110208203249id_/http://mynepalnews.com/images/banner_09.jpg": {
+    "path": "mynepalnews.com/20110208203249/images/banner_09.jpg"
+  },
+  "https://web.archive.org/web/20110208203255id_/http://mynepalnews.com/images/banner_06.jpg": {
+    "path": "mynepalnews.com/20110208203255/images/banner_06.jpg"
+  },
+  "https://web.archive.org/web/20110208203302id_/http://mynepalnews.com/images/banner_03.jpg": {
+    "path": "mynepalnews.com/20110208203302/images/banner_03.jpg"
+  },
+  "https://web.archive.org/web/20110208203305id_/http://mynepalnews.com/images/banner_04.jpg": {
+    "path": "mynepalnews.com/20110208203305/images/banner_04.jpg"
+  },
+  "https://web.archive.org/web/20110208203310id_/http://mynepalnews.com/images/sulekha_08.jpg": {
+    "path": "mynepalnews.com/20110208203310/images/sulekha_08.jpg"
+  },
+  "https://web.archive.org/web/20110208203313id_/http://mynepalnews.com/images/sulekha_04.jpg": {
+    "path": "mynepalnews.com/20110208203313/images/sulekha_04.jpg"
+  },
+  "https://web.archive.org/web/20110208203318id_/http://mynepalnews.com/images/sulekha_06.jpg": {
+    "path": "mynepalnews.com/20110208203318/images/sulekha_06.jpg"
+  },
+  "https://web.archive.org/web/20110208203324id_/http://mynepalnews.com/images/sulekha_10.jpg": {
+    "path": "mynepalnews.com/20110208203324/images/sulekha_10.jpg"
+  },
+  "https://web.archive.org/web/20110302224007id_/http://mynepalnews.com/Scripts/AC_RunActiveContent.js": {
+    "path": "mynepalnews.com/20110302224007/Scripts/AC_RunActiveContent.js",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1045",
+        "date": "Wed, 02 Mar 2011 22:40:07 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120510170639id_/http://mynepalnews.com/robots.txt": {
+    "path": "mynepalnews.com/20120510170639/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Thu, 10 May 2012 17:23:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121020030620id_/http://mynepalnews.com/robots.txt": {
+    "path": "mynepalnews.com/20121020030620/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Sat, 20 Oct 2012 03:06:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121215011355id_/http://mynepalnews.com/robots.txt": {
+    "path": "mynepalnews.com/20121215011355/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Sat, 15 Dec 2012 01:13:55 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121218051500id_/http://mynepalnews.com/robots.txt": {
+    "path": "mynepalnews.com/20121218051500/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Tue, 18 Dec 2012 05:15:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130504120555id_/http://mynepalnews.com/robots.txt": {
+    "path": "mynepalnews.com/20130504120555/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 04 May 2013 12:05:55 GMT",
+        "server": "Apache-Coyote/1.1",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130615124744id_/http://mynepalnews.com/robots.txt": {
+    "path": "mynepalnews.com/20130615124744/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Sat, 15 Jun 2013 12:47:45 GMT",
+        "server": "Apache-Coyote/1.1",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130615124747id_/http://mynepalnews.com/": {
+    "path": "mynepalnews.com/20130615124747/index.html"
+  },
+  "https://web.archive.org/web/20130618123611id_/http://mynepalnews.com/robots.txt": {
+    "path": "mynepalnews.com/20130618123611/robots.txt",
+    "content_type": "text/html;charset=utf-8",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 18 Jun 2013 12:36:12 GMT",
+        "server": "Apache-Coyote/1.1",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130813133214id_/http://mynepalnews.com/robots.txt": {
+    "path": "mynepalnews.com/20130813133214/robots.txt"
+  }
+}

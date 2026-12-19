@@ -1,0 +1,138 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=hi-tech-today.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110208145755id_/http://hi-tech-today.com/": {
+    "path": "hi-tech-today.com/20110208145755/index.html"
+  },
+  "https://web.archive.org/web/20110208145812id_/http://hi-tech-today.com/images/rotating/logo_1.gif": {
+    "path": "hi-tech-today.com/20110208145812/images/rotating/logo_1.gif"
+  },
+  "https://web.archive.org/web/20110208145827id_/http://hi-tech-today.com/images/redbox.gif": {
+    "path": "hi-tech-today.com/20110208145827/images/redbox.gif"
+  },
+  "https://web.archive.org/web/20110208145830id_/http://hi-tech-today.com/styles.css": {
+    "path": "hi-tech-today.com/20110208145830/styles.css"
+  },
+  "https://web.archive.org/web/20110208145834id_/http://hi-tech-today.com/images/rackspace_banner.gif": {
+    "path": "hi-tech-today.com/20110208145834/images/rackspace_banner.gif"
+  },
+  "https://web.archive.org/web/20110208145838id_/http://hi-tech-today.com/images/icon_ipod.png": {
+    "path": "hi-tech-today.com/20110208145838/images/icon_ipod.png"
+  },
+  "https://web.archive.org/web/20110208145841id_/http://hi-tech-today.com/images/icon_laptop.png": {
+    "path": "hi-tech-today.com/20110208145841/images/icon_laptop.png"
+  },
+  "https://web.archive.org/web/20110208145845id_/http://hi-tech-today.com/images/icon_camera.png": {
+    "path": "hi-tech-today.com/20110208145845/images/icon_camera.png"
+  },
+  "https://web.archive.org/web/20110208145850id_/http://hi-tech-today.com/technews.jar": {
+    "path": "hi-tech-today.com/20110208145850/technews.jar"
+  },
+  "https://web.archive.org/web/20110208145855id_/http://hi-tech-today.com/rss_index.html": {
+    "path": "hi-tech-today.com/20110208145855/rss_index.html"
+  },
+  "https://web.archive.org/web/20110208145905id_/http://hi-tech-today.com/images/icon_joystick.png": {
+    "path": "hi-tech-today.com/20110208145905/images/icon_joystick.png"
+  },
+  "https://web.archive.org/web/20110208145914id_/http://hi-tech-today.com/images/bgx.gif": {
+    "path": "hi-tech-today.com/20110208145914/images/bgx.gif"
+  },
+  "https://web.archive.org/web/20110208145917id_/http://hi-tech-today.com/images/logotop.gif": {
+    "path": "hi-tech-today.com/20110208145917/images/logotop.gif"
+  },
+  "https://web.archive.org/web/20110208145926id_/http://hi-tech-today.com/images/logobottom.gif": {
+    "path": "hi-tech-today.com/20110208145926/images/logobottom.gif"
+  },
+  "https://web.archive.org/web/20110208145947id_/http://hi-tech-today.com/styles_feeds.css": {
+    "path": "hi-tech-today.com/20110208145947/styles_feeds.css"
+  },
+  "https://web.archive.org/web/20130603010039id_/http://hi-tech-today.com/robots.txt": {
+    "path": "hi-tech-today.com/20130603010039/robots.txt"
+  },
+  "https://web.archive.org/web/20130615061404id_/http://hi-tech-today.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sat, 15 Jun 2013 06:14:04 GMT",
+        "last-modified": "Fri, 07 Jun 2013 12:14:53 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "hi-tech-today.com/20130615061404/robots.txt"
+  },
+  "https://web.archive.org/web/20130625035256id_/http://hi-tech-today.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Tue, 25 Jun 2013 03:52:56 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "hi-tech-today.com/20130625035256/robots.txt"
+  },
+  "https://web.archive.org/web/20130625035257id_/http://hi-tech-today.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Tue, 25 Jun 2013 03:52:57 GMT",
+        "last-modified": "Fri, 07 Jun 2013 13:24:00 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "hi-tech-today.com/20130625035257/robots.txt"
+  },
+  "https://web.archive.org/web/20130704162656id_/http://hi-tech-today.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Thu, 04 Jul 2013 16:26:56 GMT",
+        "last-modified": "Fri, 07 Jun 2013 13:24:00 GMT",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "hi-tech-today.com/20130704162656/robots.txt"
+  },
+  "https://web.archive.org/web/20130808171154id_/http://hi-tech-today.com/robots.txt": {
+    "path": "hi-tech-today.com/20130808171154/robots.txt"
+  },
+  "https://web.archive.org/web/20130814182535id_/http://hi-tech-today.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Wed, 14 Aug 2013 18:25:35 GMT",
+        "expires": "Thu, 15 Aug 2013 00:25:35 GMT",
+        "last-modified": "Thu, 21 Mar 2013 19:16:02 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "hi-tech-today.com/20130814182535/robots.txt"
+  },
+  "https://web.archive.org/web/20130821143638id_/http://hi-tech-today.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Wed, 21 Aug 2013 14:36:38 GMT",
+        "expires": "Wed, 21 Aug 2013 20:36:38 GMT",
+        "last-modified": "Thu, 21 Mar 2013 19:16:02 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "hi-tech-today.com/20130821143638/robots.txt"
+  }
+}

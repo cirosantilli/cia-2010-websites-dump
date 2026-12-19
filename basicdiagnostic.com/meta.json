@@ -1,0 +1,650 @@
+{
+  "https://web.archive.org/web/20110202152252id_/http://basicdiagnostic.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5610",
+        "date": "Wed, 02 Feb 2011 15:22:52 GMT",
+        "etag": "W/\"5610-1240508510000\"",
+        "last-modified": "Thu, 23 Apr 2009 17:41:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152252/index.html"
+  },
+  "https://web.archive.org/web/20110202152302id_/http://basicdiagnostic.com/images/bd-img_10.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1570",
+        "date": "Wed, 02 Feb 2011 15:23:03 GMT",
+        "etag": "W/\"1570-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152302/images/bd-img_10.jpg"
+  },
+  "https://web.archive.org/web/20110202152313id_/http://basicdiagnostic.com/images/mws.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1084",
+        "date": "Wed, 02 Feb 2011 15:23:14 GMT",
+        "etag": "W/\"1084-1240250404000\"",
+        "last-modified": "Mon, 20 Apr 2009 18:00:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152313/images/mws.jpg"
+  },
+  "https://web.archive.org/web/20110202152323id_/http://basicdiagnostic.com/images/M8x120.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1318",
+        "date": "Wed, 02 Feb 2011 15:23:24 GMT",
+        "etag": "W/\"1318-1240250488000\"",
+        "last-modified": "Mon, 20 Apr 2009 18:01:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152323/images/M8x120.jpg"
+  },
+  "https://web.archive.org/web/20110202152337id_/http://basicdiagnostic.com/images/bd-img_09.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5084",
+        "date": "Wed, 02 Feb 2011 15:23:38 GMT",
+        "etag": "W/\"5084-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152337/images/bd-img_09.jpg"
+  },
+  "https://web.archive.org/web/20110202152349id_/http://basicdiagnostic.com/images/Medstory_beta_home.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2496",
+        "date": "Wed, 02 Feb 2011 15:23:50 GMT",
+        "etag": "W/\"2496-1240250455000\"",
+        "last-modified": "Mon, 20 Apr 2009 18:00:55 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152349/images/Medstory_beta_home.jpg"
+  },
+  "https://web.archive.org/web/20110202152358id_/http://basicdiagnostic.com/btmmedlinks01.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2040",
+        "date": "Wed, 02 Feb 2011 15:23:59 GMT",
+        "etag": "W/\"2040-1240318479000\"",
+        "last-modified": "Tue, 21 Apr 2009 12:54:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152358/btmmedlinks01.html"
+  },
+  "https://web.archive.org/web/20110202152410id_/http://basicdiagnostic.com/images/bd-img_13.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1864",
+        "date": "Wed, 02 Feb 2011 15:24:10 GMT",
+        "etag": "W/\"1864-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152410/images/bd-img_13.jpg"
+  },
+  "https://web.archive.org/web/20110202152420id_/http://basicdiagnostic.com/iframe.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1268",
+        "date": "Wed, 02 Feb 2011 15:24:21 GMT",
+        "etag": "W/\"1268-1240506839000\"",
+        "last-modified": "Thu, 23 Apr 2009 17:13:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152420/iframe.html"
+  },
+  "https://web.archive.org/web/20110202152430id_/http://basicdiagnostic.com/favicon.ico": {
+    "path": "basicdiagnostic.com/20110202152430/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Wed, 02 Feb 2011 15:24:31 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110202152439id_/http://basicdiagnostic.com/images/healthline.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2417",
+        "date": "Wed, 02 Feb 2011 15:24:40 GMT",
+        "etag": "W/\"2417-1240250248000\"",
+        "last-modified": "Mon, 20 Apr 2009 17:57:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152439/images/healthline.jpg"
+  },
+  "https://web.archive.org/web/20110202152449id_/http://basicdiagnostic.com/images/bd-img_18.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7078",
+        "date": "Wed, 02 Feb 2011 15:24:50 GMT",
+        "etag": "W/\"7078-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152449/images/bd-img_18.jpg"
+  },
+  "https://web.archive.org/web/20110202152504id_/http://basicdiagnostic.com/images/bd-img_07.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2613",
+        "date": "Wed, 02 Feb 2011 15:25:04 GMT",
+        "etag": "W/\"2613-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152504/images/bd-img_07.jpg"
+  },
+  "https://web.archive.org/web/20110202152514id_/http://basicdiagnostic.com/images/bd-img_04.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7136",
+        "date": "Wed, 02 Feb 2011 15:25:15 GMT",
+        "etag": "W/\"7136-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152514/images/bd-img_04.jpg"
+  },
+  "https://web.archive.org/web/20110202152528id_/http://basicdiagnostic.com/images/bd-img_11.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2745",
+        "date": "Wed, 02 Feb 2011 15:25:29 GMT",
+        "etag": "W/\"2745-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152528/images/bd-img_11.jpg"
+  },
+  "https://web.archive.org/web/20110202152538id_/http://basicdiagnostic.com/images/bd-img_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2427",
+        "date": "Wed, 02 Feb 2011 15:25:39 GMT",
+        "etag": "W/\"2427-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152538/images/bd-img_02.jpg"
+  },
+  "https://web.archive.org/web/20110202152549id_/http://basicdiagnostic.com/images/bd-img_21.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6921",
+        "date": "Wed, 02 Feb 2011 15:25:51 GMT",
+        "etag": "W/\"6921-1240253330000\"",
+        "last-modified": "Mon, 20 Apr 2009 18:48:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152549/images/bd-img_21.jpg"
+  },
+  "https://web.archive.org/web/20110202152601id_/http://basicdiagnostic.com/images/bd-img_12.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2129",
+        "date": "Wed, 02 Feb 2011 15:26:02 GMT",
+        "etag": "W/\"2129-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152601/images/bd-img_12.jpg"
+  },
+  "https://web.archive.org/web/20110202152611id_/http://basicdiagnostic.com/images/bd-img_06.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1481",
+        "date": "Wed, 02 Feb 2011 15:26:12 GMT",
+        "etag": "W/\"1481-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152611/images/bd-img_06.jpg"
+  },
+  "https://web.archive.org/web/20110202152624id_/http://basicdiagnostic.com/images/logo_large.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2083",
+        "date": "Wed, 02 Feb 2011 15:26:25 GMT",
+        "etag": "W/\"2083-1240250528000\"",
+        "last-modified": "Mon, 20 Apr 2009 18:02:08 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152624/images/logo_large.jpg"
+  },
+  "https://web.archive.org/web/20110202152634id_/http://basicdiagnostic.com/medfeed01.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "774",
+        "date": "Wed, 02 Feb 2011 15:26:35 GMT",
+        "etag": "W/\"774-1240321419000\"",
+        "last-modified": "Tue, 21 Apr 2009 13:43:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152634/medfeed01.html"
+  },
+  "https://web.archive.org/web/20110202152644id_/http://basicdiagnostic.com/images/bd-img_19.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6869",
+        "date": "Wed, 02 Feb 2011 15:26:44 GMT",
+        "etag": "W/\"6869-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152644/images/bd-img_19.jpg"
+  },
+  "https://web.archive.org/web/20110202152654id_/http://basicdiagnostic.com/images/bd-img_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5683",
+        "date": "Wed, 02 Feb 2011 15:26:55 GMT",
+        "etag": "W/\"5683-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152654/images/bd-img_03.jpg"
+  },
+  "https://web.archive.org/web/20110202152740id_/http://basicdiagnostic.com/images/bd-img_16.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7131",
+        "date": "Wed, 02 Feb 2011 15:27:41 GMT",
+        "etag": "W/\"7131-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152740/images/bd-img_16.jpg"
+  },
+  "https://web.archive.org/web/20110202152825id_/http://basicdiagnostic.com/style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3938",
+        "date": "Wed, 02 Feb 2011 15:28:26 GMT",
+        "etag": "W/\"3938-1240322083000\"",
+        "last-modified": "Tue, 21 Apr 2009 13:54:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152825/style.css"
+  },
+  "https://web.archive.org/web/20110202152837id_/http://basicdiagnostic.com/images/bd-img_08.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4078",
+        "date": "Wed, 02 Feb 2011 15:28:38 GMT",
+        "etag": "W/\"4078-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152837/images/bd-img_08.jpg"
+  },
+  "https://web.archive.org/web/20110202152847id_/http://basicdiagnostic.com/images/bd-img_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1769",
+        "date": "Wed, 02 Feb 2011 15:28:48 GMT",
+        "etag": "W/\"1769-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152847/images/bd-img_01.jpg"
+  },
+  "https://web.archive.org/web/20110202152858id_/http://basicdiagnostic.com/topmedlinks01.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3550",
+        "date": "Wed, 02 Feb 2011 15:28:58 GMT",
+        "etag": "W/\"3550-1240321358000\"",
+        "last-modified": "Tue, 21 Apr 2009 13:42:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152858/topmedlinks01.html"
+  },
+  "https://web.archive.org/web/20110202152907id_/http://basicdiagnostic.com/images/bd-img_22.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6048",
+        "date": "Wed, 02 Feb 2011 15:29:07 GMT",
+        "etag": "W/\"6048-1240253330000\"",
+        "last-modified": "Mon, 20 Apr 2009 18:48:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152907/images/bd-img_22.jpg"
+  },
+  "https://web.archive.org/web/20110202152917id_/http://basicdiagnostic.com/images/bd-img-link-01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2764",
+        "date": "Wed, 02 Feb 2011 15:29:18 GMT",
+        "etag": "W/\"2764-1240316607000\"",
+        "last-modified": "Tue, 21 Apr 2009 12:23:27 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152917/images/bd-img-link-01.jpg"
+  },
+  "https://web.archive.org/web/20110202152927id_/http://basicdiagnostic.com/images/bd-img_20.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3400",
+        "date": "Wed, 02 Feb 2011 15:29:27 GMT",
+        "etag": "W/\"3400-1240253330000\"",
+        "last-modified": "Mon, 20 Apr 2009 18:48:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152927/images/bd-img_20.jpg"
+  },
+  "https://web.archive.org/web/20110202152936id_/http://basicdiagnostic.com/servlet/medical": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "0",
+        "date": "Wed, 02 Feb 2011 15:29:37 GMT",
+        "server": "Apache-Coyote/1.1",
+        "set-cookie": "JSESSIONID=04C4CF540A29BB36E174ADC6FC9FBBE0; Path=/servlet"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152936/servlet/medical/index.html"
+  },
+  "https://web.archive.org/web/20110202152947id_/http://basicdiagnostic.com/basicdiagnostic.swf": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "20909",
+        "date": "Wed, 02 Feb 2011 15:29:47 GMT",
+        "etag": "W/\"20909-1240506576000\"",
+        "last-modified": "Thu, 23 Apr 2009 17:09:36 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152947/basicdiagnostic.swf"
+  },
+  "https://web.archive.org/web/20110202152957id_/http://basicdiagnostic.com/images/bd-img_14.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7133",
+        "date": "Wed, 02 Feb 2011 15:29:58 GMT",
+        "etag": "W/\"7133-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202152957/images/bd-img_14.jpg"
+  },
+  "https://web.archive.org/web/20110202153037id_/http://basicdiagnostic.com/images/bd-img_05.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6921",
+        "date": "Wed, 02 Feb 2011 15:30:44 GMT",
+        "etag": "W/\"6921-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202153037/images/bd-img_05.jpg"
+  },
+  "https://web.archive.org/web/20110202153120id_/http://basicdiagnostic.com/images/bd-img-bkgd.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "358",
+        "date": "Wed, 02 Feb 2011 15:31:21 GMT",
+        "etag": "W/\"358-1240238329000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:38:49 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202153120/images/bd-img-bkgd.jpg"
+  },
+  "https://web.archive.org/web/20110202153202id_/http://basicdiagnostic.com/images/bd-img_17.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6431",
+        "date": "Wed, 02 Feb 2011 15:32:03 GMT",
+        "etag": "W/\"6431-1240253330000\"",
+        "last-modified": "Mon, 20 Apr 2009 18:48:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202153202/images/bd-img_17.jpg"
+  },
+  "https://web.archive.org/web/20110202153213id_/http://basicdiagnostic.com/images/bd-img-link-05.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2848",
+        "date": "Wed, 02 Feb 2011 15:32:14 GMT",
+        "etag": "W/\"2848-1240316657000\"",
+        "last-modified": "Tue, 21 Apr 2009 12:24:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202153213/images/bd-img-link-05.jpg"
+  },
+  "https://web.archive.org/web/20110202153223id_/http://basicdiagnostic.com/images/bd-img_15.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7090",
+        "date": "Wed, 02 Feb 2011 15:32:24 GMT",
+        "etag": "W/\"7090-1240238268000\"",
+        "last-modified": "Mon, 20 Apr 2009 14:37:48 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110202153223/images/bd-img_15.jpg"
+  },
+  "https://web.archive.org/web/20110224203738id_/http://basicdiagnostic.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5477",
+        "date": "Thu, 24 Feb 2011 20:37:39 GMT",
+        "etag": "W/\"5477-1298573900000\"",
+        "last-modified": "Thu, 24 Feb 2011 18:58:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110224203738/index.html"
+  },
+  "https://web.archive.org/web/20110224203744id_/http://basicdiagnostic.com/eye.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "151351",
+        "date": "Thu, 24 Feb 2011 20:37:45 GMT",
+        "etag": "W/\"151351-1298497444000\"",
+        "last-modified": "Wed, 23 Feb 2011 21:44:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110224203744/eye.jar"
+  },
+  "https://web.archive.org/web/20110224203759id_/http://basicdiagnostic.com/medicine.specialties.dermatology.medicineApplet.class": {
+    "path": "basicdiagnostic.com/20110224203759/medicine.specialties.dermatology.medicineApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1114",
+        "date": "Thu, 24 Feb 2011 20:38:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110224203803id_/http://basicdiagnostic.com/images/Medstory_beta_home.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2496",
+        "date": "Thu, 24 Feb 2011 20:38:04 GMT",
+        "etag": "W/\"2496-1240250455000\"",
+        "last-modified": "Mon, 20 Apr 2009 18:00:55 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110224203803/images/Medstory_beta_home.jpg"
+  },
+  "https://web.archive.org/web/20110224203807id_/http://basicdiagnostic.com/images/M8x120.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1318",
+        "date": "Thu, 24 Feb 2011 20:38:08 GMT",
+        "etag": "W/\"1318-1240250488000\"",
+        "last-modified": "Mon, 20 Apr 2009 18:01:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110224203807/images/M8x120.jpg"
+  },
+  "https://web.archive.org/web/20110226105223id_/http://basicdiagnostic.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5477",
+        "date": "Sat, 26 Feb 2011 10:52:24 GMT",
+        "etag": "W/\"5477-1298573900000\"",
+        "last-modified": "Thu, 24 Feb 2011 18:58:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110226105223/index.html"
+  },
+  "https://web.archive.org/web/20110226105229id_/http://basicdiagnostic.com/images/Medstory_beta_home.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2496",
+        "date": "Sat, 26 Feb 2011 10:52:29 GMT",
+        "etag": "W/\"2496-1240250455000\"",
+        "last-modified": "Mon, 20 Apr 2009 18:00:55 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110226105229/images/Medstory_beta_home.jpg"
+  },
+  "https://web.archive.org/web/20110226105232id_/http://basicdiagnostic.com/images/M8x120.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1318",
+        "date": "Sat, 26 Feb 2011 10:52:33 GMT",
+        "etag": "W/\"1318-1240250488000\"",
+        "last-modified": "Mon, 20 Apr 2009 18:01:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110226105232/images/M8x120.jpg"
+  },
+  "https://web.archive.org/web/20110226105236id_/http://basicdiagnostic.com/eye.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "151351",
+        "date": "Sat, 26 Feb 2011 10:52:36 GMT",
+        "etag": "W/\"151351-1298497444000\"",
+        "last-modified": "Wed, 23 Feb 2011 21:44:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "basicdiagnostic.com/20110226105236/eye.jar"
+  },
+  "https://web.archive.org/web/20110226105249id_/http://basicdiagnostic.com/medicine.specialties.dermatology.medicineApplet.class": {
+    "path": "basicdiagnostic.com/20110226105249/medicine.specialties.dermatology.medicineApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1114",
+        "date": "Sat, 26 Feb 2011 10:52:49 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111012200832id_/http://basicdiagnostic.com/robots.txt": {
+    "path": "basicdiagnostic.com/20111012200832/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 12 Oct 2011 20:08:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "https://web.archive.org/web/20110202114501id_/http://fabu-foto.com/": {
+    "path": "fabu-foto.com/20110202114501/index.html"
+  },
+  "https://web.archive.org/web/20110202114511id_/http://fabu-foto.com/favicon.ico": {
+    "path": "fabu-foto.com/20110202114511/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "288",
+        "date": "Wed, 02 Feb 2011 11:45:11 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202114522id_/http://fabu-foto.com/img/imgad.gif": {
+    "path": "fabu-foto.com/20110202114522/img/imgad.gif"
+  },
+  "https://web.archive.org/web/20110202114532id_/http://fabu-foto.com/img/a2.jpg": {
+    "path": "fabu-foto.com/20110202114532/img/a2.jpg"
+  },
+  "https://web.archive.org/web/20110202114542id_/http://fabu-foto.com/img/a3.jpg": {
+    "path": "fabu-foto.com/20110202114542/img/a3.jpg"
+  },
+  "https://web.archive.org/web/20110202114546id_/http://fabu-foto.com/img/a1.jpg": {
+    "path": "fabu-foto.com/20110202114546/img/a1.jpg"
+  },
+  "https://web.archive.org/web/20110202114630id_/http://fabu-foto.com/img/1.jpg": {
+    "path": "fabu-foto.com/20110202114630/img/1.jpg"
+  },
+  "https://web.archive.org/web/20110202114633id_/http://fabu-foto.com/img/logo.jpg": {
+    "path": "fabu-foto.com/20110202114633/img/logo.jpg"
+  },
+  "https://web.archive.org/web/20110202114637id_/http://fabu-foto.com/css/style.css": {
+    "path": "fabu-foto.com/20110202114637/css/style.css"
+  },
+  "https://web.archive.org/web/20110202114648id_/http://fabu-foto.com/img/3.jpg": {
+    "path": "fabu-foto.com/20110202114648/img/3.jpg"
+  },
+  "https://web.archive.org/web/20110202114653id_/http://fabu-foto.com/img/5.jpg": {
+    "path": "fabu-foto.com/20110202114653/img/5.jpg"
+  },
+  "https://web.archive.org/web/20110202114703id_/http://fabu-foto.com/img/4.jpg": {
+    "path": "fabu-foto.com/20110202114703/img/4.jpg"
+  },
+  "https://web.archive.org/web/20110202114707id_/http://fabu-foto.com/img/2.jpg": {
+    "path": "fabu-foto.com/20110202114707/img/2.jpg"
+  }
+}

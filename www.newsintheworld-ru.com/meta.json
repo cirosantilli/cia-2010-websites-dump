@@ -1,0 +1,26 @@
+{
+  "https://web.archive.org/web/20111123214030id_/http://www.newsintheworld-ru.com/robots.txt": {
+    "path": "www.newsintheworld-ru.com/20111123214030/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 23 Nov 2011 21:40:29 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120511154413id_/http://www.newsintheworld-ru.com/robots.txt": {
+    "path": "www.newsintheworld-ru.com/20120511154413/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 11 May 2012 15:44:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

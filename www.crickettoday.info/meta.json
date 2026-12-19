@@ -1,0 +1,32 @@
+{
+  "https://web.archive.org/web/20080514041429id_/http://www.crickettoday.info/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Wed, 14 May 2008 04:14:29 GMT",
+        "client-peer": "68.178.232.99:80",
+        "client-response-num": "1",
+        "content-length": "126",
+        "date": "Wed, 14 May 2008 04:14:28 GMT",
+        "etag": "\"02cde133952c81:379\"",
+        "last-modified": "Tue, 08 Jan 2008 20:57:28 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "www.crickettoday.info/20080514041429/robots.txt"
+  },
+  "https://web.archive.org/web/20130712093737id_/http://www.crickettoday.info/robots.txt": {
+    "path": "www.crickettoday.info/20130712093737/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 12 Jul 2013 09:37:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

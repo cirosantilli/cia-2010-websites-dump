@@ -1,0 +1,131 @@
+{
+  "https://web.archive.org/web/20030118184637id_/http://www.e-commodities.net/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20030116103402id_/http://e-commodities.net/robots.txt"
+  },
+  "https://web.archive.org/web/20110925051024id_/http://www.e-commodities.net/robots.txt": {
+    "path": "www.e-commodities.net/20110925051024/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 25 Sep 2011 05:10:23 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111004235501id_/http://www.e-commodities.net/images/banner7_1.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1840",
+        "date": "Tue, 04 Oct 2011 23:55:01 GMT",
+        "etag": "W/\"1840-1231167932000\"",
+        "last-modified": "Mon, 05 Jan 2009 15:05:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.e-commodities.net/20111004235501/images/banner7_1.jpg"
+  },
+  "https://web.archive.org/web/20111103234910id_/http://www.e-commodities.net/robots.txt": {
+    "path": "www.e-commodities.net/20111103234910/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 03 Nov 2011 23:49:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111106131917id_/http://www.e-commodities.net/robots.txt": {
+    "path": "www.e-commodities.net/20111106131917/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 06 Nov 2011 13:19:16 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120123104217id_/http://www.e-commodities.net/robots.txt": {
+    "path": "www.e-commodities.net/20120123104217/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 23 Jan 2012 10:42:16 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120913100805id_/http://www.e-commodities.net/robots.txt": {
+    "path": "www.e-commodities.net/20120913100805/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 13 Sep 2012 10:08:04 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130517024425id_/http://www.e-commodities.net/robots.txt": {
+    "path": "www.e-commodities.net/20130517024425/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 17 May 2013 02:44:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130623000950id_/http://www.e-commodities.net/robots.txt": {
+    "path": "www.e-commodities.net/20130623000950/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 23 Jun 2013 00:09:49 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130628101611id_/http://www.e-commodities.net/robots.txt": {
+    "path": "www.e-commodities.net/20130628101611/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 28 Jun 2013 10:16:10 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130713140725id_/http://www.e-commodities.net/robots.txt": {
+    "path": "www.e-commodities.net/20130713140725/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 13 Jul 2013 14:07:24 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

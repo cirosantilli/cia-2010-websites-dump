@@ -1,0 +1,880 @@
+{
+  "https://web.archive.org/web/20110925090021id_/http://www.fgnl.net/robots.txt": {
+    "path": "www.fgnl.net/20110925090021/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "286",
+        "date": "Sun, 25 Sep 2011 09:00:21 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20111007001545id_/http://www.fgnl.net/robots.txt": {
+    "path": "www.fgnl.net/20111007001545/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "286",
+        "date": "Fri, 07 Oct 2011 00:15:45 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20111007001547id_/http://www.fgnl.net/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15163",
+        "date": "Fri, 07 Oct 2011 00:15:48 GMT",
+        "etag": "\"1482d-3b3b-410ce180\"",
+        "last-modified": "Thu, 09 Dec 2010 20:40:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001547/index.html"
+  },
+  "https://web.archive.org/web/20111007001550id_/http://www.fgnl.net/images/basemenu.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9483",
+        "date": "Fri, 07 Oct 2011 00:15:51 GMT",
+        "etag": "\"14811-250b-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001550/images/basemenu.jpg"
+  },
+  "https://web.archive.org/web/20111007001553id_/http://www.fgnl.net/images/spacer.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "43",
+        "date": "Fri, 07 Oct 2011 00:15:54 GMT",
+        "etag": "\"14818-2b-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001553/images/spacer.gif"
+  },
+  "https://web.archive.org/web/20111007001556id_/http://www.fgnl.net/images/maincbase.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "385",
+        "date": "Fri, 07 Oct 2011 00:15:56 GMT",
+        "etag": "\"1480d-181-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001556/images/maincbase.jpg"
+  },
+  "https://web.archive.org/web/20111007001558id_/http://www.fgnl.net/images/ads.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "540",
+        "date": "Fri, 07 Oct 2011 00:15:59 GMT",
+        "etag": "\"14814-21c-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001558/images/ads.jpg"
+  },
+  "https://web.archive.org/web/20111007001601id_/http://www.fgnl.net/images/maintop.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1045",
+        "date": "Fri, 07 Oct 2011 00:16:01 GMT",
+        "etag": "\"14827-415-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001601/images/maintop.jpg"
+  },
+  "https://web.archive.org/web/20111007001603id_/http://www.fgnl.net/favicon.ico": {
+    "path": "www.fgnl.net/20111007001603/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "287",
+        "date": "Fri, 07 Oct 2011 00:16:04 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20111007001606id_/http://www.fgnl.net/images/side.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1356",
+        "date": "Fri, 07 Oct 2011 00:16:07 GMT",
+        "etag": "\"14829-54c-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001606/images/side.jpg"
+  },
+  "https://web.archive.org/web/20111007001608id_/http://www.fgnl.net/images/menubarbg.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1510",
+        "date": "Fri, 07 Oct 2011 00:16:09 GMT",
+        "etag": "\"1480a-5e6-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001608/images/menubarbg.jpg"
+  },
+  "https://web.archive.org/web/20111007001611id_/http://www.fgnl.net/images/mainmenubase.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "374",
+        "date": "Fri, 07 Oct 2011 00:16:12 GMT",
+        "etag": "\"14816-176-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001611/images/mainmenubase.jpg"
+  },
+  "https://web.archive.org/web/20111007001614id_/http://www.fgnl.net/images/mainspace.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1262",
+        "date": "Fri, 07 Oct 2011 00:16:14 GMT",
+        "etag": "\"14820-4ee-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001614/images/mainspace.jpg"
+  },
+  "https://web.archive.org/web/20111007001616id_/http://www.fgnl.net/images/main.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1250",
+        "date": "Fri, 07 Oct 2011 00:16:17 GMT",
+        "etag": "\"14822-4e2-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001616/images/main.gif"
+  },
+  "https://web.archive.org/web/20111007001619id_/http://www.fgnl.net/images/base.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1170",
+        "date": "Fri, 07 Oct 2011 00:16:19 GMT",
+        "etag": "\"14825-492-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001619/images/base.jpg"
+  },
+  "https://web.archive.org/web/20111007001621id_/http://www.fgnl.net/images/mainconbase.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "594",
+        "date": "Fri, 07 Oct 2011 00:16:22 GMT",
+        "etag": "\"1480f-252-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001621/images/mainconbase.jpg"
+  },
+  "https://web.archive.org/web/20111007001624id_/http://www.fgnl.net/images/menubase.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "554",
+        "date": "Fri, 07 Oct 2011 00:16:24 GMT",
+        "etag": "\"1480b-22a-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001624/images/menubase.jpg"
+  },
+  "https://web.archive.org/web/20111007001626id_/http://www.fgnl.net/images/adright.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "329",
+        "date": "Fri, 07 Oct 2011 00:16:27 GMT",
+        "etag": "\"1480c-149-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001626/images/adright.jpg"
+  },
+  "https://web.archive.org/web/20111007001629id_/http://www.fgnl.net/images/ads/banner8.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11472",
+        "date": "Fri, 07 Oct 2011 00:16:29 GMT",
+        "etag": "\"1481c-2cd0-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001629/images/ads/banner8.gif"
+  },
+  "https://web.archive.org/web/20111007001632id_/http://www.fgnl.net/images/menutop.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "762",
+        "date": "Fri, 07 Oct 2011 00:16:33 GMT",
+        "etag": "\"1481f-2fa-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001632/images/menutop.jpg"
+  },
+  "https://web.archive.org/web/20111007001635id_/http://www.fgnl.net/images/sidebase.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "471",
+        "date": "Fri, 07 Oct 2011 00:16:35 GMT",
+        "etag": "\"14813-1d7-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20111007001635/images/sidebase.jpg"
+  },
+  "https://web.archive.org/web/20111104062905id_/http://www.fgnl.net/robots.txt": {
+    "path": "www.fgnl.net/20111104062905/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "282",
+        "date": "Fri, 04 Nov 2011 06:29:05 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120117021640id_/http://www.fgnl.net/robots.txt": {
+    "path": "www.fgnl.net/20120117021640/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "282",
+        "date": "Tue, 17 Jan 2012 02:16:40 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120127235929id_/http://www.fgnl.net/robots.txt": {
+    "path": "www.fgnl.net/20120127235929/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "286",
+        "date": "Fri, 27 Jan 2012 23:59:29 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120715041148id_/http://www.fgnl.net/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15163",
+        "date": "Sun, 15 Jul 2012 04:11:48 GMT",
+        "etag": "\"1482d-3b3b-410ce180\"",
+        "last-modified": "Thu, 09 Dec 2010 20:40:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120715041148/index.html"
+  },
+  "https://web.archive.org/web/20120717031847id_/http://www.fgnl.net/qatar.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5917",
+        "date": "Tue, 17 Jul 2012 03:18:47 GMT",
+        "etag": "\"1483a-171d-f24a6b40\"",
+        "last-modified": "Wed, 20 Apr 2011 12:41:41 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717031847/qatar.html"
+  },
+  "https://web.archive.org/web/20120717041833id_/http://www.fgnl.net/algeria.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7685",
+        "date": "Tue, 17 Jul 2012 04:18:33 GMT",
+        "etag": "\"14806-1e05-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717041833/algeria.html"
+  },
+  "https://web.archive.org/web/20120717041838id_/http://www.fgnl.net/bahrain.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5503",
+        "date": "Tue, 17 Jul 2012 04:18:37 GMT",
+        "etag": "\"14807-157f-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717041838/bahrain.html"
+  },
+  "https://web.archive.org/web/20120717041843id_/http://www.fgnl.net/egypt.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6711",
+        "date": "Tue, 17 Jul 2012 04:18:42 GMT",
+        "etag": "\"14808-1a37-40fd9f40\"",
+        "last-modified": "Thu, 09 Dec 2010 20:40:53 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717041843/egypt.html"
+  },
+  "https://web.archive.org/web/20120717041848id_/http://www.fgnl.net/iran.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7770",
+        "date": "Tue, 17 Jul 2012 04:18:47 GMT",
+        "etag": "\"1482e-1e5a-411c23c0\"",
+        "last-modified": "Thu, 09 Dec 2010 20:40:55 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717041848/iran.html"
+  },
+  "https://web.archive.org/web/20120717041853id_/http://www.fgnl.net/iraq.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6584",
+        "date": "Tue, 17 Jul 2012 04:18:52 GMT",
+        "etag": "\"1482f-19b8-f080a7c0\"",
+        "last-modified": "Wed, 20 Apr 2011 12:41:11 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717041853/iraq.html"
+  },
+  "https://web.archive.org/web/20120717041858id_/http://www.fgnl.net/jordan.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6077",
+        "date": "Tue, 17 Jul 2012 04:18:57 GMT",
+        "etag": "\"14830-17bd-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717041858/jordan.html"
+  },
+  "https://web.archive.org/web/20120717041903id_/http://www.fgnl.net/kuwait.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5583",
+        "date": "Tue, 17 Jul 2012 04:19:02 GMT",
+        "etag": "\"14831-15cf-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717041903/kuwait.html"
+  },
+  "https://web.archive.org/web/20120717041908id_/http://www.fgnl.net/lebanon.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6686",
+        "date": "Tue, 17 Jul 2012 04:19:07 GMT",
+        "etag": "\"14832-1a1e-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717041908/lebanon.html"
+  },
+  "https://web.archive.org/web/20120717041913id_/http://www.fgnl.net/libya.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5481",
+        "date": "Tue, 17 Jul 2012 04:19:12 GMT",
+        "etag": "\"14833-1569-413aa840\"",
+        "last-modified": "Thu, 09 Dec 2010 20:40:57 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717041913/libya.html"
+  },
+  "https://web.archive.org/web/20120717041918id_/http://www.fgnl.net/mauritania.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4920",
+        "date": "Tue, 17 Jul 2012 04:19:17 GMT",
+        "etag": "\"14834-1338-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717041918/mauritania.html"
+  },
+  "https://web.archive.org/web/20120717041923id_/http://www.fgnl.net/morocco.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6581",
+        "date": "Tue, 17 Jul 2012 04:19:23 GMT",
+        "etag": "\"14835-19b5-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717041923/morocco.html"
+  },
+  "https://web.archive.org/web/20120717041928id_/http://www.fgnl.net/newpapers.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6237",
+        "date": "Tue, 17 Jul 2012 04:19:28 GMT",
+        "etag": "\"14836-185d-4149ea80\"",
+        "last-modified": "Thu, 09 Dec 2010 20:40:58 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717041928/newpapers.html"
+  },
+  "https://web.archive.org/web/20120717041933id_/http://www.fgnl.net/news.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12157",
+        "date": "Tue, 17 Jul 2012 04:19:33 GMT",
+        "etag": "\"14837-2f7d-41592cc0\"",
+        "last-modified": "Thu, 09 Dec 2010 20:40:59 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717041933/news.html"
+  },
+  "https://web.archive.org/web/20120717041939id_/http://www.fgnl.net/oman.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4922",
+        "date": "Tue, 17 Jul 2012 04:19:38 GMT",
+        "etag": "\"14838-133a-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717041939/oman.html"
+  },
+  "https://web.archive.org/web/20120717041949id_/http://www.fgnl.net/palestine.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7006",
+        "date": "Tue, 17 Jul 2012 04:19:49 GMT",
+        "etag": "\"14839-1b5e-f1658980\"",
+        "last-modified": "Wed, 20 Apr 2011 12:41:26 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717041949/palestine.html"
+  },
+  "https://web.archive.org/web/20120717041954id_/http://www.fgnl.net/radio.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8924",
+        "date": "Tue, 17 Jul 2012 04:19:54 GMT",
+        "etag": "\"1483b-22dc-4177b140\"",
+        "last-modified": "Thu, 09 Dec 2010 20:41:01 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717041954/radio.html"
+  },
+  "https://web.archive.org/web/20120717041959id_/http://www.fgnl.net/sahara.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5418",
+        "date": "Tue, 17 Jul 2012 04:19:59 GMT",
+        "etag": "\"1483c-152a-419635c0\"",
+        "last-modified": "Thu, 09 Dec 2010 20:41:03 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717041959/sahara.html"
+  },
+  "https://web.archive.org/web/20120717042004id_/http://www.fgnl.net/sudan.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5095",
+        "date": "Tue, 17 Jul 2012 04:20:04 GMT",
+        "etag": "\"1483e-13e7-41a57800\"",
+        "last-modified": "Thu, 09 Dec 2010 20:41:04 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717042004/sudan.html"
+  },
+  "https://web.archive.org/web/20120717042009id_/http://www.fgnl.net/syria.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5277",
+        "date": "Tue, 17 Jul 2012 04:20:09 GMT",
+        "etag": "\"1483f-149d-41b4ba40\"",
+        "last-modified": "Thu, 09 Dec 2010 20:41:05 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717042009/syria.html"
+  },
+  "https://web.archive.org/web/20120717042014id_/http://www.fgnl.net/tunisia.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6076",
+        "date": "Tue, 17 Jul 2012 04:20:14 GMT",
+        "etag": "\"14840-17bc-f32f4d00\"",
+        "last-modified": "Wed, 20 Apr 2011 12:41:56 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717042014/tunisia.html"
+  },
+  "https://web.archive.org/web/20120717042019id_/http://www.fgnl.net/turkey.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10141",
+        "date": "Tue, 17 Jul 2012 04:20:19 GMT",
+        "etag": "\"14841-279d-f404ec80\"",
+        "last-modified": "Wed, 20 Apr 2011 12:42:10 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717042019/turkey.html"
+  },
+  "https://web.archive.org/web/20120717042024id_/http://www.fgnl.net/tv.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5732",
+        "date": "Tue, 17 Jul 2012 04:20:24 GMT",
+        "etag": "\"14842-1664-41e28100\"",
+        "last-modified": "Thu, 09 Dec 2010 20:41:08 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717042024/tv.html"
+  },
+  "https://web.archive.org/web/20120717042029id_/http://www.fgnl.net/uae.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6797",
+        "date": "Tue, 17 Jul 2012 04:20:29 GMT",
+        "etag": "\"14843-1a8d-41f1c340\"",
+        "last-modified": "Thu, 09 Dec 2010 20:41:09 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717042029/uae.html"
+  },
+  "https://web.archive.org/web/20120717042034id_/http://www.fgnl.net/uk.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6181",
+        "date": "Tue, 17 Jul 2012 04:20:34 GMT",
+        "etag": "\"14844-1825-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717042034/uk.html"
+  },
+  "https://web.archive.org/web/20120717042049id_/http://www.fgnl.net/yemen.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6672",
+        "date": "Tue, 17 Jul 2012 04:20:49 GMT",
+        "etag": "\"14845-1a10-c2947f80\"",
+        "last-modified": "Tue, 09 Nov 2010 17:06:22 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120717042049/yemen.html"
+  },
+  "https://web.archive.org/web/20120825222935id_/http://www.fgnl.net/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15163",
+        "date": "Sat, 25 Aug 2012 22:29:35 GMT",
+        "etag": "\"1482d-3b3b-410ce180\"",
+        "last-modified": "Thu, 09 Dec 2010 20:40:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.fgnl.net/20120825222935/index.html"
+  },
+  "https://web.archive.org/web/20120913004524id_/http://www.fgnl.net/robots.txt": {
+    "path": "www.fgnl.net/20120913004524/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "286",
+        "date": "Thu, 13 Sep 2012 00:45:08 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121124012532id_/http://www.fgnl.net/robots.txt": {
+    "path": "www.fgnl.net/20121124012532/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 24 Nov 2012 01:25:24 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121226014540id_/http://www.fgnl.net/robots.txt": {
+    "path": "www.fgnl.net/20121226014540/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 26 Dec 2012 01:45:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130226004219id_/http://www.fgnl.net/robots.txt": {
+    "path": "www.fgnl.net/20130226004219/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 26 Feb 2013 00:42:05 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130516094527id_/http://www.fgnl.net/robots.txt": {
+    "path": "www.fgnl.net/20130516094527/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 16 May 2013 09:45:27 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130614081546id_/http://www.fgnl.net/robots.txt": {
+    "path": "www.fgnl.net/20130614081546/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 14 Jun 2013 08:15:46 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130721231233id_/http://www.fgnl.net/robots.txt": {
+    "path": "www.fgnl.net/20130721231233/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 21 Jul 2013 23:12:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130822013733id_/http://www.fgnl.net/robots.txt": {
+    "path": "www.fgnl.net/20130822013733/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 22 Aug 2013 01:37:32 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130826170345id_/http://www.fgnl.net/robots.txt": {
+    "path": "www.fgnl.net/20130826170345/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 26 Aug 2013 17:03:45 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130901024544id_/http://www.fgnl.net/robots.txt": {
+    "path": "www.fgnl.net/20130901024544/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 01 Sep 2013 02:45:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131011110641id_/http://www.fgnl.net/robots.txt": {
+    "path": "www.fgnl.net/20131011110641/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 11 Oct 2013 11:06:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131015183925id_/http://www.fgnl.net/robots.txt": {
+    "path": "www.fgnl.net/20131015183925/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 15 Oct 2013 18:39:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

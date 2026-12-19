@@ -1,0 +1,76 @@
+{
+  "https://web.archive.org/web/20110202125218id_/http://itechnewstoday.com/": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "close",
+        "content-length": "58100",
+        "date": "Wed, 02 Feb 2011 12:52:19 GMT",
+        "expires": "-1",
+        "pragma": "no-cache",
+        "server": "Microsoft-IIS/6.0",
+        "set-cookie": "fc=fcVal=2252618117711493928; domain=itechnewstoday.com; expires=Fri, 01-Jan-2038 07:00:00 GMT; path=/",
+        "x-aspnet-version": "2.0.50727",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "itechnewstoday.com/20110202125218/index.html"
+  },
+  "https://web.archive.org/web/20110202125222id_/http://itechnewstoday.com/favicon.ico": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache",
+        "connection": "close",
+        "content-length": "53494",
+        "date": "Wed, 02 Feb 2011 12:52:22 GMT",
+        "expires": "-1",
+        "pragma": "no-cache",
+        "server": "Microsoft-IIS/6.0",
+        "x-aspnet-version": "2.0.50727",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "itechnewstoday.com/20110202125222/favicon.ico"
+  },
+  "https://web.archive.org/web/20120429131100id_/http://itechnewstoday.com/robots.txt": {
+    "path": "itechnewstoday.com/20120429131100/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Sun, 29 Apr 2012 13:10:59 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121223103351id_/http://itechnewstoday.com/robots.txt": {
+    "path": "itechnewstoday.com/20121223103351/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Sun, 23 Dec 2012 10:33:51 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130715022801id_/http://itechnewstoday.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Mon, 15 Jul 2013 02:28:01 GMT",
+        "expires": "Mon, 15 Jul 2013 08:28:01 GMT",
+        "last-modified": "Fri, 28 Jun 2013 14:55:36 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "itechnewstoday.com/20130715022801/robots.txt"
+  }
+}

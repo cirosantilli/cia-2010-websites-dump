@@ -1,0 +1,41 @@
+{
+  "https://web.archive.org/web/20110903024149id_/http://www.just-kidding-news.com/robots.txt": {
+    "path": "www.just-kidding-news.com/20110903024149/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 03 Sep 2011 02:41:48 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110915191533id_/http://www.just-kidding-news.com/robots.txt": {
+    "path": "www.just-kidding-news.com/20110915191533/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 15 Sep 2011 19:15:33 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111216051302id_/http://www.just-kidding-news.com/robots.txt": {
+    "path": "www.just-kidding-news.com/20111216051302/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 16 Dec 2011 05:13:02 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

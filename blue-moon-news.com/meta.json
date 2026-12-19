@@ -1,0 +1,54 @@
+{
+  "https://web.archive.org/web/20110208031050id_/http://blue-moon-news.com/": {
+    "path": "blue-moon-news.com/20110208031050/index.html"
+  },
+  "https://web.archive.org/web/20110208031054id_/http://blue-moon-news.com/news4.html": {
+    "path": "blue-moon-news.com/20110208031054/news4.html"
+  },
+  "https://web.archive.org/web/20110208031058id_/http://blue-moon-news.com/favicon.ico": {
+    "path": "blue-moon-news.com/20110208031058/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Tue, 08 Feb 2011 03:10:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208031101id_/http://blue-moon-news.com/news1.html": {
+    "path": "blue-moon-news.com/20110208031101/news1.html"
+  },
+  "https://web.archive.org/web/20110208031105id_/http://blue-moon-news.com/news3.html": {
+    "path": "blue-moon-news.com/20110208031105/news3.html"
+  },
+  "https://web.archive.org/web/20110208031109id_/http://blue-moon-news.com/news2.html": {
+    "path": "blue-moon-news.com/20110208031109/news2.html"
+  },
+  "https://web.archive.org/web/20110208031113id_/http://blue-moon-news.com/style.css": {
+    "path": "blue-moon-news.com/20110208031113/style.css"
+  },
+  "https://web.archive.org/web/20110208031116id_/http://blue-moon-news.com/rotating/screen_arrow.jpg": {
+    "path": "blue-moon-news.com/20110208031116/rotating/screen_arrow.jpg"
+  },
+  "https://web.archive.org/web/20110208031119id_/http://blue-moon-news.com/images/omar.gif": {
+    "path": "blue-moon-news.com/20110208031119/images/omar.gif"
+  },
+  "https://web.archive.org/web/20110208031123id_/http://blue-moon-news.com/images/alri.gif": {
+    "path": "blue-moon-news.com/20110208031123/images/alri.gif"
+  },
+  "https://web.archive.org/web/20110208031127id_/http://blue-moon-news.com/video.js": {
+    "path": "blue-moon-news.com/20110208031127/video.js"
+  },
+  "https://web.archive.org/web/20110208031131id_/http://blue-moon-news.com/style2.css": {
+    "path": "blue-moon-news.com/20110208031131/style2.css"
+  },
+  "https://web.archive.org/web/20110208031134id_/http://blue-moon-news.com/images/background_image.jpg": {
+    "path": "blue-moon-news.com/20110208031134/images/background_image.jpg"
+  },
+  "https://web.archive.org/web/20110208031138id_/http://blue-moon-news.com/images/header.jpg": {
+    "path": "blue-moon-news.com/20110208031138/images/header.jpg"
+  }
+}

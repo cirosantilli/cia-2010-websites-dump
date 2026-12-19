@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20130725012826id_/https://poem.afghanpoetry.net/robots.txt": {
+    "path": "poem.afghanpoetry.net/20130725012826/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 25 Jul 2013 01:28:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130725012830id_/https://poem.afghanpoetry.net/cgi-bin/poets.cgi": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache, must-revalidate",
+        "connection": "close",
+        "date": "Thu, 25 Jul 2013 01:28:31 GMT",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "pragma": "nocache",
+        "server": "Apache"
+      }
+    },
+    "path": "poem.afghanpoetry.net/20130725012830/cgi-bin/poets.cgi"
+  }
+}

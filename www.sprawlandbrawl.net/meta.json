@@ -1,0 +1,272 @@
+{
+  "https://web.archive.org/web/20100706015814id_/http://www.sprawlandbrawl.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "108367",
+        "date": "Tue, 06 Jul 2010 01:58:13 GMT",
+        "etag": "W/\"108367-1277938992000\"",
+        "last-modified": "Wed, 30 Jun 2010 23:03:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.sprawlandbrawl.net/20100706015814/index.html"
+  },
+  "https://web.archive.org/web/20110825095252id_/http://www.sprawlandbrawl.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "97346",
+        "date": "Thu, 25 Aug 2011 09:52:50 GMT",
+        "etag": "W/\"97346-1307645653000\"",
+        "last-modified": "Thu, 09 Jun 2011 18:54:13 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.sprawlandbrawl.net/20110825095252/index.html"
+  },
+  "https://web.archive.org/web/20110927024530id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "path": "www.sprawlandbrawl.net/20110927024530/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 27 Sep 2011 02:45:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111001052140id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "path": "www.sprawlandbrawl.net/20111001052140/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 01 Oct 2011 05:21:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120203213133id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "path": "www.sprawlandbrawl.net/20120203213133/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "752",
+        "keep-alive": "timeout=3, max=99",
+        "server": "Oversee Turing v1.0.0"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://spi.domainsponsor.com/ds_robots.txt"
+  },
+  "https://web.archive.org/web/20120607083923id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "path": "www.sprawlandbrawl.net/20120607083923/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "752",
+        "keep-alive": "timeout=3, max=97",
+        "server": "Oversee Turing v1.0.0"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://spi.domainsponsor.com/ds_robots.txt"
+  },
+  "https://web.archive.org/web/20120628000538id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "path": "www.sprawlandbrawl.net/20120628000538/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "752",
+        "keep-alive": "timeout=3, max=96",
+        "server": "Oversee Turing v1.0.0"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://spi.domainsponsor.com/ds_robots.txt"
+  },
+  "https://web.archive.org/web/20120629180247id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "path": "www.sprawlandbrawl.net/20120629180247/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "752",
+        "keep-alive": "timeout=3, max=87",
+        "server": "Oversee Turing v1.0.0"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://spi.domainsponsor.com/ds_robots.txt"
+  },
+  "https://web.archive.org/web/20120703181220id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "path": "www.sprawlandbrawl.net/20120703181220/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "752",
+        "keep-alive": "timeout=3, max=98",
+        "server": "Oversee Turing v1.0.0"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://spi.domainsponsor.com/ds_robots.txt"
+  },
+  "https://web.archive.org/web/20120706213535id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "path": "www.sprawlandbrawl.net/20120706213535/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "752",
+        "keep-alive": "timeout=3, max=97",
+        "server": "Oversee Turing v1.0.0"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://spi.domainsponsor.com/ds_robots.txt"
+  },
+  "https://web.archive.org/web/20120715220400id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "path": "www.sprawlandbrawl.net/20120715220400/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "752",
+        "keep-alive": "timeout=3, max=99",
+        "server": "Oversee Turing v1.0.0"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://spi.domainsponsor.com/ds_robots.txt"
+  },
+  "https://web.archive.org/web/20120912110605id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "path": "www.sprawlandbrawl.net/20120912110605/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "752",
+        "keep-alive": "timeout=3, max=98",
+        "server": "Oversee Turing v1.0.0"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://spi.domainsponsor.com/ds_robots.txt"
+  },
+  "https://web.archive.org/web/20120919060011id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "path": "www.sprawlandbrawl.net/20120919060011/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "752",
+        "keep-alive": "timeout=3, max=97",
+        "server": "Oversee Turing v1.0.0"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://spi.domainsponsor.com/ds_robots.txt"
+  },
+  "https://web.archive.org/web/20121011155025id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "path": "www.sprawlandbrawl.net/20121011155025/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "752",
+        "keep-alive": "timeout=3, max=89",
+        "server": "Oversee Turing v1.0.0"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://spi.domainsponsor.com/ds_robots.txt"
+  },
+  "https://web.archive.org/web/20121016105216id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "path": "www.sprawlandbrawl.net/20121016105216/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "752",
+        "keep-alive": "timeout=3, max=99",
+        "server": "Oversee Turing v1.0.0"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://spi.domainsponsor.com/ds_robots.txt"
+  },
+  "https://web.archive.org/web/20121128161900id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "path": "www.sprawlandbrawl.net/20121128161900/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "content-length": "752",
+        "server": "Oversee Turing v1.0.0"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://spi.domainsponsor.com/ds_robots.txt"
+  },
+  "https://web.archive.org/web/20121202091511id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "path": "www.sprawlandbrawl.net/20121202091511/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "content-length": "752",
+        "server": "Oversee Turing v1.0.0"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://spi.domainsponsor.com/ds_robots.txt"
+  },
+  "https://web.archive.org/web/20121206080831id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "path": "www.sprawlandbrawl.net/20121206080831/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "Keep-Alive",
+        "content-length": "752",
+        "keep-alive": "timeout=3, max=97",
+        "server": "Oversee Turing v1.0.0"
+      }
+    },
+    "content_type": "text/html",
+    "location": "http://spi.domainsponsor.com/ds_robots.txt"
+  },
+  "https://web.archive.org/web/20130117081751id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Thu, 17 Jan 2013 08:17:53 GMT",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "path": "www.sprawlandbrawl.net/20130117081751/robots.txt"
+  },
+  "https://web.archive.org/web/20130716085159id_/http://www.sprawlandbrawl.net/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Tue, 16 Jul 2013 08:51:59 GMT",
+        "expires": "Tue, 16 Jul 2013 14:51:59 GMT",
+        "last-modified": "Mon, 04 Feb 2013 21:49:25 GMT",
+        "server": "nginx/1.1.19"
+      }
+    },
+    "path": "www.sprawlandbrawl.net/20130716085159/robots.txt"
+  }
+}

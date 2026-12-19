@@ -1,0 +1,821 @@
+{
+  "https://web.archive.org/web/20110128162806id_/http://sayaara-auto.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "36738",
+        "date": "Fri, 28 Jan 2011 16:28:06 GMT",
+        "etag": "\"1a10003-8f82-4b87d1bc\"",
+        "last-modified": "Fri, 26 Feb 2010 13:50:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162806/index.html"
+  },
+  "https://web.archive.org/web/20110128162810id_/http://sayaara-auto.com/images/ad_e3050.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "21463",
+        "date": "Fri, 28 Jan 2011 16:28:09 GMT",
+        "etag": "\"2b5c068-53d7-4b62f892\"",
+        "last-modified": "Fri, 29 Jan 2010 15:02:42 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162810/images/ad_e3050.jpg"
+  },
+  "https://web.archive.org/web/20110128162813id_/http://sayaara-auto.com/images/mechanic.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5776",
+        "date": "Fri, 28 Jan 2011 16:28:12 GMT",
+        "etag": "\"2b5c0da-1690-4b7072b2\"",
+        "last-modified": "Mon, 08 Feb 2010 20:23:14 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162813/images/mechanic.jpg"
+  },
+  "https://web.archive.org/web/20110128162816id_/http://sayaara-auto.com/images/banner2.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11396",
+        "date": "Fri, 28 Jan 2011 16:28:16 GMT",
+        "etag": "\"2b5c06f-2c84-4b631f54\"",
+        "last-modified": "Fri, 29 Jan 2010 17:48:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162816/images/banner2.jpg"
+  },
+  "https://web.archive.org/web/20110128162819id_/http://sayaara-auto.com/infiniti.Jaguar.class": {
+    "path": "sayaara-auto.com/20110128162819/infiniti.Jaguar.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 28 Jan 2011 16:28:19 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110128162823id_/http://sayaara-auto.com/images/logo_maserati.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1731",
+        "date": "Fri, 28 Jan 2011 16:28:23 GMT",
+        "etag": "\"2b5c0cb-6c3-4b636508\"",
+        "last-modified": "Fri, 29 Jan 2010 22:45:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162823/images/logo_maserati.jpg"
+  },
+  "https://web.archive.org/web/20110128162827id_/http://sayaara-auto.com/autos.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7045",
+        "date": "Fri, 28 Jan 2011 16:28:26 GMT",
+        "etag": "\"1a10001-1b85-4b688154\"",
+        "last-modified": "Tue, 02 Feb 2010 19:47:32 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162827/autos.css"
+  },
+  "https://web.archive.org/web/20110128162830id_/http://sayaara-auto.com/images/banner3.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9484",
+        "date": "Fri, 28 Jan 2011 16:28:29 GMT",
+        "etag": "\"2b5c070-250c-4b82987c\"",
+        "last-modified": "Mon, 22 Feb 2010 14:45:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162830/images/banner3.jpg"
+  },
+  "https://web.archive.org/web/20110128162833id_/http://sayaara-auto.com/images/banner9.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5228",
+        "date": "Fri, 28 Jan 2011 16:28:32 GMT",
+        "etag": "\"2b5c076-146c-4b631f54\"",
+        "last-modified": "Fri, 29 Jan 2010 17:48:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162833/images/banner9.jpg"
+  },
+  "https://web.archive.org/web/20110128162836id_/http://sayaara-auto.com/images/logo_cadillac.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2084",
+        "date": "Fri, 28 Jan 2011 16:28:36 GMT",
+        "etag": "\"2b5c0c7-824-4b636508\"",
+        "last-modified": "Fri, 29 Jan 2010 22:45:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162836/images/logo_cadillac.jpg"
+  },
+  "https://web.archive.org/web/20110128162839id_/http://sayaara-auto.com/images/banner4.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9424",
+        "date": "Fri, 28 Jan 2011 16:28:39 GMT",
+        "etag": "\"2b5c071-24d0-4b7072a0\"",
+        "last-modified": "Mon, 08 Feb 2010 20:22:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162839/images/banner4.jpg"
+  },
+  "https://web.archive.org/web/20110128162842id_/http://sayaara-auto.com/images/banner5.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4269",
+        "date": "Fri, 28 Jan 2011 16:28:42 GMT",
+        "etag": "\"2b5c072-10ad-4b631f54\"",
+        "last-modified": "Fri, 29 Jan 2010 17:48:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162842/images/banner5.jpg"
+  },
+  "https://web.archive.org/web/20110128162845id_/http://sayaara-auto.com/images/news_btn.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1171",
+        "date": "Fri, 28 Jan 2011 16:28:45 GMT",
+        "etag": "\"2b5c0db-493-4b631fe4\"",
+        "last-modified": "Fri, 29 Jan 2010 17:50:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162845/images/news_btn.jpg"
+  },
+  "https://web.archive.org/web/20110128162849id_/http://sayaara-auto.com/images/car.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5543",
+        "date": "Fri, 28 Jan 2011 16:28:49 GMT",
+        "etag": "\"2b5c077-15a7-4b684216\"",
+        "last-modified": "Tue, 02 Feb 2010 15:17:42 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162849/images/car.jpg"
+  },
+  "https://web.archive.org/web/20110128162853id_/http://sayaara-auto.com/images/red_top.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "633",
+        "date": "Fri, 28 Jan 2011 16:28:52 GMT",
+        "etag": "\"2b5c0dd-279-4b6762e0\"",
+        "last-modified": "Mon, 01 Feb 2010 23:25:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162853/images/red_top.jpg"
+  },
+  "https://web.archive.org/web/20110128162857id_/http://sayaara-auto.com/images/road.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5164",
+        "date": "Fri, 28 Jan 2011 16:28:56 GMT",
+        "etag": "\"2b5c0df-142c-4b673bb2\"",
+        "last-modified": "Mon, 01 Feb 2010 20:38:10 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162857/images/road.jpg"
+  },
+  "https://web.archive.org/web/20110128162900id_/http://sayaara-auto.com/images/logo_vw.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2531",
+        "date": "Fri, 28 Jan 2011 16:29:00 GMT",
+        "etag": "\"2b5c0d8-9e3-4b636508\"",
+        "last-modified": "Fri, 29 Jan 2010 22:45:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162900/images/logo_vw.jpg"
+  },
+  "https://web.archive.org/web/20110128162904id_/http://sayaara-auto.com/images/logo_buick.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2106",
+        "date": "Fri, 28 Jan 2011 16:29:03 GMT",
+        "etag": "\"2b5c0c6-83a-4b636508\"",
+        "last-modified": "Fri, 29 Jan 2010 22:45:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162904/images/logo_buick.jpg"
+  },
+  "https://web.archive.org/web/20110128162907id_/http://sayaara-auto.com/images/sale_btn.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1154",
+        "date": "Fri, 28 Jan 2011 16:29:07 GMT",
+        "etag": "\"2b5c0e1-482-4b631fe4\"",
+        "last-modified": "Fri, 29 Jan 2010 17:50:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162907/images/sale_btn.jpg"
+  },
+  "https://web.archive.org/web/20110128162910id_/http://sayaara-auto.com/images/logo_petra.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3507",
+        "date": "Fri, 28 Jan 2011 16:29:10 GMT",
+        "etag": "\"2b5c0cd-db3-4b66ee70\"",
+        "last-modified": "Mon, 01 Feb 2010 15:08:32 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162910/images/logo_petra.jpg"
+  },
+  "https://web.archive.org/web/20110128162913id_/http://sayaara-auto.com/images/fast_car.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10249",
+        "date": "Fri, 28 Jan 2011 16:29:13 GMT",
+        "etag": "\"2b5c07b-2809-4b683f42\"",
+        "last-modified": "Tue, 02 Feb 2010 15:05:38 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162913/images/fast_car.jpg"
+  },
+  "https://web.archive.org/web/20110128162916id_/http://sayaara-auto.com/images/logo_qatar_speed.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3545",
+        "date": "Fri, 28 Jan 2011 16:29:16 GMT",
+        "etag": "\"2b5c0cf-dd9-4b673a56\"",
+        "last-modified": "Mon, 01 Feb 2010 20:32:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162916/images/logo_qatar_speed.jpg"
+  },
+  "https://web.archive.org/web/20110128162919id_/http://sayaara-auto.com/images/logo_contactcars.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3831",
+        "date": "Fri, 28 Jan 2011 16:29:19 GMT",
+        "etag": "\"2b5c0c8-ef7-4b6739dc\"",
+        "last-modified": "Mon, 01 Feb 2010 20:30:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162919/images/logo_contactcars.jpg"
+  },
+  "https://web.archive.org/web/20110128162923id_/http://sayaara-auto.com/favicon.ico": {
+    "path": "sayaara-auto.com/20110128162923/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 28 Jan 2011 16:29:23 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110128162926id_/http://sayaara-auto.com/images/banner10.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2739",
+        "date": "Fri, 28 Jan 2011 16:29:26 GMT",
+        "etag": "\"2b5c06e-ab3-4b631f54\"",
+        "last-modified": "Fri, 29 Jan 2010 17:48:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162926/images/banner10.jpg"
+  },
+  "https://web.archive.org/web/20110128162931id_/http://sayaara-auto.com/images/logo_mercedes.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1697",
+        "date": "Fri, 28 Jan 2011 16:29:31 GMT",
+        "etag": "\"2b5c0cc-6a1-4b636508\"",
+        "last-modified": "Fri, 29 Jan 2010 22:45:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162931/images/logo_mercedes.jpg"
+  },
+  "https://web.archive.org/web/20110128162934id_/http://sayaara-auto.com/images/banner7.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2679",
+        "date": "Fri, 28 Jan 2011 16:29:34 GMT",
+        "etag": "\"2b5c074-a77-4b631f54\"",
+        "last-modified": "Fri, 29 Jan 2010 17:48:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162934/images/banner7.jpg"
+  },
+  "https://web.archive.org/web/20110128162937id_/http://sayaara-auto.com/images/logo_rolls.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1531",
+        "date": "Fri, 28 Jan 2011 16:29:37 GMT",
+        "etag": "\"2b5c0d0-5fb-4b636508\"",
+        "last-modified": "Fri, 29 Jan 2010 22:45:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162937/images/logo_rolls.jpg"
+  },
+  "https://web.archive.org/web/20110128162941id_/http://sayaara-auto.com/images/banner8.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3296",
+        "date": "Fri, 28 Jan 2011 16:29:40 GMT",
+        "etag": "\"2b5c075-ce0-4b631f54\"",
+        "last-modified": "Fri, 29 Jan 2010 17:48:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162941/images/banner8.jpg"
+  },
+  "https://web.archive.org/web/20110128162944id_/http://sayaara-auto.com/images/forum_btn.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1507",
+        "date": "Fri, 28 Jan 2011 16:29:44 GMT",
+        "etag": "\"2b5c07c-5e3-4b676fee\"",
+        "last-modified": "Tue, 02 Feb 2010 00:21:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162944/images/forum_btn.jpg"
+  },
+  "https://web.archive.org/web/20110128162947id_/http://sayaara-auto.com/images/logo_saab.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2358",
+        "date": "Fri, 28 Jan 2011 16:29:47 GMT",
+        "etag": "\"2b5c0d1-936-4b636508\"",
+        "last-modified": "Fri, 29 Jan 2010 22:45:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162947/images/logo_saab.jpg"
+  },
+  "https://web.archive.org/web/20110128162951id_/http://sayaara-auto.com/images/logo_bmw.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1895",
+        "date": "Fri, 28 Jan 2011 16:29:50 GMT",
+        "etag": "\"2b5c0c5-767-4b636508\"",
+        "last-modified": "Fri, 29 Jan 2010 22:45:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162951/images/logo_bmw.jpg"
+  },
+  "https://web.archive.org/web/20110128162954id_/http://sayaara-auto.com/images/banner6.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2050",
+        "date": "Fri, 28 Jan 2011 16:29:54 GMT",
+        "etag": "\"2b5c073-802-4b631f54\"",
+        "last-modified": "Fri, 29 Jan 2010 17:48:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162954/images/banner6.jpg"
+  },
+  "https://web.archive.org/web/20110128162957id_/http://sayaara-auto.com/images/logo_alfa.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3228",
+        "date": "Fri, 28 Jan 2011 16:29:57 GMT",
+        "etag": "\"2b5c0c4-c9c-4b636508\"",
+        "last-modified": "Fri, 29 Jan 2010 22:45:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128162957/images/logo_alfa.jpg"
+  },
+  "https://web.archive.org/web/20110128163000id_/http://sayaara-auto.com/images/logo_lamborghini.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2377",
+        "date": "Fri, 28 Jan 2011 16:30:00 GMT",
+        "etag": "\"2b5c0c9-949-4b636508\"",
+        "last-modified": "Fri, 29 Jan 2010 22:45:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128163000/images/logo_lamborghini.jpg"
+  },
+  "https://web.archive.org/web/20110128163003id_/http://sayaara-auto.com/images/banner1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11174",
+        "date": "Fri, 28 Jan 2011 16:30:03 GMT",
+        "etag": "\"2b5c06d-2ba6-4b631f54\"",
+        "last-modified": "Fri, 29 Jan 2010 17:48:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128163003/images/banner1.jpg"
+  },
+  "https://web.archive.org/web/20110128163006id_/http://sayaara-auto.com/images/automobiles_btn.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1057",
+        "date": "Fri, 28 Jan 2011 16:30:06 GMT",
+        "etag": "\"2b5c069-421-4b631fe4\"",
+        "last-modified": "Fri, 29 Jan 2010 17:50:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128163006/images/automobiles_btn.jpg"
+  },
+  "https://web.archive.org/web/20110128163010id_/http://sayaara-auto.com/images/accessories_btn.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1431",
+        "date": "Fri, 28 Jan 2011 16:30:10 GMT",
+        "etag": "\"2b5c066-597-4b631fe4\"",
+        "last-modified": "Fri, 29 Jan 2010 17:50:28 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128163010/images/accessories_btn.jpg"
+  },
+  "https://web.archive.org/web/20110128163013id_/http://sayaara-auto.com/images/keys.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9575",
+        "date": "Fri, 28 Jan 2011 16:30:13 GMT",
+        "etag": "\"2b5c0c3-2567-4b685bf6\"",
+        "last-modified": "Tue, 02 Feb 2010 17:08:06 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128163013/images/keys.jpg"
+  },
+  "https://web.archive.org/web/20110128163016id_/http://sayaara-auto.com/ferrari.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "96305",
+        "date": "Fri, 28 Jan 2011 16:30:16 GMT",
+        "etag": "\"293ca5c-17831-4b8854b6\"",
+        "last-modified": "Fri, 26 Feb 2010 23:09:42 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128163016/ferrari.jar"
+  },
+  "https://web.archive.org/web/20110128163020id_/http://sayaara-auto.com/images/road_bkgnd.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1305",
+        "date": "Fri, 28 Jan 2011 16:30:20 GMT",
+        "etag": "\"2b5c0e0-519-4b673bd4\"",
+        "last-modified": "Mon, 01 Feb 2010 20:38:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128163020/images/road_bkgnd.jpg"
+  },
+  "https://web.archive.org/web/20110128163031id_/http://sayaara-auto.com/images/right_edge_bottom.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1303",
+        "date": "Fri, 28 Jan 2011 16:30:30 GMT",
+        "etag": "\"2b5c0de-517-4b631f54\"",
+        "last-modified": "Fri, 29 Jan 2010 17:48:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128163031/images/right_edge_bottom.jpg"
+  },
+  "https://web.archive.org/web/20110128163034id_/http://sayaara-auto.com/images/backgnd.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "367",
+        "date": "Fri, 28 Jan 2011 16:30:34 GMT",
+        "etag": "\"2b5c06b-16f-4b631f54\"",
+        "last-modified": "Fri, 29 Jan 2010 17:48:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128163034/images/backgnd.jpg"
+  },
+  "https://web.archive.org/web/20110128163038id_/http://sayaara-auto.com/images/gradiant.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "358",
+        "date": "Fri, 28 Jan 2011 16:30:38 GMT",
+        "etag": "\"2b5c0c2-166-4b676a26\"",
+        "last-modified": "Mon, 01 Feb 2010 23:56:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20110128163038/images/gradiant.jpg"
+  },
+  "https://web.archive.org/web/20111012135900id_/http://sayaara-auto.com/robots.txt": {
+    "path": "sayaara-auto.com/20111012135900/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "393",
+        "date": "Wed, 12 Oct 2011 13:59:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20111015012705id_/http://sayaara-auto.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "36738",
+        "date": "Sat, 15 Oct 2011 01:27:05 GMT",
+        "etag": "\"1a10003-8f82-48081300ae700\"",
+        "last-modified": "Fri, 26 Feb 2010 13:50:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20111015012705/index.html"
+  },
+  "https://web.archive.org/web/20111114115626id_/http://sayaara-auto.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "36738",
+        "date": "Mon, 14 Nov 2011 11:56:25 GMT",
+        "etag": "\"1a10003-8f82-48081300ae700\"",
+        "last-modified": "Fri, 26 Feb 2010 13:50:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "sayaara-auto.com/20111114115626/index.html"
+  },
+  "https://web.archive.org/web/20111215035040id_/http://sayaara-auto.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Thu, 15 Dec 2011 03:50:37 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "sayaara-auto.com/20111215035040/index.html"
+  },
+  "https://web.archive.org/web/20120117073149id_/http://sayaara-auto.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 17 Jan 2012 07:31:46 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "sayaara-auto.com/20120117073149/index.html"
+  },
+  "https://web.archive.org/web/20120205213212id_/http://sayaara-auto.com/accessories.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 05 Feb 2012 21:32:09 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "sayaara-auto.com/20120205213212/accessories.php"
+  },
+  "https://web.archive.org/web/20120205233326id_/http://sayaara-auto.com/forums.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 05 Feb 2012 23:33:21 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "sayaara-auto.com/20120205233326/forums.php"
+  },
+  "https://web.archive.org/web/20120207005917id_/http://sayaara-auto.com/index.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 07 Feb 2012 00:59:15 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "sayaara-auto.com/20120207005917/index.php"
+  },
+  "https://web.archive.org/web/20120207005921id_/http://sayaara-auto.com/news.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 07 Feb 2012 00:59:20 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "sayaara-auto.com/20120207005921/news.php"
+  },
+  "https://web.archive.org/web/20120307154357id_/http://sayaara-auto.com/accessories.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 07 Mar 2012 15:43:55 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "sayaara-auto.com/20120307154357/accessories.php"
+  },
+  "https://web.archive.org/web/20120307154428id_/http://sayaara-auto.com/forums.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 07 Mar 2012 15:44:19 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "sayaara-auto.com/20120307154428/forums.php"
+  },
+  "https://web.archive.org/web/20120328144413id_/http://sayaara-auto.com/robots.txt": {
+    "path": "sayaara-auto.com/20120328144413/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Wed, 28 Mar 2012 14:44:13 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120329044633id_/http://sayaara-auto.com/sale.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Thu, 29 Mar 2012 04:46:32 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "sayaara-auto.com/20120329044633/sale.php"
+  },
+  "https://web.archive.org/web/20120417215729id_/http://sayaara-auto.com/accessories.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 17 Apr 2012 21:57:27 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "sayaara-auto.com/20120417215729/accessories.php"
+  },
+  "https://web.archive.org/web/20120429064518id_/http://sayaara-auto.com/sale.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 29 Apr 2012 06:45:16 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "sayaara-auto.com/20120429064518/sale.php"
+  },
+  "https://web.archive.org/web/20120519153025id_/http://sayaara-auto.com/robots.txt": {
+    "path": "sayaara-auto.com/20120519153025/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Sat, 19 May 2012 15:30:24 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120618002928id_/http://sayaara-auto.com/accessories.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 18 Jun 2012 00:29:26 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "sayaara-auto.com/20120618002928/accessories.php"
+  },
+  "https://web.archive.org/web/20120925000306id_/http://sayaara-auto.com/forums.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 25 Sep 2012 00:03:01 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "sayaara-auto.com/20120925000306/forums.php"
+  }
+}

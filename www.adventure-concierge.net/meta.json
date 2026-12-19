@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20110924004123id_/http://www.adventure-concierge.net/robots.txt": {
+    "path": "www.adventure-concierge.net/20110924004123/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "283",
+        "date": "Sat, 24 Sep 2011 00:41:23 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120119231536id_/http://www.adventure-concierge.net/robots.txt": {
+    "path": "www.adventure-concierge.net/20120119231536/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "283",
+        "date": "Thu, 19 Jan 2012 23:15:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

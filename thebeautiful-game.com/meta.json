@@ -1,0 +1,187 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=thebeautiful-game.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110112022138id_/http://thebeautiful-game.com/samerica-links.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1775",
+        "date": "Wed, 12 Jan 2011 02:21:37 GMT",
+        "etag": "\"2a386ff-6ef-4a44f3b9\"",
+        "last-modified": "Fri, 26 Jun 2009 16:13:45 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thebeautiful-game.com/20110112022138/samerica-links.html"
+  },
+  "https://web.archive.org/web/20110202102758id_/http://thebeautiful-game.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3329",
+        "date": "Wed, 02 Feb 2011 10:27:58 GMT",
+        "etag": "\"2a38708-d01-4a44f3b0\"",
+        "last-modified": "Fri, 26 Jun 2009 16:13:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thebeautiful-game.com/20110202102758/index.html"
+  },
+  "https://web.archive.org/web/20110202102802id_/http://thebeautiful-game.com/images/template_02.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "22274",
+        "date": "Wed, 02 Feb 2011 10:28:01 GMT",
+        "etag": "\"2d68de3-5702-4a3aa0b7\"",
+        "last-modified": "Thu, 18 Jun 2009 20:16:55 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thebeautiful-game.com/20110202102802/images/template_02.jpg"
+  },
+  "https://web.archive.org/web/20110202102805id_/http://thebeautiful-game.com/index-news.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "883",
+        "date": "Wed, 02 Feb 2011 10:28:04 GMT",
+        "etag": "\"2a386fe-373-4a44f3c7\"",
+        "last-modified": "Fri, 26 Jun 2009 16:13:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thebeautiful-game.com/20110202102805/index-news.html"
+  },
+  "https://web.archive.org/web/20110202102808id_/http://thebeautiful-game.com/offense.js": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "64996",
+        "date": "Wed, 02 Feb 2011 10:28:08 GMT",
+        "etag": "\"2a386e3-fde4-4a3aae1a\"",
+        "last-modified": "Thu, 18 Jun 2009 21:14:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thebeautiful-game.com/20110202102808/offense.js"
+  },
+  "https://web.archive.org/web/20110202102815id_/http://thebeautiful-game.com/index-links.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1922",
+        "date": "Wed, 02 Feb 2011 10:28:15 GMT",
+        "etag": "\"2a38705-782-4a44f61c\"",
+        "last-modified": "Fri, 26 Jun 2009 16:23:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thebeautiful-game.com/20110202102815/index-links.html"
+  },
+  "https://web.archive.org/web/20110202102819id_/http://thebeautiful-game.com/images/template_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "457",
+        "date": "Wed, 02 Feb 2011 10:28:18 GMT",
+        "etag": "\"2d68de2-1c9-4a3aa08b\"",
+        "last-modified": "Thu, 18 Jun 2009 20:16:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thebeautiful-game.com/20110202102819/images/template_01.jpg"
+  },
+  "https://web.archive.org/web/20110202102822id_/http://thebeautiful-game.com/stylesheet.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2055",
+        "date": "Wed, 02 Feb 2011 10:28:22 GMT",
+        "etag": "\"2a386e9-807-4a3aa347\"",
+        "last-modified": "Thu, 18 Jun 2009 20:27:51 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thebeautiful-game.com/20110202102822/stylesheet.css"
+  },
+  "https://web.archive.org/web/20110202102825id_/http://thebeautiful-game.com/images/template_03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "25142",
+        "date": "Wed, 02 Feb 2011 10:28:25 GMT",
+        "etag": "\"2d68de4-6236-4a3aa0aa\"",
+        "last-modified": "Thu, 18 Jun 2009 20:16:42 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thebeautiful-game.com/20110202102825/images/template_03.jpg"
+  },
+  "https://web.archive.org/web/20110202102829id_/http://thebeautiful-game.com/images/betus.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3949",
+        "date": "Wed, 02 Feb 2011 10:28:29 GMT",
+        "etag": "\"2d68dd7-f6d-4a3aa071\"",
+        "last-modified": "Thu, 18 Jun 2009 20:15:45 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thebeautiful-game.com/20110202102829/images/betus.gif"
+  },
+  "https://web.archive.org/web/20110202102832id_/http://thebeautiful-game.com/images/link_header.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2928",
+        "date": "Wed, 02 Feb 2011 10:28:33 GMT",
+        "etag": "\"2d68ddd-b70-4a3aa085\"",
+        "last-modified": "Thu, 18 Jun 2009 20:16:05 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thebeautiful-game.com/20110202102832/images/link_header.jpg"
+  },
+  "https://web.archive.org/web/20110202102841id_/http://thebeautiful-game.com/images/footer.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2931",
+        "date": "Wed, 02 Feb 2011 10:28:41 GMT",
+        "etag": "\"2d68ddb-b73-4a3aa082\"",
+        "last-modified": "Thu, 18 Jun 2009 20:16:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thebeautiful-game.com/20110202102841/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20110211191927id_/http://thebeautiful-game.com/samerica-links.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1775",
+        "date": "Fri, 11 Feb 2011 19:19:26 GMT",
+        "etag": "\"2a386ff-6ef-4a44f3b9\"",
+        "last-modified": "Fri, 26 Jun 2009 16:13:45 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thebeautiful-game.com/20110211191927/samerica-links.html"
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=techbriefly.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110201203243id_/http://techbriefly.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5740",
+        "date": "Tue, 01 Feb 2011 20:32:44 GMT",
+        "etag": "\"1c808-166c-da1e3bc0\"",
+        "last-modified": "Sun, 16 Jan 2011 23:16:07 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203243/index.html"
+  },
+  "https://web.archive.org/web/20110201203254id_/http://techbriefly.com/images/template_12.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "443",
+        "date": "Tue, 01 Feb 2011 20:32:54 GMT",
+        "etag": "\"1c821-1bb-4bfcfb00\"",
+        "last-modified": "Mon, 17 May 2010 21:56:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203254/images/template_12.gif"
+  },
+  "https://web.archive.org/web/20110201203306id_/http://techbriefly.com/images/net_comp.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4038",
+        "date": "Tue, 01 Feb 2011 20:33:06 GMT",
+        "etag": "\"1c82e-fc6-b55e8500\"",
+        "last-modified": "Mon, 17 May 2010 22:25:56 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203306/images/net_comp.jpg"
+  },
+  "https://web.archive.org/web/20110201203312id_/http://techbriefly.com/images/CA_Direct.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8277",
+        "date": "Tue, 01 Feb 2011 20:33:13 GMT",
+        "etag": "\"1c811-2055-6be34b00\"",
+        "last-modified": "Thu, 13 May 2010 15:29:16 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203312/images/CA_Direct.gif"
+  },
+  "https://web.archive.org/web/20110201203325id_/http://techbriefly.com/images/template_11.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "369",
+        "date": "Tue, 01 Feb 2011 20:33:26 GMT",
+        "etag": "\"1c820-171-4bfcfb00\"",
+        "last-modified": "Mon, 17 May 2010 21:56:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203325/images/template_11.gif"
+  },
+  "https://web.archive.org/web/20110201203337id_/http://techbriefly.com/images/blackdiamond.jpeg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "70177",
+        "date": "Tue, 01 Feb 2011 20:33:37 GMT",
+        "etag": "\"1c830-11221-510b7b80\"",
+        "last-modified": "Mon, 17 May 2010 15:59:58 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203337/images/blackdiamond.jpeg"
+  },
+  "https://web.archive.org/web/20110201203349id_/http://techbriefly.com/style.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3230",
+        "date": "Tue, 01 Feb 2011 20:33:49 GMT",
+        "etag": "\"1c80e-c9e-e32f4e80\"",
+        "last-modified": "Wed, 26 May 2010 13:02:34 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203349/style.css"
+  },
+  "https://web.archive.org/web/20110201203359id_/http://techbriefly.com/images/template_09.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "716",
+        "date": "Tue, 01 Feb 2011 20:33:59 GMT",
+        "etag": "\"1c81e-2cc-4bfcfb00\"",
+        "last-modified": "Mon, 17 May 2010 21:56:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203359/images/template_09.gif"
+  },
+  "https://web.archive.org/web/20110201203411id_/http://techbriefly.com/images/nwtimes.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8878",
+        "date": "Tue, 01 Feb 2011 20:34:11 GMT",
+        "etag": "\"1c813-22ae-f54fb500\"",
+        "last-modified": "Mon, 17 May 2010 14:22:44 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203411/images/nwtimes.gif"
+  },
+  "https://web.archive.org/web/20110201203421id_/http://techbriefly.com/images/template_07.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "553",
+        "date": "Tue, 01 Feb 2011 20:34:21 GMT",
+        "etag": "\"1c81c-229-4bfcfb00\"",
+        "last-modified": "Mon, 17 May 2010 21:56:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203421/images/template_07.gif"
+  },
+  "https://web.archive.org/web/20110201203424id_/http://techbriefly.com/comp_news.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2334",
+        "date": "Tue, 01 Feb 2011 20:34:25 GMT",
+        "etag": "\"1c806-91e-53e9e680\"",
+        "last-modified": "Mon, 17 May 2010 20:47:06 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203424/comp_news.html"
+  },
+  "https://web.archive.org/web/20110201203505id_/http://techbriefly.com/images/template_08.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "505",
+        "date": "Tue, 01 Feb 2011 20:35:05 GMT",
+        "etag": "\"1c81d-1f9-4bfcfb00\"",
+        "last-modified": "Mon, 17 May 2010 21:56:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203505/images/template_08.gif"
+  },
+  "https://web.archive.org/web/20110201203519id_/http://techbriefly.com/bmeter.jar": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "24113",
+        "date": "Tue, 01 Feb 2011 20:35:20 GMT",
+        "etag": "\"1c80f-5e31-d5b63000\"",
+        "last-modified": "Fri, 21 May 2010 22:01:36 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203519/bmeter.jar"
+  },
+  "https://web.archive.org/web/20110201203530id_/http://techbriefly.com/images/colo_america.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8299",
+        "date": "Tue, 01 Feb 2011 20:35:31 GMT",
+        "etag": "\"1c812-206b-c08e8c00\"",
+        "last-modified": "Wed, 12 May 2010 21:59:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203530/images/colo_america.gif"
+  },
+  "https://web.archive.org/web/20110201203535id_/http://techbriefly.com/images/template_10.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "441",
+        "date": "Tue, 01 Feb 2011 20:35:35 GMT",
+        "etag": "\"1c81f-1b9-4bfcfb00\"",
+        "last-modified": "Mon, 17 May 2010 21:56:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203535/images/template_10.gif"
+  },
+  "https://web.archive.org/web/20110201203549id_/http://techbriefly.com/images/template_06.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "155",
+        "date": "Tue, 01 Feb 2011 20:35:49 GMT",
+        "etag": "\"1c81b-9b-4bfcfb00\"",
+        "last-modified": "Mon, 17 May 2010 21:56:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203549/images/template_06.gif"
+  },
+  "https://web.archive.org/web/20110201203553id_/http://techbriefly.com/images/template_02.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "192",
+        "date": "Tue, 01 Feb 2011 20:35:53 GMT",
+        "etag": "\"1c817-c0-4bde7680\"",
+        "last-modified": "Mon, 17 May 2010 21:56:26 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203553/images/template_02.gif"
+  },
+  "https://web.archive.org/web/20110201203603id_/http://techbriefly.com/images/dig_library.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4335",
+        "date": "Tue, 01 Feb 2011 20:36:03 GMT",
+        "etag": "\"1c82b-10ef-98a3c880\"",
+        "last-modified": "Mon, 17 May 2010 22:17:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203603/images/dig_library.jpg"
+  },
+  "https://web.archive.org/web/20110201203614id_/http://techbriefly.com/images/template_04.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2711",
+        "date": "Tue, 01 Feb 2011 20:36:15 GMT",
+        "etag": "\"1c819-a97-4bde7680\"",
+        "last-modified": "Mon, 17 May 2010 21:56:26 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203614/images/template_04.gif"
+  },
+  "https://web.archive.org/web/20110201203618id_/http://techbriefly.com/images/template_13.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "400",
+        "date": "Tue, 01 Feb 2011 20:36:25 GMT",
+        "etag": "\"1c822-190-4bfcfb00\"",
+        "last-modified": "Mon, 17 May 2010 21:56:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203618/images/template_13.gif"
+  },
+  "https://web.archive.org/web/20110201203656id_/http://techbriefly.com/images/int_evol.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3314",
+        "date": "Tue, 01 Feb 2011 20:36:56 GMT",
+        "etag": "\"1c82d-cf2-afe2b600\"",
+        "last-modified": "Mon, 17 May 2010 22:24:24 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203656/images/int_evol.jpg"
+  },
+  "https://web.archive.org/web/20110201203705id_/http://techbriefly.com/images/template_14.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "150",
+        "date": "Tue, 01 Feb 2011 20:37:05 GMT",
+        "etag": "\"1c823-96-4bfcfb00\"",
+        "last-modified": "Mon, 17 May 2010 21:56:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203705/images/template_14.gif"
+  },
+  "https://web.archive.org/web/20110201203708id_/http://techbriefly.com/images/template_05.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "228",
+        "date": "Tue, 01 Feb 2011 20:37:15 GMT",
+        "etag": "\"1c81a-e4-4bfcfb00\"",
+        "last-modified": "Mon, 17 May 2010 21:56:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203708/images/template_05.gif"
+  },
+  "https://web.archive.org/web/20110201203752id_/http://techbriefly.com/images/template_03.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "232",
+        "date": "Tue, 01 Feb 2011 20:37:53 GMT",
+        "etag": "\"1c818-e8-4bde7680\"",
+        "last-modified": "Mon, 17 May 2010 21:56:26 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203752/images/template_03.gif"
+  },
+  "https://web.archive.org/web/20110201203801id_/http://techbriefly.com/images/template_01.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "101",
+        "date": "Tue, 01 Feb 2011 20:38:01 GMT",
+        "etag": "\"1c816-65-4bde7680\"",
+        "last-modified": "Mon, 17 May 2010 21:56:26 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "techbriefly.com/20110201203801/images/template_01.gif"
+  }
+}

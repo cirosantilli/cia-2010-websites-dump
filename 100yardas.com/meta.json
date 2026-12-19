@@ -1,0 +1,330 @@
+{
+  "https://web.archive.org/web/20070409220327id_/http://100yardas.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20061127012325id_/http://100yardas.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110128095851id_/http://100yardas.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "13443",
+        "date": "Fri, 28 Jan 2011 09:58:50 GMT",
+        "etag": "W/\"13443-1269360994000\"",
+        "last-modified": "Tue, 23 Mar 2010 16:16:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128095851/index.html"
+  },
+  "https://web.archive.org/web/20110128095854id_/http://100yardas.com/images/ads/Tienda-NFL-Sudadera-New-York-Jets.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12500",
+        "date": "Fri, 28 Jan 2011 09:58:53 GMT",
+        "etag": "W/\"12500-1269016113000\"",
+        "last-modified": "Fri, 19 Mar 2010 16:28:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128095854/images/ads/Tienda-NFL-Sudadera-New-York-Jets.jpg"
+  },
+  "https://web.archive.org/web/20110128095858id_/http://100yardas.com/images/ads/Tienda-NFL-Sudadera-Miami-Dolphins.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5974",
+        "date": "Fri, 28 Jan 2011 09:58:56 GMT",
+        "etag": "W/\"5974-1269016113000\"",
+        "last-modified": "Fri, 19 Mar 2010 16:28:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128095858/images/ads/Tienda-NFL-Sudadera-Miami-Dolphins.jpg"
+  },
+  "https://web.archive.org/web/20110128095901id_/http://100yardas.com/images/nfl_radio.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10771",
+        "date": "Fri, 28 Jan 2011 09:59:00 GMT",
+        "etag": "W/\"10771-1268750598000\"",
+        "last-modified": "Tue, 16 Mar 2010 14:43:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128095901/images/nfl_radio.jpg"
+  },
+  "https://web.archive.org/web/20110128095904id_/http://100yardas.com/offense.defense.coach.offenseApplet.class": {
+    "path": "100yardas.com/20110128095904/offense.defense.coach.offenseApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1078",
+        "date": "Fri, 28 Jan 2011 09:59:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128095908id_/http://100yardas.com/images/ads/Tienda-NFL-Sudadera-Jacksonville-Jaguars.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "21225",
+        "date": "Fri, 28 Jan 2011 09:59:06 GMT",
+        "etag": "W/\"21225-1269016113000\"",
+        "last-modified": "Fri, 19 Mar 2010 16:28:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128095908/images/ads/Tienda-NFL-Sudadera-Jacksonville-Jaguars.jpg"
+  },
+  "https://web.archive.org/web/20110128095911id_/http://100yardas.com/images/ads/Tienda-NFL-Sudaderas-New-York-Giants.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "13120",
+        "date": "Fri, 28 Jan 2011 09:59:09 GMT",
+        "etag": "W/\"13120-1269016113000\"",
+        "last-modified": "Fri, 19 Mar 2010 16:28:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128095911/images/ads/Tienda-NFL-Sudaderas-New-York-Giants.jpg"
+  },
+  "https://web.archive.org/web/20110128095914id_/http://100yardas.com/favicon.ico": {
+    "path": "100yardas.com/20110128095914/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Fri, 28 Jan 2011 09:59:13 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128095917id_/http://100yardas.com/css/960.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6125",
+        "date": "Fri, 28 Jan 2011 09:59:16 GMT",
+        "etag": "W/\"6125-1268750598000\"",
+        "last-modified": "Tue, 16 Mar 2010 14:43:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128095917/css/960.css"
+  },
+  "https://web.archive.org/web/20110128095920id_/http://100yardas.com/images/main.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "25442",
+        "date": "Fri, 28 Jan 2011 09:59:19 GMT",
+        "etag": "W/\"25442-1268750598000\"",
+        "last-modified": "Tue, 16 Mar 2010 14:43:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128095920/images/main.jpg"
+  },
+  "https://web.archive.org/web/20110128095931id_/http://100yardas.com/images/ads/Tienda-NFL-Sudadera-New-Orleans-Saints.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8116",
+        "date": "Fri, 28 Jan 2011 09:59:30 GMT",
+        "etag": "W/\"8116-1269016113000\"",
+        "last-modified": "Fri, 19 Mar 2010 16:28:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128095931/images/ads/Tienda-NFL-Sudadera-New-Orleans-Saints.jpg"
+  },
+  "https://web.archive.org/web/20110128095934id_/http://100yardas.com/images/ads/Tienda-NFL-Sudadera-Minnesota-Vikings.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6311",
+        "date": "Fri, 28 Jan 2011 09:59:33 GMT",
+        "etag": "W/\"6311-1269016113000\"",
+        "last-modified": "Fri, 19 Mar 2010 16:28:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128095934/images/ads/Tienda-NFL-Sudadera-Minnesota-Vikings.jpg"
+  },
+  "https://web.archive.org/web/20110128095937id_/http://100yardas.com/css/style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2553",
+        "date": "Fri, 28 Jan 2011 09:59:36 GMT",
+        "etag": "W/\"2553-1268750598000\"",
+        "last-modified": "Tue, 16 Mar 2010 14:43:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128095937/css/style.css"
+  },
+  "https://web.archive.org/web/20110128095941id_/http://100yardas.com/js/combo_script.js": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "116451",
+        "date": "Fri, 28 Jan 2011 09:59:40 GMT",
+        "etag": "W/\"116451-1269015762000\"",
+        "last-modified": "Fri, 19 Mar 2010 16:22:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128095941/js/combo_script.js"
+  },
+  "https://web.archive.org/web/20110128095946id_/http://100yardas.com/images/ads/Tienda-NFL-Sudadera-New-England-Patriots.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "8497",
+        "date": "Fri, 28 Jan 2011 09:59:44 GMT",
+        "etag": "W/\"8497-1269016113000\"",
+        "last-modified": "Fri, 19 Mar 2010 16:28:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128095946/images/ads/Tienda-NFL-Sudadera-New-England-Patriots.jpg"
+  },
+  "https://web.archive.org/web/20110128095949id_/http://100yardas.com/images/loading.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "673",
+        "date": "Fri, 28 Jan 2011 09:59:47 GMT",
+        "etag": "W/\"673-1268750597000\"",
+        "last-modified": "Tue, 16 Mar 2010 14:43:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128095949/images/loading.gif"
+  },
+  "https://web.archive.org/web/20110128095952id_/http://100yardas.com/superbowl.jar": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "150550",
+        "date": "Fri, 28 Jan 2011 09:59:51 GMT",
+        "etag": "W/\"150550-1268752576000\"",
+        "last-modified": "Tue, 16 Mar 2010 15:16:16 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128095952/superbowl.jar"
+  },
+  "https://web.archive.org/web/20110128095955id_/http://100yardas.com/images/trivia.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "10270",
+        "date": "Fri, 28 Jan 2011 09:59:54 GMT",
+        "etag": "W/\"10270-1268750598000\"",
+        "last-modified": "Tue, 16 Mar 2010 14:43:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128095955/images/trivia.jpg"
+  },
+  "https://web.archive.org/web/20110128095958id_/http://100yardas.com/images/ads/Tienda-NFL-Sudadera-Kansas-City-Chiefs.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11641",
+        "date": "Fri, 28 Jan 2011 09:59:57 GMT",
+        "etag": "W/\"11641-1269016113000\"",
+        "last-modified": "Fri, 19 Mar 2010 16:28:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128095958/images/ads/Tienda-NFL-Sudadera-Kansas-City-Chiefs.jpg"
+  },
+  "https://web.archive.org/web/20110128100002id_/http://100yardas.com/images/zonafinal.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "12445",
+        "date": "Fri, 28 Jan 2011 10:00:01 GMT",
+        "etag": "W/\"12445-1268750598000\"",
+        "last-modified": "Tue, 16 Mar 2010 14:43:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128100002/images/zonafinal.jpg"
+  },
+  "https://web.archive.org/web/20110128100005id_/http://100yardas.com/images/logo.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "176",
+        "date": "Fri, 28 Jan 2011 10:00:04 GMT",
+        "etag": "W/\"176-1268750597000\"",
+        "last-modified": "Tue, 16 Mar 2010 14:43:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128100005/images/logo.gif"
+  },
+  "https://web.archive.org/web/20110128100008id_/http://100yardas.com/images/jugador1.png": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6101",
+        "date": "Fri, 28 Jan 2011 10:00:07 GMT",
+        "etag": "W/\"6101-1268750597000\"",
+        "last-modified": "Tue, 16 Mar 2010 14:43:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128100008/images/jugador1.png"
+  },
+  "https://web.archive.org/web/20110128100012id_/http://100yardas.com/images/bg.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "49983",
+        "date": "Fri, 28 Jan 2011 10:00:10 GMT",
+        "etag": "W/\"49983-1268750597000\"",
+        "last-modified": "Tue, 16 Mar 2010 14:43:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128100012/images/bg.jpg"
+  },
+  "https://web.archive.org/web/20110128100015id_/http://100yardas.com/images/lines.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "709",
+        "date": "Fri, 28 Jan 2011 10:00:14 GMT",
+        "etag": "W/\"709-1268750597000\"",
+        "last-modified": "Tue, 16 Mar 2010 14:43:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "100yardas.com/20110128100015/images/lines.gif"
+  },
+  "https://web.archive.org/web/20120217161607id_/http://100yardas.com/robots.txt": {
+    "path": "100yardas.com/20120217161607/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 17 Feb 2012 16:16:06 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

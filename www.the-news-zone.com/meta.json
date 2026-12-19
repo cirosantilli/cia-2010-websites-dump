@@ -1,0 +1,67 @@
+{
+  "https://web.archive.org/web/20130823003905id_/http://www.the-news-zone.com/robots.txt": {
+    "path": "www.the-news-zone.com/20130823003905/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Fri, 23 Aug 2013 00:38:51 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130829193908id_/http://www.the-news-zone.com/robots.txt": {
+    "path": "www.the-news-zone.com/20130829193908/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Thu, 29 Aug 2013 19:38:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130910003927id_/http://www.the-news-zone.com/robots.txt": {
+    "path": "www.the-news-zone.com/20130910003927/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "291",
+        "date": "Tue, 10 Sep 2013 00:39:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130927060838id_/http://www.the-news-zone.com/robots.txt": {
+    "path": "www.the-news-zone.com/20130927060838/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "291",
+        "date": "Fri, 27 Sep 2013 06:08:35 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131022042700id_/http://www.the-news-zone.com/robots.txt": {
+    "path": "www.the-news-zone.com/20131022042700/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "291",
+        "date": "Tue, 22 Oct 2013 04:26:51 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

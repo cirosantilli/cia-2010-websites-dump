@@ -1,0 +1,35 @@
+{
+  "https://web.archive.org/web/20120502165638id_/http://www.latinamericanewsbeat.com/robots.txt": {
+    "path": "www.latinamericanewsbeat.com/20120502165638/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Wed, 02 May 2012 16:56:38 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130104035253id_/http://www.latinamericanewsbeat.com/robots.txt": {
+    "path": "www.latinamericanewsbeat.com/20130104035253/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20130108055959id_/http://www.latinamericanewsbeat.com/robots.txt": {
+    "path": "www.latinamericanewsbeat.com/20130108055959/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Tue, 08 Jan 2013 05:59:59 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "https://web.archive.org/web/20110926062056id_/http://www.musical-fortune.net/robots.txt": {
+    "path": "www.musical-fortune.net/20110926062056/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "297",
+        "date": "Mon, 26 Sep 2011 06:20:56 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120131215621id_/http://www.musical-fortune.net/robots.txt": {
+    "path": "www.musical-fortune.net/20120131215621/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "297",
+        "date": "Tue, 31 Jan 2012 21:56:21 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120913061819id_/http://www.musical-fortune.net/robots.txt": {
+    "path": "www.musical-fortune.net/20120913061819/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "297",
+        "date": "Thu, 13 Sep 2012 06:18:19 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

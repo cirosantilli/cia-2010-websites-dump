@@ -1,0 +1,29 @@
+{
+  "https://web.archive.org/web/20130729092955id_/https://secure.familyhealthonline.net/robots.txt": {
+    "path": "secure.familyhealthonline.net/20130729092955/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 29 Jul 2013 09:29:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130729093000id_/https://secure.familyhealthonline.net/cgi-bin/health.cgi": {
+    "http": {
+      "headers": {
+        "cache-control": "no-cache, must-revalidate",
+        "connection": "close",
+        "content-length": "1162",
+        "date": "Mon, 29 Jul 2013 09:30:00 GMT",
+        "expires": "Mon, 26 Jul 1997 05:00:00 GMT",
+        "pragma": "nocache",
+        "server": "Apache"
+      }
+    },
+    "path": "secure.familyhealthonline.net/20130729093000/cgi-bin/health.cgi"
+  }
+}

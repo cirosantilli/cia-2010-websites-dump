@@ -1,0 +1,535 @@
+{
+  "https://web.archive.org/web/20100515163137id_/http://mang-gati.com/robots.txt": {
+    "path": "mang-gati.com/20100515163137/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Sat, 15 May 2010 16:31:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20100515163149id_/http://mang-gati.com/style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5197",
+        "date": "Sat, 15 May 2010 16:31:54 GMT",
+        "etag": "W/\"5197-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20100515163149/style.css"
+  },
+  "https://web.archive.org/web/20100515163156id_/http://mang-gati.com/content.js": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7664",
+        "date": "Sat, 15 May 2010 16:32:01 GMT",
+        "etag": "W/\"7664-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20100515163156/content.js"
+  },
+  "https://web.archive.org/web/20100515163203id_/http://mang-gati.com/images/mang_img_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "810",
+        "date": "Sat, 15 May 2010 16:32:08 GMT",
+        "etag": "W/\"810-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20100515163203/images/mang_img_01.jpg"
+  },
+  "https://web.archive.org/web/20100515163216id_/http://mang-gati.com/images/mang_img_04.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2898",
+        "date": "Sat, 15 May 2010 16:32:21 GMT",
+        "etag": "W/\"2898-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20100515163216/images/mang_img_04.jpg"
+  },
+  "https://web.archive.org/web/20100515163223id_/http://mang-gati.com/images/mang_img_05.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2123",
+        "date": "Sat, 15 May 2010 16:32:28 GMT",
+        "etag": "W/\"2123-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20100515163223/images/mang_img_05.jpg"
+  },
+  "https://web.archive.org/web/20100515163230id_/http://mang-gati.com/images/mang_img_06.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1152",
+        "date": "Sat, 15 May 2010 16:32:34 GMT",
+        "etag": "W/\"1152-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20100515163230/images/mang_img_06.jpg"
+  },
+  "https://web.archive.org/web/20100515163246id_/http://mang-gati.com/images/mang_img_17.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5072",
+        "date": "Sat, 15 May 2010 16:32:53 GMT",
+        "etag": "W/\"5072-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20100515163246/images/mang_img_17.jpg"
+  },
+  "https://web.archive.org/web/20100515163259id_/http://mang-gati.com/images/mang_img_24.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2429",
+        "date": "Sat, 15 May 2010 16:33:05 GMT",
+        "etag": "W/\"2429-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20100515163259/images/mang_img_24.jpg"
+  },
+  "https://web.archive.org/web/20100515163305id_/http://mang-gati.com/images/mang_img_26.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3781",
+        "date": "Sat, 15 May 2010 16:33:11 GMT",
+        "etag": "W/\"3781-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20100515163305/images/mang_img_26.jpg"
+  },
+  "https://web.archive.org/web/20110207175323id_/http://mang-gati.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2271",
+        "date": "Mon, 07 Feb 2011 17:53:24 GMT",
+        "etag": "W/\"2271-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175323/index.html"
+  },
+  "https://web.archive.org/web/20110207175332id_/http://mang-gati.com/favicon.ico": {
+    "path": "mang-gati.com/20110207175332/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Mon, 07 Feb 2011 17:53:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110207175344id_/http://mang-gati.com/images/mang_img_03.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3459",
+        "date": "Mon, 07 Feb 2011 17:53:44 GMT",
+        "etag": "W/\"3459-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175344/images/mang_img_03.jpg"
+  },
+  "https://web.archive.org/web/20110207175348id_/http://mang-gati.com/images/mang_img_26.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3781",
+        "date": "Mon, 07 Feb 2011 17:53:49 GMT",
+        "etag": "W/\"3781-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175348/images/mang_img_26.jpg"
+  },
+  "https://web.archive.org/web/20110207175353id_/http://mang-gati.com/images/mang_img_17.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5072",
+        "date": "Mon, 07 Feb 2011 17:53:54 GMT",
+        "etag": "W/\"5072-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175353/images/mang_img_17.jpg"
+  },
+  "https://web.archive.org/web/20110207175404id_/http://mang-gati.com/images/mang_img_24.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2429",
+        "date": "Mon, 07 Feb 2011 17:54:04 GMT",
+        "etag": "W/\"2429-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175404/images/mang_img_24.jpg"
+  },
+  "https://web.archive.org/web/20110207175408id_/http://mang-gati.com/images/mang_img_01.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "810",
+        "date": "Mon, 07 Feb 2011 17:54:08 GMT",
+        "etag": "W/\"810-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175408/images/mang_img_01.jpg"
+  },
+  "https://web.archive.org/web/20110207175417id_/http://mang-gati.com/images/mang_img_05.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2123",
+        "date": "Mon, 07 Feb 2011 17:54:18 GMT",
+        "etag": "W/\"2123-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175417/images/mang_img_05.jpg"
+  },
+  "https://web.archive.org/web/20110207175428id_/http://mang-gati.com/images/mang_img_06.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1152",
+        "date": "Mon, 07 Feb 2011 17:54:28 GMT",
+        "etag": "W/\"1152-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175428/images/mang_img_06.jpg"
+  },
+  "https://web.archive.org/web/20110207175431id_/http://mang-gati.com/images/mang_img_04.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2898",
+        "date": "Mon, 07 Feb 2011 17:54:39 GMT",
+        "etag": "W/\"2898-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175431/images/mang_img_04.jpg"
+  },
+  "https://web.archive.org/web/20110207175512id_/http://mang-gati.com/images/mang_img_07.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2066",
+        "date": "Mon, 07 Feb 2011 17:55:13 GMT",
+        "etag": "W/\"2066-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175512/images/mang_img_07.jpg"
+  },
+  "https://web.archive.org/web/20110207175523id_/http://mang-gati.com/images/mang_img_22.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1983",
+        "date": "Mon, 07 Feb 2011 17:55:24 GMT",
+        "etag": "W/\"1983-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175523/images/mang_img_22.jpg"
+  },
+  "https://web.archive.org/web/20110207175534id_/http://mang-gati.com/images/mang_img_20.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "698",
+        "date": "Mon, 07 Feb 2011 17:55:34 GMT",
+        "etag": "W/\"698-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175534/images/mang_img_20.jpg"
+  },
+  "https://web.archive.org/web/20110207175544id_/http://mang-gati.com/content.js": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7664",
+        "date": "Mon, 07 Feb 2011 17:55:44 GMT",
+        "etag": "W/\"7664-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175544/content.js"
+  },
+  "https://web.archive.org/web/20110207175554id_/http://mang-gati.com/newspage.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1508",
+        "date": "Mon, 07 Feb 2011 17:55:55 GMT",
+        "etag": "W/\"1508-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175554/newspage.html"
+  },
+  "https://web.archive.org/web/20110207175605id_/http://mang-gati.com/style.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5197",
+        "date": "Mon, 07 Feb 2011 17:56:05 GMT",
+        "etag": "W/\"5197-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175605/style.css"
+  },
+  "https://web.archive.org/web/20110207175617id_/http://mang-gati.com/images/mang_img_news_16.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3347",
+        "date": "Mon, 07 Feb 2011 17:56:17 GMT",
+        "etag": "W/\"3347-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175617/images/mang_img_news_16.jpg"
+  },
+  "https://web.archive.org/web/20110207175627id_/http://mang-gati.com/images/mang_img_news_13.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1445",
+        "date": "Mon, 07 Feb 2011 17:56:28 GMT",
+        "etag": "W/\"1445-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175627/images/mang_img_news_13.jpg"
+  },
+  "https://web.archive.org/web/20110207175636id_/http://mang-gati.com/images/mang_img_news_14.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3052",
+        "date": "Mon, 07 Feb 2011 17:56:37 GMT",
+        "etag": "W/\"3052-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175636/images/mang_img_news_14.jpg"
+  },
+  "https://web.archive.org/web/20110207175641id_/http://mang-gati.com/images/mang_img_news_15.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4774",
+        "date": "Mon, 07 Feb 2011 17:56:41 GMT",
+        "etag": "W/\"4774-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175641/images/mang_img_news_15.jpg"
+  },
+  "https://web.archive.org/web/20110207175653id_/http://mang-gati.com/newspage_01.html": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "771",
+        "date": "Mon, 07 Feb 2011 17:56:54 GMT",
+        "etag": "W/\"771-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175653/newspage_01.html"
+  },
+  "https://web.archive.org/web/20110207175706id_/http://mang-gati.com/images/mang_img_news_09.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2152",
+        "date": "Mon, 07 Feb 2011 17:57:06 GMT",
+        "etag": "W/\"2152-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175706/images/mang_img_news_09.jpg"
+  },
+  "https://web.archive.org/web/20110207175718id_/http://mang-gati.com/images/mang_img_02.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1582",
+        "date": "Mon, 07 Feb 2011 17:57:18 GMT",
+        "etag": "W/\"1582-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175718/images/mang_img_02.jpg"
+  },
+  "https://web.archive.org/web/20110207175735id_/http://mang-gati.com/images/mang_img_mag_11.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "320",
+        "date": "Mon, 07 Feb 2011 17:57:35 GMT",
+        "etag": "W/\"320-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175735/images/mang_img_mag_11.jpg"
+  },
+  "https://web.archive.org/web/20110207175739id_/http://mang-gati.com/images/color_tabs_right2.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1280",
+        "date": "Mon, 07 Feb 2011 17:57:40 GMT",
+        "etag": "W/\"1280-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175739/images/color_tabs_right2.gif"
+  },
+  "https://web.archive.org/web/20110207175753id_/http://mang-gati.com/images/mang_img_18.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "340",
+        "date": "Mon, 07 Feb 2011 17:57:53 GMT",
+        "etag": "W/\"340-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175753/images/mang_img_18.jpg"
+  },
+  "https://web.archive.org/web/20110207175756id_/http://mang-gati.com/images/color_tabs_left2.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "879",
+        "date": "Mon, 07 Feb 2011 17:58:06 GMT",
+        "etag": "W/\"879-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175756/images/color_tabs_left2.gif"
+  },
+  "https://web.archive.org/web/20110207175836id_/http://mang-gati.com/images/tabright6.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "945",
+        "date": "Mon, 07 Feb 2011 17:58:36 GMT",
+        "etag": "W/\"945-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175836/images/tabright6.gif"
+  },
+  "https://web.archive.org/web/20110207175846id_/http://mang-gati.com/images/tableft6.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "241",
+        "date": "Mon, 07 Feb 2011 17:58:47 GMT",
+        "etag": "W/\"241-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175846/images/tableft6.gif"
+  },
+  "https://web.archive.org/web/20110207175851id_/http://mang-gati.com/images/mang_img_08.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2811",
+        "date": "Mon, 07 Feb 2011 17:58:51 GMT",
+        "etag": "W/\"2811-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175851/images/mang_img_08.jpg"
+  },
+  "https://web.archive.org/web/20110207175900id_/http://mang-gati.com/images/mang_img_bkgd.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "451",
+        "date": "Mon, 07 Feb 2011 17:59:01 GMT",
+        "etag": "W/\"451-1267713514000\"",
+        "last-modified": "Thu, 04 Mar 2010 14:38:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "mang-gati.com/20110207175900/images/mang_img_bkgd.jpg"
+  }
+}

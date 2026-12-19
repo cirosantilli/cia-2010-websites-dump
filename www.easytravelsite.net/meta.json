@@ -1,0 +1,56 @@
+{
+  "https://web.archive.org/web/20090715071834id_/http://www.easytravelsite.net/dream_trips.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7719",
+        "date": "Wed, 15 Jul 2009 07:18:23 GMT",
+        "etag": "\"24d24a-1e27-cb7661c0\"",
+        "last-modified": "Fri, 10 Oct 2008 17:51:11 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "www.easytravelsite.net/20090715071834/dream_trips.html"
+  },
+  "https://web.archive.org/web/20100212124622id_/http://www.easytravelsite.net/accessories.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8560",
+        "date": "Fri, 12 Feb 2010 12:46:21 GMT",
+        "etag": "\"24d0e4-2170-29d7b900\"",
+        "last-modified": "Thu, 23 Oct 2008 14:05:56 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "www.easytravelsite.net/20100212124622/accessories.html"
+  },
+  "https://web.archive.org/web/20110925053038id_/http://www.easytravelsite.net/robots.txt": {
+    "path": "www.easytravelsite.net/20110925053038/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "291",
+        "date": "Sun, 25 Sep 2011 05:30:29 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120123120805id_/http://www.easytravelsite.net/robots.txt": {
+    "path": "www.easytravelsite.net/20120123120805/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "291",
+        "date": "Mon, 23 Jan 2012 12:08:04 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

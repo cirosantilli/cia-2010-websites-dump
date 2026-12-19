@@ -1,0 +1,76 @@
+{
+  "https://web.archive.org/web/20071222103847id_/http://sunrise-news.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20120303012634id_/http://www.sunrise-news.com/robots.txt"
+  },
+  "https://web.archive.org/web/20071223101649id_/http://sunrise-news.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20120303012634id_/http://www.sunrise-news.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080401234357id_/http://sunrise-news.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20120303012634id_/http://www.sunrise-news.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110128104113id_/http://sunrise-news.com/": {
+    "path": "sunrise-news.com/20110128104113/index.html"
+  },
+  "https://web.archive.org/web/20110128104117id_/http://sunrise-news.com/mn_style.css": {
+    "path": "sunrise-news.com/20110128104117/mn_style.css"
+  },
+  "https://web.archive.org/web/20110128104120id_/http://sunrise-news.com/ads/japantimes.jpg": {
+    "path": "sunrise-news.com/20110128104120/ads/japantimes.jpg"
+  },
+  "https://web.archive.org/web/20110128104123id_/http://sunrise-news.com/ads/bbc_logo.gif": {
+    "path": "sunrise-news.com/20110128104123/ads/bbc_logo.gif"
+  },
+  "https://web.archive.org/web/20110128104127id_/http://sunrise-news.com/favicon.ico": {
+    "path": "sunrise-news.com/20110128104127/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Fri, 28 Jan 2011 10:41:25 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128104130id_/http://sunrise-news.com/sv.mvga.mrz.fzp.class": {
+    "path": "sunrise-news.com/20110128104130/sv.mvga.mrz.fzp.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1018",
+        "date": "Fri, 28 Jan 2011 10:41:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110128104133id_/http://sunrise-news.com/mn_feed.html": {
+    "path": "sunrise-news.com/20110128104133/mn_feed.html"
+  },
+  "https://web.archive.org/web/20110128104136id_/http://sunrise-news.com/images/mn_bg_01.jpg": {
+    "path": "sunrise-news.com/20110128104136/images/mn_bg_01.jpg"
+  },
+  "https://web.archive.org/web/20110128104140id_/http://sunrise-news.com/images/mn_bg_02.jpg": {
+    "path": "sunrise-news.com/20110128104140/images/mn_bg_02.jpg"
+  },
+  "https://web.archive.org/web/20110128104143id_/http://sunrise-news.com/mn_links.html": {
+    "path": "sunrise-news.com/20110128104143/mn_links.html"
+  },
+  "https://web.archive.org/web/20110128104153id_/http://sunrise-news.com/news.jar": {
+    "path": "sunrise-news.com/20110128104153/news.jar"
+  },
+  "https://web.archive.org/web/20110128104157id_/http://sunrise-news.com/ads/lonelyplanetlogo.gif": {
+    "path": "sunrise-news.com/20110128104157/ads/lonelyplanetlogo.gif"
+  },
+  "https://web.archive.org/web/20110128104200id_/http://sunrise-news.com/ads/jetblue.gif": {
+    "path": "sunrise-news.com/20110128104200/ads/jetblue.gif"
+  },
+  "https://web.archive.org/web/20110128104203id_/http://sunrise-news.com/images/mn_bg_03.jpg": {
+    "path": "sunrise-news.com/20110128104203/images/mn_bg_03.jpg"
+  }
+}

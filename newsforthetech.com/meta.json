@@ -1,0 +1,16 @@
+{
+  "https://web.archive.org/web/20130714030344id_/http://newsforthetech.com/": {
+    "http": {
+      "headers": {
+        "connection": "keep-alive",
+        "date": "Sun, 14 Jul 2013 03:03:44 GMT",
+        "server": "nginx/1.1.19",
+        "set-cookie": "PHPSESSID=i1qnripv30t7jaub58jkehfit6; path=/; domain=.archive.org",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/5.3.10-1ubuntu3.2"
+      }
+    },
+    "path": "newsforthetech.com/20130714030344/index.html",
+    "status": "petabox"
+  }
+}

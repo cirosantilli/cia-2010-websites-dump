@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20120516231356id_/http://www.race26point2.com/robots.txt": {
+    "path": "www.race26point2.com/20120516231356/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "280",
+        "date": "Wed, 16 May 2012 23:13:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121220113234id_/http://www.race26point2.com/robots.txt": {
+    "path": "www.race26point2.com/20121220113234/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 20 Dec 2012 11:32:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

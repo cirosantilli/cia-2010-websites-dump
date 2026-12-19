@@ -1,0 +1,38 @@
+{
+  "https://web.archive.org/web/20110901033523id_/http://www.worldaroundyunnan.com/robots.txt": {
+    "path": "www.worldaroundyunnan.com/20110901033523/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 01 Sep 2011 03:35:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110921125159id_/http://www.worldaroundyunnan.com/robots.txt": {
+    "path": "www.worldaroundyunnan.com/20110921125159/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 21 Sep 2011 12:51:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120107231138id_/http://www.worldaroundyunnan.com/robots.txt": {
+    "path": "www.worldaroundyunnan.com/20120107231138/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 07 Jan 2012 23:11:37 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

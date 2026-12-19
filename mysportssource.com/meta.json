@@ -1,0 +1,508 @@
+{
+  "https://web.archive.org/web/20071222152927id_/http://mysportssource.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Sat, 22 Dec 2007 15:29:27 GMT",
+        "client-peer": "68.178.232.100:80",
+        "client-response-num": "1",
+        "content-length": "126",
+        "date": "Sat, 22 Dec 2007 15:29:27 GMT",
+        "etag": "\"0c9910d03cc81:30d\"",
+        "last-modified": "Wed, 12 Dec 2007 15:02:50 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "mysportssource.com/20071222152927/robots.txt"
+  },
+  "https://web.archive.org/web/20071231221455id_/http://mysportssource.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Mon, 31 Dec 2007 22:14:55 GMT",
+        "client-peer": "68.178.232.100:80",
+        "client-response-num": "1",
+        "content-length": "126",
+        "date": "Mon, 31 Dec 2007 22:14:55 GMT",
+        "etag": "\"0c9910d03cc81:319\"",
+        "last-modified": "Wed, 12 Dec 2007 15:02:50 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "mysportssource.com/20071231221455/robots.txt"
+  },
+  "https://web.archive.org/web/20080102233311id_/http://mysportssource.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Wed, 02 Jan 2008 23:33:11 GMT",
+        "client-peer": "68.178.232.100:80",
+        "client-response-num": "1",
+        "content-length": "126",
+        "date": "Wed, 02 Jan 2008 23:33:11 GMT",
+        "etag": "\"0c9910d03cc81:31d\"",
+        "last-modified": "Wed, 12 Dec 2007 15:02:50 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "path": "mysportssource.com/20080102233311/robots.txt"
+  },
+  "https://web.archive.org/web/20080109033745id_/http://mysportssource.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080102233311id_/http://mysportssource.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080210085037id_/http://mysportssource.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080215033755id_/http://mysportssource.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080213144828id_/http://mysportssource.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080215033755id_/http://mysportssource.com/robots.txt"
+  },
+  "https://web.archive.org/web/20080215033755id_/http://mysportssource.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Fri, 15 Feb 2008 03:37:55 GMT",
+        "client-peer": "207.189.104.86:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-length": "343",
+        "date": "Fri, 15 Feb 2008 03:37:55 GMT",
+        "etag": "\"6bb54-157-35903a00\"",
+        "last-modified": "Wed, 11 Apr 2007 03:53:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20080215033755/robots.txt"
+  },
+  "https://web.archive.org/web/20110209230005id_/http://mysportssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "859",
+        "date": "Wed, 09 Feb 2011 23:00:05 GMT",
+        "etag": "\"29748e4-35b-4cadd6e6\"",
+        "last-modified": "Thu, 07 Oct 2010 14:19:18 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20110209230005/index.html"
+  },
+  "https://web.archive.org/web/20110209230009id_/http://mysportssource.com/images/index_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11997",
+        "date": "Wed, 09 Feb 2011 23:00:09 GMT",
+        "etag": "\"29740a7-2edd-4cab6c48\"",
+        "last-modified": "Tue, 05 Oct 2010 18:19:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20110209230009/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20110209230013id_/http://mysportssource.com/sport.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4334",
+        "date": "Wed, 09 Feb 2011 23:00:13 GMT",
+        "etag": "\"29748f5-10ee-4cadd22e\"",
+        "last-modified": "Thu, 07 Oct 2010 13:59:10 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20110209230013/sport.css"
+  },
+  "https://web.archive.org/web/20110209230019id_/http://mysportssource.com/favicon.ico": {
+    "path": "mysportssource.com/20110209230019/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 09 Feb 2011 23:00:19 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110209230023id_/http://mysportssource.com/images/index_02.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "29029",
+        "date": "Wed, 09 Feb 2011 23:00:23 GMT",
+        "etag": "\"29740a8-7165-4cab6c48\"",
+        "last-modified": "Tue, 05 Oct 2010 18:19:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20110209230023/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20110209230026id_/http://mysportssource.com/images/sports_21.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1425",
+        "date": "Wed, 09 Feb 2011 23:00:26 GMT",
+        "etag": "\"29748d5-591-4cab492e\"",
+        "last-modified": "Tue, 05 Oct 2010 15:50:06 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20110209230026/images/sports_21.jpg"
+  },
+  "https://web.archive.org/web/20110209230029id_/http://mysportssource.com/images/index_03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1609",
+        "date": "Wed, 09 Feb 2011 23:00:29 GMT",
+        "etag": "\"29740a9-649-4cab6c52\"",
+        "last-modified": "Tue, 05 Oct 2010 18:20:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20110209230029/images/index_03.jpg"
+  },
+  "https://web.archive.org/web/20110209230034id_/http://mysportssource.com/images/sports_18.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8051",
+        "date": "Wed, 09 Feb 2011 23:00:34 GMT",
+        "etag": "\"29740d9-1f73-4a8933ec\"",
+        "last-modified": "Mon, 17 Aug 2009 10:41:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20110209230034/images/sports_18.jpg"
+  },
+  "https://web.archive.org/web/20110209230040id_/http://mysportssource.com/images/splash_bkgd.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "414",
+        "date": "Wed, 09 Feb 2011 23:00:40 GMT",
+        "etag": "\"29740c4-19e-4cab6bb6\"",
+        "last-modified": "Tue, 05 Oct 2010 18:17:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20110209230040/images/splash_bkgd.jpg"
+  },
+  "https://web.archive.org/web/20110209230043id_/http://mysportssource.com/images/kicker.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2497",
+        "date": "Wed, 09 Feb 2011 23:00:43 GMT",
+        "etag": "\"29740ac-9c1-4cab4106\"",
+        "last-modified": "Tue, 05 Oct 2010 15:15:18 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20110209230043/images/kicker.jpg"
+  },
+  "https://web.archive.org/web/20110209230046id_/http://mysportssource.com/images/sports_17.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4294",
+        "date": "Wed, 09 Feb 2011 23:00:46 GMT",
+        "etag": "\"29740d7-10c6-4cab492e\"",
+        "last-modified": "Tue, 05 Oct 2010 15:50:06 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20110209230046/images/sports_17.jpg"
+  },
+  "https://web.archive.org/web/20110209230049id_/http://mysportssource.com/images/sports_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2363",
+        "date": "Wed, 09 Feb 2011 23:00:49 GMT",
+        "etag": "\"29740c5-93b-4cab493e\"",
+        "last-modified": "Tue, 05 Oct 2010 15:50:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20110209230049/images/sports_01.jpg"
+  },
+  "https://web.archive.org/web/20110209230055id_/http://mysportssource.com/images/sports_25.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1580",
+        "date": "Wed, 09 Feb 2011 23:00:55 GMT",
+        "etag": "\"29748d9-62c-4cab492e\"",
+        "last-modified": "Tue, 05 Oct 2010 15:50:06 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20110209230055/images/sports_25.jpg"
+  },
+  "https://web.archive.org/web/20110209230101id_/http://mysportssource.com/images/menu8.gif": {
+    "path": "mysportssource.com/20110209230101/images/menu8.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 09 Feb 2011 23:01:01 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110209230106id_/http://mysportssource.com/images/Untitled-1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2167",
+        "date": "Wed, 09 Feb 2011 23:01:06 GMT",
+        "etag": "\"29748e0-877-4a898124\"",
+        "last-modified": "Mon, 17 Aug 2009 16:11:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20110209230106/images/Untitled-1.jpg"
+  },
+  "https://web.archive.org/web/20110303022400id_/http://mysportssource.com/images/Untitled-1.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2167",
+        "date": "Thu, 03 Mar 2011 02:23:59 GMT",
+        "etag": "\"29748e0-877-4a898124\"",
+        "last-modified": "Mon, 17 Aug 2009 16:11:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20110303022400/images/Untitled-1.jpg"
+  },
+  "https://web.archive.org/web/20120508050426id_/http://mysportssource.com/sportsmirror.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 08 May 2012 05:04:23 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "mysportssource.com/20120508050426/sportsmirror.php"
+  },
+  "https://web.archive.org/web/20120510195734id_/http://mysportssource.com/robots.txt": {
+    "path": "mysportssource.com/20120510195734/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Thu, 10 May 2012 19:57:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120701083329id_/http://mysportssource.com/sportsmirror.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 01 Jul 2012 08:33:27 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "mysportssource.com/20120701083329/sportsmirror.php"
+  },
+  "https://web.archive.org/web/20120912005905id_/http://mysportssource.com/sportsmirror.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 12 Sep 2012 00:59:03 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "path": "mysportssource.com/20120912005905/sportsmirror.php"
+  },
+  "https://web.archive.org/web/20121223162220id_/http://mysportssource.com/robots.txt": {
+    "path": "mysportssource.com/20121223162220/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Sun, 23 Dec 2012 16:22:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130614114640id_/http://mysportssource.com/robots.txt": {
+    "path": "mysportssource.com/20130614114640/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Fri, 14 Jun 2013 11:46:39 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130614114643id_/http://mysportssource.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "857",
+        "date": "Fri, 14 Jun 2013 11:46:43 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.3.25"
+      }
+    },
+    "path": "mysportssource.com/20130614114643/index.html"
+  },
+  "https://web.archive.org/web/20130903032810id_/http://mysportssource.com/robots.txt": {
+    "path": "mysportssource.com/20130903032810/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Tue, 03 Sep 2013 03:28:10 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131021000214id_/http://mysportssource.com/robots.txt": {
+    "path": "mysportssource.com/20131021000214/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Mon, 21 Oct 2013 00:02:14 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131022085538id_/http://mysportssource.com/robots.txt": {
+    "path": "mysportssource.com/20131022085538/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Tue, 22 Oct 2013 08:55:37 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131022085541id_/http://mysportssource.com/favicon.ico": {
+    "path": "mysportssource.com/20131022085541/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "328",
+        "date": "Tue, 22 Oct 2013 08:55:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131022092444id_/http://mysportssource.com/images/index_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11997",
+        "date": "Tue, 22 Oct 2013 09:24:44 GMT",
+        "last-modified": "Tue, 05 Oct 2010 18:19:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20131022092444/images/index_01.jpg"
+  },
+  "https://web.archive.org/web/20131022092641id_/http://mysportssource.com/index2_hindi.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 22 Oct 2013 09:26:41 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.3.25"
+      }
+    },
+    "path": "mysportssource.com/20131022092641/index2_hindi.php"
+  },
+  "https://web.archive.org/web/20131022125519id_/http://mysportssource.com/images/index_02.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "29029",
+        "date": "Tue, 22 Oct 2013 12:55:19 GMT",
+        "last-modified": "Tue, 05 Oct 2010 18:19:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20131022125519/images/index_02.jpg"
+  },
+  "https://web.archive.org/web/20131022130602id_/http://mysportssource.com/robots.txt": {
+    "path": "mysportssource.com/20131022130602/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Tue, 22 Oct 2013 13:06:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131022130605id_/http://mysportssource.com/index2_eng.php": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 22 Oct 2013 13:06:05 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.3.25"
+      }
+    },
+    "path": "mysportssource.com/20131022130605/index2_eng.php"
+  },
+  "https://web.archive.org/web/20131022152714id_/http://mysportssource.com/sport.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4140",
+        "date": "Tue, 22 Oct 2013 15:27:14 GMT",
+        "last-modified": "Fri, 22 Feb 2013 17:34:24 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mysportssource.com/20131022152714/sport.css"
+  }
+}

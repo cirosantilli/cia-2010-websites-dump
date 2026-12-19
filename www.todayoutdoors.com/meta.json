@@ -1,0 +1,20 @@
+{
+  "https://web.archive.org/web/20060225013549id_/http://www.todayoutdoors.com/robots.txt": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Sat, 25 Feb 2006 09:35:49 GMT",
+        "client-peer": "69.25.212.153:80",
+        "connection": "close",
+        "content-length": "25",
+        "date": "Sat, 25 Feb 2006 10:43:29 GMT",
+        "etag": "\"90869-19-f296f0c0\"",
+        "last-modified": "Sun, 29 May 2005 05:21:47 GMT",
+        "server": "Apache/2.0.53 (Unix) PHP/5.0.4"
+      }
+    },
+    "path": "www.todayoutdoors.com/20060225013549/robots.txt",
+    "status": "recovered-short-read",
+    "statusNotes": "Received 24 of 25 advertised bytes. The 24 bytes match CDX SHA-1 YR6M6GSJYJGMLBBEGCVHLRZO6SISSJAS."
+  }
+}

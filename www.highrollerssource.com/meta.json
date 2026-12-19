@@ -1,0 +1,30 @@
+{
+  "https://web.archive.org/web/20100814103138id_/http://www.highrollerssource.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "33143",
+        "date": "Sat, 14 Aug 2010 10:31:36 GMT",
+        "etag": "\"4c4d99-8177-9dae7740\"",
+        "last-modified": "Thu, 09 Jul 2009 16:47:49 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "www.highrollerssource.com/20100814103138/index.html"
+  },
+  "https://web.archive.org/web/20100817092217id_/http://www.highrollerssource.com/forums.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "18804",
+        "date": "Tue, 17 Aug 2010 09:22:17 GMT",
+        "etag": "\"4c4d97-4974-9a2a3280\"",
+        "last-modified": "Thu, 09 Jul 2009 16:46:50 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "path": "www.highrollerssource.com/20100817092217/forums.html"
+  }
+}

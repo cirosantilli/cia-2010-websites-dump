@@ -1,0 +1,30 @@
+{
+  "https://web.archive.org/web/20110613142759id_/http://www.rideonnow.com/events.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "18166",
+        "date": "Mon, 13 Jun 2011 14:27:59 GMT",
+        "etag": "\"5006-46f6-23b70ac0\"",
+        "last-modified": "Mon, 16 May 2011 16:28:03 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.rideonnow.com/20110613142759/events.html"
+  },
+  "https://web.archive.org/web/20110829145445id_/http://www.rideonnow.com/events.html": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "18166",
+        "date": "Mon, 29 Aug 2011 14:54:45 GMT",
+        "etag": "\"5006-46f6-23b70ac0\"",
+        "last-modified": "Mon, 16 May 2011 16:28:03 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.rideonnow.com/20110829145445/events.html"
+  }
+}

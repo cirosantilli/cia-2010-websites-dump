@@ -1,0 +1,82 @@
+{
+  "https://web.archive.org/web/20071012225546id_/http://newel-adserver.com/ad.html": {
+    "path": "newel-adserver.com/20071012225546/ad.html",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2677",
+        "date": "Fri, 12 Oct 2007 22:55:46 GMT",
+        "etag": "W/\"2677-1187987110000\"",
+        "last-modified": "Fri, 24 Aug 2007 20:25:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20071012225546id_/http://newel-adserver.com/robots.txt": {
+    "path": "newel-adserver.com/20071012225546/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Fri, 12 Oct 2007 22:55:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208032943id_/http://newel-adserver.com/": {
+    "path": "newel-adserver.com/20110208032943/index.html",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "129",
+        "date": "Tue, 08 Feb 2011 03:29:43 GMT",
+        "etag": "W/\"129-1205429293000\"",
+        "last-modified": "Thu, 13 Mar 2008 17:28:13 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208033024id_/http://newel-adserver.com/favicon.ico": {
+    "path": "newel-adserver.com/20110208033024/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Tue, 08 Feb 2011 03:30:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120828183922id_/http://newel-adserver.com/robots.txt": {
+    "path": "newel-adserver.com/20120828183922/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "167",
+        "date": "Tue, 28 Aug 2012 18:39:21 GMT",
+        "etag": "\"df9b2d1f24f7cc1:319\"",
+        "last-modified": "Wed, 29 Feb 2012 20:53:00 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120829065744id_/http://newel-adserver.com/robots.txt": {
+    "path": "newel-adserver.com/20120829065744/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "167",
+        "date": "Wed, 29 Aug 2012 06:57:43 GMT",
+        "etag": "\"df9b2d1f24f7cc1:317\"",
+        "last-modified": "Wed, 29 Feb 2012 20:53:00 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  }
+}

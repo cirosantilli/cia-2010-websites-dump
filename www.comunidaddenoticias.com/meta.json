@@ -1,0 +1,62 @@
+{
+  "https://web.archive.org/web/20111023001240id_/http://www.comunidaddenoticias.com/robots.txt": {
+    "path": "www.comunidaddenoticias.com/20111023001240/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 23 Oct 2011 00:12:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120419043400id_/http://www.comunidaddenoticias.com/robots.txt": {
+    "path": "www.comunidaddenoticias.com/20120419043400/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 19 Apr 2012 04:34:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120619175326id_/http://www.comunidaddenoticias.com/robots.txt": {
+    "path": "www.comunidaddenoticias.com/20120619175326/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 19 Jun 2012 17:53:26 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121226204001id_/http://www.comunidaddenoticias.com/robots.txt": {
+    "path": "www.comunidaddenoticias.com/20121226204001/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 26 Dec 2012 20:37:49 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130106141323id_/http://www.comunidaddenoticias.com/robots.txt": {
+    "path": "www.comunidaddenoticias.com/20130106141323/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 06 Jan 2013 14:13:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

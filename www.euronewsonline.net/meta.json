@@ -1,0 +1,98 @@
+{
+  "https://web.archive.org/web/20110925074107id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20110925074107/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20111031053227id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20111031053227/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "date": "Mon, 31 Oct 2011 05:32:27 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120127180820id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20120127180820/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "date": "Fri, 27 Jan 2012 18:08:20 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121128132837id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20121128132837/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20130221163737id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20130221163737/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20130515015127id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20130515015127/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20130629222721id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20130629222721/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "date": "Sat, 29 Jun 2013 22:27:21 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130721150056id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20130721150056/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404
+    }
+  },
+  "https://web.archive.org/web/20130814202632id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20130814202632/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "date": "Wed, 14 Aug 2013 20:26:31 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "vary": "Accept-Encoding"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130826010728id_/http://www.euronewsonline.net/robots.txt": {
+    "path": "www.euronewsonline.net/20130826010728/robots.txt",
+    "content_type": "text/html",
+    "http": {
+      "status": 404
+    }
+  }
+}

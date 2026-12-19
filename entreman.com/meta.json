@@ -1,0 +1,200 @@
+{
+  "https://web.archive.org/web/20071124104442id_/http://entreman.com/": {
+    "path": "entreman.com/20071124104442/index.html",
+    "http": {
+      "status": 302,
+      "headers": {
+        "content-length": "0"
+      }
+    },
+    "location": "http://entreman.com/?a4863fb0"
+  },
+  "https://web.archive.org/web/20071124104442id_/http://entreman.com/?a4863fb0": {
+    "path": "entreman.com/20071124104442/index.html?a4863fb0",
+    "http": {
+      "status": 302,
+      "headers": {
+        "content-length": "0"
+      }
+    },
+    "location": "http://entreman.com/"
+  },
+  "https://web.archive.org/web/20071124104442id_/http://entreman.com/robots.txt": {
+    "path": "entreman.com/20071124104442/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "content-length": "0"
+      }
+    },
+    "location": "http://entreman.com/robots.txt?a4863fb0"
+  },
+  "https://web.archive.org/web/20110128212738id_/http://entreman.com/": {
+    "path": "entreman.com/20110128212738/index.html"
+  },
+  "https://web.archive.org/web/20110128212742id_/http://entreman.com/entreman.css": {
+    "path": "entreman.com/20110128212742/entreman.css"
+  },
+  "https://web.archive.org/web/20110128212745id_/http://entreman.com/jquery.cycle.all.min.js": {
+    "path": "entreman.com/20110128212745/jquery.cycle.all.min.js"
+  },
+  "https://web.archive.org/web/20110128212748id_/http://entreman.com/images/rotate3.jpg": {
+    "path": "entreman.com/20110128212748/images/rotate3.jpg"
+  },
+  "https://web.archive.org/web/20110128212752id_/http://entreman.com/style.css": {
+    "path": "entreman.com/20110128212752/style.css"
+  },
+  "https://web.archive.org/web/20110128212805id_/http://entreman.com/images/rotate2.jpg": {
+    "path": "entreman.com/20110128212805/images/rotate2.jpg"
+  },
+  "https://web.archive.org/web/20110128212808id_/http://entreman.com/entreman.js": {
+    "path": "entreman.com/20110128212808/entreman.js"
+  },
+  "https://web.archive.org/web/20110128212813id_/http://entreman.com/images/1incad.jpg": {
+    "path": "entreman.com/20110128212813/images/1incad.jpg"
+  },
+  "https://web.archive.org/web/20110128212817id_/http://entreman.com/no-margin-ext.css": {
+    "path": "entreman.com/20110128212817/no-margin-ext.css"
+  },
+  "https://web.archive.org/web/20110128212820id_/http://entreman.com/favicon.ico": {
+    "path": "entreman.com/20110128212820/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "287",
+        "date": "Fri, 28 Jan 2011 21:25:49 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110128212824id_/http://entreman.com/images/logo.jpg": {
+    "path": "entreman.com/20110128212824/images/logo.jpg"
+  },
+  "https://web.archive.org/web/20110128212827id_/http://entreman.com/images/rotate1.jpg": {
+    "path": "entreman.com/20110128212827/images/rotate1.jpg"
+  },
+  "https://web.archive.org/web/20110128212831id_/http://entreman.com/images/working_together.jpg": {
+    "path": "entreman.com/20110128212831/images/working_together.jpg"
+  },
+  "https://web.archive.org/web/20110128212835id_/http://entreman.com/M-1c-fontfacekit/stylesheet.css": {
+    "path": "entreman.com/20110128212835/M-1c-fontfacekit/stylesheet.css"
+  },
+  "https://web.archive.org/web/20110128212838id_/http://entreman.com/loading.gif": {
+    "path": "entreman.com/20110128212838/loading.gif"
+  },
+  "https://web.archive.org/web/20110128212842id_/http://entreman.com/images/background.gif": {
+    "path": "entreman.com/20110128212842/images/background.gif"
+  },
+  "https://web.archive.org/web/20110128212846id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-thin-webfont.svg": {
+    "path": "entreman.com/20110128212846/M-1c-fontfacekit/mplus-1c-thin-webfont.svg"
+  },
+  "https://web.archive.org/web/20110128212901id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-medium-webfont.woff": {
+    "path": "entreman.com/20110128212901/M-1c-fontfacekit/mplus-1c-medium-webfont.woff"
+  },
+  "https://web.archive.org/web/20110128212906id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-medium-webfont.eot": {
+    "path": "entreman.com/20110128212906/M-1c-fontfacekit/mplus-1c-medium-webfont.eot"
+  },
+  "https://web.archive.org/web/20110128212910id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-thin-webfont.ttf": {
+    "path": "entreman.com/20110128212910/M-1c-fontfacekit/mplus-1c-thin-webfont.ttf"
+  },
+  "https://web.archive.org/web/20110128212914id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-medium-webfont.ttf": {
+    "path": "entreman.com/20110128212914/M-1c-fontfacekit/mplus-1c-medium-webfont.ttf"
+  },
+  "https://web.archive.org/web/20110128212919id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-bold-webfont.woff": {
+    "path": "entreman.com/20110128212919/M-1c-fontfacekit/mplus-1c-bold-webfont.woff"
+  },
+  "https://web.archive.org/web/20110128212933id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-black-webfont.eot": {
+    "path": "entreman.com/20110128212933/M-1c-fontfacekit/mplus-1c-black-webfont.eot"
+  },
+  "https://web.archive.org/web/20110128212938id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-medium-webfont.svg": {
+    "path": "entreman.com/20110128212938/M-1c-fontfacekit/mplus-1c-medium-webfont.svg"
+  },
+  "https://web.archive.org/web/20110128212943id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-light-webfont.svg": {
+    "path": "entreman.com/20110128212943/M-1c-fontfacekit/mplus-1c-light-webfont.svg"
+  },
+  "https://web.archive.org/web/20110128212947id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-bold-webfont.ttf": {
+    "path": "entreman.com/20110128212947/M-1c-fontfacekit/mplus-1c-bold-webfont.ttf"
+  },
+  "https://web.archive.org/web/20110128212951id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-heavy-webfont.svg": {
+    "path": "entreman.com/20110128212951/M-1c-fontfacekit/mplus-1c-heavy-webfont.svg"
+  },
+  "https://web.archive.org/web/20110128212955id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-bold-webfont.svg": {
+    "path": "entreman.com/20110128212955/M-1c-fontfacekit/mplus-1c-bold-webfont.svg"
+  },
+  "https://web.archive.org/web/20110128212959id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-bold-webfont.eot": {
+    "path": "entreman.com/20110128212959/M-1c-fontfacekit/mplus-1c-bold-webfont.eot"
+  },
+  "https://web.archive.org/web/20110128213004id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-light-webfont.eot": {
+    "path": "entreman.com/20110128213004/M-1c-fontfacekit/mplus-1c-light-webfont.eot"
+  },
+  "https://web.archive.org/web/20110128213011id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-heavy-webfont.eot": {
+    "path": "entreman.com/20110128213011/M-1c-fontfacekit/mplus-1c-heavy-webfont.eot"
+  },
+  "https://web.archive.org/web/20110128213017id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-light-webfont.ttf": {
+    "path": "entreman.com/20110128213017/M-1c-fontfacekit/mplus-1c-light-webfont.ttf"
+  },
+  "https://web.archive.org/web/20110128213023id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-regular-webfont.ttf": {
+    "path": "entreman.com/20110128213023/M-1c-fontfacekit/mplus-1c-regular-webfont.ttf"
+  },
+  "https://web.archive.org/web/20110128213027id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-regular-webfont.woff": {
+    "path": "entreman.com/20110128213027/M-1c-fontfacekit/mplus-1c-regular-webfont.woff"
+  },
+  "https://web.archive.org/web/20110128213030id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-light-webfont.woff": {
+    "path": "entreman.com/20110128213030/M-1c-fontfacekit/mplus-1c-light-webfont.woff"
+  },
+  "https://web.archive.org/web/20110128213034id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-regular-webfont.svg": {
+    "path": "entreman.com/20110128213034/M-1c-fontfacekit/mplus-1c-regular-webfont.svg"
+  },
+  "https://web.archive.org/web/20110128213038id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-heavy-webfont.ttf": {
+    "path": "entreman.com/20110128213038/M-1c-fontfacekit/mplus-1c-heavy-webfont.ttf"
+  },
+  "https://web.archive.org/web/20110128213043id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-black-webfont.ttf": {
+    "path": "entreman.com/20110128213043/M-1c-fontfacekit/mplus-1c-black-webfont.ttf"
+  },
+  "https://web.archive.org/web/20110128213046id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-black-webfont.svg": {
+    "path": "entreman.com/20110128213046/M-1c-fontfacekit/mplus-1c-black-webfont.svg"
+  },
+  "https://web.archive.org/web/20110128213050id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-thin-webfont.eot": {
+    "path": "entreman.com/20110128213050/M-1c-fontfacekit/mplus-1c-thin-webfont.eot"
+  },
+  "https://web.archive.org/web/20110128213053id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-regular-webfont.eot": {
+    "path": "entreman.com/20110128213053/M-1c-fontfacekit/mplus-1c-regular-webfont.eot"
+  },
+  "https://web.archive.org/web/20110128213110id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-thin-webfont.woff": {
+    "path": "entreman.com/20110128213110/M-1c-fontfacekit/mplus-1c-thin-webfont.woff"
+  },
+  "https://web.archive.org/web/20110128213116id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-black-webfont.woff": {
+    "path": "entreman.com/20110128213116/M-1c-fontfacekit/mplus-1c-black-webfont.woff"
+  },
+  "https://web.archive.org/web/20110128213122id_/http://entreman.com/M-1c-fontfacekit/mplus-1c-heavy-webfont.woff": {
+    "path": "entreman.com/20110128213122/M-1c-fontfacekit/mplus-1c-heavy-webfont.woff"
+  },
+  "https://web.archive.org/web/20110805090942id_/http://entreman.com/robots.txt": {
+    "path": "entreman.com/20110805090942/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "286",
+        "date": "Fri, 05 Aug 2011 09:03:06 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110903013143id_/http://entreman.com/robots.txt": {
+    "path": "entreman.com/20110903013143/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "286",
+        "date": "Sat, 03 Sep 2011 01:24:29 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

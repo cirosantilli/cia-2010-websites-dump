@@ -1,0 +1,635 @@
+{
+  "https://web.archive.org/web/20110207234244id_/http://bretzfield.com/": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4517",
+        "date": "Mon, 07 Feb 2011 23:43:14 GMT",
+        "etag": "\"18015-11a5-97cde780\"",
+        "last-modified": "Fri, 10 Dec 2010 14:58:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234244/index.html"
+  },
+  "https://web.archive.org/web/20110207234253id_/http://bretzfield.com/images/h_cancer.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6314",
+        "date": "Mon, 07 Feb 2011 23:43:24 GMT",
+        "etag": "\"1802f-18aa-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234253/images/h_cancer.jpg"
+  },
+  "https://web.archive.org/web/20110207234304id_/http://bretzfield.com/images/h_commit.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5882",
+        "date": "Mon, 07 Feb 2011 23:43:34 GMT",
+        "etag": "\"18032-16fa-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234304/images/h_commit.jpg"
+  },
+  "https://web.archive.org/web/20110207234314id_/http://bretzfield.com/images/h_child.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6883",
+        "date": "Mon, 07 Feb 2011 23:43:44 GMT",
+        "etag": "\"18031-1ae3-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234314/images/h_child.jpg"
+  },
+  "https://web.archive.org/web/20110207234326id_/http://bretzfield.com/images/ad_05.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3754",
+        "date": "Mon, 07 Feb 2011 23:43:56 GMT",
+        "etag": "\"1802d-eaa-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234326/images/ad_05.jpg"
+  },
+  "https://web.archive.org/web/20110207234335id_/http://bretzfield.com/images/ad_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1874",
+        "date": "Mon, 07 Feb 2011 23:44:06 GMT",
+        "etag": "\"18029-752-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234335/images/ad_01.jpg"
+  },
+  "https://web.archive.org/web/20110207234339id_/http://bretzfield.com/images/banner1.gif": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "31172",
+        "date": "Mon, 07 Feb 2011 23:44:09 GMT",
+        "etag": "\"1802e-79c4-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234339/images/banner1.gif"
+  },
+  "https://web.archive.org/web/20110207234349id_/http://bretzfield.com/favicon.ico": {
+    "path": "bretzfield.com/20110207234349/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "289",
+        "date": "Mon, 07 Feb 2011 23:44:20 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207234353id_/http://bretzfield.com/images/ad_02.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3307",
+        "date": "Mon, 07 Feb 2011 23:44:23 GMT",
+        "etag": "\"1802a-ceb-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234353/images/ad_02.jpg"
+  },
+  "https://web.archive.org/web/20110207234356id_/http://bretzfield.com/images/up_03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1434",
+        "date": "Mon, 07 Feb 2011 23:44:27 GMT",
+        "etag": "\"1804d-59a-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234356/images/up_03.jpg"
+  },
+  "https://web.archive.org/web/20110207234406id_/http://bretzfield.com/images/h_muscle.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6143",
+        "date": "Mon, 07 Feb 2011 23:44:37 GMT",
+        "etag": "\"18035-17ff-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234406/images/h_muscle.jpg"
+  },
+  "https://web.archive.org/web/20110207234416id_/http://bretzfield.com/images/ad_03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6474",
+        "date": "Mon, 07 Feb 2011 23:44:46 GMT",
+        "etag": "\"1802b-194a-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234416/images/ad_03.jpg"
+  },
+  "https://web.archive.org/web/20110207234419id_/http://bretzfield.com/htstyle.css": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8065",
+        "date": "Mon, 07 Feb 2011 23:44:50 GMT",
+        "etag": "\"18019-1f81-8661a2c0\"",
+        "last-modified": "Wed, 08 Dec 2010 15:10:43 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234419/htstyle.css"
+  },
+  "https://web.archive.org/web/20110207234428id_/http://bretzfield.com/images/up_05.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1213",
+        "date": "Mon, 07 Feb 2011 23:44:59 GMT",
+        "etag": "\"1804f-4bd-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234428/images/up_05.jpg"
+  },
+  "https://web.archive.org/web/20110207234438id_/http://bretzfield.com/images/ht_17.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "472",
+        "date": "Mon, 07 Feb 2011 23:45:08 GMT",
+        "etag": "\"18047-1d8-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234438/images/ht_17.jpg"
+  },
+  "https://web.archive.org/web/20110207234447id_/http://bretzfield.com/images/ht_12.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "406",
+        "date": "Mon, 07 Feb 2011 23:45:17 GMT",
+        "etag": "\"18042-196-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234447/images/ht_12.jpg"
+  },
+  "https://web.archive.org/web/20110207234457id_/http://bretzfield.com/images/ht_06.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1442",
+        "date": "Mon, 07 Feb 2011 23:45:28 GMT",
+        "etag": "\"1803c-5a2-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234457/images/ht_06.jpg"
+  },
+  "https://web.archive.org/web/20110207234501id_/http://bretzfield.com/images/ht_09.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "917",
+        "date": "Mon, 07 Feb 2011 23:45:31 GMT",
+        "etag": "\"1803f-395-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234501/images/ht_09.jpg"
+  },
+  "https://web.archive.org/web/20110207234504id_/http://bretzfield.com/images/up_04.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1744",
+        "date": "Mon, 07 Feb 2011 23:45:35 GMT",
+        "etag": "\"1804e-6d0-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234504/images/up_04.jpg"
+  },
+  "https://web.archive.org/web/20110207234513id_/http://bretzfield.com/images/ht_14.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "406",
+        "date": "Mon, 07 Feb 2011 23:45:44 GMT",
+        "etag": "\"18044-196-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234513/images/ht_14.jpg"
+  },
+  "https://web.archive.org/web/20110207234523id_/http://bretzfield.com/images/ht_16.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1687",
+        "date": "Mon, 07 Feb 2011 23:45:54 GMT",
+        "etag": "\"18046-697-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234523/images/ht_16.jpg"
+  },
+  "https://web.archive.org/web/20110207234526id_/http://bretzfield.com/images/na_01.jpg": {
+    "path": "bretzfield.com/20110207234526/images/na_01.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "294",
+        "date": "Mon, 07 Feb 2011 23:45:57 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207234536id_/http://bretzfield.com/images/ht_18.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "476",
+        "date": "Mon, 07 Feb 2011 23:46:07 GMT",
+        "etag": "\"18048-1dc-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234536/images/ht_18.jpg"
+  },
+  "https://web.archive.org/web/20110207234547id_/http://bretzfield.com/images/ht_05.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1057",
+        "date": "Mon, 07 Feb 2011 23:46:17 GMT",
+        "etag": "\"1803b-421-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234547/images/ht_05.jpg"
+  },
+  "https://web.archive.org/web/20110207234557id_/http://bretzfield.com/images/ht_07.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1691",
+        "date": "Mon, 07 Feb 2011 23:46:27 GMT",
+        "etag": "\"1803d-69b-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234557/images/ht_07.jpg"
+  },
+  "https://web.archive.org/web/20110207234607id_/http://bretzfield.com/images/up_07.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1975",
+        "date": "Mon, 07 Feb 2011 23:46:38 GMT",
+        "etag": "\"18051-7b7-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234607/images/up_07.jpg"
+  },
+  "https://web.archive.org/web/20110207234611id_/http://bretzfield.com/images/ht_21.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1422",
+        "date": "Mon, 07 Feb 2011 23:46:42 GMT",
+        "etag": "\"1804b-58e-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234611/images/ht_21.jpg"
+  },
+  "https://web.archive.org/web/20110207234616id_/http://bretzfield.com/images/ht_03.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1237",
+        "date": "Mon, 07 Feb 2011 23:46:46 GMT",
+        "etag": "\"18039-4d5-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234616/images/ht_03.jpg"
+  },
+  "https://web.archive.org/web/20110207234625id_/http://bretzfield.com/images/ht_02.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1685",
+        "date": "Mon, 07 Feb 2011 23:46:56 GMT",
+        "etag": "\"18038-695-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234625/images/ht_02.jpg"
+  },
+  "https://web.archive.org/web/20110207234629id_/http://bretzfield.com/images/ht_15.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "830",
+        "date": "Mon, 07 Feb 2011 23:46:59 GMT",
+        "etag": "\"18045-33e-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234629/images/ht_15.jpg"
+  },
+  "https://web.archive.org/web/20110207234637id_/http://bretzfield.com/images/up_06.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1637",
+        "date": "Mon, 07 Feb 2011 23:47:08 GMT",
+        "etag": "\"18050-665-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234637/images/up_06.jpg"
+  },
+  "https://web.archive.org/web/20110207234647id_/http://bretzfield.com/images/ht_13.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "17225",
+        "date": "Mon, 07 Feb 2011 23:47:18 GMT",
+        "etag": "\"18043-4349-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234647/images/ht_13.jpg"
+  },
+  "https://web.archive.org/web/20110207234700id_/http://bretzfield.com/images/ht_04.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1491",
+        "date": "Mon, 07 Feb 2011 23:47:30 GMT",
+        "etag": "\"1803a-5d3-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234700/images/ht_04.jpg"
+  },
+  "https://web.archive.org/web/20110207234709id_/http://bretzfield.com/images/menu1.gif": {
+    "path": "bretzfield.com/20110207234709/images/menu1.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "294",
+        "date": "Mon, 07 Feb 2011 23:47:39 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207234718id_/http://bretzfield.com/images/ht_01.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "19287",
+        "date": "Mon, 07 Feb 2011 23:47:49 GMT",
+        "etag": "\"18037-4b57-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234718/images/ht_01.jpg"
+  },
+  "https://web.archive.org/web/20110207234728id_/http://bretzfield.com/images/ht_08.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1363",
+        "date": "Mon, 07 Feb 2011 23:47:59 GMT",
+        "etag": "\"1803e-553-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234728/images/ht_08.jpg"
+  },
+  "https://web.archive.org/web/20110207234732id_/http://bretzfield.com/images/ht_20.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "635",
+        "date": "Mon, 07 Feb 2011 23:48:02 GMT",
+        "etag": "\"1804a-27b-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234732/images/ht_20.jpg"
+  },
+  "https://web.archive.org/web/20110207234742id_/http://bretzfield.com/images/ht_11.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2390",
+        "date": "Mon, 07 Feb 2011 23:48:12 GMT",
+        "etag": "\"18041-956-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234742/images/ht_11.jpg"
+  },
+  "https://web.archive.org/web/20110207234751id_/http://bretzfield.com/images/ht_10.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5291",
+        "date": "Mon, 07 Feb 2011 23:48:22 GMT",
+        "etag": "\"18040-14ab-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234751/images/ht_10.jpg"
+  },
+  "https://web.archive.org/web/20110207234801id_/http://bretzfield.com/images/ht_19.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1267",
+        "date": "Mon, 07 Feb 2011 23:48:31 GMT",
+        "etag": "\"18049-4f3-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234801/images/ht_19.jpg"
+  },
+  "https://web.archive.org/web/20110207234804id_/http://bretzfield.com/images/up_08.jpg": {
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1601",
+        "date": "Mon, 07 Feb 2011 23:48:35 GMT",
+        "etag": "\"18052-641-a124d500\"",
+        "last-modified": "Wed, 08 Dec 2010 15:18:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "bretzfield.com/20110207234804/images/up_08.jpg"
+  },
+  "https://web.archive.org/web/20120304021954id_/http://bretzfield.com/robots.txt": {
+    "path": "bretzfield.com/20120304021954/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "288",
+        "date": "Sun, 04 Mar 2012 02:21:21 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120615081114id_/http://bretzfield.com/robots.txt": {
+    "path": "bretzfield.com/20120615081114/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "288",
+        "date": "Fri, 15 Jun 2012 08:12:32 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121216014803id_/http://bretzfield.com/robots.txt": {
+    "path": "bretzfield.com/20121216014803/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 16 Dec 2012 01:49:31 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130518110228id_/http://bretzfield.com/robots.txt": {
+    "path": "bretzfield.com/20130518110228/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 18 May 2013 11:02:27 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130518110232id_/http://bretzfield.com/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 18 May 2013 11:02:31 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "bretzfield.com/20130518110232/index.html"
+  }
+}

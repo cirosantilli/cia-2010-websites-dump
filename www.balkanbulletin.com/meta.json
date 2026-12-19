@@ -1,0 +1,38 @@
+{
+  "https://web.archive.org/web/20111012083333id_/http://www.balkanbulletin.com/robots.txt": {
+    "path": "www.balkanbulletin.com/20111012083333/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 12 Oct 2011 08:33:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120228022746id_/http://www.balkanbulletin.com/robots.txt": {
+    "path": "www.balkanbulletin.com/20120228022746/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 28 Feb 2012 02:27:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120627051309id_/http://www.balkanbulletin.com/robots.txt": {
+    "path": "www.balkanbulletin.com/20120627051309/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 27 Jun 2012 05:13:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

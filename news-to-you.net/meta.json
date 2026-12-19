@@ -1,0 +1,253 @@
+{
+  "https://web.archive.org/web/20050625125902id_/http://news-to-you.net/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20110106180331id_/http://news-to-you.net/robots.txt"
+  },
+  "https://web.archive.org/web/20110106180331id_/http://news-to-you.net/robots.txt": {
+    "path": "news-to-you.net/20110106180331/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Thu, 06 Jan 2011 18:03:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110106180344id_/http://news-to-you.net/": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "9268",
+        "date": "Thu, 06 Jan 2011 18:03:44 GMT",
+        "etag": "W/\"9268-1266866712000\"",
+        "last-modified": "Mon, 22 Feb 2010 19:25:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "news-to-you.net/20110106180344/index.html"
+  },
+  "https://web.archive.org/web/20110106180404id_/http://news-to-you.net/images/vacations2.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "13765",
+        "date": "Thu, 06 Jan 2011 18:04:04 GMT",
+        "etag": "W/\"13765-1266866712000\"",
+        "last-modified": "Mon, 22 Feb 2010 19:25:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "news-to-you.net/20110106180404/images/vacations2.jpg"
+  },
+  "https://web.archive.org/web/20110106180602id_/http://news-to-you.net/images/quicken.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "11419",
+        "date": "Thu, 06 Jan 2011 18:06:03 GMT",
+        "etag": "W/\"11419-1266866712000\"",
+        "last-modified": "Mon, 22 Feb 2010 19:25:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "news-to-you.net/20110106180602/images/quicken.jpg"
+  },
+  "https://web.archive.org/web/20110106180657id_/http://news-to-you.net/news.css": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6352",
+        "date": "Thu, 06 Jan 2011 18:06:57 GMT",
+        "etag": "W/\"6352-1266866712000\"",
+        "last-modified": "Mon, 22 Feb 2010 19:25:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "news-to-you.net/20110106180657/news.css"
+  },
+  "https://web.archive.org/web/20110106180715id_/http://news-to-you.net/Scripts/AC_RunActiveContent.js": {
+    "path": "news-to-you.net/20110106180715/Scripts/AC_RunActiveContent.js",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1045",
+        "date": "Thu, 06 Jan 2011 18:07:15 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110106180748id_/http://news-to-you.net/images/banner_16.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1835",
+        "date": "Thu, 06 Jan 2011 18:07:49 GMT",
+        "etag": "W/\"1835-1266866712000\"",
+        "last-modified": "Mon, 22 Feb 2010 19:25:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "news-to-you.net/20110106180748/images/banner_16.jpg"
+  },
+  "https://web.archive.org/web/20110106180813id_/http://news-to-you.net/images/banner_09.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "919",
+        "date": "Thu, 06 Jan 2011 18:08:14 GMT",
+        "etag": "W/\"919-1266866712000\"",
+        "last-modified": "Mon, 22 Feb 2010 19:25:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "news-to-you.net/20110106180813/images/banner_09.jpg"
+  },
+  "https://web.archive.org/web/20110106180851id_/http://news-to-you.net/images/banner_12.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1495",
+        "date": "Thu, 06 Jan 2011 18:08:51 GMT",
+        "etag": "W/\"1495-1266866712000\"",
+        "last-modified": "Mon, 22 Feb 2010 19:25:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "news-to-you.net/20110106180851/images/banner_12.jpg"
+  },
+  "https://web.archive.org/web/20110106180905id_/http://news-to-you.net/images/banner_10.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "451",
+        "date": "Thu, 06 Jan 2011 18:09:06 GMT",
+        "etag": "W/\"451-1266866712000\"",
+        "last-modified": "Mon, 22 Feb 2010 19:25:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "news-to-you.net/20110106180905/images/banner_10.jpg"
+  },
+  "https://web.archive.org/web/20110106180916id_/http://news-to-you.net/images/banner_18.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "462",
+        "date": "Thu, 06 Jan 2011 18:09:16 GMT",
+        "etag": "W/\"462-1266866712000\"",
+        "last-modified": "Mon, 22 Feb 2010 19:25:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "news-to-you.net/20110106180916/images/banner_18.jpg"
+  },
+  "https://web.archive.org/web/20110106180945id_/http://news-to-you.net/images/tile.gif": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "520",
+        "date": "Thu, 06 Jan 2011 18:09:45 GMT",
+        "etag": "W/\"520-1266866712000\"",
+        "last-modified": "Mon, 22 Feb 2010 19:25:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "news-to-you.net/20110106180945/images/tile.gif"
+  },
+  "https://web.archive.org/web/20110106181000id_/http://news-to-you.net/images/banner_17.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1066",
+        "date": "Thu, 06 Jan 2011 18:10:01 GMT",
+        "etag": "W/\"1066-1266866712000\"",
+        "last-modified": "Mon, 22 Feb 2010 19:25:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "news-to-you.net/20110106181000/images/banner_17.jpg"
+  },
+  "https://web.archive.org/web/20110106181006id_/http://news-to-you.net/images/banner_05.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1264",
+        "date": "Thu, 06 Jan 2011 18:10:06 GMT",
+        "etag": "W/\"1264-1266866712000\"",
+        "last-modified": "Mon, 22 Feb 2010 19:25:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "news-to-you.net/20110106181006/images/banner_05.jpg"
+  },
+  "https://web.archive.org/web/20110106181026id_/http://news-to-you.net/images/banner_20.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1921",
+        "date": "Thu, 06 Jan 2011 18:10:27 GMT",
+        "etag": "W/\"1921-1266866712000\"",
+        "last-modified": "Mon, 22 Feb 2010 19:25:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "news-to-you.net/20110106181026/images/banner_20.jpg"
+  },
+  "https://web.archive.org/web/20110106181042id_/http://news-to-you.net/images/banner_08.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1101",
+        "date": "Thu, 06 Jan 2011 18:10:42 GMT",
+        "etag": "W/\"1101-1266866712000\"",
+        "last-modified": "Mon, 22 Feb 2010 19:25:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "news-to-you.net/20110106181042/images/banner_08.jpg"
+  },
+  "https://web.archive.org/web/20110106181047id_/http://news-to-you.net/images/banner_14.jpg": {
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1797",
+        "date": "Thu, 06 Jan 2011 18:10:48 GMT",
+        "etag": "W/\"1797-1266866712000\"",
+        "last-modified": "Mon, 22 Feb 2010 19:25:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "news-to-you.net/20110106181047/images/banner_14.jpg"
+  },
+  "https://web.archive.org/web/20110112070556id_/http://news-to-you.net/robots.txt": {
+    "path": "news-to-you.net/20110112070556/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Wed, 12 Jan 2011 07:05:58 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110112070606id_/http://news-to-you.net/Scripts/AC_RunActiveContent.js": {
+    "path": "news-to-you.net/20110112070606/Scripts/AC_RunActiveContent.js",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1045",
+        "date": "Wed, 12 Jan 2011 07:06:07 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}

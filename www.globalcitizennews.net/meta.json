@@ -1,0 +1,50 @@
+{
+  "https://web.archive.org/web/20110925122942id_/http://www.globalcitizennews.net/robots.txt": {
+    "path": "www.globalcitizennews.net/20110925122942/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 25 Sep 2011 12:29:42 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111103161722id_/http://www.globalcitizennews.net/robots.txt": {
+    "path": "www.globalcitizennews.net/20111103161722/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 03 Nov 2011 16:17:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120128140836id_/http://www.globalcitizennews.net/robots.txt": {
+    "path": "www.globalcitizennews.net/20120128140836/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 28 Jan 2012 14:08:36 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121129024035id_/http://www.globalcitizennews.net/robots.txt": {
+    "path": "www.globalcitizennews.net/20121129024035/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 29 Nov 2012 02:40:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  }
+}
