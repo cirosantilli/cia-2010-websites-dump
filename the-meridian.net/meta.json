@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=the-meridian.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20130317235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20101230040247id_/http://the-meridian.net/robots.txt": {
     "path": "the-meridian.net/20101230040247/robots.txt",
     "http": {

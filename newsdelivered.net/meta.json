@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=newsdelivered.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20130518235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20101226034628id_/http://newsdelivered.net/robots.txt": {
     "path": "newsdelivered.net/20101226034628/robots.txt",
     "content_type": "text/html",

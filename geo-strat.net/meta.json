@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=geo-strat.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20101229084824id_/http://geo-strat.net/robots.txt": {
     "path": "geo-strat.net/20101229084824/robots.txt",
     "content_type": "text/html;charset=utf-8",

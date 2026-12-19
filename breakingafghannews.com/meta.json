@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=breakingafghannews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20110207221611id_/http://breakingafghannews.com/": {
     "path": "breakingafghannews.com/20110207221611/index.html",
     "http": {

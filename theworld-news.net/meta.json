@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=theworld-news.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20101226182912id_/http://theworld-news.net/robots.txt": {
     "path": "theworld-news.net/20101226182912/robots.txt",
     "http": {

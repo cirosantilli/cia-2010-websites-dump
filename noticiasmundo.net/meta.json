@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=noticiasmundo.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131116235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20090323231835id_/http://noticiasmundo.net/": {
     "http": {
       "headers": {

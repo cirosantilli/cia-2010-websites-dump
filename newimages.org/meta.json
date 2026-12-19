@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=newimages.org&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20031221104723&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20110831204527id_/http://newimages.org/robots.txt": {
     "path": "newimages.org/20110831204527/robots.txt",
     "http": {

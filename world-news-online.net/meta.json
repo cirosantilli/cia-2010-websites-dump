@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=world-news-online.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131207235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20101226225307id_/http://world-news-online.net/robots.txt": {
     "path": "world-news-online.net/20101226225307/robots.txt",
     "http": {
