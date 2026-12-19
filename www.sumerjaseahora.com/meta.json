@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20120420110042id_/http://www.sumerjaseahora.com/robots.txt": {
+    "path": "www.sumerjaseahora.com/20120420110042/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Fri, 20 Apr 2012 11:00:42 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120523144055id_/http://www.sumerjaseahora.com/robots.txt": {
+    "path": "www.sumerjaseahora.com/20120523144055/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Wed, 23 May 2012 14:40:55 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=thesportsdispatch.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20110208153615id_/http://thesportsdispatch.com/index_feed1.html": {
     "http": {
       "headers": {
@@ -128,6 +125,18 @@
     },
     "path": "thesportsdispatch.com/20110208153652/athletes.jar"
   },
+  "https://web.archive.org/web/20110208153655id_/http://thesportsdispatch.com/score.Sports.class": {
+    "path": "thesportsdispatch.com/20110208153655/score.Sports.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 15:36:55 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110208153701id_/http://thesportsdispatch.com/images/tab_feeds4.jpg": {
     "http": {
       "headers": {
@@ -169,5 +178,24 @@
       }
     },
     "path": "thesportsdispatch.com/20110208153708/images/nav_bar.jpg"
+  },
+  "https://web.archive.org/web/20110208153711id_/http://thesportsdispatch.com/images/footer.jpg": {
+    "path": "thesportsdispatch.com/20110208153711/images/footer.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 15:37:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110228072027id_/http://thesportsdispatch.com/score.Sports.class": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20110208153655id_/http://thesportsdispatch.com/score.Sports.class"
   }
 }

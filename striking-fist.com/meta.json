@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=striking-fist.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20110208063446id_/http://striking-fist.com/": {
     "http": {
       "headers": {
@@ -53,6 +50,32 @@
       }
     },
     "path": "striking-fist.com/20110208063545/k_style.css"
+  },
+  "https://web.archive.org/web/20110208063549id_/http://striking-fist.com/b.a.b.c.class": {
+    "path": "striking-fist.com/20110208063549/b.a.b.c.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "994",
+        "date": "Tue, 08 Feb 2011 06:35:49 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110208063558id_/http://striking-fist.com/favicon.ico": {
+    "path": "striking-fist.com/20110208063558/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Tue, 08 Feb 2011 06:35:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110208063602id_/http://striking-fist.com/striking-fist.jar": {
     "http": {

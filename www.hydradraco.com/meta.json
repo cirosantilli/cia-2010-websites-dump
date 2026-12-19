@@ -5,6 +5,34 @@
   "https://web.archive.org/web/20110201232726id_/http://www.hydradraco.com/espn.html": {
     "path": "www.hydradraco.com/20110201232726/espn.html"
   },
+  "https://web.archive.org/web/20110201232731id_/http://www.hydradraco.com/acc.sec.bigten.AccApplet.class": {
+    "path": "www.hydradraco.com/20110201232731/acc.sec.bigten.AccApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-language": "en-US",
+        "content-length": "1045",
+        "date": "Tue, 01 Feb 2011 23:27:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20110201232737id_/http://www.hydradraco.com/favicon.ico": {
+    "path": "www.hydradraco.com/20110201232737/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-language": "en-US",
+        "content-length": "988",
+        "date": "Tue, 01 Feb 2011 23:27:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
   "https://web.archive.org/web/20110201232742id_/http://www.hydradraco.com/style.css": {
     "path": "www.hydradraco.com/20110201232742/style.css"
   },
@@ -80,6 +108,20 @@
   "https://web.archive.org/web/20110201233401id_/http://www.hydradraco.com/images/homepage_09.jpg": {
     "path": "www.hydradraco.com/20110201233401/images/homepage_09.jpg"
   },
+  "https://web.archive.org/web/20110201233408id_/http://www.hydradraco.com/images/hydra_images_logo_01.jpg": {
+    "path": "www.hydradraco.com/20110201233408/images/hydra_images_logo_01.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-language": "en-US",
+        "content-length": "1048",
+        "date": "Tue, 01 Feb 2011 23:34:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
   "https://web.archive.org/web/20110201233419id_/http://www.hydradraco.com/images/homepage_24.jpg": {
     "path": "www.hydradraco.com/20110201233419/images/homepage_24.jpg"
   },
@@ -147,6 +189,34 @@
       }
     },
     "path": "www.hydradraco.com/20110205175537/espn.html"
+  },
+  "https://web.archive.org/web/20110205175540id_/http://www.hydradraco.com/acc.sec.bigten.AccApplet.class": {
+    "path": "www.hydradraco.com/20110205175540/acc.sec.bigten.AccApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-language": "en-US",
+        "content-length": "1045",
+        "date": "Sat, 05 Feb 2011 17:55:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20110205175545id_/http://www.hydradraco.com/favicon.ico": {
+    "path": "www.hydradraco.com/20110205175545/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-language": "en-US",
+        "content-length": "988",
+        "date": "Sat, 05 Feb 2011 17:55:45 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
   },
   "https://web.archive.org/web/20110205175549id_/http://www.hydradraco.com/style.css": {
     "http": {
@@ -473,6 +543,20 @@
     },
     "path": "www.hydradraco.com/20110205175917/images/homepage_09.jpg"
   },
+  "https://web.archive.org/web/20110205175922id_/http://www.hydradraco.com/images/hydra_images_logo_01.jpg": {
+    "path": "www.hydradraco.com/20110205175922/images/hydra_images_logo_01.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-language": "en-US",
+        "content-length": "1048",
+        "date": "Sat, 05 Feb 2011 17:59:23 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
   "https://web.archive.org/web/20110205175926id_/http://www.hydradraco.com/images/homepage_24.jpg": {
     "http": {
       "headers": {
@@ -654,5 +738,122 @@
       }
     },
     "path": "www.hydradraco.com/20110205180024/accfeed.html"
+  },
+  "https://web.archive.org/web/20120428013354id_/http://www.hydradraco.com/robots.txt": {
+    "path": "www.hydradraco.com/20120428013354/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Sat, 28 Apr 2012 01:33:53 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20120713101213id_/http://www.hydradraco.com/robots.txt": {
+    "path": "www.hydradraco.com/20120713101213/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Fri, 13 Jul 2012 10:12:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20121216093058id_/http://www.hydradraco.com/robots.txt": {
+    "path": "www.hydradraco.com/20121216093058/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Sun, 16 Dec 2012 09:30:57 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20130730202630id_/http://www.hydradraco.com/robots.txt": {
+    "path": "www.hydradraco.com/20130730202630/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Tue, 30 Jul 2013 20:26:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20130826054918id_/http://www.hydradraco.com/robots.txt": {
+    "path": "www.hydradraco.com/20130826054918/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Mon, 26 Aug 2013 05:49:18 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20130902082009id_/http://www.hydradraco.com/robots.txt": {
+    "path": "www.hydradraco.com/20130902082009/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Mon, 02 Sep 2013 08:20:08 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20130928032021id_/http://www.hydradraco.com/robots.txt": {
+    "path": "www.hydradraco.com/20130928032021/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Sat, 28 Sep 2013 03:20:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20131013172801id_/http://www.hydradraco.com/robots.txt": {
+    "path": "www.hydradraco.com/20131013172801/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Sun, 13 Oct 2013 17:28:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20131022131010id_/http://www.hydradraco.com/robots.txt": {
+    "path": "www.hydradraco.com/20131022131010/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Tue, 22 Oct 2013 13:10:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
   }
 }

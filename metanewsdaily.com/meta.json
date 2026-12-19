@@ -1,6 +1,16 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=metanewsdaily.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+  "https://web.archive.org/web/20100516234301id_/http://metanewsdaily.com/robots.txt": {
+    "path": "metanewsdaily.com/20100516234301/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "291",
+        "date": "Sun, 16 May 2010 14:54:12 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20100516234310id_/http://metanewsdaily.com/": {
     "path": "metanewsdaily.com/20100516234310/index.html"
@@ -161,6 +171,19 @@
     },
     "path": "metanewsdaily.com/20110129003705/meta_style.css"
   },
+  "https://web.archive.org/web/20110129003711id_/http://metanewsdaily.com/favicon.ico": {
+    "path": "metanewsdaily.com/20110129003711/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Sat, 29 Jan 2011 00:37:11 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110129003717id_/http://metanewsdaily.com/images/metanews_image_06.jpg": {
     "http": {
       "headers": {
@@ -189,6 +212,19 @@
     },
     "path": "metanewsdaily.com/20110129003721/images/ad_dove.jpg"
   },
+  "https://web.archive.org/web/20110129003725id_/http://metanewsdaily.com/images/metanews_horizontal_divider_01.jpg": {
+    "path": "metanewsdaily.com/20110129003725/images/metanews_horizontal_divider_01.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "322",
+        "date": "Sat, 29 Jan 2011 00:37:25 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110129003728id_/http://metanewsdaily.com/images/metanews_icon_01.png": {
     "path": "metanewsdaily.com/20110129003728/images/metanews_icon_01.png"
   },
@@ -198,8 +234,34 @@
   "https://web.archive.org/web/20110129003736id_/http://metanewsdaily.com/images/metanews_menu_button.jpg": {
     "path": "metanewsdaily.com/20110129003736/images/metanews_menu_button.jpg"
   },
+  "https://web.archive.org/web/20110129003741id_/http://metanewsdaily.com/images/metanews_main_bg.jpg": {
+    "path": "metanewsdaily.com/20110129003741/images/metanews_main_bg.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "308",
+        "date": "Sat, 29 Jan 2011 00:37:41 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110129003744id_/http://metanewsdaily.com/images/metanews_footer.jpg": {
     "path": "metanewsdaily.com/20110129003744/images/metanews_footer.jpg"
+  },
+  "https://web.archive.org/web/20110129003747id_/http://metanewsdaily.com/images/metanews_content_top.jpg": {
+    "path": "metanewsdaily.com/20110129003747/images/metanews_content_top.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "312",
+        "date": "Sat, 29 Jan 2011 00:37:48 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20110129003751id_/http://metanewsdaily.com/images/metanews_menu_button_hover_left.jpg": {
     "path": "metanewsdaily.com/20110129003751/images/metanews_menu_button_hover_left.jpg"

@@ -1,12 +1,25 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=cellar-notes.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20120804235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20080914122306id_/http://cellar-notes.com/travel.htm": {
     "path": "cellar-notes.com/20080914122306/travel.htm"
   },
   "https://web.archive.org/web/20110202110916id_/http://cellar-notes.com/": {
     "path": "cellar-notes.com/20110202110916/index.html"
+  },
+  "https://web.archive.org/web/20110202110919id_/http://cellar-notes.com/favicon.ico": {
+    "path": "cellar-notes.com/20110202110919/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "960",
+        "date": "Wed, 02 Feb 2011 11:08:40 GMT",
+        "etag": "\"38482b9-3c0-446220f74fc40\"",
+        "last-modified": "Thu, 14 Feb 2008 18:00:09 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    },
+    "content_type": "text/html"
   },
   "https://web.archive.org/web/20110202110928id_/http://cellar-notes.com/images/index_12.jpg": {
     "path": "cellar-notes.com/20110202110928/images/index_12.jpg"
@@ -34,6 +47,22 @@
   },
   "https://web.archive.org/web/20110202111100id_/http://cellar-notes.com/images/spacer.gif": {
     "path": "cellar-notes.com/20110202111100/images/spacer.gif"
+  },
+  "https://web.archive.org/web/20110202111109id_/http://cellar-notes.com/qgb.pgyv.su.fchw.class": {
+    "path": "cellar-notes.com/20110202111109/qgb.pgyv.su.fchw.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "960",
+        "date": "Wed, 02 Feb 2011 11:10:29 GMT",
+        "etag": "\"38482b9-3c0-446220f74fc40\"",
+        "last-modified": "Thu, 14 Feb 2008 18:00:09 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    },
+    "content_type": "text/html"
   },
   "https://web.archive.org/web/20110202111120id_/http://cellar-notes.com/winecaddy.jar": {
     "path": "cellar-notes.com/20110202111120/winecaddy.jar"
@@ -121,6 +150,22 @@
     },
     "path": "cellar-notes.com/20110225111833/index.html"
   },
+  "https://web.archive.org/web/20111018173822id_/http://cellar-notes.com/robots.txt": {
+    "path": "cellar-notes.com/20111018173822/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "960",
+        "date": "Tue, 18 Oct 2011 17:41:06 GMT",
+        "etag": "\"38482b9-3c0-446220f74fc40\"",
+        "last-modified": "Thu, 14 Feb 2008 18:00:09 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    },
+    "content_type": "text/html"
+  },
   "https://web.archive.org/web/20111029231135id_/http://cellar-notes.com/import-export.htm": {
     "path": "cellar-notes.com/20111029231135/import-export.htm"
   },
@@ -137,6 +182,117 @@
       }
     },
     "path": "cellar-notes.com/20111129164556/import-export.htm"
+  },
+  "https://web.archive.org/web/20111230092721id_/http://cellar-notes.com/import-export.htm": {
+    "path": "cellar-notes.com/20111230092721/import-export.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "960",
+        "date": "Fri, 30 Dec 2011 09:31:05 GMT",
+        "etag": "\"38482b9-3c0-446220f74fc40\"",
+        "last-modified": "Thu, 14 Feb 2008 18:00:09 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120130083643id_/http://cellar-notes.com/import-export.htm": {
+    "path": "cellar-notes.com/20120130083643/import-export.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "960",
+        "date": "Mon, 30 Jan 2012 08:40:53 GMT",
+        "etag": "\"38482b9-3c0-446220f74fc40\"",
+        "last-modified": "Thu, 14 Feb 2008 18:00:09 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120302021935id_/http://cellar-notes.com/import-export.htm": {
+    "path": "cellar-notes.com/20120302021935/import-export.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "960",
+        "date": "Fri, 02 Mar 2012 02:19:29 GMT",
+        "etag": "\"4c81d5b-3c0-446220f74fc40\"",
+        "last-modified": "Thu, 14 Feb 2008 18:00:09 GMT",
+        "server": "Apache/2.2.15 (CentOS)"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120307044825id_/http://cellar-notes.com/robots.txt": {
+    "path": "cellar-notes.com/20120307044825/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "960",
+        "date": "Wed, 07 Mar 2012 04:48:18 GMT",
+        "etag": "\"4c81d5b-3c0-446220f74fc40\"",
+        "last-modified": "Thu, 14 Feb 2008 18:00:09 GMT",
+        "server": "Apache/2.2.15 (CentOS)"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120402140716id_/http://cellar-notes.com/import-export.htm": {
+    "path": "cellar-notes.com/20120402140716/import-export.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "960",
+        "date": "Mon, 02 Apr 2012 14:01:09 GMT",
+        "etag": "\"4c81d5b-3c0-446220f74fc40\"",
+        "last-modified": "Thu, 14 Feb 2008 18:00:09 GMT",
+        "server": "Apache/2.2.15 (CentOS)"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120511051650id_/http://cellar-notes.com/import-export.htm": {
+    "path": "cellar-notes.com/20120511051650/import-export.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "960",
+        "date": "Fri, 11 May 2012 05:16:51 GMT",
+        "etag": "\"4c81d5b-3c0-446220f74fc40\"",
+        "last-modified": "Thu, 14 Feb 2008 18:00:09 GMT",
+        "server": "Apache/2.2.15 (CentOS)"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120624095454id_/http://cellar-notes.com/import-export.htm": {
+    "path": "cellar-notes.com/20120624095454/import-export.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "960",
+        "date": "Sun, 24 Jun 2012 09:54:55 GMT",
+        "etag": "\"4c81d5b-3c0-446220f74fc40\"",
+        "last-modified": "Thu, 14 Feb 2008 18:00:09 GMT",
+        "server": "Apache/2.2.15 (CentOS)"
+      }
+    },
+    "content_type": "text/html"
   },
   "https://web.archive.org/web/20120726150915id_/http://cellar-notes.com/robots.txt": {
     "http": {

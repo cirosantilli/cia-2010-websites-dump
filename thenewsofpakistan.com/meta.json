@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=thenewsofpakistan.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131205235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20110202221328id_/http://thenewsofpakistan.com/": {
     "path": "thenewsofpakistan.com/20110202221328/index.html"
   },
@@ -16,6 +13,19 @@
   },
   "https://web.archive.org/web/20110202221405id_/http://thenewsofpakistan.com/images/pakistancable.gif": {
     "path": "thenewsofpakistan.com/20110202221405/images/pakistancable.gif"
+  },
+  "https://web.archive.org/web/20110202221409id_/http://thenewsofpakistan.com/energy.News.class": {
+    "path": "thenewsofpakistan.com/20110202221409/energy.News.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "334",
+        "date": "Wed, 02 Feb 2011 22:14:05 GMT",
+        "server": "Apache/2.2.11 (Unix) mod_ssl/2.2.11 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 PHP/5.2.8"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20110202221412id_/http://thenewsofpakistan.com/images/index_02.jpg": {
     "path": "thenewsofpakistan.com/20110202221412/images/index_02.jpg"
@@ -53,6 +63,19 @@
   "https://web.archive.org/web/20110202221458id_/http://thenewsofpakistan.com/images/index_06.jpg": {
     "path": "thenewsofpakistan.com/20110202221458/images/index_06.jpg"
   },
+  "https://web.archive.org/web/20110202221503id_/http://thenewsofpakistan.com/favicon.ico": {
+    "path": "thenewsofpakistan.com/20110202221503/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "328",
+        "date": "Wed, 02 Feb 2011 22:14:58 GMT",
+        "server": "Apache/2.2.11 (Unix) mod_ssl/2.2.11 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 PHP/5.2.8"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110202221507id_/http://thenewsofpakistan.com/images/karachi.gif": {
     "path": "thenewsofpakistan.com/20110202221507/images/karachi.gif"
   },
@@ -77,8 +100,89 @@
   "https://web.archive.org/web/20110202221533id_/http://thenewsofpakistan.com/images/index_08.jpg": {
     "path": "thenewsofpakistan.com/20110202221533/images/index_08.jpg"
   },
+  "https://web.archive.org/web/20110223165045id_/http://thenewsofpakistan.com/energy.News.class": {
+    "path": "thenewsofpakistan.com/20110223165045/energy.News.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "334",
+        "date": "Wed, 23 Feb 2011 16:50:41 GMT",
+        "server": "Apache/2.2.11 (Unix) mod_ssl/2.2.11 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 PHP/5.2.8"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20111114014716id_/http://thenewsofpakistan.com/robots.txt": {
+    "path": "thenewsofpakistan.com/20111114014716/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Mon, 14 Nov 2011 01:47:07 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120525222732id_/http://thenewsofpakistan.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Fri, 25 May 2012 22:27:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "thenewsofpakistan.com/20120525222732/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130105083338id_/http://thenewsofpakistan.com/robots.txt": {
+    "path": "thenewsofpakistan.com/20130105083338/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Sat, 05 Jan 2013 08:33:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130624235439id_/http://thenewsofpakistan.com/robots.txt": {
+    "path": "thenewsofpakistan.com/20130624235439/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Mon, 24 Jun 2013 23:54:40 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20130624235443id_/http://thenewsofpakistan.com/": {
     "path": "thenewsofpakistan.com/20130624235443/index.html"
+  },
+  "https://web.archive.org/web/20130818010047id_/http://thenewsofpakistan.com/robots.txt": {
+    "path": "thenewsofpakistan.com/20130818010047/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Sun, 18 Aug 2013 01:00:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130925101141id_/http://thenewsofpakistan.com/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20131022041258id_/http://thenewsofpakistan.com/robots.txt"
   },
   "https://web.archive.org/web/20131022041258id_/http://thenewsofpakistan.com/robots.txt": {
     "http": {

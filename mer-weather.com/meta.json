@@ -1,6 +1,16 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=mer-weather.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+  "https://web.archive.org/web/20100516222044id_/http://mer-weather.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Sun, 16 May 2010 22:20:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "mer-weather.com/20100516222044/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20100516222051id_/http://mer-weather.com/": {
     "http": {
@@ -132,6 +142,19 @@
     },
     "path": "mer-weather.com/20100516222214/change.jar"
   },
+  "https://web.archive.org/web/20100516222226id_/http://mer-weather.com/storm.applet.Climate.class": {
+    "path": "mer-weather.com/20100516222226/storm.applet.Climate.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "343",
+        "date": "Sun, 16 May 2010 22:22:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110128231347id_/http://mer-weather.com/": {
     "http": {
       "headers": {
@@ -171,6 +194,19 @@
     },
     "path": "mer-weather.com/20110128231407/me.htm"
   },
+  "https://web.archive.org/web/20110128231412id_/http://mer-weather.com/storm.applet.Climate.class": {
+    "path": "mer-weather.com/20110128231412/storm.applet.Climate.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "343",
+        "date": "Fri, 28 Jan 2011 23:14:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110128231416id_/http://mer-weather.com/weatherstyles.css": {
     "http": {
       "headers": {
@@ -196,6 +232,19 @@
       }
     },
     "path": "mer-weather.com/20110128231420/change.jar"
+  },
+  "https://web.archive.org/web/20110128231426id_/http://mer-weather.com/favicon.ico": {
+    "path": "mer-weather.com/20110128231426/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "328",
+        "date": "Fri, 28 Jan 2011 23:14:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20110128231429id_/http://mer-weather.com/images/index_03.jpg": {
     "http": {

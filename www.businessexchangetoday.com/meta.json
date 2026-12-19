@@ -1,4 +1,30 @@
 {
+  "https://web.archive.org/web/20120629103306id_/http://www.businessexchangetoday.com/robots.txt": {
+    "path": "www.businessexchangetoday.com/20120629103306/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "303",
+        "date": "Fri, 29 Jun 2012 10:33:05 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130904185537id_/https://www.businessexchangetoday.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 04 Sep 2013 18:55:37 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.businessexchangetoday.com/20130904185537/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20130904185542id_/https://www.businessexchangetoday.com/cgi-bin/business.cgi": {
     "http": {
       "headers": {
@@ -11,5 +37,18 @@
       }
     },
     "path": "www.businessexchangetoday.com/20130904185542/cgi-bin/business.cgi"
+  },
+  "https://web.archive.org/web/20131013091256id_/http://www.businessexchangetoday.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 13 Oct 2013 09:12:54 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.businessexchangetoday.com/20131013091256/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1"
   }
 }

@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=highrollerssource.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20110624235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20091001205729id_/http://highrollerssource.com/": {
     "http": {
       "headers": {
@@ -547,6 +544,19 @@
       }
     },
     "path": "highrollerssource.com/20110208113026/images/poker_34.gif"
+  },
+  "https://web.archive.org/web/20110208113029id_/http://highrollerssource.com/favicon.ico": {
+    "path": "highrollerssource.com/20110208113029/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Tue, 08 Feb 2011 11:30:29 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20110208113032id_/http://highrollerssource.com/images/poker_15.gif": {
     "http": {
@@ -1196,6 +1206,19 @@
     },
     "path": "highrollerssource.com/20110208113423/images/poker_01.gif"
   },
+  "https://web.archive.org/web/20110208113442id_/http://highrollerssource.com/tabright1.gif": {
+    "path": "highrollerssource.com/20110208113442/tabright1.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "297",
+        "date": "Tue, 08 Feb 2011 11:34:42 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110208113446id_/http://highrollerssource.com/images/poker_35_forums.gif": {
     "http": {
       "headers": {
@@ -1251,6 +1274,19 @@
       }
     },
     "path": "highrollerssource.com/20110208113456/images/poker_43_consulting.gif"
+  },
+  "https://web.archive.org/web/20110208113459id_/http://highrollerssource.com/tableft1.gif": {
+    "path": "highrollerssource.com/20110208113459/tableft1.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Tue, 08 Feb 2011 11:34:59 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20110208113502id_/http://highrollerssource.com/images/poker_35_guides.gif": {
     "http": {

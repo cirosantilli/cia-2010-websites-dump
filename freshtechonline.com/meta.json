@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=freshtechonline.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20110207161832id_/http://freshtechonline.com/": {
     "path": "freshtechonline.com/20110207161832/index.html"
   },
@@ -38,6 +35,19 @@
   "https://web.archive.org/web/20110207162317id_/http://freshtechonline.com/images/ads_01.gif": {
     "path": "freshtechonline.com/20110207162317/images/ads_01.gif"
   },
+  "https://web.archive.org/web/20110207162342id_/http://freshtechonline.com/favicon.ico": {
+    "path": "freshtechonline.com/20110207162342/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "294",
+        "date": "Mon, 07 Feb 2011 16:24:03 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110207162353id_/http://freshtechonline.com/images/ads_07.gif": {
     "path": "freshtechonline.com/20110207162353/images/ads_07.gif"
   },
@@ -49,6 +59,78 @@
   },
   "https://web.archive.org/web/20110207162548id_/http://freshtechonline.com/images/footer.jpg": {
     "path": "freshtechonline.com/20110207162548/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20120423230508id_/http://freshtechonline.com/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20121210113713id_/http://www.freshtechonline.com/robots.txt"
+  },
+  "https://web.archive.org/web/20121210113715id_/http://freshtechonline.com/robots.txt": {
+    "path": "freshtechonline.com/20121210113715/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 10 Dec 2012 11:37:14 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121212081747id_/http://freshtechonline.com/robots.txt": {
+    "path": "freshtechonline.com/20121212081747/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 12 Dec 2012 08:17:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121226174623id_/http://freshtechonline.com/robots.txt": {
+    "path": "freshtechonline.com/20121226174623/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 26 Dec 2012 17:46:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130103165504id_/http://freshtechonline.com/robots.txt": {
+    "path": "freshtechonline.com/20130103165504/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 03 Jan 2013 16:55:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130221160202id_/http://freshtechonline.com/robots.txt": {
+    "path": "freshtechonline.com/20130221160202/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 21 Feb 2013 16:02:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20130713183506id_/http://freshtechonline.com/robots.txt": {
     "path": "freshtechonline.com/20130713183506/robots.txt"

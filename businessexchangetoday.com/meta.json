@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=businessexchangetoday.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20041231004532id_/http://businessexchangetoday.com/robots.txt": {
     "status": "missing-other-timestamp",
     "redirect": "https://web.archive.org/web/20120304230551id_/http://businessexchangetoday.com/robots.txt"
@@ -22,14 +19,79 @@
   "https://web.archive.org/web/20110128095151id_/http://businessexchangetoday.com/feeds.html": {
     "path": "businessexchangetoday.com/20110128095151/feeds.html"
   },
+  "https://web.archive.org/web/20110128095154id_/http://businessexchangetoday.com/favicon.ico": {
+    "path": "businessexchangetoday.com/20110128095154/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "300",
+        "date": "Fri, 28 Jan 2011 09:51:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110128095157id_/http://businessexchangetoday.com/style.css": {
     "path": "businessexchangetoday.com/20110128095157/style.css"
   },
   "https://web.archive.org/web/20110128095200id_/http://businessexchangetoday.com/images/title.jpg": {
     "path": "businessexchangetoday.com/20110128095200/images/title.jpg"
   },
+  "https://web.archive.org/web/20120304230551id_/http://businessexchangetoday.com/robots.txt": {
+    "path": "businessexchangetoday.com/20120304230551/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "299",
+        "date": "Sun, 04 Mar 2012 23:05:51 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120629103307id_/http://businessexchangetoday.com/robots.txt": {
+    "path": "businessexchangetoday.com/20120629103307/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "299",
+        "date": "Fri, 29 Jun 2012 10:33:05 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130530093302id_/http://businessexchangetoday.com/robots.txt": {
+    "path": "businessexchangetoday.com/20130530093302/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 30 May 2013 09:33:01 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20130530093306id_/http://businessexchangetoday.com/": {
     "path": "businessexchangetoday.com/20130530093306/index.html"
+  },
+  "https://web.archive.org/web/20130904033545id_/http://businessexchangetoday.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 04 Sep 2013 03:35:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "businessexchangetoday.com/20130904033545/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20130904033549id_/http://businessexchangetoday.com/business.php": {
     "path": "businessexchangetoday.com/20130904033549/business.php"
@@ -37,11 +99,37 @@
   "https://web.archive.org/web/20130904034014id_/http://businessexchangetoday.com/textiles.php": {
     "path": "businessexchangetoday.com/20130904034014/textiles.php"
   },
+  "https://web.archive.org/web/20130904034401id_/http://businessexchangetoday.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 04 Sep 2013 03:44:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "businessexchangetoday.com/20130904034401/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20130904034404id_/http://businessexchangetoday.com/finance.php": {
     "path": "businessexchangetoday.com/20130904034404/finance.php"
   },
   "https://web.archive.org/web/20130904034937id_/http://businessexchangetoday.com/africanews.php": {
     "path": "businessexchangetoday.com/20130904034937/africanews.php"
+  },
+  "https://web.archive.org/web/20130904171914id_/http://businessexchangetoday.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 04 Sep 2013 17:19:13 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "businessexchangetoday.com/20130904171914/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20130904171917id_/http://businessexchangetoday.com/asianews.php": {
     "path": "businessexchangetoday.com/20130904171917/asianews.php"
@@ -75,5 +163,31 @@
   },
   "https://web.archive.org/web/20130905002621id_/http://businessexchangetoday.com/style.css": {
     "path": "businessexchangetoday.com/20130905002621/style.css"
+  },
+  "https://web.archive.org/web/20130905024543id_/http://businessexchangetoday.com/favicon.ico": {
+    "path": "businessexchangetoday.com/20130905024543/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "209",
+        "date": "Thu, 05 Sep 2013 02:45:43 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131013091256id_/http://businessexchangetoday.com/robots.txt": {
+    "path": "businessexchangetoday.com/20131013091256/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 13 Oct 2013 09:12:54 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   }
 }

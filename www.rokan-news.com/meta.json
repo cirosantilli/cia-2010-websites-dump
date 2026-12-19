@@ -1,4 +1,53 @@
 {
+  "https://web.archive.org/web/20130212000705id_/http://www.rokan-news.com/robots.txt": {
+    "path": "www.rokan-news.com/20130212000705/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Tue, 12 Feb 2013 00:07:05 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130423021518id_/http://www.rokan-news.com/robots.txt": {
+    "path": "www.rokan-news.com/20130423021518/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Tue, 23 Apr 2013 02:15:17 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130508101728id_/http://www.rokan-news.com/robots.txt": {
+    "path": "www.rokan-news.com/20130508101728/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Wed, 08 May 2013 10:17:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130530221953id_/http://www.rokan-news.com/robots.txt": {
+    "path": "www.rokan-news.com/20130530221953/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Thu, 30 May 2013 22:19:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20130815094134id_/http://www.rokan-news.com/robots.txt": {
     "http": {
       "headers": {

@@ -1,0 +1,101 @@
+{
+  "https://web.archive.org/web/20110925180123id_/http://www.info-ology.net/robots.txt": {
+    "path": "www.info-ology.net/20110925180123/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 25 Sep 2011 18:01:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120129140846id_/http://www.info-ology.net/robots.txt": {
+    "path": "www.info-ology.net/20120129140846/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 29 Jan 2012 14:08:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120602184750id_/http://www.info-ology.net/robots.txt": {
+    "path": "www.info-ology.net/20120602184750/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 02 Jun 2012 18:47:49 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120604200417id_/http://www.info-ology.net/robots.txt": {
+    "path": "www.info-ology.net/20120604200417/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 04 Jun 2012 20:04:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120913035640id_/http://www.info-ology.net/robots.txt": {
+    "path": "www.info-ology.net/20120913035640/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 13 Sep 2012 03:56:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130601081910id_/http://www.info-ology.net/robots.txt": {
+    "path": "www.info-ology.net/20130601081910/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 01 Jun 2013 07:49:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130623083033id_/http://www.info-ology.net/robots.txt": {
+    "path": "www.info-ology.net/20130623083033/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 23 Jun 2013 07:56:06 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131011080327id_/http://www.info-ology.net/robots.txt": {
+    "path": "www.info-ology.net/20131011080327/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 11 Oct 2013 07:02:49 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

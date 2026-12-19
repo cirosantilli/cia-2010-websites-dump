@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=batandbowls.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20110202161639id_/http://batandbowls.com/": {
     "http": {
       "headers": {
@@ -40,6 +37,32 @@
       }
     },
     "path": "batandbowls.com/20110202161658/style.css"
+  },
+  "https://web.archive.org/web/20110202161708id_/http://batandbowls.com/cricket.bats.CricketOrg.class": {
+    "path": "batandbowls.com/20110202161708/cricket.bats.CricketOrg.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "346",
+        "date": "Wed, 02 Feb 2011 16:17:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110202161713id_/http://batandbowls.com/favicon.ico": {
+    "path": "batandbowls.com/20110202161713/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "328",
+        "date": "Wed, 02 Feb 2011 16:17:05 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20110202161723id_/http://batandbowls.com/PaddleTime.jar": {
     "http": {
@@ -106,6 +129,13 @@
     },
     "path": "batandbowls.com/20110224205414/PaddleTime.jar"
   },
+  "https://web.archive.org/web/20110224205418id_/http://batandbowls.com/cricket.bats.CricketOrg.class": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20110226110731id_/http://batandbowls.com/cricket.bats.CricketOrg.class"
+  },
   "https://web.archive.org/web/20110226110724id_/http://batandbowls.com/": {
     "http": {
       "headers": {
@@ -131,5 +161,143 @@
       }
     },
     "path": "batandbowls.com/20110226110727/PaddleTime.jar"
+  },
+  "https://web.archive.org/web/20110226110731id_/http://batandbowls.com/cricket.bats.CricketOrg.class": {
+    "path": "batandbowls.com/20110226110731/cricket.bats.CricketOrg.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "346",
+        "date": "Sat, 26 Feb 2011 11:07:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20111012232533id_/http://batandbowls.com/robots.txt": {
+    "path": "batandbowls.com/20111012232533/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Wed, 12 Oct 2011 23:25:41 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111102181421id_/http://batandbowls.com/pursue-bogen-manfrotto-3160-head-clamp": {
+    "path": "batandbowls.com/20111102181421/pursue-bogen-manfrotto-3160-head-clamp/index.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "close",
+        "content-length": "389",
+        "date": "Wed, 02 Nov 2011 18:14:28 GMT",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111125190808id_/http://batandbowls.com/robots.txt": {
+    "path": "batandbowls.com/20111125190808/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Fri, 25 Nov 2011 19:08:14 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111204062922id_/http://batandbowls.com/pursue-bogen-manfrotto-3160-head-clamp": {
+    "path": "batandbowls.com/20111204062922/pursue-bogen-manfrotto-3160-head-clamp/index.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "close",
+        "content-length": "389",
+        "date": "Sun, 04 Dec 2011 06:29:22 GMT",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120104053433id_/http://batandbowls.com/pursue-bogen-manfrotto-3160-head-clamp": {
+    "path": "batandbowls.com/20120104053433/pursue-bogen-manfrotto-3160-head-clamp/index.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "close",
+        "content-length": "389",
+        "date": "Wed, 04 Jan 2012 05:34:44 GMT",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120821001842id_/http://batandbowls.com/robots.txt": {
+    "path": "batandbowls.com/20120821001842/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Tue, 21 Aug 2012 00:18:34 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120828133507id_/http://batandbowls.com/robots.txt": {
+    "path": "batandbowls.com/20120828133507/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Tue, 28 Aug 2012 13:35:03 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120829081852id_/http://batandbowls.com/robots.txt": {
+    "path": "batandbowls.com/20120829081852/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Wed, 29 Aug 2012 08:18:50 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
   }
 }

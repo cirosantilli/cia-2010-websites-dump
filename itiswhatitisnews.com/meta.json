@@ -1,6 +1,351 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=itiswhatitisnews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+  "https://web.archive.org/web/20090527141623id_/http://itiswhatitisnews.com/dfiso/dzrbe/clarence.htm": {
+    "path": "itiswhatitisnews.com/20090527141623/dfiso/dzrbe/clarence.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "25124",
+        "date": "Wed, 27 May 2009 14:16:22 GMT",
+        "etag": "\"39903d-6224-46aa4f2786580\"",
+        "last-modified": "Sun, 24 May 2009 09:16:22 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090527141636id_/http://itiswhatitisnews.com/dfiso/dzrbe/greater.htm": {
+    "path": "itiswhatitisnews.com/20090527141636/dfiso/dzrbe/greater.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "30290",
+        "date": "Wed, 27 May 2009 14:16:36 GMT",
+        "etag": "\"399034-7652-46aa4c00b7600\"",
+        "last-modified": "Sun, 24 May 2009 09:02:16 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090527141641id_/http://itiswhatitisnews.com/dfiso/dzrbe/lumbar.htm": {
+    "path": "itiswhatitisnews.com/20090527141641/dfiso/dzrbe/lumbar.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "27215",
+        "date": "Wed, 27 May 2009 14:16:41 GMT",
+        "etag": "\"399029-6a4f-46aa4873dd5c0\"",
+        "last-modified": "Sun, 24 May 2009 08:46:23 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090527141646id_/http://itiswhatitisnews.com/dfiso/dzrbe/manor.htm": {
+    "path": "itiswhatitisnews.com/20090527141646/dfiso/dzrbe/manor.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "25632",
+        "date": "Wed, 27 May 2009 14:16:46 GMT",
+        "etag": "\"399027-6420-46aa4872e9380\"",
+        "last-modified": "Sun, 24 May 2009 08:46:22 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090527141652id_/http://itiswhatitisnews.com/dfiso/dzrbe/mentoring.htm": {
+    "path": "itiswhatitisnews.com/20090527141652/dfiso/dzrbe/mentoring.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "29034",
+        "date": "Wed, 27 May 2009 14:16:51 GMT",
+        "etag": "\"399028-716a-46aa4873dd5c0\"",
+        "last-modified": "Sun, 24 May 2009 08:46:23 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090527141657id_/http://itiswhatitisnews.com/dfiso/dzrbe/shake.htm": {
+    "path": "itiswhatitisnews.com/20090527141657/dfiso/dzrbe/shake.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "24529",
+        "date": "Wed, 27 May 2009 14:16:57 GMT",
+        "etag": "\"3d819a-5fd1-46aa743b71fc0\"",
+        "last-modified": "Sun, 24 May 2009 12:02:15 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090527141703id_/http://itiswhatitisnews.com/dfiso/dzrbe/symptom.htm": {
+    "path": "itiswhatitisnews.com/20090527141703/dfiso/dzrbe/symptom.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "26432",
+        "date": "Wed, 27 May 2009 14:17:02 GMT",
+        "etag": "\"399038-6740-46aa4c0393cc0\"",
+        "last-modified": "Sun, 24 May 2009 09:02:19 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090527141708id_/http://itiswhatitisnews.com/dfiso/dzrbe/troubled.htm": {
+    "path": "itiswhatitisnews.com/20090527141708/dfiso/dzrbe/troubled.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "30336",
+        "date": "Wed, 27 May 2009 14:17:07 GMT",
+        "etag": "\"1c9c190-7680-46aa454a31f80\"",
+        "last-modified": "Sun, 24 May 2009 08:32:14 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090527141722id_/http://itiswhatitisnews.com/dfiso/dzrbe/x86.htm": {
+    "path": "itiswhatitisnews.com/20090527141722/dfiso/dzrbe/x86.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11277",
+        "date": "Wed, 27 May 2009 14:17:21 GMT",
+        "etag": "\"3d816a-2c0d-46aa634651dc0\"",
+        "last-modified": "Sun, 24 May 2009 10:46:23 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090527141747id_/http://itiswhatitisnews.com/dfiso/dzrbe/yi.htm": {
+    "path": "itiswhatitisnews.com/20090527141747/dfiso/dzrbe/yi.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "17315",
+        "date": "Wed, 27 May 2009 14:17:46 GMT",
+        "etag": "\"399051-43a3-46aa55dd179c0\"",
+        "last-modified": "Sun, 24 May 2009 09:46:23 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090527145151id_/http://itiswhatitisnews.com/dfiso/dzrbe/notary.htm": {
+    "path": "itiswhatitisnews.com/20090527145151/dfiso/dzrbe/notary.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "25849",
+        "date": "Wed, 27 May 2009 14:51:50 GMT",
+        "etag": "\"3d81a4-64f9-46aa7bd3fcb80\"",
+        "last-modified": "Sun, 24 May 2009 12:36:14 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090527145201id_/http://itiswhatitisnews.com/dfiso/dzrbe/sant.htm": {
+    "path": "itiswhatitisnews.com/20090527145201/dfiso/dzrbe/sant.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "20644",
+        "date": "Wed, 27 May 2009 14:52:00 GMT",
+        "etag": "\"3d817c-50a4-46aa69f906b40\"",
+        "last-modified": "Sun, 24 May 2009 11:16:21 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090527145217id_/http://itiswhatitisnews.com/dfiso/dzrbe/cupcakes.htm": {
+    "path": "itiswhatitisnews.com/20090527145217/dfiso/dzrbe/cupcakes.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "24716",
+        "date": "Wed, 27 May 2009 14:52:16 GMT",
+        "etag": "\"399057-608c-46aa5968fd7c0\"",
+        "last-modified": "Sun, 24 May 2009 10:02:15 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090527145308id_/http://itiswhatitisnews.com/dfiso/dzrbe/msm.htm": {
+    "path": "itiswhatitisnews.com/20090527145308/dfiso/dzrbe/msm.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "21789",
+        "date": "Wed, 27 May 2009 14:53:07 GMT",
+        "etag": "\"39902c-551d-46aa4875c5a40\"",
+        "last-modified": "Sun, 24 May 2009 08:46:25 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090527150958id_/http://itiswhatitisnews.com/dfiso/dzrbe/guadalajara.htm": {
+    "path": "itiswhatitisnews.com/20090527150958/dfiso/dzrbe/guadalajara.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "28183",
+        "date": "Wed, 27 May 2009 15:09:58 GMT",
+        "etag": "\"3d81a9-6e17-46aa7bd6d9240\"",
+        "last-modified": "Sun, 24 May 2009 12:36:17 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090527151003id_/http://itiswhatitisnews.com/dfiso/dzrbe/manipulation.htm": {
+    "path": "itiswhatitisnews.com/20090527151003/dfiso/dzrbe/manipulation.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "30220",
+        "date": "Wed, 27 May 2009 15:10:03 GMT",
+        "etag": "\"368023-760c-46aa784af3440\"",
+        "last-modified": "Sun, 24 May 2009 12:20:25 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090527151103id_/http://itiswhatitisnews.com/dfiso/dzrbe/salute.htm": {
+    "path": "itiswhatitisnews.com/20090527151103/dfiso/dzrbe/salute.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "23692",
+        "date": "Wed, 27 May 2009 15:11:03 GMT",
+        "etag": "\"399048-5c8c-46aa52b554800\"",
+        "last-modified": "Sun, 24 May 2009 09:32:16 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20091220224342id_/http://itiswhatitisnews.com/iexme/champs.php": {
+    "path": "itiswhatitisnews.com/20091220224342/iexme/champs.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 20 Dec 2009 22:43:42 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.5"
+      }
+    }
+  },
+  "https://web.archive.org/web/20091220224347id_/http://itiswhatitisnews.com/iexme/county.php": {
+    "path": "itiswhatitisnews.com/20091220224347/iexme/county.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 20 Dec 2009 22:43:47 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.5"
+      }
+    }
+  },
+  "https://web.archive.org/web/20091220224402id_/http://itiswhatitisnews.com/iexme/lemons.php": {
+    "path": "itiswhatitisnews.com/20091220224402/iexme/lemons.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 20 Dec 2009 22:44:02 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.5"
+      }
+    }
+  },
+  "https://web.archive.org/web/20091220224418id_/http://itiswhatitisnews.com/iexme/testimony.php": {
+    "path": "itiswhatitisnews.com/20091220224418/iexme/testimony.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 20 Dec 2009 22:44:18 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.5"
+      }
+    }
+  },
+  "https://web.archive.org/web/20091220224445id_/http://itiswhatitisnews.com/iexme/wc.php": {
+    "path": "itiswhatitisnews.com/20091220224445/iexme/wc.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 20 Dec 2009 22:44:45 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.5"
+      }
+    }
+  },
+  "https://web.archive.org/web/20091220224505id_/http://itiswhatitisnews.com/iexme/wreck.php": {
+    "path": "itiswhatitisnews.com/20091220224505/iexme/wreck.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 20 Dec 2009 22:45:05 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.5"
+      }
+    }
+  },
+  "https://web.archive.org/web/20091220224931id_/http://itiswhatitisnews.com/iexme/batteries.php": {
+    "path": "itiswhatitisnews.com/20091220224931/iexme/batteries.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 20 Dec 2009 22:49:31 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.5"
+      }
+    }
+  },
+  "https://web.archive.org/web/20091220224936id_/http://itiswhatitisnews.com/iexme/carhartt.php": {
+    "path": "itiswhatitisnews.com/20091220224936/iexme/carhartt.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 20 Dec 2009 22:49:36 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.5"
+      }
+    }
+  },
+  "https://web.archive.org/web/20091220224955id_/http://itiswhatitisnews.com/iexme/crimp.php": {
+    "path": "itiswhatitisnews.com/20091220224955/iexme/crimp.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 20 Dec 2009 22:49:55 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.5"
+      }
+    }
+  },
+  "https://web.archive.org/web/20091220225000id_/http://itiswhatitisnews.com/iexme/wesley.php": {
+    "path": "itiswhatitisnews.com/20091220225000/iexme/wesley.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 20 Dec 2009 22:50:00 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.5"
+      }
+    }
   },
   "https://web.archive.org/web/20110202130938id_/http://itiswhatitisnews.com/": {
     "path": "itiswhatitisnews.com/20110202130938/index.html",
@@ -82,6 +427,118 @@
   "https://web.archive.org/web/20110202130938id_/http://itiswhatitisnews.com/technology.html": {
     "status": "missing"
   },
+  "https://web.archive.org/web/20110202130941id_/http://itiswhatitisnews.com/images/what_img_14.jpg": {
+    "path": "itiswhatitisnews.com/20110202130941/images/what_img_14.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1104",
+        "date": "Wed, 02 Feb 2011 13:09:41 GMT",
+        "etag": "\"1c9c080-450-44fcef4d06d00\"",
+        "last-modified": "Mon, 16 Jun 2008 21:03:16 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202130945id_/http://itiswhatitisnews.com/images/what_img_18.jpg": {
+    "path": "itiswhatitisnews.com/20110202130945/images/what_img_18.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "437",
+        "date": "Wed, 02 Feb 2011 13:09:44 GMT",
+        "etag": "\"1c9c084-1b5-44fcef52bfa80\"",
+        "last-modified": "Mon, 16 Jun 2008 21:03:22 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202130948id_/http://itiswhatitisnews.com/images/what_img_07.jpg": {
+    "path": "itiswhatitisnews.com/20110202130948/images/what_img_07.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2950",
+        "date": "Wed, 02 Feb 2011 13:09:47 GMT",
+        "etag": "\"1c9c079-b86-44fcef3dc4900\"",
+        "last-modified": "Mon, 16 Jun 2008 21:03:00 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202130951id_/http://itiswhatitisnews.com/images/what_img_10.jpg": {
+    "path": "itiswhatitisnews.com/20110202130951/images/what_img_10.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1778",
+        "date": "Wed, 02 Feb 2011 13:09:51 GMT",
+        "etag": "\"1c9c07c-6f2-44fcef4289440\"",
+        "last-modified": "Mon, 16 Jun 2008 21:03:05 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202131008id_/http://itiswhatitisnews.com/images/what_img_05.jpg": {
+    "path": "itiswhatitisnews.com/20110202131008/images/what_img_05.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1195",
+        "date": "Wed, 02 Feb 2011 13:10:08 GMT",
+        "etag": "\"1c9c077-4ab-44fcef38ffdc0\"",
+        "last-modified": "Mon, 16 Jun 2008 21:02:55 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202131012id_/http://itiswhatitisnews.com/images/what_img_03.jpg": {
+    "path": "itiswhatitisnews.com/20110202131012/images/what_img_03.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "564",
+        "date": "Wed, 02 Feb 2011 13:10:12 GMT",
+        "etag": "\"1c9c075-234-44fcef352f4c0\"",
+        "last-modified": "Mon, 16 Jun 2008 21:02:51 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202131016id_/http://itiswhatitisnews.com/images/what_img_15.jpg": {
+    "path": "itiswhatitisnews.com/20110202131016/images/what_img_15.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "945",
+        "date": "Wed, 02 Feb 2011 13:10:15 GMT",
+        "etag": "\"1c9c081-3b1-44fcef4eef180\"",
+        "last-modified": "Mon, 16 Jun 2008 21:03:18 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202131035id_/http://itiswhatitisnews.com/images/what_img_09.jpg": {
+    "path": "itiswhatitisnews.com/20110202131035/images/what_img_09.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1019",
+        "date": "Wed, 02 Feb 2011 13:10:34 GMT",
+        "etag": "\"1c9c07b-3fb-44fcef40a0fc0\"",
+        "last-modified": "Mon, 16 Jun 2008 21:03:03 GMT",
+        "server": "Apache"
+      }
+    }
+  },
   "https://web.archive.org/web/20110202131040id_/http://itiswhatitisnews.com/images/what_img_02.jpg": {
     "path": "itiswhatitisnews.com/20110202131040/images/what_img_02.jpg",
     "http": {
@@ -92,6 +549,104 @@
         "date": "Wed, 02 Feb 2011 13:10:39 GMT",
         "etag": "\"1c9c074-7b1-44fcef343b280\"",
         "last-modified": "Mon, 16 Jun 2008 21:02:50 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202131045id_/http://itiswhatitisnews.com/favicon.ico": {
+    "path": "itiswhatitisnews.com/20110202131045/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4251",
+        "date": "Wed, 02 Feb 2011 13:10:44 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110202131050id_/http://itiswhatitisnews.com/images/what_img_21.jpg": {
+    "path": "itiswhatitisnews.com/20110202131050/images/what_img_21.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "488",
+        "date": "Wed, 02 Feb 2011 13:10:50 GMT",
+        "etag": "\"1c9c087-1e8-44fcef57845c0\"",
+        "last-modified": "Mon, 16 Jun 2008 21:03:27 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202131055id_/http://itiswhatitisnews.com/images/what_img_16.jpg": {
+    "path": "itiswhatitisnews.com/20110202131055/images/what_img_16.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "616",
+        "date": "Wed, 02 Feb 2011 13:10:54 GMT",
+        "etag": "\"1c9c082-268-44fcef4fe33c0\"",
+        "last-modified": "Mon, 16 Jun 2008 21:03:19 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202131059id_/http://itiswhatitisnews.com/images/what_img_04.jpg": {
+    "path": "itiswhatitisnews.com/20110202131059/images/what_img_04.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "873",
+        "date": "Wed, 02 Feb 2011 13:10:58 GMT",
+        "etag": "\"1c9c076-369-44fcef3717940\"",
+        "last-modified": "Mon, 16 Jun 2008 21:02:53 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202131102id_/http://itiswhatitisnews.com/images/what_img_19.jpg": {
+    "path": "itiswhatitisnews.com/20110202131102/images/what_img_19.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "444",
+        "date": "Wed, 02 Feb 2011 13:11:01 GMT",
+        "etag": "\"1c9c085-1bc-44fcef54a7f00\"",
+        "last-modified": "Mon, 16 Jun 2008 21:03:24 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202131105id_/http://itiswhatitisnews.com/images/what_img_20.jpg": {
+    "path": "itiswhatitisnews.com/20110202131105/images/what_img_20.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "401",
+        "date": "Wed, 02 Feb 2011 13:11:05 GMT",
+        "etag": "\"1c9c086-191-44fcef559c140\"",
+        "last-modified": "Mon, 16 Jun 2008 21:03:25 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202131109id_/http://itiswhatitisnews.com/images/what_img_11.jpg": {
+    "path": "itiswhatitisnews.com/20110202131109/images/what_img_11.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2110",
+        "date": "Wed, 02 Feb 2011 13:11:08 GMT",
+        "etag": "\"1c9c07d-83e-44fcef4565b00\"",
+        "last-modified": "Mon, 16 Jun 2008 21:03:08 GMT",
         "server": "Apache"
       }
     }
@@ -110,6 +665,76 @@
       }
     }
   },
+  "https://web.archive.org/web/20110202131117id_/http://itiswhatitisnews.com/images/what_img_06.jpg": {
+    "path": "itiswhatitisnews.com/20110202131117/images/what_img_06.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4080",
+        "date": "Wed, 02 Feb 2011 13:11:17 GMT",
+        "etag": "\"1c9c078-ff0-44fcef3bdc480\"",
+        "last-modified": "Mon, 16 Jun 2008 21:02:58 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202131121id_/http://itiswhatitisnews.com/images/what_img_17.jpg": {
+    "path": "itiswhatitisnews.com/20110202131121/images/what_img_17.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "612",
+        "date": "Wed, 02 Feb 2011 13:11:20 GMT",
+        "etag": "\"1c9c083-264-44fcef51cb840\"",
+        "last-modified": "Mon, 16 Jun 2008 21:03:21 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202131124id_/http://itiswhatitisnews.com/style.css": {
+    "path": "itiswhatitisnews.com/20110202131124/style.css",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3296",
+        "date": "Wed, 02 Feb 2011 13:11:24 GMT",
+        "etag": "\"1c9c06a-ce0-44fde2f13bf80\"",
+        "last-modified": "Tue, 17 Jun 2008 15:13:18 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202131127id_/http://itiswhatitisnews.com/images/what_img_22.jpg": {
+    "path": "itiswhatitisnews.com/20110202131127/images/what_img_22.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "427",
+        "date": "Wed, 02 Feb 2011 13:11:27 GMT",
+        "etag": "\"1c9c088-1ab-44fcef596ca40\"",
+        "last-modified": "Mon, 16 Jun 2008 21:03:29 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202131131id_/http://itiswhatitisnews.com/images/what_img_08.jpg": {
+    "path": "itiswhatitisnews.com/20110202131131/images/what_img_08.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "548",
+        "date": "Wed, 02 Feb 2011 13:11:30 GMT",
+        "etag": "\"1c9c07a-224-44fcef3facd80\"",
+        "last-modified": "Mon, 16 Jun 2008 21:03:02 GMT",
+        "server": "Apache"
+      }
+    }
+  },
   "https://web.archive.org/web/20110202131134id_/http://itiswhatitisnews.com/newsfeed02.html": {
     "path": "itiswhatitisnews.com/20110202131134/newsfeed02.html",
     "http": {
@@ -120,6 +745,20 @@
         "date": "Wed, 02 Feb 2011 13:11:34 GMT",
         "etag": "\"31244c8-2d2-494b7f2c89400\"",
         "last-modified": "Wed, 10 Nov 2010 19:34:40 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202131137id_/http://itiswhatitisnews.com/images/what_img_members_12.jpg": {
+    "path": "itiswhatitisnews.com/20110202131137/images/what_img_members_12.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7353",
+        "date": "Wed, 02 Feb 2011 13:11:37 GMT",
+        "etag": "\"1c9c089-1cb9-44fcef5e31580\"",
+        "last-modified": "Mon, 16 Jun 2008 21:03:34 GMT",
         "server": "Apache"
       }
     }
@@ -137,5 +776,241 @@
         "server": "Apache"
       }
     }
+  },
+  "https://web.archive.org/web/20110202131145id_/http://itiswhatitisnews.com/images/what_img_13.jpg": {
+    "path": "itiswhatitisnews.com/20110202131145/images/what_img_13.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3619",
+        "date": "Wed, 02 Feb 2011 13:11:44 GMT",
+        "etag": "\"1c9c07f-e23-44fcef4b1e880\"",
+        "last-modified": "Mon, 16 Jun 2008 21:03:14 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110818180927id_/http://itiswhatitisnews.com/robots.txt": {
+    "path": "itiswhatitisnews.com/20110818180927/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4251",
+        "date": "Thu, 18 Aug 2011 18:09:27 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110818180946id_/http://itiswhatitisnews.com/dfiso/dzrbe/accountant.htm": {
+    "path": "itiswhatitisnews.com/20110818180946/dfiso/dzrbe/accountant.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4251",
+        "date": "Thu, 18 Aug 2011 18:09:45 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110818181004id_/http://itiswhatitisnews.com/dfiso/dzrbe/arboretum.htm": {
+    "path": "itiswhatitisnews.com/20110818181004/dfiso/dzrbe/arboretum.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4251",
+        "date": "Thu, 18 Aug 2011 18:10:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110818181014id_/http://itiswhatitisnews.com/dfiso/dzrbe/chambre.htm": {
+    "path": "itiswhatitisnews.com/20110818181014/dfiso/dzrbe/chambre.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4251",
+        "date": "Thu, 18 Aug 2011 18:10:19 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110818181050id_/http://itiswhatitisnews.com/dfiso/dzrbe/cupcakes.htm": {
+    "path": "itiswhatitisnews.com/20110818181050/dfiso/dzrbe/cupcakes.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4251",
+        "date": "Thu, 18 Aug 2011 18:10:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110818181058id_/http://itiswhatitisnews.com/dfiso/dzrbe/hailey.htm": {
+    "path": "itiswhatitisnews.com/20110818181058/dfiso/dzrbe/hailey.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4251",
+        "date": "Thu, 18 Aug 2011 18:10:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110818181116id_/http://itiswhatitisnews.com/dfiso/dzrbe/haw.htm": {
+    "path": "itiswhatitisnews.com/20110818181116/dfiso/dzrbe/haw.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4251",
+        "date": "Thu, 18 Aug 2011 18:11:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110818181208id_/http://itiswhatitisnews.com/dfiso/dzrbe/hurt.htm": {
+    "path": "itiswhatitisnews.com/20110818181208/dfiso/dzrbe/hurt.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4251",
+        "date": "Thu, 18 Aug 2011 18:12:08 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110818181218id_/http://itiswhatitisnews.com/dfiso/dzrbe/intranet.htm": {
+    "path": "itiswhatitisnews.com/20110818181218/dfiso/dzrbe/intranet.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4251",
+        "date": "Thu, 18 Aug 2011 18:12:18 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110818181229id_/http://itiswhatitisnews.com/dfiso/dzrbe/lacey.htm": {
+    "path": "itiswhatitisnews.com/20110818181229/dfiso/dzrbe/lacey.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4251",
+        "date": "Thu, 18 Aug 2011 18:12:29 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110818181308id_/http://itiswhatitisnews.com/dfiso/dzrbe/msm.htm": {
+    "path": "itiswhatitisnews.com/20110818181308/dfiso/dzrbe/msm.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4251",
+        "date": "Thu, 18 Aug 2011 18:13:08 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110818181316id_/http://itiswhatitisnews.com/dfiso/dzrbe/niger.htm": {
+    "path": "itiswhatitisnews.com/20110818181316/dfiso/dzrbe/niger.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4251",
+        "date": "Thu, 18 Aug 2011 18:13:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110818181325id_/http://itiswhatitisnews.com/dfiso/dzrbe/sheryl.htm": {
+    "path": "itiswhatitisnews.com/20110818181325/dfiso/dzrbe/sheryl.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4251",
+        "date": "Thu, 18 Aug 2011 18:13:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110818181329id_/http://itiswhatitisnews.com/dfiso/dzrbe/vaio.htm": {
+    "path": "itiswhatitisnews.com/20110818181329/dfiso/dzrbe/vaio.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4251",
+        "date": "Thu, 18 Aug 2011 18:13:29 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110915134712id_/http://itiswhatitisnews.com/robots.txt": {
+    "path": "itiswhatitisnews.com/20110915134712/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "4251",
+        "date": "Thu, 15 Sep 2011 13:47:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111215143609id_/http://itiswhatitisnews.com/robots.txt": {
+    "path": "itiswhatitisnews.com/20111215143609/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "4251",
+        "date": "Thu, 15 Dec 2011 14:36:10 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
   }
 }

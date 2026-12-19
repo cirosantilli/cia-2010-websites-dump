@@ -1,0 +1,99 @@
+{
+  "https://web.archive.org/web/20120522020212id_/http://www.soldiersofsouthasia.com/robots.txt": {
+    "path": "www.soldiersofsouthasia.com/20120522020212/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 22 May 2012 02:02:12 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130514063726id_/http://www.soldiersofsouthasia.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 14 May 2013 06:37:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.soldiersofsouthasia.com/20130514063726/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130517170621id_/http://www.soldiersofsouthasia.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 17 May 2013 17:06:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.soldiersofsouthasia.com/20130517170621/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130702172516id_/http://www.soldiersofsouthasia.com/robots.txt": {
+    "path": "www.soldiersofsouthasia.com/20130702172516/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 02 Jul 2013 17:25:15 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130708205224id_/http://www.soldiersofsouthasia.com/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20130702172516id_/http://www.soldiersofsouthasia.com/robots.txt"
+  },
+  "https://web.archive.org/web/20130818203022id_/http://www.soldiersofsouthasia.com/robots.txt": {
+    "path": "www.soldiersofsouthasia.com/20130818203022/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 18 Aug 2013 20:30:21 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130916004545id_/http://www.soldiersofsouthasia.com/robots.txt": {
+    "path": "www.soldiersofsouthasia.com/20130916004545/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 16 Sep 2013 00:45:45 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130926003112id_/http://www.soldiersofsouthasia.com/robots.txt": {
+    "path": "www.soldiersofsouthasia.com/20130926003112/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 26 Sep 2013 00:31:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

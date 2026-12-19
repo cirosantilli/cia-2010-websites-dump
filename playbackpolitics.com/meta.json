@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=playbackpolitics.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20110207234643id_/http://playbackpolitics.com/": {
     "path": "playbackpolitics.com/20110207234643/index.html"
   },
@@ -13,6 +10,19 @@
   },
   "https://web.archive.org/web/20110207234708id_/http://playbackpolitics.com/images/drudgereport.gif": {
     "path": "playbackpolitics.com/20110207234708/images/drudgereport.gif"
+  },
+  "https://web.archive.org/web/20110207234711id_/http://playbackpolitics.com/favicon.ico": {
+    "path": "playbackpolitics.com/20110207234711/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Mon, 07 Feb 2011 23:46:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110207234719id_/http://playbackpolitics.com/politics.js": {
     "path": "playbackpolitics.com/20110207234719/politics.js"

@@ -11,6 +11,19 @@
   "https://web.archive.org/web/20110207183524id_/http://kairuafricanews.com/images/af2.jpg": {
     "path": "kairuafricanews.com/20110207183524/images/af2.jpg"
   },
+  "https://web.archive.org/web/20110207183528id_/http://kairuafricanews.com/favicon.ico": {
+    "path": "kairuafricanews.com/20110207183528/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Mon, 07 Feb 2011 18:35:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110207183537id_/http://kairuafricanews.com/rss_english_news_africa_peacekeeping.html": {
     "path": "kairuafricanews.com/20110207183537/rss_english_news_africa_peacekeeping.html"
   },
@@ -34,6 +47,19 @@
   },
   "https://web.archive.org/web/20110207183647id_/http://kairuafricanews.com/images/af5.jpg": {
     "path": "kairuafricanews.com/20110207183647/images/af5.jpg"
+  },
+  "https://web.archive.org/web/20110207183656id_/http://kairuafricanews.com/tourism.news.freedom.tourismApplet.class": {
+    "path": "kairuafricanews.com/20110207183656/tourism.news.freedom.tourismApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1075",
+        "date": "Mon, 07 Feb 2011 18:36:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110207183707id_/http://kairuafricanews.com/health.jar": {
     "path": "kairuafricanews.com/20110207183707/health.jar"
@@ -59,6 +85,19 @@
   "https://web.archive.org/web/20110207183803id_/http://kairuafricanews.com/images/af11.jpg": {
     "path": "kairuafricanews.com/20110207183803/images/af11.jpg"
   },
+  "https://web.archive.org/web/20110207183806id_/http://kairuafricanews.com/images/topnav.jpg": {
+    "path": "kairuafricanews.com/20110207183806/images/topnav.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1006",
+        "date": "Mon, 07 Feb 2011 18:38:07 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110207183844id_/http://kairuafricanews.com/images/af6.jpg": {
     "path": "kairuafricanews.com/20110207183844/images/af6.jpg"
   },
@@ -67,6 +106,32 @@
   },
   "https://web.archive.org/web/20110207183932id_/http://kairuafricanews.com/images/af8.jpg": {
     "path": "kairuafricanews.com/20110207183932/images/af8.jpg"
+  },
+  "https://web.archive.org/web/20110207183935id_/http://kairuafricanews.com/images/ban5.jpg": {
+    "path": "kairuafricanews.com/20110207183935/images/ban5.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1000",
+        "date": "Mon, 07 Feb 2011 18:39:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110207183945id_/http://kairuafricanews.com/images/middlenav.jpg": {
+    "path": "kairuafricanews.com/20110207183945/images/middlenav.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1015",
+        "date": "Mon, 07 Feb 2011 18:39:45 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110207183950id_/http://kairuafricanews.com/images/graybar.jpg": {
     "path": "kairuafricanews.com/20110207183950/images/graybar.jpg"

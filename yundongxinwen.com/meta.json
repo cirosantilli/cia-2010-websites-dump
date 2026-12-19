@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=yundongxinwen.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20110208231316id_/http://yundongxinwen.com/": {
     "http": {
       "headers": {
@@ -80,6 +77,19 @@
     },
     "path": "yundongxinwen.com/20110208231336/logos2/logo_chinabroadcast.jpg"
   },
+  "https://web.archive.org/web/20110208231340id_/http://yundongxinwen.com/favicon.ico": {
+    "path": "yundongxinwen.com/20110208231340/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Tue, 08 Feb 2011 23:13:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110208231343id_/http://yundongxinwen.com/graphics/toprightpanel.jpg": {
     "http": {
       "headers": {
@@ -157,6 +167,19 @@
       }
     },
     "path": "yundongxinwen.com/20110208231433/logos2/logo_sportssina.jpg"
+  },
+  "https://web.archive.org/web/20110208231438id_/http://yundongxinwen.com/images/mid/pati.gif": {
+    "path": "yundongxinwen.com/20110208231438/images/mid/pati.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1012",
+        "date": "Tue, 08 Feb 2011 23:14:39 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110208231456id_/http://yundongxinwen.com/graphics/title.gif": {
     "http": {
@@ -340,6 +363,19 @@
     },
     "path": "yundongxinwen.com/20110208231654/graphics/btn_soccer.jpg"
   },
+  "https://web.archive.org/web/20110208231659id_/http://yundongxinwen.com/sport.health.events.sportApplet.class": {
+    "path": "yundongxinwen.com/20110208231659/sport.health.events.sportApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1066",
+        "date": "Tue, 08 Feb 2011 23:17:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110208231725id_/http://yundongxinwen.com/logos1/logo_cymedia.jpg": {
     "http": {
       "headers": {
@@ -456,5 +492,17 @@
       }
     },
     "path": "yundongxinwen.com/20110208231843/logos1/logo_healthsohu.gif"
+  },
+  "https://web.archive.org/web/20110922015402id_/http://yundongxinwen.com/robots.txt": {
+    "path": "yundongxinwen.com/20110922015402/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 22 Sep 2011 01:54:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   }
 }

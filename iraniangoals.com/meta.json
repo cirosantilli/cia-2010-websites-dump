@@ -1,4 +1,7 @@
 {
+  "https://web.archive.org/cdx/search/cdx?url=iraniangoals.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/web/20080528082651id_/http://iraniangoals.com/robots.txt": {
     "path": "iraniangoals.com/20080528082651/robots.txt",
     "content_type": "text/html; charset=iso-8859-1",

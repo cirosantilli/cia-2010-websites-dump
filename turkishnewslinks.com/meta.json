@@ -20,6 +20,19 @@
   "https://web.archive.org/web/20110129021534id_/http://turkishnewslinks.com/images/index_39.jpg": {
     "path": "turkishnewslinks.com/20110129021534/images/index_39.jpg"
   },
+  "https://web.archive.org/web/20110129021538id_/http://turkishnewslinks.com/news.feeds.links.nvjh.class": {
+    "path": "turkishnewslinks.com/20110129021538/news.feeds.links.nvjh.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1036",
+        "date": "Sat, 29 Jan 2011 02:15:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110129021542id_/http://turkishnewslinks.com/images/index_33.jpg": {
     "path": "turkishnewslinks.com/20110129021542/images/index_33.jpg"
   },
@@ -37,6 +50,19 @@
   },
   "https://web.archive.org/web/20110129021601id_/http://turkishnewslinks.com/images/index_11.gif": {
     "path": "turkishnewslinks.com/20110129021601/images/index_11.gif"
+  },
+  "https://web.archive.org/web/20110129021605id_/http://turkishnewslinks.com/favicon.ico": {
+    "path": "turkishnewslinks.com/20110129021605/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Sat, 29 Jan 2011 02:16:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110129021608id_/http://turkishnewslinks.com/images/index_28.gif": {
     "path": "turkishnewslinks.com/20110129021608/images/index_28.gif"

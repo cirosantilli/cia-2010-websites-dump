@@ -1,6 +1,16 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=info-ology.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+  "https://web.archive.org/web/20101225180534id_/http://info-ology.net/robots.txt": {
+    "path": "info-ology.net/20101225180534/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Sat, 25 Dec 2010 18:05:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20101225180538id_/http://info-ology.net/": {
     "path": "info-ology.net/20101225180538/index.html"
@@ -62,6 +72,19 @@
   "https://web.archive.org/web/20101225180707id_/http://info-ology.net/images/tech_logo.gif": {
     "path": "info-ology.net/20101225180707/images/tech_logo.gif"
   },
+  "https://web.archive.org/web/20101225180714id_/http://info-ology.net/favicon.ico": {
+    "path": "info-ology.net/20101225180714/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Sat, 25 Dec 2010 18:07:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20101225180719id_/http://info-ology.net/world.html": {
     "path": "info-ology.net/20101225180719/world.html"
   },
@@ -70,6 +93,19 @@
   },
   "https://web.archive.org/web/20101225180725id_/http://info-ology.net/images/dw_logo.gif": {
     "path": "info-ology.net/20101225180725/images/dw_logo.gif"
+  },
+  "https://web.archive.org/web/20101225180730id_/http://info-ology.net/c.a.a.c.class": {
+    "path": "info-ology.net/20101225180730/c.a.a.c.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "994",
+        "date": "Sat, 25 Dec 2010 18:07:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20101225180738id_/http://info-ology.net/images/sky_news.gif": {
     "path": "info-ology.net/20101225180738/images/sky_news.gif"
@@ -91,6 +127,13 @@
   },
   "https://web.archive.org/web/20101225180811id_/http://info-ology.net/images/footer.jpg": {
     "path": "info-ology.net/20101225180811/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20110108221703id_/http://info-ology.net/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20101225180534id_/http://info-ology.net/robots.txt"
   },
   "https://web.archive.org/web/20110108221717id_/http://info-ology.net/": {
     "http": {
@@ -365,6 +408,19 @@
     },
     "path": "info-ology.net/20110108222106/images/bbc_sport.gif"
   },
+  "https://web.archive.org/web/20110108222112id_/http://info-ology.net/favicon.ico": {
+    "path": "info-ology.net/20110108222112/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Sat, 08 Jan 2011 22:21:13 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110108222116id_/http://info-ology.net/images/dw_logo.gif": {
     "http": {
       "headers": {
@@ -377,6 +433,13 @@
       }
     },
     "path": "info-ology.net/20110108222116/images/dw_logo.gif"
+  },
+  "https://web.archive.org/web/20110108222120id_/http://info-ology.net/c.a.a.c.class": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20101225180730id_/http://info-ology.net/c.a.a.c.class"
   },
   "https://web.archive.org/web/20110108222123id_/http://info-ology.net/images/sky_news.gif": {
     "http": {
@@ -482,8 +545,107 @@
     },
     "path": "info-ology.net/20110108222156/images/footer.jpg"
   },
+  "https://web.archive.org/web/20110925180122id_/http://info-ology.net/robots.txt": {
+    "path": "info-ology.net/20110925180122/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 25 Sep 2011 18:01:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120129140846id_/http://info-ology.net/robots.txt": {
+    "path": "info-ology.net/20120129140846/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 29 Jan 2012 14:08:46 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120602184750id_/http://info-ology.net/robots.txt": {
+    "path": "info-ology.net/20120602184750/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 02 Jun 2012 18:47:49 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120604200418id_/http://info-ology.net/robots.txt": {
+    "path": "info-ology.net/20120604200418/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 04 Jun 2012 20:04:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120913035640id_/http://info-ology.net/robots.txt": {
+    "path": "info-ology.net/20120913035640/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 13 Sep 2012 03:56:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130601081910id_/http://info-ology.net/robots.txt": {
+    "path": "info-ology.net/20130601081910/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 01 Jun 2013 07:49:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130609222749id_/http://info-ology.net/robots.txt": {
+    "path": "info-ology.net/20130609222749/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 09 Jun 2013 21:56:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20130609222752id_/http://info-ology.net/": {
     "path": "info-ology.net/20130609222752/index.html"
+  },
+  "https://web.archive.org/web/20130623083032id_/http://info-ology.net/robots.txt": {
+    "path": "info-ology.net/20130623083032/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 23 Jun 2013 07:56:05 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20130623083104id_/http://info-ology.net/infostyles.css": {
     "path": "info-ology.net/20130623083104/infostyles.css"
@@ -502,6 +664,32 @@
     },
     "path": "info-ology.net/20130623102926/infostyles.css"
   },
+  "https://web.archive.org/web/20131005035909id_/http://info-ology.net/robots.txt": {
+    "path": "info-ology.net/20131005035909/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 05 Oct 2013 03:00:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131005040339id_/http://info-ology.net/robots.txt": {
+    "path": "info-ology.net/20131005040339/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 05 Oct 2013 03:04:29 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20131005040343id_/http://info-ology.net/images/google_news.gif": {
     "http": {
       "headers": {
@@ -516,6 +704,19 @@
     },
     "path": "info-ology.net/20131005040343/images/google_news.gif"
   },
+  "https://web.archive.org/web/20131005040813id_/http://info-ology.net/robots.txt": {
+    "path": "info-ology.net/20131005040813/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 05 Oct 2013 03:09:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20131005040816id_/http://info-ology.net/images/reuters120.gif": {
     "http": {
       "headers": {
@@ -529,6 +730,19 @@
       }
     },
     "path": "info-ology.net/20131005040816/images/reuters120.gif"
+  },
+  "https://web.archive.org/web/20131005040921id_/http://info-ology.net/c.a.a.c.class": {
+    "path": "info-ology.net/20131005040921/c.a.a.c.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "211",
+        "date": "Sat, 05 Oct 2013 03:10:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20131005041200id_/http://info-ology.net/images/sky_news.gif": {
     "http": {
@@ -585,6 +799,19 @@
       }
     },
     "path": "info-ology.net/20131005042454/images/ajilogo.jpg"
+  },
+  "https://web.archive.org/web/20131005042926id_/http://info-ology.net/favicon.ico": {
+    "path": "info-ology.net/20131005042926/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "209",
+        "date": "Sat, 05 Oct 2013 03:30:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20131005043538id_/http://info-ology.net/images/header.jpg": {
     "http": {
@@ -879,5 +1106,18 @@
       }
     },
     "path": "info-ology.net/20131005052958/images/espn.gif"
+  },
+  "https://web.archive.org/web/20131011080327id_/http://info-ology.net/robots.txt": {
+    "path": "info-ology.net/20131011080327/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Fri, 11 Oct 2013 07:02:49 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   }
 }

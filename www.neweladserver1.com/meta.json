@@ -2456,6 +2456,97 @@
       }
     }
   },
+  "https://web.archive.org/web/20110112162822id_/http://www.neweladserver1.com/robots.txt": {
+    "path": "www.neweladserver1.com/20110112162822/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Wed, 12 Jan 2011 16:28:23 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110112162836id_/http://www.neweladserver1.com/ad.html": {
+    "path": "www.neweladserver1.com/20110112162836/ad.html",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1293",
+        "date": "Wed, 12 Jan 2011 16:28:35 GMT",
+        "etag": "W/\"1293-1224100898000\"",
+        "last-modified": "Wed, 15 Oct 2008 20:01:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110112162847id_/http://www.neweladserver1.com/images/logo.gif": {
+    "path": "www.neweladserver1.com/20110112162847/images/logo.gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "1019",
+        "date": "Wed, 12 Jan 2011 16:28:47 GMT",
+        "etag": "W/\"1019-1224014406000\"",
+        "last-modified": "Tue, 14 Oct 2008 20:00:06 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110112162856id_/http://www.neweladserver1.com/images/header.jpg": {
+    "path": "www.neweladserver1.com/20110112162856/images/header.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5502",
+        "date": "Wed, 12 Jan 2011 16:28:57 GMT",
+        "etag": "W/\"5502-1224014304000\"",
+        "last-modified": "Tue, 14 Oct 2008 19:58:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110112162910id_/http://www.neweladserver1.com/images/ad1.jpg": {
+    "path": "www.neweladserver1.com/20110112162910/images/ad1.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5927",
+        "date": "Wed, 12 Jan 2011 16:29:10 GMT",
+        "etag": "W/\"5927-1224014606000\"",
+        "last-modified": "Tue, 14 Oct 2008 20:03:26 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110112162921id_/http://www.neweladserver1.com/newel.jar": {
+    "path": "www.neweladserver1.com/20110112162921/newel.jar",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "20183",
+        "date": "Wed, 12 Jan 2011 16:29:20 GMT",
+        "etag": "W/\"20183-1205429296000\"",
+        "last-modified": "Thu, 13 Mar 2008 17:28:16 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110112162934id_/http://www.neweladserver1.com/b.a.class": {
+    "path": "www.neweladserver1.com/20110112162934/b.a.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "982",
+        "date": "Wed, 12 Jan 2011 16:29:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110119022615id_/http://www.neweladserver1.com/robots.txt": {
     "path": "www.neweladserver1.com/20110119022615/robots.txt",
     "http": {

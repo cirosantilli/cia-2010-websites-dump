@@ -1,4 +1,7 @@
 {
+  "https://web.archive.org/cdx/search/cdx?url=nutricion-saludable.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20080518000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/web/20101230170009id_/http://nutricion-saludable.net/robots.txt": {
     "path": "nutricion-saludable.net/20101230170009/robots.txt",
     "http": {

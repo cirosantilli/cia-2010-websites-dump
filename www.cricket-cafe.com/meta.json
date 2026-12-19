@@ -103,6 +103,19 @@
     },
     "path": "www.cricket-cafe.com/20110129041613/images/hd2.jpg"
   },
+  "https://web.archive.org/web/20110129041639id_/http://www.cricket-cafe.com/vjgp.wic.anhq.irzj.class": {
+    "path": "www.cricket-cafe.com/20110129041639/vjgp.wic.anhq.irzj.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1027",
+        "date": "Sat, 29 Jan 2011 04:16:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110129041644id_/http://www.cricket-cafe.com/images/cricketnext.jpg": {
     "http": {
       "headers": {
@@ -180,6 +193,19 @@
       }
     },
     "path": "www.cricket-cafe.com/20110129041705/images/clt20_com.jpg"
+  },
+  "https://web.archive.org/web/20110129041711id_/http://www.cricket-cafe.com/favicon.ico": {
+    "path": "www.cricket-cafe.com/20110129041711/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Sat, 29 Jan 2011 04:17:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110129041714id_/http://www.cricket-cafe.com/images/cricket365.gif": {
     "http": {

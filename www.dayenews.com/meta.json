@@ -38,5 +38,29 @@
   "https://web.archive.org/web/20071026025308id_/http://www.dayenews.com/robots.txt": {
     "status": "missing-other-timestamp",
     "redirect": "https://web.archive.org/web/20111125192906id_/http://dayenews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20111125192906id_/http://www.dayenews.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 25 Nov 2011 19:29:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "www.dayenews.com/20111125192906/robots.txt",
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120420054844id_/http://www.dayenews.com/robots.txt": {
+    "path": "www.dayenews.com/20120420054844/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 20 Apr 2012 05:48:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   }
 }

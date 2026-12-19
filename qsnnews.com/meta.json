@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=qsnnews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20050618074344id_/http://qsnnews.com/robots.txt": {
     "status": "missing-other-timestamp",
     "redirect": "https://web.archive.org/web/20141218043710id_/http://qsnnews.com/robots.txt"
@@ -18,6 +15,19 @@
       }
     },
     "path": "qsnnews.com/20110201191728/images/rotate2_1.jpg"
+  },
+  "https://web.archive.org/web/20110201191741id_/http://qsnnews.com/c.a.b.c.class": {
+    "path": "qsnnews.com/20110201191741/c.a.b.c.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "994",
+        "date": "Tue, 01 Feb 2011 19:17:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110201191746id_/http://qsnnews.com/style.css": {
     "http": {
@@ -83,6 +93,19 @@
       }
     },
     "path": "qsnnews.com/20110201191826/images/ads/98.jpg"
+  },
+  "https://web.archive.org/web/20110201191908id_/http://qsnnews.com/favicon.ico": {
+    "path": "qsnnews.com/20110201191908/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Tue, 01 Feb 2011 19:19:08 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110201191923id_/http://qsnnews.com/images/ads/1496.gif": {
     "http": {

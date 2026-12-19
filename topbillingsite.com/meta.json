@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=topbillingsite.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20110207155424id_/http://topbillingsite.com/": {
     "path": "topbillingsite.com/20110207155424/index.html"
   },
@@ -10,6 +7,19 @@
   },
   "https://web.archive.org/web/20110207155456id_/http://topbillingsite.com/images/sidebarbottom.jpg": {
     "path": "topbillingsite.com/20110207155456/images/sidebarbottom.jpg"
+  },
+  "https://web.archive.org/web/20110207155507id_/http://topbillingsite.com/favicon.ico": {
+    "path": "topbillingsite.com/20110207155507/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "293",
+        "date": "Mon, 07 Feb 2011 15:55:08 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20110207155511id_/http://topbillingsite.com/images/header_03.jpg": {
     "path": "topbillingsite.com/20110207155511/images/header_03.jpg"
@@ -59,8 +69,47 @@
   "https://web.archive.org/web/20110207155857id_/http://topbillingsite.com/images/leftside.jpg": {
     "path": "topbillingsite.com/20110207155857/images/leftside.jpg"
   },
+  "https://web.archive.org/web/20110207155938id_/http://topbillingsite.com/images/sideleft.jpg": {
+    "path": "topbillingsite.com/20110207155938/images/sideleft.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "301",
+        "date": "Mon, 07 Feb 2011 15:59:38 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110207155948id_/http://topbillingsite.com/images/footer.jpg": {
     "path": "topbillingsite.com/20110207155948/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20120526231959id_/http://topbillingsite.com/robots.txt": {
+    "path": "topbillingsite.com/20120526231959/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Sat, 26 May 2012 23:19:59 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121226012750id_/http://topbillingsite.com/robots.txt": {
+    "path": "topbillingsite.com/20121226012750/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 26 Dec 2012 01:27:49 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20130713202418id_/http://topbillingsite.com/robots.txt": {
     "path": "topbillingsite.com/20130713202418/robots.txt"

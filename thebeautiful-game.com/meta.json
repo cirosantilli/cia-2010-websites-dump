@@ -72,6 +72,18 @@
     },
     "path": "thebeautiful-game.com/20110202102808/offense.js"
   },
+  "https://web.archive.org/web/20110202102812id_/http://thebeautiful-game.com/favicon.ico": {
+    "path": "thebeautiful-game.com/20110202102812/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 02 Feb 2011 10:28:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110202102815id_/http://thebeautiful-game.com/index-links.html": {
     "http": {
       "headers": {

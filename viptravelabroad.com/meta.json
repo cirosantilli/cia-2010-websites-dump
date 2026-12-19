@@ -23,6 +23,19 @@
   "https://web.archive.org/web/20110202122232id_/http://viptravelabroad.com/images/br_news3.jpg": {
     "path": "viptravelabroad.com/20110202122232/images/br_news3.jpg"
   },
+  "https://web.archive.org/web/20110202122235id_/http://viptravelabroad.com/favicon.ico": {
+    "path": "viptravelabroad.com/20110202122235/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Wed, 02 Feb 2011 12:22:36 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110202122239id_/http://viptravelabroad.com/images/index_07.jpg": {
     "path": "viptravelabroad.com/20110202122239/images/index_07.jpg"
   },
@@ -178,5 +191,17 @@
   },
   "https://web.archive.org/web/20110202122618id_/http://viptravelabroad.com/images/index_40.jpg": {
     "path": "viptravelabroad.com/20110202122618/images/index_40.jpg"
+  },
+  "https://web.archive.org/web/20111012064529id_/http://viptravelabroad.com/robots.txt": {
+    "path": "viptravelabroad.com/20111012064529/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 12 Oct 2011 06:45:29 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   }
 }

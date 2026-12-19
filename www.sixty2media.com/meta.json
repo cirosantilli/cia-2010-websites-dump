@@ -1,0 +1,27 @@
+{
+  "https://web.archive.org/web/20120521104902id_/http://www.sixty2media.com/robots.txt": {
+    "path": "www.sixty2media.com/20120521104902/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 21 May 2012 10:43:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121218141730id_/http://www.sixty2media.com/robots.txt": {
+    "path": "www.sixty2media.com/20121218141730/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 18 Dec 2012 14:17:30 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

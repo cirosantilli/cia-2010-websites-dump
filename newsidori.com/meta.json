@@ -1,5 +1,35 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=newsidori.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+  "https://web.archive.org/web/20130611131420id_/http://newsidori.com/images/adadori/": {
+    "path": "newsidori.com/20130611131420/images/adadori/index.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "213",
+        "date": "Tue, 11 Jun 2013 13:14:19 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130611131434id_/http://newsidori.com/images": {
+    "http": {
+      "status": 301
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20130611131435id_/http://newsidori.com/images/"
+  },
+  "https://web.archive.org/web/20130611131435id_/http://newsidori.com/images/": {
+    "path": "newsidori.com/20130611131435/images/index.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "205",
+        "date": "Tue, 11 Jun 2013 13:14:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   }
 }

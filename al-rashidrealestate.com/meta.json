@@ -1,5 +1,31 @@
 {
   "https://web.archive.org/cdx/search/cdx?url=al-rashidrealestate.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "status": "failed"
+  },
+  "https://web.archive.org/web/20111008120555id_/http://al-rashidrealestate.com/robots.txt": {
+    "path": "al-rashidrealestate.com/20111008120555/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "297",
+        "date": "Sat, 08 Oct 2011 12:16:25 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120222110456id_/http://al-rashidrealestate.com/robots.txt": {
+    "path": "al-rashidrealestate.com/20120222110456/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "297",
+        "date": "Wed, 22 Feb 2012 11:04:56 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   }
 }

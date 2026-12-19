@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20110921222210id_/http://www.yellow-chair-report.com/robots.txt": {
+    "path": "www.yellow-chair-report.com/20110921222210/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "300",
+        "date": "Wed, 21 Sep 2011 22:22:05 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120111230653id_/http://www.yellow-chair-report.com/robots.txt": {
+    "path": "www.yellow-chair-report.com/20120111230653/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "300",
+        "date": "Wed, 11 Jan 2012 23:06:47 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

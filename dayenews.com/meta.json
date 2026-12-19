@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=dayenews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20070321054403id_/http://dayenews.com/robots.txt": {
     "status": "missing-other-timestamp",
     "redirect": "https://web.archive.org/web/20111125192906id_/http://dayenews.com/robots.txt"
@@ -36,8 +33,34 @@
   "https://web.archive.org/web/20110202024131id_/http://dayenews.com/images/ad101.jpg": {
     "path": "dayenews.com/20110202024131/images/ad101.jpg"
   },
+  "https://web.archive.org/web/20110202024139id_/http://dayenews.com/tqc.xh.gh.yx.class": {
+    "path": "dayenews.com/20110202024139/tqc.xh.gh.yx.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1009",
+        "date": "Wed, 02 Feb 2011 02:41:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110202024152id_/http://dayenews.com/rssworldnewspics.html": {
     "path": "dayenews.com/20110202024152/rssworldnewspics.html"
+  },
+  "https://web.archive.org/web/20110202024201id_/http://dayenews.com/favicon.ico": {
+    "path": "dayenews.com/20110202024201/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Wed, 02 Feb 2011 02:42:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110202024207id_/http://dayenews.com/images/ad305.jpg": {
     "path": "dayenews.com/20110202024207/images/ad305.jpg"
@@ -72,13 +95,76 @@
   "https://web.archive.org/web/20110202024259id_/http://dayenews.com/images/ban1.jpg": {
     "path": "dayenews.com/20110202024259/images/ban1.jpg"
   },
+  "https://web.archive.org/web/20110202024303id_/http://dayenews.com/images/ban5.jpg": {
+    "path": "dayenews.com/20110202024303/images/ban5.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1000",
+        "date": "Wed, 02 Feb 2011 02:43:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110202024307id_/http://dayenews.com/images/ban3.jpg": {
     "path": "dayenews.com/20110202024307/images/ban3.jpg"
+  },
+  "https://web.archive.org/web/20110202024311id_/http://dayenews.com/images/topnav.jpg": {
+    "path": "dayenews.com/20110202024311/images/topnav.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1006",
+        "date": "Wed, 02 Feb 2011 02:43:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110202024315id_/http://dayenews.com/images/ban2.jpg": {
     "path": "dayenews.com/20110202024315/images/ban2.jpg"
   },
+  "https://web.archive.org/web/20110202024321id_/http://dayenews.com/images/middlenav.jpg": {
+    "path": "dayenews.com/20110202024321/images/middlenav.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1015",
+        "date": "Wed, 02 Feb 2011 02:43:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110202024324id_/http://dayenews.com/images/buttons.jpg": {
     "path": "dayenews.com/20110202024324/images/buttons.jpg"
+  },
+  "https://web.archive.org/web/20111125192906id_/http://dayenews.com/robots.txt": {
+    "path": "dayenews.com/20111125192906/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 25 Nov 2011 19:29:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120420054845id_/http://dayenews.com/robots.txt": {
+    "path": "dayenews.com/20120420054845/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 20 Apr 2012 05:48:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   }
 }

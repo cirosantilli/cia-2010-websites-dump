@@ -1,0 +1,82 @@
+{
+  "https://web.archive.org/web/20111012232533id_/http://www.batandbowls.com/robots.txt": {
+    "path": "www.batandbowls.com/20111012232533/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Wed, 12 Oct 2011 23:25:41 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111125190808id_/http://www.batandbowls.com/robots.txt": {
+    "path": "www.batandbowls.com/20111125190808/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Fri, 25 Nov 2011 19:08:14 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120821001841id_/http://www.batandbowls.com/robots.txt": {
+    "path": "www.batandbowls.com/20120821001841/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Tue, 21 Aug 2012 00:18:34 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120828133507id_/http://www.batandbowls.com/robots.txt": {
+    "path": "www.batandbowls.com/20120828133507/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Tue, 28 Aug 2012 13:35:03 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120829081852id_/http://www.batandbowls.com/robots.txt": {
+    "path": "www.batandbowls.com/20120829081852/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Wed, 29 Aug 2012 08:18:50 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  }
+}

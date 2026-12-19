@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=sixty2media.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20110202142712id_/http://sixty2media.com/": {
     "path": "sixty2media.com/20110202142712/index.html"
   },
@@ -20,8 +17,34 @@
   "https://web.archive.org/web/20110202142743id_/http://sixty2media.com/index_sm_feed.html": {
     "path": "sixty2media.com/20110202142743/index_sm_feed.html"
   },
+  "https://web.archive.org/web/20110202142747id_/http://sixty2media.com/favicon.ico": {
+    "path": "sixty2media.com/20110202142747/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Wed, 02 Feb 2011 14:25:55 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110202142750id_/http://sixty2media.com/images/main-page_10.jpg": {
     "path": "sixty2media.com/20110202142750/images/main-page_10.jpg"
+  },
+  "https://web.archive.org/web/20110202142753id_/http://sixty2media.com/bi.sb.vvvx.bm.class": {
+    "path": "sixty2media.com/20110202142753/bi.sb.vvvx.bm.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1012",
+        "date": "Wed, 02 Feb 2011 14:26:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110202142839id_/http://sixty2media.com/images/main-page_03.jpg": {
     "path": "sixty2media.com/20110202142839/images/main-page_03.jpg"
@@ -46,6 +69,44 @@
   },
   "https://web.archive.org/web/20110202142904id_/http://sixty2media.com/images/main-page_09.jpg": {
     "path": "sixty2media.com/20110202142904/images/main-page_09.jpg"
+  },
+  "https://web.archive.org/web/20120521104903id_/http://sixty2media.com/robots.txt": {
+    "path": "sixty2media.com/20120521104903/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 21 May 2012 10:43:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121218141731id_/http://sixty2media.com/robots.txt": {
+    "path": "sixty2media.com/20121218141731/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 18 Dec 2012 14:17:30 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130617055839id_/http://sixty2media.com/robots.txt": {
+    "path": "sixty2media.com/20130617055839/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 17 Jun 2013 05:58:39 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20130617055844id_/http://sixty2media.com/": {
     "path": "sixty2media.com/20130617055844/index.html"

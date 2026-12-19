@@ -1,6 +1,15 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=al-arabnews.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+  "https://web.archive.org/web/20101228234059id_/http://al-arabnews.net/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 28 Dec 2010 23:40:59 GMT",
+        "server": "Apache/1.3.35 (Unix) Sun-ONE-ASP/4.0.0 PHP/4.4.4 FrontPage/5.0.2.2635 Rewrit/1.1a"
+      }
+    },
+    "path": "al-arabnews.net/20101228234059/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20101228234102id_/http://al-arabnews.net/": {
     "path": "al-arabnews.net/20101228234102/index.html",
@@ -56,6 +65,18 @@
       }
     }
   },
+  "https://web.archive.org/web/20101228234115id_/http://al-arabnews.net/favicon.ico": {
+    "path": "al-arabnews.net/20101228234115/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 28 Dec 2010 23:41:15 GMT",
+        "server": "Apache/1.3.35 (Unix) Sun-ONE-ASP/4.0.0 PHP/4.4.4 FrontPage/5.0.2.2635 Rewrit/1.1a"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20101228234118id_/http://al-arabnews.net/images/ad11.gif": {
     "path": "al-arabnews.net/20101228234118/images/ad11.gif",
     "http": {
@@ -83,5 +104,62 @@
         "server": "Apache/1.3.35 (Unix) Sun-ONE-ASP/4.0.0 PHP/4.4.4 FrontPage/5.0.2.2635 Rewrit/1.1a"
       }
     }
+  },
+  "https://web.archive.org/web/20101228234126id_/http://al-arabnews.net/)": {
+    "path": "al-arabnews.net/20101228234126/)/index.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 28 Dec 2010 23:41:26 GMT",
+        "server": "Apache/1.3.35 (Unix) Sun-ONE-ASP/4.0.0 PHP/4.4.4 FrontPage/5.0.2.2635 Rewrit/1.1a"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110924015426id_/http://al-arabnews.net/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20111102214116id_/http://al-arabnews.net/robots.txt"
+  },
+  "https://web.archive.org/web/20111102214116id_/http://al-arabnews.net/robots.txt": {
+    "path": "al-arabnews.net/20111102214116/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Wed, 02 Nov 2011 21:41:16 GMT",
+        "server": "Apache/1.3.35 (Unix) Sun-ONE-ASP/4.0.0 PHP/4.4.4 FrontPage/5.0.2.2635 Rewrit/1.1a",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20111106101259id_/http://al-arabnews.net/robots.txt": {
+    "path": "al-arabnews.net/20111106101259/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Sun, 06 Nov 2011 10:12:59 GMT",
+        "server": "Apache/1.3.35 (Unix) Sun-ONE-ASP/4.0.0 PHP/4.4.4 FrontPage/5.0.2.2635 Rewrit/1.1a",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120120020549id_/http://al-arabnews.net/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20111106101300id_/http://www.al-arabnews.net/robots.txt"
+  },
+  "https://web.archive.org/web/20120913050604id_/http://al-arabnews.net/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20111106101300id_/http://www.al-arabnews.net/robots.txt"
   }
 }

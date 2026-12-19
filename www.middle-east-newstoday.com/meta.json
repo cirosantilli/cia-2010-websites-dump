@@ -1,0 +1,61 @@
+{
+  "https://web.archive.org/web/20110916191446id_/http://www.middle-east-newstoday.com/robots.txt": {
+    "path": "www.middle-east-newstoday.com/20110916191446/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Fri, 16 Sep 2011 19:14:46 GMT",
+        "server": "Apache/2.2.9 (Unix) mod_ssl/2.2.9 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110929111946id_/http://www.middle-east-newstoday.com/robots.txt": {
+    "path": "www.middle-east-newstoday.com/20110929111946/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Thu, 29 Sep 2011 11:19:46 GMT",
+        "server": "Apache/2.2.9 (Unix) mod_ssl/2.2.9 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20111107213551id_/http://www.middle-east-newstoday.com/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20111116121325id_/http://middle-east-newstoday.com/robots.txt"
+  },
+  "https://web.archive.org/web/20111116121326id_/http://www.middle-east-newstoday.com/robots.txt": {
+    "path": "www.middle-east-newstoday.com/20111116121326/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Wed, 16 Nov 2011 12:13:26 GMT",
+        "server": "Apache/2.2.9 (Unix) mod_ssl/2.2.9 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20111218225043id_/http://www.middle-east-newstoday.com/robots.txt": {
+    "path": "www.middle-east-newstoday.com/20111218225043/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Sun, 18 Dec 2011 22:50:43 GMT",
+        "server": "Apache/2.2.9 (Unix) mod_ssl/2.2.9 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

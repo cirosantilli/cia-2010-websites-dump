@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=airparade.org&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20100923092432id_/http://airparade.org/aircraft.html": {
     "http": {
       "headers": {
@@ -72,6 +69,19 @@
     },
     "path": "airparade.org/20100927002028/consultants.html"
   },
+  "https://web.archive.org/web/20110623064807id_/http://airparade.org/robots.txt": {
+    "path": "airparade.org/20110623064807/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "287",
+        "date": "Thu, 23 Jun 2011 06:48:07 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110623064813id_/http://airparade.org/": {
     "http": {
       "headers": {
@@ -85,5 +95,44 @@
       }
     },
     "path": "airparade.org/20110623064813/index.html"
+  },
+  "https://web.archive.org/web/20110927200341id_/http://airparade.org/robots.txt": {
+    "path": "airparade.org/20110927200341/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "287",
+        "date": "Tue, 27 Sep 2011 20:03:41 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120206193544id_/http://airparade.org/robots.txt": {
+    "path": "airparade.org/20120206193544/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "287",
+        "date": "Mon, 06 Feb 2012 19:35:44 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120506142759id_/http://airparade.org/robots.txt": {
+    "path": "airparade.org/20120506142759/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "291",
+        "date": "Sun, 06 May 2012 14:27:59 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   }
 }

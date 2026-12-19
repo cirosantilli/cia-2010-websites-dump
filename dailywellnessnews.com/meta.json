@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=dailywellnessnews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20110201114414id_/http://dailywellnessnews.com/": {
     "path": "dailywellnessnews.com/20110201114414/index.html"
   },
@@ -10,6 +7,13 @@
   },
   "https://web.archive.org/web/20110201114423id_/http://dailywellnessnews.com/images/footer.jpg": {
     "path": "dailywellnessnews.com/20110201114423/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20110201114428id_/http://dailywellnessnews.com/favicon.ico": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20160327120223id_/http://dailywellnessnews.com/favicon.ico"
   },
   "https://web.archive.org/web/20110201114435id_/http://dailywellnessnews.com/images/ex-sydney.gif": {
     "path": "dailywellnessnews.com/20110201114435/images/ex-sydney.gif"
@@ -52,6 +56,12 @@
   },
   "https://web.archive.org/web/20110201114620id_/http://dailywellnessnews.com/images/lifemojo_logo.jpg": {
     "path": "dailywellnessnews.com/20110201114620/images/lifemojo_logo.jpg"
+  },
+  "https://web.archive.org/web/20110201114637id_/http://dailywellnessnews.com/a.a.b.c.class": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing"
   },
   "https://web.archive.org/web/20110201114642id_/http://dailywellnessnews.com/images/1-201162601_pvn_coupon_red.gif": {
     "path": "dailywellnessnews.com/20110201114642/images/1-201162601_pvn_coupon_red.gif"

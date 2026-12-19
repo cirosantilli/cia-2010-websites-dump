@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20110915134712id_/http://www.itiswhatitisnews.com/robots.txt": {
+    "path": "www.itiswhatitisnews.com/20110915134712/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "4251",
+        "date": "Thu, 15 Sep 2011 13:47:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111215143610id_/http://www.itiswhatitisnews.com/robots.txt": {
+    "path": "www.itiswhatitisnews.com/20111215143610/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "4251",
+        "date": "Thu, 15 Dec 2011 14:36:10 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  }
+}

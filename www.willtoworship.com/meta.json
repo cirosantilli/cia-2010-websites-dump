@@ -1,0 +1,67 @@
+{
+  "https://web.archive.org/web/20110921094322id_/http://www.willtoworship.com/robots.txt": {
+    "path": "www.willtoworship.com/20110921094322/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Wed, 21 Sep 2011 09:43:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20121222170531id_/http://www.willtoworship.com/robots.txt": {
+    "path": "www.willtoworship.com/20121222170531/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Sat, 22 Dec 2012 17:05:31 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20130123223755id_/http://www.willtoworship.com/robots.txt": {
+    "path": "www.willtoworship.com/20130123223755/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Wed, 23 Jan 2013 22:37:55 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20130507032003id_/http://www.willtoworship.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Tue, 07 May 2013 03:20:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.willtoworship.com/20130507032003/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130520061510id_/http://www.willtoworship.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 20 May 2013 06:15:10 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.willtoworship.com/20130520061510/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

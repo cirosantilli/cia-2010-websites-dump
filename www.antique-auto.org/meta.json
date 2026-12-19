@@ -67,7 +67,7 @@
         "x_commoncrawl_urlfp": "-2663758952651444371"
       }
     },
-    "status": "failed-invalid-gzip",
+    "status": "missing-invalid-gzip",
     "statusNotes": "HTTP 200 advertised gzip and returned 2,321 bytes of plain HTML ending mid-page. The bytes differ from the CDX digest."
   },
   "https://web.archive.org/web/20090709040835id_/http://www.antique-auto.org/": {

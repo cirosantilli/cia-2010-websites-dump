@@ -178,7 +178,17 @@
     }
   },
   "https://web.archive.org/web/20130930124654id_/http://javanews.info/logo_5.gif": {
-    "status": "failed"
+    "path": "javanews.info/20130930124654/logo_5.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6992",
+        "date": "Mon, 30 Sep 2013 12:46:56 GMT",
+        "last-modified": "Wed, 15 Jun 2011 16:42:40 GMT",
+        "server": "Apache"
+      }
+    }
   },
   "https://web.archive.org/web/20130930124803id_/http://javanews.info/logo_11.gif": {
     "path": "javanews.info/20130930124803/logo_11.gif",

@@ -1,6 +1,33 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=datacut.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20130531235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+  "https://web.archive.org/web/20080416193049id_/http://datacut.net/robots.txt": {
+    "path": "datacut.net/20080416193049/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "client-date": "Wed, 16 Apr 2008 19:30:49 GMT",
+        "client-peer": "216.180.110.81:80",
+        "client-response-num": "1",
+        "client-transfer-encoding": "chunked",
+        "connection": "close",
+        "date": "Wed, 16 Apr 2008 07:29:11 GMT",
+        "server": "Apache/1.3.27 (Unix)  (Red-Hat/Linux)",
+        "title": "404 Not Found"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20101222134439id_/http://datacut.net/robots.txt": {
+    "path": "datacut.net/20101222134439/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "285",
+        "date": "Wed, 22 Dec 2010 13:44:39 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20101222134443id_/http://datacut.net/": {
     "http": {
@@ -85,6 +112,32 @@
       }
     },
     "path": "datacut.net/20101222134500/images/top_stories.gif"
+  },
+  "https://web.archive.org/web/20101222134503id_/http://datacut.net/a.a.class": {
+    "path": "datacut.net/20101222134503/a.a.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "284",
+        "date": "Wed, 22 Dec 2010 13:45:03 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20101222134506id_/http://datacut.net/favicon.ico": {
+    "path": "datacut.net/20101222134506/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "286",
+        "date": "Wed, 22 Dec 2010 13:45:06 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20101222134510id_/http://datacut.net/images/ad_images/pcmag.jpg": {
     "http": {
@@ -197,6 +250,19 @@
       }
     },
     "path": "datacut.net/20101222134556/cnewsfeed.htm"
+  },
+  "https://web.archive.org/web/20101225083309id_/http://datacut.net/robots.txt": {
+    "path": "datacut.net/20101225083309/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "285",
+        "date": "Sat, 25 Dec 2010 08:33:10 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20101225083313id_/http://datacut.net/": {
     "http": {
@@ -394,6 +460,45 @@
     },
     "path": "datacut.net/20101225083357/images/ad_images/pcmag.jpg"
   },
+  "https://web.archive.org/web/20101225083400id_/http://datacut.net/favicon.ico": {
+    "path": "datacut.net/20101225083400/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "286",
+        "date": "Sat, 25 Dec 2010 08:34:01 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20101225083404id_/http://datacut.net/a.a.class": {
+    "path": "datacut.net/20101225083404/a.a.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "284",
+        "date": "Sat, 25 Dec 2010 08:34:04 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110108120906id_/http://datacut.net/robots.txt": {
+    "path": "datacut.net/20110108120906/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "285",
+        "date": "Sat, 08 Jan 2011 12:09:07 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110108120910id_/http://datacut.net/": {
     "http": {
       "headers": {
@@ -449,6 +554,19 @@
       }
     },
     "path": "datacut.net/20110108120924/images/ad_images/pcmag.jpg"
+  },
+  "https://web.archive.org/web/20110108120927id_/http://datacut.net/a.a.class": {
+    "path": "datacut.net/20110108120927/a.a.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "284",
+        "date": "Sat, 08 Jan 2011 12:09:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20110108120931id_/http://datacut.net/cnewsfeed.htm": {
     "http": {
@@ -575,6 +693,19 @@
       }
     },
     "path": "datacut.net/20110108121010/itnewsfeed.htm"
+  },
+  "https://web.archive.org/web/20110108121013id_/http://datacut.net/favicon.ico": {
+    "path": "datacut.net/20110108121013/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "286",
+        "date": "Sat, 08 Jan 2011 12:10:13 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20110108121016id_/http://datacut.net/images/bottom_bar.gif": {
     "http": {

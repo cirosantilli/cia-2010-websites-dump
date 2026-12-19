@@ -128,6 +128,19 @@
     },
     "path": "mideastmatters.com/20110201133527/new-feeds.html"
   },
+  "https://web.archive.org/web/20110201133530id_/http://mideastmatters.com/favicon.ico": {
+    "path": "mideastmatters.com/20110201133530/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Tue, 01 Feb 2011 13:35:29 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110201133538id_/http://mideastmatters.com/images/bbcarabictv.jpg": {
     "http": {
       "headers": {
@@ -155,5 +168,18 @@
       }
     },
     "path": "mideastmatters.com/20110201133548/images/ajl.jpg"
+  },
+  "https://web.archive.org/web/20110201133556id_/http://mideastmatters.com/piping.jpg": {
+    "path": "mideastmatters.com/20110201133556/piping.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "291",
+        "date": "Tue, 01 Feb 2011 13:35:55 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   }
 }

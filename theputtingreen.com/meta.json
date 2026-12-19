@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=theputtingreen.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20101003091902id_/http://theputtingreen.com/courses.html": {
     "path": "theputtingreen.com/20101003091902/courses.html"
   },
@@ -68,6 +65,19 @@
   "https://web.archive.org/web/20110207104833id_/http://theputtingreen.com/images/index_10.jpg": {
     "path": "theputtingreen.com/20110207104833/images/index_10.jpg"
   },
+  "https://web.archive.org/web/20110207104838id_/http://theputtingreen.com/jvg.pka.opzv.dfg.class": {
+    "path": "theputtingreen.com/20110207104838/jvg.pka.opzv.dfg.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1021",
+        "date": "Mon, 07 Feb 2011 10:48:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110207104843id_/http://theputtingreen.com/images/square.jpg": {
     "path": "theputtingreen.com/20110207104843/images/square.jpg"
   },
@@ -94,6 +104,19 @@
   },
   "https://web.archive.org/web/20110207104957id_/http://theputtingreen.com/images/xml_logo.jpg": {
     "path": "theputtingreen.com/20110207104957/images/xml_logo.jpg"
+  },
+  "https://web.archive.org/web/20110207105002id_/http://theputtingreen.com/favicon.ico": {
+    "path": "theputtingreen.com/20110207105002/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Mon, 07 Feb 2011 10:50:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110207105005id_/http://theputtingreen.com/images/index_19.jpg": {
     "path": "theputtingreen.com/20110207105005/images/index_19.jpg"

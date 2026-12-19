@@ -12,6 +12,13 @@
     },
     "path": "www.d-words.com/20100523063500/index.html"
   },
+  "https://web.archive.org/web/20120419233818id_/http://www.d-words.com/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20150801062352id_/http://d-words.com/robots.txt"
+  },
   "https://web.archive.org/web/20130717064030id_/http://www.d-words.com/robots.txt": {
     "http": {
       "headers": {

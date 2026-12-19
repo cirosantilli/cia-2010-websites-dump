@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=noticiasconoce.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20110128170145id_/http://noticiasconoce.com/": {
     "http": {
       "headers": {
@@ -54,6 +51,13 @@
     },
     "path": "noticiasconoce.com/20110128170206/images/elmundo.jpg"
   },
+  "https://web.archive.org/web/20110128170238id_/http://noticiasconoce.com/favicon.ico": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20131115123042id_/http://noticiasconoce.com/favicon.ico"
+  },
   "https://web.archive.org/web/20110128170248id_/http://noticiasconoce.com/images/NoticiasCon.css": {
     "http": {
       "headers": {
@@ -66,6 +70,12 @@
       }
     },
     "path": "noticiasconoce.com/20110128170248/images/NoticiasCon.css"
+  },
+  "https://web.archive.org/web/20110128170259id_/http://noticiasconoce.com/registration.applet.Election.class": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing"
   },
   "https://web.archive.org/web/20110128170302id_/http://noticiasconoce.com/images/headerphoto.jpg": {
     "http": {
@@ -80,6 +90,31 @@
     },
     "path": "noticiasconoce.com/20110128170302/images/headerphoto.jpg"
   },
+  "https://web.archive.org/web/20110128170307id_/http://noticiasconoce.com/images/page.gif": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110128170312id_/http://noticiasconoce.com/images/comment.gif": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110128170316id_/http://noticiasconoce.com/images/clock.gif": {
+    "path": "noticiasconoce.com/20110128170316/images/clock.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "333",
+        "date": "Fri, 28 Jan 2011 17:03:06 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110128170320id_/http://noticiasconoce.com/images/bullet.gif": {
     "http": {
       "headers": {
@@ -93,6 +128,74 @@
     },
     "path": "noticiasconoce.com/20110128170320/images/bullet.gif"
   },
+  "https://web.archive.org/web/20111126212140id_/http://noticiasconoce.com/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20120512052727id_/http://www.noticiasconoce.com/robots.txt"
+  },
+  "https://web.archive.org/web/20120512052728id_/http://noticiasconoce.com/robots.txt": {
+    "path": "noticiasconoce.com/20120512052728/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Sat, 12 May 2012 05:27:27 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120616074721id_/http://noticiasconoce.com/robots.txt": {
+    "path": "noticiasconoce.com/20120616074721/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Sat, 16 Jun 2012 07:47:19 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20121223172053id_/http://noticiasconoce.com/robots.txt": {
+    "path": "noticiasconoce.com/20121223172053/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Sun, 23 Dec 2012 17:20:48 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130619141652id_/http://noticiasconoce.com/robots.txt": {
+    "path": "noticiasconoce.com/20130619141652/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Wed, 19 Jun 2013 14:16:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20130619141655id_/http://noticiasconoce.com/": {
     "http": {
       "headers": {
@@ -103,6 +206,22 @@
       }
     },
     "path": "noticiasconoce.com/20130619141655/index.html"
+  },
+  "https://web.archive.org/web/20130624102040id_/http://noticiasconoce.com/robots.txt": {
+    "path": "noticiasconoce.com/20130624102040/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Mon, 24 Jun 2013 10:20:39 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
   },
   "https://web.archive.org/web/20131011125434id_/http://noticiasconoce.com/robots.txt": {
     "http": {
@@ -144,5 +263,20 @@
       }
     },
     "path": "noticiasconoce.com/20131115123038/robots.txt"
+  },
+  "https://web.archive.org/web/20131115123042id_/http://noticiasconoce.com/favicon.ico": {
+    "path": "noticiasconoce.com/20131115123042/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "10",
+        "date": "Fri, 15 Nov 2013 12:30:42 GMT",
+        "keep-alive": "timeout=5, max=128",
+        "server": "Apache/2.2.3 (CentOS)",
+        "vary": "Accept-Encoding"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   }
 }

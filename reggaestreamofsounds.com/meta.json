@@ -67,6 +67,19 @@
     },
     "path": "reggaestreamofsounds.com/20110202155825/itunes.jar"
   },
+  "https://web.archive.org/web/20110202155846id_/http://reggaestreamofsounds.com/images/index_25.jpg": {
+    "path": "reggaestreamofsounds.com/20110202155846/images/index_25.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1012",
+        "date": "Wed, 02 Feb 2011 15:58:47 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110202155859id_/http://reggaestreamofsounds.com/images/mondomix_1.jpg": {
     "http": {
       "headers": {

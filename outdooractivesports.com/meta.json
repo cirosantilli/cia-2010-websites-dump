@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=outdooractivesports.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20110202113639id_/http://outdooractivesports.com/": {
     "http": {
       "headers": {
@@ -534,6 +531,12 @@
     },
     "path": "outdooractivesports.com/20110202113849/images/maincenter_25.jpg"
   },
+  "https://web.archive.org/web/20110202113853id_/http://outdooractivesports.com/favicon.ico": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing"
+  },
   "https://web.archive.org/web/20110202113856id_/http://outdooractivesports.com/images/www.iloveleisure.co.kr-img.jpg": {
     "http": {
       "headers": {
@@ -772,6 +775,12 @@
     },
     "path": "outdooractivesports.com/20110202113955/images/osa-cycling-img_05.jpg"
   },
+  "https://web.archive.org/web/20110202113958id_/http://outdooractivesports.com/images/item-pointer-mover.gif": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing"
+  },
   "https://web.archive.org/web/20110202114002id_/http://outdooractivesports.com/images/lava.png": {
     "http": {
       "headers": {
@@ -827,6 +836,12 @@
       }
     },
     "path": "outdooractivesports.com/20110202114012/images/osa-sports-img_06.jpg"
+  },
+  "https://web.archive.org/web/20110202114016id_/http://outdooractivesports.com/images/item-pointer.gif": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing"
   },
   "https://web.archive.org/web/20110305044120id_/http://outdooractivesports.com/images/20081018104514_OAK2.jpg": {
     "http": {

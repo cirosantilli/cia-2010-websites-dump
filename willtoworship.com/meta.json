@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=willtoworship.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20100906143737id_/http://willtoworship.com/bs_lin.html": {
     "path": "willtoworship.com/20100906143737/bs_lin.html"
   },
@@ -71,6 +68,20 @@
   },
   "https://web.archive.org/web/20110208022337id_/http://willtoworship.com/images/index_42.gif": {
     "path": "willtoworship.com/20110208022337/images/index_42.gif"
+  },
+  "https://web.archive.org/web/20110208022347id_/http://willtoworship.com/favicon.ico": {
+    "path": "willtoworship.com/20110208022347/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-language": "en-US",
+        "content-length": "988",
+        "date": "Tue, 08 Feb 2011 02:23:47 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
   },
   "https://web.archive.org/web/20110208022351id_/http://willtoworship.com/images/ad.gif": {
     "path": "willtoworship.com/20110208022351/images/ad.gif"
@@ -147,6 +158,20 @@
   "https://web.archive.org/web/20110208022637id_/http://willtoworship.com/images/index_41.gif": {
     "path": "willtoworship.com/20110208022637/images/index_41.gif"
   },
+  "https://web.archive.org/web/20110208022643id_/http://willtoworship.com/Religion.Study.Learn.slideshowApplet.class": {
+    "path": "willtoworship.com/20110208022643/Religion.Study.Learn.slideshowApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-language": "en-US",
+        "content-length": "1081",
+        "date": "Tue, 08 Feb 2011 02:26:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
   "https://web.archive.org/web/20110208022648id_/http://willtoworship.com/images/index_36.jpg": {
     "path": "willtoworship.com/20110208022648/images/index_36.jpg"
   },
@@ -191,6 +216,92 @@
   },
   "https://web.archive.org/web/20110208022815id_/http://willtoworship.com/images/newstop_31.gif": {
     "path": "willtoworship.com/20110208022815/images/newstop_31.gif"
+  },
+  "https://web.archive.org/web/20110208022821id_/http://willtoworship.com/)": {
+    "path": "willtoworship.com/20110208022821/)/index.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-language": "en-US",
+        "content-length": "958",
+        "date": "Tue, 08 Feb 2011 02:28:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20110921094322id_/http://willtoworship.com/robots.txt": {
+    "path": "willtoworship.com/20110921094322/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Wed, 21 Sep 2011 09:43:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20120107063357id_/http://willtoworship.com/robots.txt": {
+    "path": "willtoworship.com/20120107063357/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Sat, 07 Jan 2012 06:33:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20121222170532id_/http://willtoworship.com/robots.txt": {
+    "path": "willtoworship.com/20121222170532/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Sat, 22 Dec 2012 17:05:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20130123223756id_/http://willtoworship.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-language": "en-US",
+        "content-length": "985",
+        "date": "Wed, 23 Jan 2013 22:37:56 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "willtoworship.com/20130123223756/robots.txt",
+    "content_type": "text/html;charset=ISO-8859-1"
+  },
+  "https://web.archive.org/web/20130507032004id_/http://willtoworship.com/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20130507032003id_/http://www.willtoworship.com/robots.txt"
+  },
+  "https://web.archive.org/web/20130520061511id_/http://willtoworship.com/robots.txt": {
+    "path": "willtoworship.com/20130520061511/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 20 May 2013 06:15:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20130723135238id_/http://willtoworship.com/robots.txt": {
     "path": "willtoworship.com/20130723135238/robots.txt"

@@ -41,6 +41,32 @@
     },
     "path": "www.airparade.org/20100728184550/index.html"
   },
+  "https://web.archive.org/web/20110623064823id_/http://www.airparade.org/a.a.class": {
+    "path": "www.airparade.org/20110623064823/a.a.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "290",
+        "date": "Thu, 23 Jun 2011 06:48:23 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110623064828id_/http://www.airparade.org/favicon.ico": {
+    "path": "www.airparade.org/20110623064828/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Thu, 23 Jun 2011 06:48:28 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110623064831id_/http://www.airparade.org/images/ap_img_2.jpg": {
     "http": {
       "headers": {
@@ -251,6 +277,32 @@
     },
     "path": "www.airparade.org/20110623064925/images/ap_section_1_bottom.jpg"
   },
+  "https://web.archive.org/web/20110907184452id_/http://www.airparade.org/robots.txt": {
+    "path": "www.airparade.org/20110907184452/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "291",
+        "date": "Wed, 07 Sep 2011 18:44:52 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110907184456id_/http://www.airparade.org/a.a.class": {
+    "path": "www.airparade.org/20110907184456/a.a.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "290",
+        "date": "Wed, 07 Sep 2011 18:44:56 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110907184459id_/http://www.airparade.org/ap_style.css": {
     "http": {
       "headers": {
@@ -278,6 +330,19 @@
       }
     },
     "path": "www.airparade.org/20110907184503/baudmeter.jar"
+  },
+  "https://web.archive.org/web/20110907184507id_/http://www.airparade.org/favicon.ico": {
+    "path": "www.airparade.org/20110907184507/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Wed, 07 Sep 2011 18:45:07 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20110907184510id_/http://www.airparade.org/images/ap_img_1.jpg": {
     "http": {
@@ -460,6 +525,32 @@
       }
     },
     "path": "www.airparade.org/20110907184640/images/pointer2.gif"
+  },
+  "https://web.archive.org/web/20110927200341id_/http://www.airparade.org/robots.txt": {
+    "path": "www.airparade.org/20110927200341/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "287",
+        "date": "Tue, 27 Sep 2011 20:03:41 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120506142759id_/http://www.airparade.org/robots.txt": {
+    "path": "www.airparade.org/20120506142759/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "291",
+        "date": "Sun, 06 May 2012 14:27:59 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20130818115120id_/http://www.airparade.org/robots.txt": {
     "http": {

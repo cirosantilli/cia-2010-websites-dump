@@ -1,0 +1,53 @@
+@charset "utf-8";
+/*it is what it is [news] CSS Document */
+body { margin: 0px }
+b { font: bold 14px Verdana; color: #c60e0e;}
+
+#wrap { float: left; width: 950px; height: 1000px; }
+#header { float: left; width: 950px; height: 226px; }
+#bar { float: left; width: 122px; height: 710px; }
+#feedbar { float: left; width: 462px; height: 710px; background: url(images/what_img_12.jpg) no-repeat; }
+#btnbar { float: left; width: 366px; height: 710px; background: url(images/what_img_13.jpg) no-repeat; }
+#memberbar { float: left; width: 828px; height: 710px; background: url(images/what_img_members_12.jpg) no-repeat; }
+#forminfo { float: left; width: 650px; height: 610px; padding: 5px; margin: 0 60px 0 20px;}
+#footer { float: left; width: 950px; height: 64px; }
+
+/*btn*/
+.wireframemenu{ width: 204px; margin-left: 30px; margin-top: 10px; }
+* html .wireframemenu{ /*IE only rule. Original menu width minus all left/right paddings */ width: 204px;}
+.wireframemenu ul{ padding: 0; margin: 0; list-style-type: none; }
+.wireframemenu a{ font: bold 13px Verdana; padding: 4px 3px; display: block; width: 100%; /*Define width for IE6's sake*/ color: #595959; text-decoration: none; }
+.wireframemenu a:visited{ color: #595959; }
+html>body .wireframemenu a{ /*Non IE rule*/ width: auto; }
+.wireframemenu a:hover{ color: #c60e0e; }
+
+.wireframemenu2{ width: 204px; margin-left: 30px; margin-top: 65px; }
+* html .wireframemenu2{ /*IE only rule. Original menu width minus all left/right paddings */ width: 204px;}
+.wireframemenu2 ul{ padding: 0; margin: 0; list-style-type: none; }
+.wireframemenu2 a{ font: bold 13px Verdana; padding: 4px 3px; display: block; width: 100%; /*Define width for IE6's sake*/ color: #595959; text-decoration: none; }
+.wireframemenu2 a:visited{ color: #595959; }
+html>body .wireframemenu2 a{ /*Non IE rule*/ width: auto; }
+.wireframemenu2 a:hover{ color: black; }
+
+/*------------feed and links-------------*/
+.mainheader { position:absolute; width: 330px; height: 15px; padding: 5px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 16px; font-weight: bold; color: #c60e0e; top: 0px; left: 90px; }
+
+.mainfeed { position:absolute; width: 330px; height: 670px; z-index:2; overflow: auto; visibility: visible; top: 28px; left: 90px; padding: 5px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #000000; }
+*html .mainfeed { position:absolute; width: 335px; height: 675px; z-index:2; overflow: auto; visibility: visible; top: 32px; left: 93px; padding: 5px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #000000; }
+
+.mainfeed a:link {  text-decoration: underline; color: #c60e0e;}
+.mainfeed a:visited { text-decoration: none; color: #c60e0e; }
+.mainfeed a:hover  { text-decoration: none; color: #595959; }
+.mainfeed a:active { text-decoration: none; color: #c60e0e; }
+.mainfeed ul{ list-style-type: none; margin-left: -28px; }
+*html .mainfeed ul{ list-style-type: none; margin-left: 0px; }
+
+.scroll {
+filter: Chroma(Color=#123456);
+scrollbar-face-color:#123456;
+scrollbar-shadow-color:#123456;
+scrollbar-highlight-color:#123456;
+scrollbar-3dlight-color: #123456;
+scrollbar-darkshadow-color:#123456;
+scrollbar-track-color: #123456;
+scrollbar-arrow-color: #000000; } 

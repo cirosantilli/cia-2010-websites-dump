@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=sumerjaseahora.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20100124072354id_/http://sumerjaseahora.com/accesorios.html": {
     "path": "sumerjaseahora.com/20100124072354/accesorios.html"
   },
@@ -90,6 +87,19 @@
   "https://web.archive.org/web/20110128091449id_/http://sumerjaseahora.com/images/index_07.jpg": {
     "path": "sumerjaseahora.com/20110128091449/images/index_07.jpg"
   },
+  "https://web.archive.org/web/20110128091452id_/http://sumerjaseahora.com/favicon.ico": {
+    "path": "sumerjaseahora.com/20110128091452/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Fri, 28 Jan 2011 09:14:53 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110128091456id_/http://sumerjaseahora.com/images/index_03.jpg": {
     "path": "sumerjaseahora.com/20110128091456/images/index_03.jpg"
   },
@@ -104,6 +114,32 @@
   },
   "https://web.archive.org/web/20110128091510id_/http://sumerjaseahora.com/images/index_11.jpg": {
     "path": "sumerjaseahora.com/20110128091510/images/index_11.jpg"
+  },
+  "https://web.archive.org/web/20120420110042id_/http://sumerjaseahora.com/robots.txt": {
+    "path": "sumerjaseahora.com/20120420110042/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Fri, 20 Apr 2012 11:00:42 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120523144055id_/http://sumerjaseahora.com/robots.txt": {
+    "path": "sumerjaseahora.com/20120523144055/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "295",
+        "date": "Wed, 23 May 2012 14:40:55 GMT",
+        "server": "Apache/2.0.46 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20120607062640id_/http://sumerjaseahora.com/": {
     "http": {

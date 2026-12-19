@@ -2,8 +2,34 @@
   "https://web.archive.org/cdx/search/cdx?url=yourtripfinder.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "status": "failed"
   },
+  "https://web.archive.org/web/20101227002229id_/http://yourtripfinder.net/robots.txt": {
+    "path": "yourtripfinder.net/20101227002229/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Mon, 27 Dec 2010 00:22:29 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20101227002235id_/http://yourtripfinder.net/": {
     "path": "yourtripfinder.net/20101227002235/index.html"
+  },
+  "https://web.archive.org/web/20101227002240id_/http://yourtripfinder.net/favicon.ico": {
+    "path": "yourtripfinder.net/20101227002240/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "293",
+        "date": "Mon, 27 Dec 2010 00:22:40 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20101227002243id_/http://yourtripfinder.net/rss_travel_europe.html": {
     "path": "yourtripfinder.net/20101227002243/rss_travel_europe.html"
@@ -77,11 +103,50 @@
   "https://web.archive.org/web/20101227002610id_/http://yourtripfinder.net/images/title.jpg": {
     "path": "yourtripfinder.net/20101227002610/images/title.jpg"
   },
+  "https://web.archive.org/web/20101227002613id_/http://yourtripfinder.net/images/na_01.jpg": {
+    "path": "yourtripfinder.net/20101227002613/images/na_01.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "298",
+        "date": "Mon, 27 Dec 2010 00:26:13 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20101227002617id_/http://yourtripfinder.net/images/leftnav.jpg": {
     "path": "yourtripfinder.net/20101227002617/images/leftnav.jpg"
   },
+  "https://web.archive.org/web/20101227002621id_/http://yourtripfinder.net/images/menu1.gif": {
+    "path": "yourtripfinder.net/20101227002621/images/menu1.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "298",
+        "date": "Mon, 27 Dec 2010 00:26:21 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20101227002625id_/http://yourtripfinder.net/images/suitcase.jpg": {
     "path": "yourtripfinder.net/20101227002625/images/suitcase.jpg"
+  },
+  "https://web.archive.org/web/20101227002629id_/http://yourtripfinder.net/images/links.jpg": {
+    "path": "yourtripfinder.net/20101227002629/images/links.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "298",
+        "date": "Mon, 27 Dec 2010 00:26:29 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20101227002632id_/http://yourtripfinder.net/images/nav.jpg": {
     "path": "yourtripfinder.net/20101227002632/images/nav.jpg"
@@ -91,6 +156,32 @@
   },
   "https://web.archive.org/web/20101227002640id_/http://yourtripfinder.net/images/footer.jpg": {
     "path": "yourtripfinder.net/20101227002640/images/footer.jpg"
+  },
+  "https://web.archive.org/web/20101227002643id_/http://yourtripfinder.net/images/nav_right.jpg": {
+    "path": "yourtripfinder.net/20101227002643/images/nav_right.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "302",
+        "date": "Mon, 27 Dec 2010 00:26:43 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110112204917id_/http://yourtripfinder.net/robots.txt": {
+    "path": "yourtripfinder.net/20110112204917/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "292",
+        "date": "Wed, 12 Jan 2011 20:49:17 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20110112204925id_/http://yourtripfinder.net/": {
     "http": {
@@ -386,6 +477,19 @@
     },
     "path": "yourtripfinder.net/20110112205301/images/travel_deals.jpg"
   },
+  "https://web.archive.org/web/20110112205306id_/http://yourtripfinder.net/favicon.ico": {
+    "path": "yourtripfinder.net/20110112205306/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "293",
+        "date": "Wed, 12 Jan 2011 20:53:07 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110112205313id_/http://yourtripfinder.net/images/header_airfaredeals.jpg": {
     "http": {
       "headers": {
@@ -428,6 +532,19 @@
     },
     "path": "yourtripfinder.net/20110112205321/images/title.jpg"
   },
+  "https://web.archive.org/web/20110112205324id_/http://yourtripfinder.net/images/na_01.jpg": {
+    "path": "yourtripfinder.net/20110112205324/images/na_01.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "298",
+        "date": "Wed, 12 Jan 2011 20:53:24 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110112205328id_/http://yourtripfinder.net/images/leftnav.jpg": {
     "http": {
       "headers": {
@@ -442,6 +559,19 @@
     },
     "path": "yourtripfinder.net/20110112205328/images/leftnav.jpg"
   },
+  "https://web.archive.org/web/20110112205332id_/http://yourtripfinder.net/images/menu1.gif": {
+    "path": "yourtripfinder.net/20110112205332/images/menu1.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "298",
+        "date": "Wed, 12 Jan 2011 20:53:32 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110112205336id_/http://yourtripfinder.net/images/suitcase.jpg": {
     "http": {
       "headers": {
@@ -455,6 +585,19 @@
       }
     },
     "path": "yourtripfinder.net/20110112205336/images/suitcase.jpg"
+  },
+  "https://web.archive.org/web/20110112205339id_/http://yourtripfinder.net/images/links.jpg": {
+    "path": "yourtripfinder.net/20110112205339/images/links.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "298",
+        "date": "Wed, 12 Jan 2011 20:53:39 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20110112205343id_/http://yourtripfinder.net/images/nav.jpg": {
     "http": {
@@ -498,6 +641,19 @@
     },
     "path": "yourtripfinder.net/20110112205350/images/footer.jpg"
   },
+  "https://web.archive.org/web/20110112205353id_/http://yourtripfinder.net/images/nav_right.jpg": {
+    "path": "yourtripfinder.net/20110112205353/images/nav_right.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "302",
+        "date": "Wed, 12 Jan 2011 20:53:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110112205357id_/http://yourtripfinder.net/images/london.jpg": {
     "http": {
       "headers": {
@@ -525,5 +681,31 @@
       }
     },
     "path": "yourtripfinder.net/20110214144153/index.html"
+  },
+  "https://web.archive.org/web/20110927171109id_/http://yourtripfinder.net/robots.txt": {
+    "path": "yourtripfinder.net/20110927171109/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Tue, 27 Sep 2011 17:11:09 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120206072153id_/http://yourtripfinder.net/robots.txt": {
+    "path": "yourtripfinder.net/20120206072153/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Mon, 06 Feb 2012 07:21:53 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   }
 }

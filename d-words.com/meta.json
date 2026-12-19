@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=d-words.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20050111191510id_/http://d-words.com/robots.txt": {
     "status": "missing-other-timestamp",
     "redirect": "https://web.archive.org/web/20120419233818id_/http://www.d-words.com/robots.txt"
@@ -309,6 +306,19 @@
     },
     "path": "d-words.com/20110207095302/images/distributors_btn.gif"
   },
+  "https://web.archive.org/web/20110207095305id_/http://d-words.com/favicon.ico": {
+    "path": "d-words.com/20110207095305/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Mon, 07 Feb 2011 09:53:05 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110207095308id_/http://d-words.com/docnews.css": {
     "http": {
       "headers": {
@@ -531,5 +541,12 @@
       }
     },
     "path": "d-words.com/20110308070531/filmmaking.html"
+  },
+  "https://web.archive.org/web/20120419233819id_/http://d-words.com/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20150801062352id_/http://d-words.com/robots.txt"
   }
 }

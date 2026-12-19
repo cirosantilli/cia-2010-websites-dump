@@ -1,5 +1,122 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=hydradraco.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+  "https://web.archive.org/web/20120428013355id_/http://hydradraco.com/robots.txt": {
+    "path": "hydradraco.com/20120428013355/robots.txt",
+    "http": {
+      "status": 400,
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 28 Apr 2012 01:33:54 GMT",
+        "server": "Apache-Coyote/1.1",
+        "transfer-encoding": "chunked"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120713101214id_/http://hydradraco.com/robots.txt": {
+    "http": {
+      "status": 400,
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 13 Jul 2012 10:12:13 GMT",
+        "server": "Apache-Coyote/1.1",
+        "transfer-encoding": "chunked"
+      }
+    },
+    "path": "hydradraco.com/20120713101214/robots.txt"
+  },
+  "https://web.archive.org/web/20121216093059id_/http://hydradraco.com/robots.txt": {
+    "path": "hydradraco.com/20121216093059/robots.txt",
+    "http": {
+      "status": 400,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 16 Dec 2012 09:30:58 GMT",
+        "server": "Apache-Coyote/1.1",
+        "transfer-encoding": "chunked"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130602131311id_/http://hydradraco.com/robots.txt": {
+    "path": "hydradraco.com/20130602131311/robots.txt",
+    "http": {
+      "status": 400,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 02 Jun 2013 13:13:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130602131317id_/http://hydradraco.com/": {
+    "path": "hydradraco.com/20130602131317/index.html",
+    "http": {
+      "status": 400,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 02 Jun 2013 13:13:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130730202631id_/http://hydradraco.com/robots.txt": {
+    "path": "hydradraco.com/20130730202631/robots.txt",
+    "http": {
+      "status": 400,
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 30 Jul 2013 20:26:30 GMT",
+        "server": "Apache-Coyote/1.1",
+        "transfer-encoding": "chunked"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130826054919id_/http://hydradraco.com/robots.txt": {
+    "path": "hydradraco.com/20130826054919/robots.txt",
+    "http": {
+      "status": 400,
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 26 Aug 2013 05:49:18 GMT",
+        "server": "Apache-Coyote/1.1",
+        "transfer-encoding": "chunked"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130902082010id_/http://hydradraco.com/robots.txt": {
+    "http": {
+      "status": 400
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20130902082009id_/http://www.hydradraco.com/robots.txt"
+  },
+  "https://web.archive.org/web/20130928032020id_/http://hydradraco.com/robots.txt": {
+    "path": "hydradraco.com/20130928032020/robots.txt",
+    "http": {
+      "status": 400,
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 28 Sep 2013 03:20:20 GMT",
+        "server": "Apache-Coyote/1.1",
+        "transfer-encoding": "chunked"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131013172800id_/http://hydradraco.com/robots.txt": {
+    "path": "hydradraco.com/20131013172800/robots.txt",
+    "http": {
+      "status": 400,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 13 Oct 2013 17:27:59 GMT",
+        "server": "Apache-Coyote/1.1",
+        "transfer-encoding": "chunked"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131022131009id_/http://hydradraco.com/robots.txt": {
+    "http": {
+      "status": 400
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20131022131010id_/http://www.hydradraco.com/robots.txt"
   }
 }

@@ -1,0 +1,15 @@
+{
+  "https://web.archive.org/web/20120524185717id_/http://www.techbriefly.com/robots.txt": {
+    "path": "www.techbriefly.com/20120524185717/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "289",
+        "date": "Thu, 24 May 2012 18:57:17 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

@@ -1,4 +1,35 @@
 {
+  "https://web.archive.org/web/20111018173822id_/http://www.cellar-notes.com/robots.txt": {
+    "path": "www.cellar-notes.com/20111018173822/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "960",
+        "date": "Tue, 18 Oct 2011 17:41:06 GMT",
+        "etag": "\"38482b9-3c0-446220f74fc40\"",
+        "last-modified": "Thu, 14 Feb 2008 18:00:09 GMT",
+        "server": "Apache/2.2.3 (CentOS)"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120307044825id_/http://www.cellar-notes.com/robots.txt": {
+    "path": "www.cellar-notes.com/20120307044825/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "960",
+        "date": "Wed, 07 Mar 2012 04:48:18 GMT",
+        "etag": "\"4c81d5b-3c0-446220f74fc40\"",
+        "last-modified": "Thu, 14 Feb 2008 18:00:09 GMT",
+        "server": "Apache/2.2.15 (CentOS)"
+      }
+    },
+    "content_type": "text/html"
+  },
   "https://web.archive.org/web/20120726150914id_/http://www.cellar-notes.com/robots.txt": {
     "http": {
       "headers": {

@@ -1,4 +1,195 @@
 {
+  "https://web.archive.org/web/20110831115341id_/http://www.weblognewsinfo.com/robots.txt": {
+    "path": "www.weblognewsinfo.com/20110831115341/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Wed, 31 Aug 2011 11:53:41 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111220141753id_/http://www.weblognewsinfo.com/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20120116110923id_/http://weblognewsinfo.com/robots.txt"
+  },
+  "https://web.archive.org/web/20120116110924id_/http://www.weblognewsinfo.com/robots.txt": {
+    "path": "www.weblognewsinfo.com/20120116110924/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Mon, 16 Jan 2012 11:09:26 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120709154536id_/http://www.weblognewsinfo.com/robots.txt": {
+    "path": "www.weblognewsinfo.com/20120709154536/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Mon, 09 Jul 2012 15:45:31 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120714073914id_/http://www.weblognewsinfo.com/robots.txt": {
+    "path": "www.weblognewsinfo.com/20120714073914/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Sat, 14 Jul 2012 07:39:12 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120822131553id_/http://www.weblognewsinfo.com/robots.txt": {
+    "path": "www.weblognewsinfo.com/20120822131553/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Wed, 22 Aug 2012 13:15:50 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120830073649id_/http://www.weblognewsinfo.com/robots.txt": {
+    "path": "www.weblognewsinfo.com/20120830073649/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Thu, 30 Aug 2012 07:36:47 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20121223193820id_/http://www.weblognewsinfo.com/robots.txt": {
+    "path": "www.weblognewsinfo.com/20121223193820/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Sun, 23 Dec 2012 19:38:14 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130411155817id_/http://www.weblognewsinfo.com/robots.txt": {
+    "path": "www.weblognewsinfo.com/20130411155817/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Thu, 11 Apr 2013 15:58:18 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130506163225id_/http://www.weblognewsinfo.com/robots.txt": {
+    "path": "www.weblognewsinfo.com/20130506163225/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Mon, 06 May 2013 16:32:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130702074015id_/http://www.weblognewsinfo.com/robots.txt": {
+    "path": "www.weblognewsinfo.com/20130702074015/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Tue, 02 Jul 2013 07:40:15 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130814192833id_/http://www.weblognewsinfo.com/robots.txt": {
+    "path": "www.weblognewsinfo.com/20130814192833/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Wed, 14 Aug 2013 19:28:33 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130818122234id_/http://www.weblognewsinfo.com/robots.txt": {
+    "path": "www.weblognewsinfo.com/20130818122234/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "private, no-cache, max-age=0",
+        "connection": "Keep-Alive",
+        "content-length": "389",
+        "date": "Sun, 18 Aug 2013 12:22:34 GMT",
+        "keep-alive": "timeout=5, max=100",
+        "pragma": "no-cache",
+        "server": "LiteSpeed"
+      }
+    },
+    "content_type": "text/html"
+  },
   "https://web.archive.org/web/20130919220730id_/http://www.weblognewsinfo.com/robots.txt": {
     "http": {
       "headers": {

@@ -148,6 +148,30 @@
     },
     "path": "www.info-news.net/20080926002749/index.html"
   },
+  "https://web.archive.org/web/20110925180122id_/http://www.info-news.net/robots.txt": {
+    "path": "www.info-news.net/20110925180122/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 25 Sep 2011 18:01:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120129140846id_/http://www.info-news.net/robots.txt": {
+    "path": "www.info-news.net/20120129140846/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 29 Jan 2012 14:08:47 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20120712193839id_/http://www.info-news.net/robots.txt": {
     "http": {
       "headers": {
@@ -159,6 +183,13 @@
       }
     },
     "path": "www.info-news.net/20120712193839/robots.txt"
+  },
+  "https://web.archive.org/web/20120712195827id_/http://www.info-news.net/fond.jpg": {
+    "http": {
+      "status": 301
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20120712195832id_/http://info-news.net/fond.jpg"
   },
   "https://web.archive.org/web/20120715204107id_/http://www.info-news.net/robots.txt": {
     "http": {

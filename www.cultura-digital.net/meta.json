@@ -2,6 +2,18 @@
   "https://web.archive.org/web/20080907112020id_/http://www.cultura-digital.net/": {
     "path": "www.cultura-digital.net/20080907112020/index.html"
   },
+  "https://web.archive.org/web/20080929202747id_/http://www.cultura-digital.net/robots.txt": {
+    "path": "www.cultura-digital.net/20080929202747/robots.txt",
+    "http": {
+      "status": 403,
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 29 Sep 2008 20:27:46 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20081120175736id_/http://www.cultura-digital.net/gadgets.htm": {
     "path": "www.cultura-digital.net/20081120175736/gadgets.htm"
   },
@@ -10,5 +22,63 @@
   },
   "https://web.archive.org/web/20081120180837id_/http://www.cultura-digital.net/juegos.htm": {
     "path": "www.cultura-digital.net/20081120180837/juegos.htm"
+  },
+  "https://web.archive.org/web/20090813113934id_/http://www.cultura-digital.net/juegos.htm": {
+    "path": "www.cultura-digital.net/20090813113934/juegos.htm",
+    "http": {
+      "status": 403,
+      "headers": {
+        "connection": "close",
+        "date": "Thu, 13 Aug 2009 11:39:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20111226192811id_/http://www.cultura-digital.net/robots.txt": {
+    "path": "www.cultura-digital.net/20111226192811/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "293",
+        "date": "Mon, 26 Dec 2011 19:24:05 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120122175647id_/http://www.cultura-digital.net/robots.txt": {
+    "path": "www.cultura-digital.net/20120122175647/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "297",
+        "date": "Sun, 22 Jan 2012 17:52:29 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120523073222id_/http://www.cultura-digital.net/robots.txt": {
+    "path": "www.cultura-digital.net/20120523073222/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "297",
+        "date": "Wed, 23 May 2012 07:26:35 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120913071237id_/http://www.cultura-digital.net/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20120523073223id_/http://cultura-digital.net/robots.txt"
   }
 }

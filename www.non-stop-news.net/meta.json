@@ -1,4 +1,47 @@
 {
+  "https://web.archive.org/web/20110926084939id_/http://www.non-stop-news.net/robots.txt": {
+    "path": "www.non-stop-news.net/20110926084939/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 26 Sep 2011 08:49:38 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120201075711id_/http://www.non-stop-news.net/robots.txt": {
+    "path": "www.non-stop-news.net/20120201075711/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 01 Feb 2012 07:57:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120601124212id_/http://www.non-stop-news.net/robots.txt": {
+    "path": "www.non-stop-news.net/20120601124212/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 01 Jun 2012 12:42:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120913103047id_/http://www.non-stop-news.net/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20120601124212id_/http://www.non-stop-news.net/robots.txt"
+  },
   "https://web.archive.org/web/20130212195443id_/http://www.non-stop-news.net/newsfeeds-08.php": {
     "http": {
       "headers": {
@@ -8,5 +51,57 @@
       }
     },
     "path": "www.non-stop-news.net/20130212195443/newsfeeds-08.php"
+  },
+  "https://web.archive.org/web/20130527235425id_/http://www.non-stop-news.net/newsfeeds-08.php": {
+    "path": "www.non-stop-news.net/20130527235425/newsfeeds-08.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "214",
+        "date": "Mon, 27 May 2013 23:54:24 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130701110349id_/http://www.non-stop-news.net/robots.txt": {
+    "path": "www.non-stop-news.net/20130701110349/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 01 Jul 2013 11:03:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130731082817id_/http://www.non-stop-news.net/robots.txt": {
+    "path": "www.non-stop-news.net/20130731082817/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 31 Jul 2013 08:28:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131012084024id_/http://www.non-stop-news.net/robots.txt": {
+    "path": "www.non-stop-news.net/20131012084024/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sat, 12 Oct 2013 08:40:23 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   }
 }

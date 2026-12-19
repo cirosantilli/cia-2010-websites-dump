@@ -82,5 +82,154 @@
       }
     },
     "path": "www.thefreshnews.com/20120929005950/robots.txt"
+  },
+  "https://web.archive.org/web/20121021124851id_/http://www.thefreshnews.com/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20121021124852id_/http://thefreshnews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20121024175202id_/http://www.thefreshnews.com/robots.txt": {
+    "path": "www.thefreshnews.com/20121024175202/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "cache-control": "private",
+        "content-length": "187",
+        "date": "Wed, 24 Oct 2012 17:51:54 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "content_type": "text/html; charset=utf-8",
+    "location": "http://www.hugedomains.com/domain_profile.cfm?d=thefreshnews&e=com"
+  },
+  "https://web.archive.org/web/20121124013217id_/http://www.thefreshnews.com/robots.txt": {
+    "path": "www.thefreshnews.com/20121124013217/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "cache-control": "private",
+        "content-length": "187",
+        "date": "Sat, 24 Nov 2012 01:31:53 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "content_type": "text/html; charset=utf-8",
+    "location": "http://www.hugedomains.com/domain_profile.cfm?d=thefreshnews&e=com"
+  },
+  "https://web.archive.org/web/20121228160700id_/http://www.thefreshnews.com/robots.txt": {
+    "path": "www.thefreshnews.com/20121228160700/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "cache-control": "private",
+        "content-length": "187",
+        "date": "Fri, 28 Dec 2012 16:07:00 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "content_type": "text/html; charset=utf-8",
+    "location": "http://www.hugedomains.com/domain_profile.cfm?d=thefreshnews&e=com"
+  },
+  "https://web.archive.org/web/20130115012109id_/http://www.thefreshnews.com/robots.txt": {
+    "path": "www.thefreshnews.com/20130115012109/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "cache-control": "private",
+        "content-length": "187",
+        "date": "Tue, 15 Jan 2013 01:21:09 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "content_type": "text/html; charset=utf-8",
+    "location": "http://www.hugedomains.com/domain_profile.cfm?d=thefreshnews&e=com"
+  },
+  "https://web.archive.org/web/20130317030212id_/http://www.thefreshnews.com/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20130407045730id_/http://www.thefreshnews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20130407045730id_/http://www.thefreshnews.com/robots.txt": {
+    "path": "www.thefreshnews.com/20130407045730/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "cache-control": "private",
+        "content-length": "187",
+        "date": "Sun, 07 Apr 2013 04:57:30 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "content_type": "text/html; charset=utf-8",
+    "location": "http://www.hugedomains.com/domain_profile.cfm?d=thefreshnews&e=com"
+  },
+  "https://web.archive.org/web/20130416071916id_/http://www.thefreshnews.com/robots.txt": {
+    "path": "www.thefreshnews.com/20130416071916/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "cache-control": "private",
+        "content-length": "187",
+        "date": "Tue, 16 Apr 2013 07:19:15 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "content_type": "text/html; charset=utf-8",
+    "location": "http://www.hugedomains.com/domain_profile.cfm?d=thefreshnews&e=com"
+  },
+  "https://web.archive.org/web/20130706131147id_/http://www.thefreshnews.com/robots.txt": {
+    "path": "www.thefreshnews.com/20130706131147/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "cache-control": "private",
+        "content-length": "187",
+        "date": "Sat, 06 Jul 2013 13:11:46 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "content_type": "text/html; charset=utf-8",
+    "location": "http://www.hugedomains.com/domain_profile.cfm?d=thefreshnews&e=com"
+  },
+  "https://web.archive.org/web/20130724044529id_/http://www.thefreshnews.com/robots.txt": {
+    "path": "www.thefreshnews.com/20130724044529/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "cache-control": "private",
+        "content-length": "187",
+        "date": "Wed, 24 Jul 2013 04:45:28 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "content_type": "text/html; charset=utf-8",
+    "location": "http://www.hugedomains.com/domain_profile.cfm?d=thefreshnews&e=com"
+  },
+  "https://web.archive.org/web/20130907232919id_/http://www.thefreshnews.com/robots.txt": {
+    "path": "www.thefreshnews.com/20130907232919/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "cache-control": "private",
+        "content-length": "187",
+        "date": "Sat, 07 Sep 2013 23:29:18 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    },
+    "content_type": "text/html; charset=utf-8",
+    "location": "http://www.hugedomains.com/domain_profile.cfm?d=thefreshnews&e=com"
   }
 }

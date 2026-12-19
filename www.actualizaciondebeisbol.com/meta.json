@@ -1,0 +1,39 @@
+{
+  "https://web.archive.org/web/20111006165728id_/http://www.actualizaciondebeisbol.com/robots.txt": {
+    "path": "www.actualizaciondebeisbol.com/20111006165728/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 06 Oct 2011 16:57:27 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120220202457id_/http://www.actualizaciondebeisbol.com/robots.txt": {
+    "path": "www.actualizaciondebeisbol.com/20120220202457/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 20 Feb 2012 20:24:57 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130217184104id_/http://www.actualizaciondebeisbol.com/robots.txt": {
+    "path": "www.actualizaciondebeisbol.com/20130217184104/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Sun, 17 Feb 2013 18:41:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

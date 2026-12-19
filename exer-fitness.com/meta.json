@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=exer-fitness.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20100513074719id_/http://exer-fitness.com/": {
     "http": {
       "headers": {
@@ -105,6 +102,19 @@
       }
     },
     "path": "exer-fitness.com/20110202021020/index.html"
+  },
+  "https://web.archive.org/web/20110202021100id_/http://exer-fitness.com/cprz.mcih.zps.bqe.class": {
+    "path": "exer-fitness.com/20110202021100/cprz.mcih.zps.bqe.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1024",
+        "date": "Wed, 02 Feb 2011 02:10:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110202021103id_/http://exer-fitness.com/images/exar-img_04.jpg": {
     "http": {
@@ -365,6 +375,19 @@
       }
     },
     "path": "exer-fitness.com/20110202021453/images/exar-img_12.jpg"
+  },
+  "https://web.archive.org/web/20110202021456id_/http://exer-fitness.com/favicon.ico": {
+    "path": "exer-fitness.com/20110202021456/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Wed, 02 Feb 2011 02:14:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110202021539id_/http://exer-fitness.com/images/gymticket.jpg": {
     "http": {

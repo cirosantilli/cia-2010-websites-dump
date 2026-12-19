@@ -1,6 +1,16 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=info-news.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20080203000000&to=20130603235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+  "https://web.archive.org/web/20101225180534id_/http://info-news.net/robots.txt": {
+    "path": "info-news.net/20101225180534/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Sat, 25 Dec 2010 18:05:34 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20101225180538id_/http://info-news.net/": {
     "http": {
@@ -132,6 +142,19 @@
     },
     "path": "info-news.net/20101225180619/images/img01.jpg"
   },
+  "https://web.archive.org/web/20101225180622id_/http://info-news.net/favicon.ico": {
+    "path": "info-news.net/20101225180622/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Sat, 25 Dec 2010 18:06:23 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20101225180625id_/http://info-news.net/images/ads/sankeiexpress_logo.gif": {
     "http": {
       "headers": {
@@ -236,6 +259,19 @@
     },
     "path": "info-news.net/20101225180658/images/tabrightI.gif"
   },
+  "https://web.archive.org/web/20101225180702id_/http://info-news.net/images/lo_off.gif": {
+    "path": "info-news.net/20101225180702/images/lo_off.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1006",
+        "date": "Sat, 25 Dec 2010 18:07:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20101225180708id_/http://info-news.net/images/stripebar.gif": {
     "http": {
       "headers": {
@@ -249,6 +285,45 @@
     },
     "path": "info-news.net/20101225180708/images/stripebar.gif"
   },
+  "https://web.archive.org/web/20101225180715id_/http://info-news.net/images/loginback.gif": {
+    "path": "info-news.net/20101225180715/images/loginback.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1015",
+        "date": "Sat, 25 Dec 2010 18:07:15 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101225180720id_/http://info-news.net/images/lo_on.gif": {
+    "path": "info-news.net/20101225180720/images/lo_on.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1003",
+        "date": "Sat, 25 Dec 2010 18:07:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20101225180723id_/http://info-news.net/images/LoginScreen_3.gif": {
+    "path": "info-news.net/20101225180723/images/LoginScreen_3.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1027",
+        "date": "Sat, 25 Dec 2010 18:07:23 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20101225180726id_/http://info-news.net/images/points.gif": {
     "http": {
       "headers": {
@@ -261,6 +336,19 @@
       }
     },
     "path": "info-news.net/20101225180726/images/points.gif"
+  },
+  "https://web.archive.org/web/20110108221701id_/http://info-news.net/robots.txt": {
+    "path": "info-news.net/20110108221701/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Sat, 08 Jan 2011 22:17:02 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110108221713id_/http://info-news.net/": {
     "http": {
@@ -339,6 +427,19 @@
       }
     },
     "path": "info-news.net/20110108221818/images/ads/sankeiexpress_logo.gif"
+  },
+  "https://web.archive.org/web/20110108221825id_/http://info-news.net/favicon.ico": {
+    "path": "info-news.net/20110108221825/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Sat, 08 Jan 2011 22:18:25 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110108221830id_/http://info-news.net/images/ads/zakzak_logo.gif": {
     "http": {
@@ -496,6 +597,39 @@
     },
     "path": "info-news.net/20110108222045/images/banner1630.jpg"
   },
+  "https://web.archive.org/web/20110108222048id_/http://info-news.net/images/lo_off.gif": {
+    "path": "info-news.net/20110108222048/images/lo_off.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1006",
+        "date": "Sat, 08 Jan 2011 22:20:49 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110108222106id_/http://info-news.net/images/loginback.gif": {
+    "path": "info-news.net/20110108222106/images/loginback.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1015",
+        "date": "Sat, 08 Jan 2011 22:21:07 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110108222112id_/http://info-news.net/images/lo_on.gif": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20101225180720id_/http://info-news.net/images/lo_on.gif"
+  },
   "https://web.archive.org/web/20110108222116id_/http://info-news.net/images/stripebar.gif": {
     "http": {
       "headers": {
@@ -509,6 +643,19 @@
     },
     "path": "info-news.net/20110108222116/images/stripebar.gif"
   },
+  "https://web.archive.org/web/20110108222120id_/http://info-news.net/images/LoginScreen_3.gif": {
+    "path": "info-news.net/20110108222120/images/LoginScreen_3.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1027",
+        "date": "Sat, 08 Jan 2011 22:21:20 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110108222123id_/http://info-news.net/images/points.gif": {
     "http": {
       "headers": {
@@ -521,6 +668,19 @@
       }
     },
     "path": "info-news.net/20110108222123/images/points.gif"
+  },
+  "https://web.archive.org/web/20110113055721id_/http://info-news.net/robots.txt": {
+    "path": "info-news.net/20110113055721/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Thu, 13 Jan 2011 05:57:21 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110113055724id_/http://info-news.net/images/ads/JandJ_trueeye_N.jpg": {
     "http": {
@@ -560,5 +720,78 @@
       }
     },
     "path": "info-news.net/20110113055731/images/tableftI.gif"
+  },
+  "https://web.archive.org/web/20110113055735id_/http://info-news.net/images/LoginScreen_3.gif": {
+    "path": "info-news.net/20110113055735/images/LoginScreen_3.gif",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1027",
+        "date": "Thu, 13 Jan 2011 05:57:35 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110925180122id_/http://info-news.net/robots.txt": {
+    "path": "info-news.net/20110925180122/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 25 Sep 2011 18:01:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120129140846id_/http://info-news.net/robots.txt": {
+    "path": "info-news.net/20120129140846/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 29 Jan 2012 14:08:47 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120712195832id_/http://info-news.net/fond.jpg": {
+    "path": "info-news.net/20120712195832/fond.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "no-cache, must-revalidate, max-age=0",
+        "date": "Thu, 12 Jul 2012 19:58:15 GMT",
+        "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+        "last-modified": "Thu, 12 Jul 2012 19:58:15 GMT",
+        "pragma": "no-cache",
+        "server": "Apache/2.2.17 (Unix) PHP/5.2.14",
+        "transfer-encoding": "chunked",
+        "x-pingback": "http://info-news.net/xmlrpc.php",
+        "x-powered-by": "PHP/5.2.14"
+      }
+    },
+    "content_type": "text/html; charset=UTF-8"
+  },
+  "https://web.archive.org/web/20120712195841id_/http://info-news.net/domestic.html": {
+    "path": "info-news.net/20120712195841/domestic.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "cache-control": "no-cache, must-revalidate, max-age=0",
+        "date": "Thu, 12 Jul 2012 19:58:24 GMT",
+        "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+        "last-modified": "Thu, 12 Jul 2012 19:58:25 GMT",
+        "pragma": "no-cache",
+        "server": "Apache/2.2.17 (Unix) PHP/5.2.14",
+        "transfer-encoding": "chunked",
+        "x-pingback": "http://info-news.net/xmlrpc.php",
+        "x-powered-by": "PHP/5.2.14"
+      }
+    },
+    "content_type": "text/html; charset=UTF-8"
   }
 }

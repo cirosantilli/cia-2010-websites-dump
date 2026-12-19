@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=yellow-chair-report.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20110208004120id_/http://yellow-chair-report.com/": {
     "path": "yellow-chair-report.com/20110208004120/index.html"
   },
@@ -16,6 +13,19 @@
   },
   "https://web.archive.org/web/20110208004133id_/http://yellow-chair-report.com/images/image003.jpg": {
     "path": "yellow-chair-report.com/20110208004133/images/image003.jpg"
+  },
+  "https://web.archive.org/web/20110208004136id_/http://yellow-chair-report.com/favicon.ico": {
+    "path": "yellow-chair-report.com/20110208004136/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "297",
+        "date": "Tue, 08 Feb 2011 00:41:30 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20110208004139id_/http://yellow-chair-report.com/images/image009.jpg": {
     "path": "yellow-chair-report.com/20110208004139/images/image009.jpg"
@@ -70,5 +80,31 @@
   },
   "https://web.archive.org/web/20110208004250id_/http://yellow-chair-report.com/images/back2.jpg": {
     "path": "yellow-chair-report.com/20110208004250/images/back2.jpg"
+  },
+  "https://web.archive.org/web/20110921222210id_/http://yellow-chair-report.com/robots.txt": {
+    "path": "yellow-chair-report.com/20110921222210/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "300",
+        "date": "Wed, 21 Sep 2011 22:22:05 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120111230653id_/http://yellow-chair-report.com/robots.txt": {
+    "path": "yellow-chair-report.com/20120111230653/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "300",
+        "date": "Wed, 11 Jan 2012 23:06:47 GMT",
+        "server": "Apache/2.2.6 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   }
 }

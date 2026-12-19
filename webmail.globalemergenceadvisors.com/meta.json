@@ -133,7 +133,8 @@
         "server": "cpsrvd/11.34.2.8"
       }
     },
-    "status": "failed"
+    "status": "missing-short-read",
+    "statusNotes": "Repeated HTTP 200 replays returned only 26 of the advertised 5,384 bytes. HTTP/2 replays also failed with stream errors."
   },
   "https://web.archive.org/web/20190507163315id_/http://webmail.globalemergenceadvisors.com/": {
     "path": "webmail.globalemergenceadvisors.com/20190507163315/index.html",

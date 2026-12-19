@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20110927171109id_/http://www.yourtripfinder.net/robots.txt": {
+    "path": "www.yourtripfinder.net/20110927171109/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Tue, 27 Sep 2011 17:11:09 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120206072153id_/http://www.yourtripfinder.net/robots.txt": {
+    "path": "www.yourtripfinder.net/20120206072153/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "296",
+        "date": "Mon, 06 Feb 2012 07:21:53 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

@@ -2,6 +2,19 @@
   "https://web.archive.org/cdx/search/cdx?url=half-court.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20130606235959&limit=1000&showResumeKey=true": {
     "status": "failed"
   },
+  "https://web.archive.org/web/20101229100000id_/http://half-court.net/robots.txt": {
+    "path": "half-court.net/20101229100000/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Wed, 29 Dec 2010 10:00:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20101229100006id_/http://half-court.net/": {
     "path": "half-court.net/20101229100006/index.html"
   },
@@ -17,6 +30,19 @@
   "https://web.archive.org/web/20101229100023id_/http://half-court.net/images/index_05.gif": {
     "path": "half-court.net/20101229100023/images/index_05.gif"
   },
+  "https://web.archive.org/web/20101229100027id_/http://half-court.net/timeout.whistle.side.basketApplet.class": {
+    "path": "half-court.net/20101229100027/timeout.whistle.side.basketApplet.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1072",
+        "date": "Wed, 29 Dec 2010 10:00:27 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20101229100033id_/http://half-court.net/images/index_19.jpg": {
     "path": "half-court.net/20101229100033/images/index_19.jpg"
   },
@@ -31,6 +57,19 @@
   },
   "https://web.archive.org/web/20101229100103id_/http://half-court.net/images/index_13.gif": {
     "path": "half-court.net/20101229100103/images/index_13.gif"
+  },
+  "https://web.archive.org/web/20101229100127id_/http://half-court.net/favicon.ico": {
+    "path": "half-court.net/20101229100127/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Wed, 29 Dec 2010 10:01:27 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20101229100130id_/http://half-court.net/images/index_15.gif": {
     "path": "half-court.net/20101229100130/images/index_15.gif"
@@ -88,5 +127,54 @@
   },
   "https://web.archive.org/web/20101229100305id_/http://half-court.net/images/foot_news_clip_image003.gif": {
     "path": "half-court.net/20101229100305/images/foot_news_clip_image003.gif"
+  },
+  "https://web.archive.org/web/20101229100310id_/http://half-court.net/)": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "958",
+        "date": "Wed, 29 Dec 2010 10:03:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "half-court.net/20101229100310/)/index.html",
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110925141507id_/http://half-court.net/robots.txt": {
+    "path": "half-court.net/20110925141507/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 25 Sep 2011 14:15:07 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111103173857id_/http://half-court.net/robots.txt": {
+    "path": "half-court.net/20111103173857/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 03 Nov 2011 17:38:57 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120128214340id_/http://half-court.net/robots.txt": {
+    "path": "half-court.net/20120128214340/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 28 Jan 2012 21:43:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   }
 }

@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=eurosportssummary.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20110201194602id_/http://eurosportssummary.com/": {
     "path": "eurosportssummary.com/20110201194602/index.html"
   },
@@ -11,8 +8,34 @@
   "https://web.archive.org/web/20110201194624id_/http://eurosportssummary.com/images/sports_logo.gif": {
     "path": "eurosportssummary.com/20110201194624/images/sports_logo.gif"
   },
+  "https://web.archive.org/web/20110201194703id_/http://eurosportssummary.com/favicon.ico": {
+    "path": "eurosportssummary.com/20110201194703/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Tue, 01 Feb 2011 19:47:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110201194751id_/http://eurosportssummary.com/reset.css": {
     "path": "eurosportssummary.com/20110201194751/reset.css"
+  },
+  "https://web.archive.org/web/20110201194801id_/http://eurosportssummary.com/mryz.upte.zhif.sdwt.class": {
+    "path": "eurosportssummary.com/20110201194801/mryz.upte.zhif.sdwt.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1030",
+        "date": "Tue, 01 Feb 2011 19:48:01 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20110201194807id_/http://eurosportssummary.com/images/sportlogo.gif": {
     "path": "eurosportssummary.com/20110201194807/images/sportlogo.gif"

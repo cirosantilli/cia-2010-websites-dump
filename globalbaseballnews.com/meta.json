@@ -1,7 +1,4 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=globalbaseballnews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
-  },
   "https://web.archive.org/web/20110129004926id_/http://globalbaseballnews.com/": {
     "path": "globalbaseballnews.com/20110129004926/index.html"
   },
@@ -56,6 +53,19 @@
   "https://web.archive.org/web/20110129005244id_/http://globalbaseballnews.com/images/latinobaseball.jpg": {
     "path": "globalbaseballnews.com/20110129005244/images/latinobaseball.jpg"
   },
+  "https://web.archive.org/web/20110129005251id_/http://globalbaseballnews.com/favicon.ico": {
+    "path": "globalbaseballnews.com/20110129005251/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Sat, 29 Jan 2011 00:52:52 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20110129005256id_/http://globalbaseballnews.com/images/banner8.jpg": {
     "path": "globalbaseballnews.com/20110129005256/images/banner8.jpg"
   },
@@ -83,6 +93,43 @@
   "https://web.archive.org/web/20110129005454id_/http://globalbaseballnews.com/images/side_rpt.jpg": {
     "path": "globalbaseballnews.com/20110129005454/images/side_rpt.jpg"
   },
+  "https://web.archive.org/web/20120424190341id_/http://globalbaseballnews.com/robots.txt": {
+    "path": "globalbaseballnews.com/20120424190341/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Tue, 24 Apr 2012 19:03:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130105201951id_/http://globalbaseballnews.com/robots.txt": {
+    "path": "globalbaseballnews.com/20130105201951/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 05 Jan 2013 20:19:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130603110840id_/http://globalbaseballnews.com/robots.txt": {
+    "path": "globalbaseballnews.com/20130603110840/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Mon, 03 Jun 2013 11:07:23 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20130603110843id_/http://globalbaseballnews.com/": {
     "http": {
       "headers": {
@@ -95,5 +142,17 @@
       }
     },
     "path": "globalbaseballnews.com/20130603110843/index.html"
+  },
+  "https://web.archive.org/web/20130729015536id_/http://globalbaseballnews.com/robots.txt": {
+    "path": "globalbaseballnews.com/20130729015536/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 29 Jul 2013 01:54:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   }
 }

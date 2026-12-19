@@ -2,14 +2,53 @@
   "https://web.archive.org/web/20101030144531id_/http://www.al-rashidrealestate.com/": {
     "path": "www.al-rashidrealestate.com/20101030144531/index.html"
   },
+  "https://web.archive.org/web/20101102021201id_/http://www.al-rashidrealestate.com/examples/feed1.php": {
+    "path": "www.al-rashidrealestate.com/20101102021201/examples/feed1.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "309",
+        "date": "Tue, 02 Nov 2010 02:10:25 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20101102021207id_/http://www.al-rashidrealestate.com/feed2.php": {
     "path": "www.al-rashidrealestate.com/20101102021207/feed2.php"
   },
   "https://web.archive.org/web/20101102021530id_/http://www.al-rashidrealestate.com/feed4.php": {
     "path": "www.al-rashidrealestate.com/20101102021530/feed4.php"
   },
+  "https://web.archive.org/web/20101102021652id_/http://www.al-rashidrealestate.com/examples/feed5.php": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "309",
+        "date": "Tue, 02 Nov 2010 02:15:16 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "path": "www.al-rashidrealestate.com/20101102021652/examples/feed5.php",
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20101102021710id_/http://www.al-rashidrealestate.com/main.php": {
     "path": "www.al-rashidrealestate.com/20101102021710/main.php"
+  },
+  "https://web.archive.org/web/20101102021750id_/http://www.al-rashidrealestate.com/examples/feed2.php": {
+    "path": "www.al-rashidrealestate.com/20101102021750/examples/feed2.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "309",
+        "date": "Tue, 02 Nov 2010 02:16:14 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20101102021755id_/http://www.al-rashidrealestate.com/feed1.php": {
     "path": "www.al-rashidrealestate.com/20101102021755/feed1.php"
@@ -19,5 +58,70 @@
   },
   "https://web.archive.org/web/20101102021820id_/http://www.al-rashidrealestate.com/feed5.php": {
     "path": "www.al-rashidrealestate.com/20101102021820/feed5.php"
+  },
+  "https://web.archive.org/web/20101102021941id_/http://www.al-rashidrealestate.com/contentId.html": {
+    "path": "www.al-rashidrealestate.com/20101102021941/contentId.html",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "305",
+        "date": "Tue, 02 Nov 2010 02:18:06 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20101103000332id_/http://www.al-rashidrealestate.com/examples/feed3.php": {
+    "path": "www.al-rashidrealestate.com/20101103000332/examples/feed3.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "309",
+        "date": "Wed, 03 Nov 2010 00:01:52 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20101103000347id_/http://www.al-rashidrealestate.com/examples/feed4.php": {
+    "path": "www.al-rashidrealestate.com/20101103000347/examples/feed4.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "309",
+        "date": "Wed, 03 Nov 2010 00:02:06 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20111008120555id_/http://www.al-rashidrealestate.com/robots.txt": {
+    "path": "www.al-rashidrealestate.com/20111008120555/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "297",
+        "date": "Sat, 08 Oct 2011 12:16:25 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120222110456id_/http://www.al-rashidrealestate.com/robots.txt": {
+    "path": "www.al-rashidrealestate.com/20120222110456/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "297",
+        "date": "Wed, 22 Feb 2012 11:04:56 GMT",
+        "server": "Apache/2.2.3 (Red Hat)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   }
 }

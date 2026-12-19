@@ -2,8 +2,368 @@
   "https://web.archive.org/cdx/search/cdx?url=inkfreenews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
     "status": "failed"
   },
-  "https://web.archive.org/cdx/search/cdx?url=inkfreenews.com&matchType=domain&output=json&fl=timestamp%2Coriginal&filter=statuscode%3A200&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
-    "status": "failed-cdx-unavailable",
-    "statusNotes": "The domain listing timed out or returned HTTP 503."
+  "https://web.archive.org/web/20110201180812id_/http://inkfreenews.com/reuter.daily.stock.breakApplet.class": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1063",
+        "date": "Tue, 01 Feb 2011 18:04:00 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "inkfreenews.com/20110201180812/reuter.daily.stock.breakApplet.class",
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110201180822id_/http://inkfreenews.com/links_home2.html": {
+    "path": "inkfreenews.com/20110201180822/links_home2.html",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6173",
+        "date": "Tue, 01 Feb 2011 18:04:10 GMT",
+        "etag": "W/\"6173-1248874990000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:43:10 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201180826id_/http://inkfreenews.com/images/cover_alive.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201180832id_/http://inkfreenews.com/news.css": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201180842id_/http://inkfreenews.com/images/banner_bottom3.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201180845id_/http://inkfreenews.com/images/banner_top2.jpg": {
+    "path": "inkfreenews.com/20110201180845/images/banner_top2.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5109",
+        "date": "Tue, 01 Feb 2011 18:04:33 GMT",
+        "etag": "W/\"5109-1248873866000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:24:26 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201180855id_/http://inkfreenews.com/images/banner_bottom1.jpg": {
+    "path": "inkfreenews.com/20110201180855/images/banner_bottom1.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "5061",
+        "date": "Tue, 01 Feb 2011 18:04:43 GMT",
+        "etag": "W/\"5061-1248873783000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:23:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201180859id_/http://inkfreenews.com/images/cover_golf_week.jpg": {
+    "path": "inkfreenews.com/20110201180859/images/cover_golf_week.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3351",
+        "date": "Tue, 01 Feb 2011 18:04:47 GMT",
+        "etag": "W/\"3351-1248873941000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:25:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201180904id_/http://inkfreenews.com/images/cover_entrepreneur.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201180914id_/http://inkfreenews.com/images/banner_top4.jpg": {
+    "path": "inkfreenews.com/20110201180914/images/banner_top4.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3524",
+        "date": "Tue, 01 Feb 2011 18:05:02 GMT",
+        "etag": "W/\"3524-1248873868000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:24:28 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201180930id_/http://inkfreenews.com/images/banner_top3.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201180943id_/http://inkfreenews.com/favicon.ico": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20141015101451id_/http://www.inkfreenews.com/favicon.ico"
+  },
+  "https://web.archive.org/web/20110201180954id_/http://inkfreenews.com/images/banner_bottom4.jpg": {
+    "path": "inkfreenews.com/20110201180954/images/banner_bottom4.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4795",
+        "date": "Tue, 01 Feb 2011 18:05:43 GMT",
+        "etag": "W/\"4795-1248873843000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:24:03 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201181004id_/http://inkfreenews.com/images/podcasts.jpg": {
+    "path": "inkfreenews.com/20110201181004/images/podcasts.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2792",
+        "date": "Tue, 01 Feb 2011 18:05:52 GMT",
+        "etag": "W/\"2792-1248874151000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:29:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201181008id_/http://inkfreenews.com/images/picture_bottom.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201181016id_/http://inkfreenews.com/images/logo_podcast.gif": {
+    "path": "inkfreenews.com/20110201181016/images/logo_podcast.gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2819",
+        "date": "Tue, 01 Feb 2011 18:06:04 GMT",
+        "etag": "W/\"2819-1248874089000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:28:09 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201181020id_/http://inkfreenews.com/images/cover_boxoffice.jpg": {
+    "path": "inkfreenews.com/20110201181020/images/cover_boxoffice.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3070",
+        "date": "Tue, 01 Feb 2011 18:06:08 GMT",
+        "etag": "W/\"3070-1248873921000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:25:21 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201181023id_/http://inkfreenews.com/images/home_btn.gif": {
+    "path": "inkfreenews.com/20110201181023/images/home_btn.gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "249",
+        "date": "Tue, 01 Feb 2011 18:06:11 GMT",
+        "etag": "W/\"249-1248874064000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:27:44 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201181027id_/http://inkfreenews.com/images/button_end.jpg": {
+    "path": "inkfreenews.com/20110201181027/images/button_end.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "349",
+        "date": "Tue, 01 Feb 2011 18:06:15 GMT",
+        "etag": "W/\"349-1248873915000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:25:15 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201181035id_/http://inkfreenews.com/images/podcast.gif": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201181038id_/http://inkfreenews.com/images/button_bar.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201181057id_/http://inkfreenews.com/images/cover_first_glimpse.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201181107id_/http://inkfreenews.com/images/banner_top1.jpg": {
+    "path": "inkfreenews.com/20110201181107/images/banner_top1.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4533",
+        "date": "Tue, 01 Feb 2011 18:06:56 GMT",
+        "etag": "W/\"4533-1248873857000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:24:17 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201181111id_/http://inkfreenews.com/images/sports_btn.gif": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201181119id_/http://inkfreenews.com/images/banner_bottom2.jpg": {
+    "path": "inkfreenews.com/20110201181119/images/banner_bottom2.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6517",
+        "date": "Tue, 01 Feb 2011 18:07:07 GMT",
+        "etag": "W/\"6517-1248873810000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:23:30 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201181130id_/http://inkfreenews.com/images/entertainment_btn.gif": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201181139id_/http://inkfreenews.com/images/health_btn.gif": {
+    "path": "inkfreenews.com/20110201181139/images/health_btn.gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "262",
+        "date": "Tue, 01 Feb 2011 18:07:27 GMT",
+        "etag": "W/\"262-1248874034000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:27:14 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201181149id_/http://inkfreenews.com/images/ad_cartoons.gif": {
+    "path": "inkfreenews.com/20110201181149/images/ad_cartoons.gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6038",
+        "date": "Tue, 01 Feb 2011 18:07:37 GMT",
+        "etag": "W/\"6038-1248873823000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:23:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201181152id_/http://inkfreenews.com/images/business_btn.gif": {
+    "path": "inkfreenews.com/20110201181152/images/business_btn.gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "326",
+        "date": "Tue, 01 Feb 2011 18:07:40 GMT",
+        "etag": "W/\"326-1248873893000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:24:53 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201181201id_/http://inkfreenews.com/links_home.html": {
+    "path": "inkfreenews.com/20110201181201/links_home.html",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2285",
+        "date": "Tue, 01 Feb 2011 18:07:49 GMT",
+        "etag": "W/\"2285-1248874991000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:43:11 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201181212id_/http://inkfreenews.com/images/technology_btn.gif": {
+    "path": "inkfreenews.com/20110201181212/images/technology_btn.gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "414",
+        "date": "Tue, 01 Feb 2011 18:08:00 GMT",
+        "etag": "W/\"414-1248874250000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:30:50 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201181222id_/http://inkfreenews.com/images/logo_world_tribune.gif": {
+    "path": "inkfreenews.com/20110201181222/images/logo_world_tribune.gif",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2493",
+        "date": "Tue, 01 Feb 2011 18:08:11 GMT",
+        "etag": "W/\"2493-1248874102000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:28:22 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201181226id_/http://inkfreenews.com/images/home.jpg": {
+    "path": "inkfreenews.com/20110201181226/images/home.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "4139",
+        "date": "Tue, 01 Feb 2011 18:08:14 GMT",
+        "etag": "W/\"4139-1248874077000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:27:57 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201181233id_/http://inkfreenews.com/images/background.gif": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201181237id_/http://inkfreenews.com/images/greybox.jpg": {
+    "path": "inkfreenews.com/20110201181237/images/greybox.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6418",
+        "date": "Tue, 01 Feb 2011 18:08:25 GMT",
+        "etag": "W/\"6418-1248874019000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:26:59 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201181245id_/http://inkfreenews.com/images/feed_boxes.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201181255id_/http://inkfreenews.com/images/bullet.gif": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201181305id_/http://inkfreenews.com/images/ad_world_news_weather.gif": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201181309id_/http://inkfreenews.com/images/mag_header.jpg": {
+    "path": "inkfreenews.com/20110201181309/images/mag_header.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "3160",
+        "date": "Tue, 01 Feb 2011 18:08:57 GMT",
+        "etag": "W/\"3160-1248874113000\"",
+        "last-modified": "Wed, 29 Jul 2009 13:28:33 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120428213004id_/http://inkfreenews.com/robots.txt": {
+    "path": "inkfreenews.com/20120428213004/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Sat, 28 Apr 2012 21:19:47 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   }
 }

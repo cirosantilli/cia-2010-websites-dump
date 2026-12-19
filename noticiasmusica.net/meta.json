@@ -1,6 +1,16 @@
 {
-  "https://web.archive.org/cdx/search/cdx?url=noticiasmusica.net&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20130616235959&limit=1000&showResumeKey=true": {
-    "status": "failed"
+  "https://web.archive.org/web/20101230164957id_/http://noticiasmusica.net/robots.txt": {
+    "path": "noticiasmusica.net/20101230164957/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "985",
+        "date": "Thu, 30 Dec 2010 16:49:57 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20101230165001id_/http://noticiasmusica.net/": {
     "path": "noticiasmusica.net/20101230165001/index.html"
@@ -17,8 +27,34 @@
   "https://web.archive.org/web/20101230165021id_/http://noticiasmusica.net/images/title_02.jpg": {
     "path": "noticiasmusica.net/20101230165021/images/title_02.jpg"
   },
+  "https://web.archive.org/web/20101230165024id_/http://noticiasmusica.net/iv.cefc.chyq.waj.class": {
+    "path": "noticiasmusica.net/20101230165024/iv.cefc.chyq.waj.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "1021",
+        "date": "Thu, 30 Dec 2010 16:50:24 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20101230165028id_/http://noticiasmusica.net/images/band_01.jpg": {
     "path": "noticiasmusica.net/20101230165028/images/band_01.jpg"
+  },
+  "https://web.archive.org/web/20101230165032id_/http://noticiasmusica.net/favicon.ico": {
+    "path": "noticiasmusica.net/20101230165032/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "988",
+        "date": "Thu, 30 Dec 2010 16:50:32 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   },
   "https://web.archive.org/web/20101230165036id_/http://noticiasmusica.net/images/band_03.jpg": {
     "path": "noticiasmusica.net/20101230165036/images/band_03.jpg"
@@ -61,5 +97,36 @@
   },
   "https://web.archive.org/web/20101230165123id_/http://noticiasmusica.net/images/nav.jpg": {
     "path": "noticiasmusica.net/20101230165123/images/nav.jpg"
+  },
+  "https://web.archive.org/web/20110926090221id_/http://noticiasmusica.net/robots.txt": {
+    "path": "noticiasmusica.net/20110926090221/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Mon, 26 Sep 2011 09:02:21 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120201084757id_/http://noticiasmusica.net/robots.txt": {
+    "path": "noticiasmusica.net/20120201084757/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 01 Feb 2012 08:47:57 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120601220951id_/http://noticiasmusica.net/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20120913031627id_/http://www.noticiasmusica.net/robots.txt"
   }
 }

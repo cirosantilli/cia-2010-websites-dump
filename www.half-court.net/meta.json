@@ -1,4 +1,40 @@
 {
+  "https://web.archive.org/web/20110925141508id_/http://www.half-court.net/robots.txt": {
+    "path": "www.half-court.net/20110925141508/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 25 Sep 2011 14:15:07 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20111103173858id_/http://www.half-court.net/robots.txt": {
+    "path": "www.half-court.net/20111103173858/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Thu, 03 Nov 2011 17:38:57 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120128214341id_/http://www.half-court.net/robots.txt": {
+    "path": "www.half-court.net/20120128214341/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sat, 28 Jan 2012 21:43:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
   "https://web.archive.org/web/20120906175846id_/http://www.half-court.net/robots.txt": {
     "http": {
       "headers": {

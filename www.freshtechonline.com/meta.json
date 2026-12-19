@@ -1,0 +1,74 @@
+{
+  "https://web.archive.org/web/20120423230507id_/http://www.freshtechonline.com/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20121210113713id_/http://www.freshtechonline.com/robots.txt"
+  },
+  "https://web.archive.org/web/20121210113713id_/http://www.freshtechonline.com/robots.txt": {
+    "path": "www.freshtechonline.com/20121210113713/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Mon, 10 Dec 2012 11:37:13 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121212081747id_/http://www.freshtechonline.com/robots.txt": {
+    "path": "www.freshtechonline.com/20121212081747/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 12 Dec 2012 08:17:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121226174622id_/http://www.freshtechonline.com/robots.txt": {
+    "path": "www.freshtechonline.com/20121226174622/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Wed, 26 Dec 2012 17:46:21 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130103165503id_/http://www.freshtechonline.com/robots.txt": {
+    "path": "www.freshtechonline.com/20130103165503/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 03 Jan 2013 16:55:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130221160201id_/http://www.freshtechonline.com/robots.txt": {
+    "path": "www.freshtechonline.com/20130221160201/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "208",
+        "date": "Thu, 21 Feb 2013 16:02:01 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

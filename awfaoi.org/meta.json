@@ -1,4 +1,7 @@
 {
+  "https://web.archive.org/cdx/search/cdx?url=awfaoi.org&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
   "https://web.archive.org/web/20110624203530id_/http://awfaoi.org/robots.txt": {
     "path": "awfaoi.org/20110624203530/robots.txt",
     "content_type": "text/html;charset=utf-8",

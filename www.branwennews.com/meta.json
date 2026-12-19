@@ -1,0 +1,28 @@
+{
+  "https://web.archive.org/web/20120303231821id_/http://www.branwennews.com/robots.txt": {
+    "path": "www.branwennews.com/20120303231821/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Sat, 03 Mar 2012 23:18:21 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120612223602id_/http://www.branwennews.com/robots.txt": {
+    "path": "www.branwennews.com/20120612223602/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Tue, 12 Jun 2012 22:36:02 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "content_type": "text/html"
+  }
+}
