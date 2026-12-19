@@ -1,0 +1,35 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {margin: 0px; padding: 0px; font-size: 20px; background: #eef4d8;}
+#wrap {position: relative; width: 800px; height: 100% auto; margin-right: -400px; right: 50%;}
+
+#applet {width: 800px; height: 100% auto; margin: 0px; padding: 0px; background: #eef4d8;}
+
+
+
+
+ul{margin: 0px; padding: 0px;}
+li{list-style: none; padding: 0px 0px; color:#9fc380;}
+li a{color: #74b356; text-decoration: none; padding: 0px; }
+li a:hover{text-decoration: underline;}
+
+
+#tabs {float:left; width:100%; background:#e5f0cf; font-size:93%; line-height:normal; border-bottom:1px solid #4da52e;}
+#tabs ul {margin:0; padding:10px 10px 0 200px; list-style:none;}
+#tabs li {display:inline; margin:0; padding:0;}
+#tabs a { float:left; background:url("images/tableft1.jpg") no-repeat left top; margin:0; padding:0 0 0 4px; text-decoration:none;}
+#tabs a span {float:left; display:block; background:url("images/tabright1.jpg") no-repeat right top; padding:5px 15px 4px 6px; color:#4da52e;}
+#tabs a:hover span {color:#72bf54;}
+#tabs a:hover {background-position:0% -42px;}
+#tabs a:hover span {background-position:100% -42px;}
+
+#content_wrap {width: 800px; height: 100% auto; margin: 0px; pading: 0px; float: left; }
+#col_1 {width: 70px; height: 100% auto; margin: 5px; padding: 15px; float: left; border-right: dotted 2px #72bf54;}
+#col_2 {width: 250px; height: 100% auto; margin: 5px; padding: 15px; float: left; border-right: dotted 2px #72bf54;}
+#col_3 {width:350x; height: 100% auto; margin: 0px; padding: 15px; float: right;border: 1px solid #900;}
+
+#ads { width: 800px; height: 100% auto; margin: 0 10px 0 0px; padding: 0px; float: left;}
+
+
+

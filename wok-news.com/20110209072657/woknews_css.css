@@ -1,0 +1,33 @@
+/* CSS Document */
+body,td,th {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #666666;
+	
+	scrollbar-face-color: #fff; 
+	scrollbar-shadow-color: #fff; 
+	scrollbar-highlight-color: #fff; 
+	scrollbar-3dlight-color: #fff; 
+	scrollbar-darkshadow-color: #fff; 
+	scrollbar-track-color: #fff; 
+	scrollbar-arrow-color: #000000;
+}
+a {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	color: #990000;
+}
+a:link {
+	text-decoration: none;
+}
+a:visited {
+	text-decoration: none;
+	color: #cc0000;
+}
+a:hover {
+	text-decoration: underline;
+	color: #999999;
+}
+a:active {
+	text-decoration: none;
+}

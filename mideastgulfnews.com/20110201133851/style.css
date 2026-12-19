@@ -1,0 +1,54 @@
+@charset "utf-8";
+/* CSS Document */
+
+.scroll {
+	filter:Chroma(Color=#123456);
+	scrollbar-face-color:#123456;
+	scrollbar-shadow-color:#123456;
+	scrollbar-highlight-color:#123456;
+	scrollbar-3dlight-color:#123456;
+	scrollbar-darkshadow-color:#123456;
+	scrollbar-track-color:#123456;
+	scrollbar-arrow-color:#000000;}
+
+ul {margin:0; padding:0; display:block;border:0;}
+li {margin:0; padding:0; list-style:none; border:0;}
+
+
+body {font-family: Arial, Helvetica, sans-serif; font-size: 12px;}
+a {font-family: Arial, Helvetica, sans-serif; font-size: 12px; color: #039;}
+a:visited {color: #0033cc;}
+a:hover {color: #8678A9;}
+a:active {color: #0033cc;}
+h1 {width:auto; margin:0; padding:3px; font-family: Arial, Helvetica, sans-serif; font-size: 12px; color: #999933; font-weight:normal;}
+h2 {width:auto; margin:0; padding:4px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: #000; font-weight:normal;}
+
+#wrap {width:920px; height:auto;}
+#top_banner {width:920px; height:82px; float:left; margin:0; padding:0; background-image:url(images/index_01.jpg); background-repeat:no-repeat;}
+#twitter_ad {width:125px; height:75px; float:left; margin:0; padding:0;}
+#top_ads {width:770px; height:80px; float:right; margin:0 0 0 25px; padding:0;}
+#banner {width:920px; height:141px; float:left; position: relative; margin:0; padding:0; display:inline;}
+#globe {width:184px; height:141px; float:left; margin:0; padding:0;}
+#title {width:736px; height:141px; float:right; margin:0; padding:0; background-image:url(images/banner.jpg); background-repeat:no-repeat;}
+#title_text {width:auto; height:auto; float:left; margin:0; padding:35px 0 0 35px; font-family: "Arial Black", Gadget, sans-serif; font-size:36pt; color:#000; font-weight:bold;}
+#h_line {width:920px; height:11px; float:left; margin:0; padding:0;}
+#content {width:920px; height:auto; float:left; margin:0; padding:0;}
+#v_line {width:13px; height:auto; float:left; margin:0; padding:0;}
+#column1 {width:250px; height:640px; float:left; margin:0; padding:0;}
+#countries {width:250px; height:590px; float:left; margin:50px 0 0 0; padding:0;}
+
+#column2 {width:405px; height:auto; float:left; margin:0; padding:0; background-color:#f8f7f7; border:#333 dotted 1px;}
+/*#text {width:395px; height:auto; float:left; margin:0; padding:3px;}*/
+
+#column3 {width:224px; height:640px; float:right; margin:0; padding:0;}
+#menu7 {width: 224px; height:355px; float:right; margin:0; padding:0; background-color:#000;}
+#menu7 li a {width: 224px; height: 32px; float:right;  voice-family: "\"}\""; voice-family: inherit; height: 22px; text-decoration: none; border-style: none none dashed none; border-color: #fff; border-width: 1px;}	
+#menu7 li a:link, #menu7 li a:visited {color: #fff; display: block; padding: 10px 5px 0 10px; font-family:"Palatino Linotype", "Book Antiqua", Palatino, serif; font-size: 13px; font-weight:bold;}
+#menu7 li a:hover {color: #1D537F;	padding: 10px 5px 0 10px;}
+#menu7 li a:active {color: #c1d162; padding: 10px 5px 0 10px;}
+
+#img_wrap {width:224px; height:285px; float:left; margin:0; padding:0;}
+#images {width:224px; height:285px; float:left; margin:0; padding:0; display:block;}
+#h_line2 {width:920px; height:7px; float: left; margin:0; padding:0;}
+.copyright {width:920px; height:39px; float:left; font-size:10px; color: #fff; margin:0; padding:10px 0 0 0; text-align:center;}
+#login_wrap {width:920px; height: auto; float:left; margin:0; padding:0; text-align:center;}

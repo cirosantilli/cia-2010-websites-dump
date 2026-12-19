@@ -1,0 +1,879 @@
+{
+  "https://web.archive.org/web/20110207221611id_/http://breakingafghannews.com/": {
+    "path": "breakingafghannews.com/20110207221611/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3683",
+        "date": "Mon, 07 Feb 2011 22:16:11 GMT",
+        "etag": "\"23e0273-e63-48c87b02c27c0\"",
+        "last-modified": "Thu, 29 Jul 2010 14:38:31 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207221621id_/http://breakingafghannews.com/images/voanews.gif": {
+    "path": "breakingafghannews.com/20110207221621/images/voanews.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3298",
+        "date": "Mon, 07 Feb 2011 22:16:21 GMT",
+        "etag": "\"24004a9-ce2-48c78ee7d5d00\"",
+        "last-modified": "Wed, 28 Jul 2010 21:02:12 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207221630id_/http://breakingafghannews.com/broadcast.js": {
+    "path": "breakingafghannews.com/20110207221630/broadcast.js",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "42610",
+        "date": "Mon, 07 Feb 2011 22:16:30 GMT",
+        "etag": "\"23e0194-a672-48c78eb085a80\"",
+        "last-modified": "Wed, 28 Jul 2010 21:01:14 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207221640id_/http://breakingafghannews.com/images/wrap_img_01.jpg": {
+    "path": "breakingafghannews.com/20110207221640/images/wrap_img_01.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10767",
+        "date": "Mon, 07 Feb 2011 22:16:40 GMT",
+        "etag": "\"24004aa-2a0f-48c78eef76f00\"",
+        "last-modified": "Wed, 28 Jul 2010 21:02:20 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207221650id_/http://breakingafghannews.com/images/pajhwok.jpg": {
+    "path": "breakingafghannews.com/20110207221650/images/pajhwok.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4222",
+        "date": "Mon, 07 Feb 2011 22:16:50 GMT",
+        "etag": "\"24004a6-107e-48c78ee3111c0\"",
+        "last-modified": "Wed, 28 Jul 2010 21:02:07 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207221653id_/http://breakingafghannews.com/favicon.ico": {
+    "path": "breakingafghannews.com/20110207221653/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "328",
+        "date": "Mon, 07 Feb 2011 22:16:53 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110207221702id_/http://breakingafghannews.com/images/massmedia.jpg": {
+    "path": "breakingafghannews.com/20110207221702/images/massmedia.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6978",
+        "date": "Mon, 07 Feb 2011 22:17:03 GMT",
+        "etag": "\"24004a5-1b42-48c78ee128d40\"",
+        "last-modified": "Wed, 28 Jul 2010 21:02:05 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207221713id_/http://breakingafghannews.com/images/rss.jpg": {
+    "path": "breakingafghannews.com/20110207221713/images/rss.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "550",
+        "date": "Mon, 07 Feb 2011 22:17:13 GMT",
+        "etag": "\"24004a8-226-48c78ee5ed880\"",
+        "last-modified": "Wed, 28 Jul 2010 21:02:10 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207221723id_/http://breakingafghannews.com/images/wrap_img_06.jpg": {
+    "path": "breakingafghannews.com/20110207221723/images/wrap_img_06.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1025",
+        "date": "Mon, 07 Feb 2011 22:17:23 GMT",
+        "etag": "\"24004af-401-48c78ef623ec0\"",
+        "last-modified": "Wed, 28 Jul 2010 21:02:27 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207221733id_/http://breakingafghannews.com/images/bbc_pashto.gif": {
+    "path": "breakingafghannews.com/20110207221733/images/bbc_pashto.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3882",
+        "date": "Mon, 07 Feb 2011 22:17:33 GMT",
+        "etag": "\"24004a2-f2a-48c78ebbf7580\"",
+        "last-modified": "Wed, 28 Jul 2010 21:01:26 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207221736id_/http://breakingafghannews.com/style.css": {
+    "path": "breakingafghannews.com/20110207221736/style.css",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2119",
+        "date": "Mon, 07 Feb 2011 22:17:36 GMT",
+        "etag": "\"23e0275-847-48c87b059ee80\"",
+        "last-modified": "Thu, 29 Jul 2010 14:38:34 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207221745id_/http://breakingafghannews.com/images/wrap_img_02.jpg": {
+    "path": "breakingafghannews.com/20110207221745/images/wrap_img_02.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1752",
+        "date": "Mon, 07 Feb 2011 22:17:45 GMT",
+        "etag": "\"24004ab-6d8-48c78ef15f380\"",
+        "last-modified": "Wed, 28 Jul 2010 21:02:22 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207221749id_/http://breakingafghannews.com/images/rohi.jpg": {
+    "path": "breakingafghannews.com/20110207221749/images/rohi.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2586",
+        "date": "Mon, 07 Feb 2011 22:17:49 GMT",
+        "etag": "\"24004a7-a1a-48c78ee4f9640\"",
+        "last-modified": "Wed, 28 Jul 2010 21:02:09 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207221804id_/http://breakingafghannews.com/home_feed.html": {
+    "path": "breakingafghannews.com/20110207221804/home_feed.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "877",
+        "date": "Mon, 07 Feb 2011 22:18:04 GMT",
+        "etag": "\"23e0272-36d-48c78eb179cc0\"",
+        "last-modified": "Wed, 28 Jul 2010 21:01:15 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207221808id_/http://breakingafghannews.com/images/larawbar.jpg": {
+    "path": "breakingafghannews.com/20110207221808/images/larawbar.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "37489",
+        "date": "Mon, 07 Feb 2011 22:18:08 GMT",
+        "etag": "\"24004a3-9271-48c78ed79f6c0\"",
+        "last-modified": "Wed, 28 Jul 2010 21:01:55 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207221850id_/http://breakingafghannews.com/images/wrap_img_05.jpg": {
+    "path": "breakingafghannews.com/20110207221850/images/wrap_img_05.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2941",
+        "date": "Mon, 07 Feb 2011 22:18:59 GMT",
+        "etag": "\"24004ae-b7d-48c78ef52fc80\"",
+        "last-modified": "Wed, 28 Jul 2010 21:02:26 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207221934id_/http://breakingafghannews.com/images/wrap_img_03.jpg": {
+    "path": "breakingafghannews.com/20110207221934/images/wrap_img_03.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1748",
+        "date": "Mon, 07 Feb 2011 22:19:34 GMT",
+        "etag": "\"24004ac-6d4-48c78ef2535c0\"",
+        "last-modified": "Wed, 28 Jul 2010 21:02:23 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207221944id_/http://breakingafghannews.com/images/wrap_img_04.jpg": {
+    "path": "breakingafghannews.com/20110207221944/images/wrap_img_04.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2135",
+        "date": "Mon, 07 Feb 2011 22:19:44 GMT",
+        "etag": "\"24004ad-857-48c78ef347800\"",
+        "last-modified": "Wed, 28 Jul 2010 21:02:24 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120304004132id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20120304004132/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "233",
+        "date": "Sun, 04 Mar 2012 00:41:32 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1",
+    "location": "http://templates.doteasy.com/ErrorPages/error404/"
+  },
+  "https://web.archive.org/web/20121028054031id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20121028054031/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "124",
+        "date": "Sun, 28 Oct 2012 05:40:31 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20121220130411id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20121220130411/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "124",
+        "date": "Thu, 20 Dec 2012 13:04:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130105140231id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20130105140231/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "124",
+        "date": "Sat, 05 Jan 2013 14:02:31 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130421140653id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20130421140653/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "124",
+        "date": "Sun, 21 Apr 2013 14:06:54 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130507101624id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20130507101624/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "124",
+        "date": "Tue, 07 May 2013 10:16:24 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130520003426id_/http://breakingafghannews.com/": {
+    "path": "breakingafghannews.com/20130520003426/index.html",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2931",
+        "date": "Mon, 20 May 2013 00:34:26 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130601105823id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20130601105823/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "124",
+        "date": "Sat, 01 Jun 2013 10:58:23 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130601105826id_/http://breakingafghannews.com/": {
+    "path": "breakingafghannews.com/20130601105826/index.html",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2931",
+        "date": "Sat, 01 Jun 2013 10:58:26 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130623143536id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20130623143536/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "124",
+        "date": "Sun, 23 Jun 2013 14:35:36 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130711103859id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20130711103859/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "124",
+        "date": "Thu, 11 Jul 2013 10:38:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130712085120id_/http://breakingafghannews.com/": {
+    "path": "breakingafghannews.com/20130712085120/index.html",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2931",
+        "date": "Fri, 12 Jul 2013 08:51:20 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130714003459id_/http://breakingafghannews.com/home_feed.php": {
+    "path": "breakingafghannews.com/20130714003459/home_feed.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6775",
+        "date": "Sun, 14 Jul 2013 00:34:58 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130714024057id_/http://breakingafghannews.com/bbcafghan_feed.php": {
+    "path": "breakingafghannews.com/20130714024057/bbcafghan_feed.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6968",
+        "date": "Sun, 14 Jul 2013 02:40:55 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130714024104id_/http://breakingafghannews.com/bbcsport_feed.php": {
+    "path": "breakingafghannews.com/20130714024104/bbcsport_feed.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6873",
+        "date": "Sun, 14 Jul 2013 02:41:03 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130714024118id_/http://breakingafghannews.com/bbcsport_world.php": {
+    "path": "breakingafghannews.com/20130714024118/bbcsport_world.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6851",
+        "date": "Sun, 14 Jul 2013 02:41:17 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130714024122id_/http://breakingafghannews.com/voa_feed.php": {
+    "path": "breakingafghannews.com/20130714024122/voa_feed.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6523",
+        "date": "Sun, 14 Jul 2013 02:41:22 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130817093122id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20130817093122/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "124",
+        "date": "Sat, 17 Aug 2013 09:31:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130830065710id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20130830065710/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "124",
+        "date": "Fri, 30 Aug 2013 06:57:10 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130908015902id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20130908015902/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "124",
+        "date": "Sun, 08 Sep 2013 01:59:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130908015905id_/http://breakingafghannews.com/favicon.ico": {
+    "path": "breakingafghannews.com/20130908015905/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "124",
+        "date": "Sun, 08 Sep 2013 01:59:06 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130908020002id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20130908020002/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "124",
+        "date": "Sun, 08 Sep 2013 02:00:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130908021535id_/http://breakingafghannews.com/bbcsport_feed.php": {
+    "path": "breakingafghannews.com/20130908021535/bbcsport_feed.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6851",
+        "date": "Sun, 08 Sep 2013 02:15:35 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130908021539id_/http://breakingafghannews.com/voa_feed.php": {
+    "path": "breakingafghannews.com/20130908021539/voa_feed.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6423",
+        "date": "Sun, 08 Sep 2013 02:15:39 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130908021716id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20130908021716/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "124",
+        "date": "Sun, 08 Sep 2013 02:17:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130908021719id_/http://breakingafghannews.com/images/rss.jpg": {
+    "path": "breakingafghannews.com/20130908021719/images/rss.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "550",
+        "date": "Sun, 08 Sep 2013 02:17:19 GMT",
+        "last-modified": "Wed, 28 Jul 2010 21:02:10 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130908022711id_/http://breakingafghannews.com/images/voanews.gif": {
+    "path": "breakingafghannews.com/20130908022711/images/voanews.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3298",
+        "date": "Sun, 08 Sep 2013 02:27:11 GMT",
+        "last-modified": "Wed, 28 Jul 2010 21:02:12 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130908023845id_/http://breakingafghannews.com/style.css": {
+    "path": "breakingafghannews.com/20130908023845/style.css",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2119",
+        "date": "Sun, 08 Sep 2013 02:38:45 GMT",
+        "last-modified": "Thu, 29 Jul 2010 14:38:34 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130908024745id_/http://breakingafghannews.com/images/wrap_img_06.jpg": {
+    "path": "breakingafghannews.com/20130908024745/images/wrap_img_06.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1025",
+        "date": "Sun, 08 Sep 2013 02:47:46 GMT",
+        "last-modified": "Wed, 28 Jul 2010 21:02:27 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130908025018id_/http://breakingafghannews.com/images/wrap_img_02.jpg": {
+    "path": "breakingafghannews.com/20130908025018/images/wrap_img_02.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1752",
+        "date": "Sun, 08 Sep 2013 02:50:18 GMT",
+        "last-modified": "Wed, 28 Jul 2010 21:02:22 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130908025025id_/http://breakingafghannews.com/bbcsport_world.php": {
+    "path": "breakingafghannews.com/20130908025025/bbcsport_world.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6870",
+        "date": "Sun, 08 Sep 2013 02:50:25 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130908025108id_/http://breakingafghannews.com/images/wrap_img_01.jpg": {
+    "path": "breakingafghannews.com/20130908025108/images/wrap_img_01.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10767",
+        "date": "Sun, 08 Sep 2013 02:51:09 GMT",
+        "last-modified": "Wed, 28 Jul 2010 21:02:20 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130908025448id_/http://breakingafghannews.com/home_feed.php": {
+    "path": "breakingafghannews.com/20130908025448/home_feed.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "6996",
+        "date": "Sun, 08 Sep 2013 02:54:48 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130908025853id_/http://breakingafghannews.com/images/pajhwok.jpg": {
+    "path": "breakingafghannews.com/20130908025853/images/pajhwok.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4222",
+        "date": "Sun, 08 Sep 2013 02:58:53 GMT",
+        "last-modified": "Wed, 28 Jul 2010 21:02:07 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130908031806id_/http://breakingafghannews.com/images/bbc_pashto.gif": {
+    "path": "breakingafghannews.com/20130908031806/images/bbc_pashto.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3882",
+        "date": "Sun, 08 Sep 2013 03:18:07 GMT",
+        "last-modified": "Wed, 28 Jul 2010 21:01:26 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130908031905id_/http://breakingafghannews.com/images/rohi.jpg": {
+    "path": "breakingafghannews.com/20130908031905/images/rohi.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2586",
+        "date": "Sun, 08 Sep 2013 03:19:05 GMT",
+        "last-modified": "Wed, 28 Jul 2010 21:02:09 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130908032100id_/http://breakingafghannews.com/bbcafghan_feed.php": {
+    "path": "breakingafghannews.com/20130908032100/bbcafghan_feed.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "7051",
+        "date": "Sun, 08 Sep 2013 03:21:00 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130908032157id_/http://breakingafghannews.com/broadcast.js": {
+    "path": "breakingafghannews.com/20130908032157/broadcast.js",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "42610",
+        "date": "Sun, 08 Sep 2013 03:21:57 GMT",
+        "last-modified": "Wed, 28 Jul 2010 21:01:14 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130908032245id_/http://breakingafghannews.com/images/massmedia.jpg": {
+    "path": "breakingafghannews.com/20130908032245/images/massmedia.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6978",
+        "date": "Sun, 08 Sep 2013 03:22:45 GMT",
+        "last-modified": "Wed, 28 Jul 2010 21:02:05 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130925171845id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20130925171845/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "124",
+        "date": "Wed, 25 Sep 2013 17:18:45 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131011080319id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20131011080319/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "124",
+        "date": "Fri, 11 Oct 2013 08:03:19 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131016214948id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20131016214948/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "124",
+        "date": "Wed, 16 Oct 2013 21:49:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20131123014514id_/http://breakingafghannews.com/": {
+    "path": "breakingafghannews.com/20131123014514/index.html",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "2931",
+        "date": "Sat, 23 Nov 2013 01:45:14 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131224145305id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20131224145305/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "377",
+        "date": "Tue, 24 Dec 2013 14:53:06 GMT",
+        "keep-alive": "timeout=5, max=97",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131224145309id_/http://breakingafghannews.com/images/wrap_img_03.jpg": {
+    "path": "breakingafghannews.com/20131224145309/images/wrap_img_03.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "271",
+        "date": "Tue, 24 Dec 2013 14:53:09 GMT",
+        "keep-alive": "timeout=5, max=124",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "set-cookie": "vsid=901vr1354423895811557; expires=Sun, 23-Dec-2018 14:53:09 GMT; path=/; domain=breakingafghannews.com; httponly",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.21"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131224145414id_/http://breakingafghannews.com/robots.txt": {
+    "path": "breakingafghannews.com/20131224145414/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "377",
+        "date": "Tue, 24 Dec 2013 14:54:15 GMT",
+        "keep-alive": "timeout=5, max=128",
+        "last-modified": "Wed, 22 Feb 2012 12:37:54 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131224145418id_/http://breakingafghannews.com/images/wrap_img_04.jpg": {
+    "path": "breakingafghannews.com/20131224145418/images/wrap_img_04.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "272",
+        "date": "Tue, 24 Dec 2013 14:54:18 GMT",
+        "keep-alive": "timeout=5, max=128",
+        "server": "Apache/2.2.3 (CentOS)",
+        "set-cookie": "vsid=914vr1354424583328654; expires=Sun, 23-Dec-2018 14:54:18 GMT; path=/; domain=breakingafghannews.com; httponly",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.21"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131224151242id_/http://breakingafghannews.com/images/wrap_img_05.jpg": {
+    "path": "breakingafghannews.com/20131224151242/images/wrap_img_05.jpg",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "271",
+        "date": "Tue, 24 Dec 2013 15:12:42 GMT",
+        "keep-alive": "timeout=5, max=118",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "set-cookie": "vsid=904vr1354435625427293; expires=Sun, 23-Dec-2018 15:12:42 GMT; path=/; domain=breakingafghannews.com; httponly",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.21"
+      }
+    }
+  }
+}

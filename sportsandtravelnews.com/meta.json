@@ -1,0 +1,536 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=sportsandtravelnews.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "status": "failed"
+  },
+  "https://web.archive.org/web/20110210112920id_/http://sportsandtravelnews.com/": {
+    "path": "sportsandtravelnews.com/20110210112920/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9893",
+        "date": "Thu, 10 Feb 2011 11:29:20 GMT",
+        "etag": "\"7eb8da3-26a5-470660c5959c0\"",
+        "last-modified": "Wed, 05 Aug 2009 14:45:03 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113011id_/http://sportsandtravelnews.com/images/satn-img_08.jpg": {
+    "path": "sportsandtravelnews.com/20110210113011/images/satn-img_08.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4332",
+        "date": "Thu, 10 Feb 2011 11:30:11 GMT",
+        "etag": "\"7f20e8d-10ec-47041112a1b80\"",
+        "last-modified": "Mon, 03 Aug 2009 18:37:50 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113035id_/http://sportsandtravelnews.com/images/satn-img_01.jpg": {
+    "path": "sportsandtravelnews.com/20110210113035/images/satn-img_01.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3360",
+        "date": "Thu, 10 Feb 2011 11:30:35 GMT",
+        "etag": "\"7f20e86-d20-4704110547c00\"",
+        "last-modified": "Mon, 03 Aug 2009 18:37:36 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113100id_/http://sportsandtravelnews.com/images/satn-img_05.jpg": {
+    "path": "sportsandtravelnews.com/20110210113100/images/satn-img_05.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2908",
+        "date": "Thu, 10 Feb 2011 11:31:00 GMT",
+        "etag": "\"7f20e8a-b5c-4704110ce8e00\"",
+        "last-modified": "Mon, 03 Aug 2009 18:37:44 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113116id_/http://sportsandtravelnews.com/images/satn-img_11.jpg": {
+    "path": "sportsandtravelnews.com/20110210113116/images/satn-img_11.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11831",
+        "date": "Thu, 10 Feb 2011 11:31:16 GMT",
+        "etag": "\"7f20df9-2e37-4704112890f40\"",
+        "last-modified": "Mon, 03 Aug 2009 18:38:13 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113135id_/http://sportsandtravelnews.com/images/satn-img_12.jpg": {
+    "path": "sportsandtravelnews.com/20110210113135/images/satn-img_12.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5854",
+        "date": "Thu, 10 Feb 2011 11:31:35 GMT",
+        "etag": "\"7f20dfa-16de-4704112b6d600\"",
+        "last-modified": "Mon, 03 Aug 2009 18:38:16 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113155id_/http://sportsandtravelnews.com/travel.html": {
+    "path": "sportsandtravelnews.com/20110210113155/travel.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2243",
+        "date": "Thu, 10 Feb 2011 11:31:55 GMT",
+        "etag": "\"7eb8d80-8c3-470405cbdc0c0\"",
+        "last-modified": "Mon, 03 Aug 2009 17:47:23 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113213id_/http://sportsandtravelnews.com/images/satn-img_19.jpg": {
+    "path": "sportsandtravelnews.com/20110210113213/images/satn-img_19.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5107",
+        "date": "Thu, 10 Feb 2011 11:32:14 GMT",
+        "etag": "\"7f20e00-13f3-4704114809980\"",
+        "last-modified": "Mon, 03 Aug 2009 18:38:46 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113236id_/http://sportsandtravelnews.com/images/satn-img_14.jpg": {
+    "path": "sportsandtravelnews.com/20110210113236/images/satn-img_14.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10103",
+        "date": "Thu, 10 Feb 2011 11:32:36 GMT",
+        "etag": "\"7f20dfc-2777-47041139bb7c0\"",
+        "last-modified": "Mon, 03 Aug 2009 18:38:31 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113257id_/http://sportsandtravelnews.com/favicon.ico": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "328",
+        "date": "Thu, 10 Feb 2011 11:32:57 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "path": "sportsandtravelnews.com/20110210113257/favicon.ico",
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110210113318id_/http://sportsandtravelnews.com/images/satn-img_04.jpg": {
+    "path": "sportsandtravelnews.com/20110210113318/images/satn-img_04.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3008",
+        "date": "Thu, 10 Feb 2011 11:33:18 GMT",
+        "etag": "\"7f20e89-bc0-4704110b00980\"",
+        "last-modified": "Mon, 03 Aug 2009 18:37:42 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113338id_/http://sportsandtravelnews.com/images/satn-img_09.jpg": {
+    "path": "sportsandtravelnews.com/20110210113338/images/satn-img_09.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7429",
+        "date": "Thu, 10 Feb 2011 11:33:39 GMT",
+        "etag": "\"7f20df5-1d05-470411185a900\"",
+        "last-modified": "Mon, 03 Aug 2009 18:37:56 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113342id_/http://sportsandtravelnews.com/images/satn-img_16.jpg": {
+    "path": "sportsandtravelnews.com/20110210113342/images/satn-img_16.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5975",
+        "date": "Thu, 10 Feb 2011 11:33:42 GMT",
+        "etag": "\"7f20dfe-1757-4704114344e40\"",
+        "last-modified": "Mon, 03 Aug 2009 18:38:41 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113345id_/http://sportsandtravelnews.com/images/satn-img_20.jpg": {
+    "path": "sportsandtravelnews.com/20110210113345/images/satn-img_20.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5066",
+        "date": "Thu, 10 Feb 2011 11:33:45 GMT",
+        "etag": "\"7f20e01-13ca-47041149f1e00\"",
+        "last-modified": "Mon, 03 Aug 2009 18:38:48 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113400id_/http://sportsandtravelnews.com/images/satn-img_06.jpg": {
+    "path": "sportsandtravelnews.com/20110210113400/images/satn-img_06.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1489",
+        "date": "Thu, 10 Feb 2011 11:34:00 GMT",
+        "etag": "\"7f20e8b-5d1-4704110ddd040\"",
+        "last-modified": "Mon, 03 Aug 2009 18:37:45 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113404id_/http://sportsandtravelnews.com/images/satn-img_10.jpg": {
+    "path": "sportsandtravelnews.com/20110210113404/images/satn-img_10.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12524",
+        "date": "Thu, 10 Feb 2011 11:34:04 GMT",
+        "etag": "\"7f20df8-30ec-47041120efd40\"",
+        "last-modified": "Mon, 03 Aug 2009 18:38:05 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113409id_/http://sportsandtravelnews.com/style.css": {
+    "path": "sportsandtravelnews.com/20110210113409/style.css",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3662",
+        "date": "Thu, 10 Feb 2011 11:34:09 GMT",
+        "etag": "\"7eb8d7f-e4e-470405cae7e80\"",
+        "last-modified": "Mon, 03 Aug 2009 17:47:22 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113422id_/http://sportsandtravelnews.com/images/satn-img_03.jpg": {
+    "path": "sportsandtravelnews.com/20110210113422/images/satn-img_03.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3578",
+        "date": "Thu, 10 Feb 2011 11:34:22 GMT",
+        "etag": "\"7f20e88-dfa-4704110918500\"",
+        "last-modified": "Mon, 03 Aug 2009 18:37:40 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113426id_/http://sportsandtravelnews.com/images/satn-img_02.jpg": {
+    "path": "sportsandtravelnews.com/20110210113426/images/satn-img_02.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3340",
+        "date": "Thu, 10 Feb 2011 11:34:26 GMT",
+        "etag": "\"7f20e87-d0c-4704110730080\"",
+        "last-modified": "Mon, 03 Aug 2009 18:37:38 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113441id_/http://sportsandtravelnews.com/images/satn-img_22.jpg": {
+    "path": "sportsandtravelnews.com/20110210113441/images/satn-img_22.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4956",
+        "date": "Thu, 10 Feb 2011 11:34:41 GMT",
+        "etag": "\"7f20e02-135c-4704114cce4c0\"",
+        "last-modified": "Mon, 03 Aug 2009 18:38:51 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113447id_/http://sportsandtravelnews.com/images/satn-img_07.jpg": {
+    "path": "sportsandtravelnews.com/20110210113447/images/satn-img_07.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4469",
+        "date": "Thu, 10 Feb 2011 11:34:47 GMT",
+        "etag": "\"7f20e8c-1175-4704110fc54c0\"",
+        "last-modified": "Mon, 03 Aug 2009 18:37:47 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113450id_/http://sportsandtravelnews.com/images/satn-img_23.jpg": {
+    "path": "sportsandtravelnews.com/20110210113450/images/satn-img_23.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5118",
+        "date": "Thu, 10 Feb 2011 11:34:50 GMT",
+        "etag": "\"7f20e03-13fe-4704114eb6940\"",
+        "last-modified": "Mon, 03 Aug 2009 18:38:53 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113503id_/http://sportsandtravelnews.com/images/satn-img_15.jpg": {
+    "path": "sportsandtravelnews.com/20110210113503/images/satn-img_15.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9241",
+        "date": "Thu, 10 Feb 2011 11:35:03 GMT",
+        "etag": "\"7f20dfd-2419-4704114068780\"",
+        "last-modified": "Mon, 03 Aug 2009 18:38:38 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113507id_/http://sportsandtravelnews.com/letstravel.js": {
+    "path": "sportsandtravelnews.com/20110210113507/letstravel.js",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "41628",
+        "date": "Thu, 10 Feb 2011 11:35:07 GMT",
+        "etag": "\"7eb8d86-a29c-4704081476400\"",
+        "last-modified": "Mon, 03 Aug 2009 17:57:36 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113510id_/http://sportsandtravelnews.com/images/logo2.jpg": {
+    "path": "sportsandtravelnews.com/20110210113510/images/logo2.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3904",
+        "date": "Thu, 10 Feb 2011 11:35:10 GMT",
+        "etag": "\"7f20e82-f40-470410ff8ee80\"",
+        "last-modified": "Mon, 03 Aug 2009 18:37:30 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113526id_/http://sportsandtravelnews.com/travel01.html": {
+    "path": "sportsandtravelnews.com/20110210113526/travel01.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "796",
+        "date": "Thu, 10 Feb 2011 11:35:26 GMT",
+        "etag": "\"7eb8d81-31c-470405ccd0300\"",
+        "last-modified": "Mon, 03 Aug 2009 17:47:24 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113531id_/http://sportsandtravelnews.com/images/logo.jpg": {
+    "path": "sportsandtravelnews.com/20110210113531/images/logo.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3087",
+        "date": "Thu, 10 Feb 2011 11:35:31 GMT",
+        "etag": "\"7f20e81-c0f-470410fda6a00\"",
+        "last-modified": "Mon, 03 Aug 2009 18:37:28 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113536id_/http://sportsandtravelnews.com/images/logo-u.jpg": {
+    "path": "sportsandtravelnews.com/20110210113536/images/logo-u.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2766",
+        "date": "Thu, 10 Feb 2011 11:35:37 GMT",
+        "etag": "\"7f20e80-ace-470410fbbe580\"",
+        "last-modified": "Mon, 03 Aug 2009 18:37:26 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113543id_/http://sportsandtravelnews.com/images/logo3.jpg": {
+    "path": "sportsandtravelnews.com/20110210113543/images/logo3.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2283",
+        "date": "Thu, 10 Feb 2011 11:35:43 GMT",
+        "etag": "\"7f20e83-8eb-47041100830c0\"",
+        "last-modified": "Mon, 03 Aug 2009 18:37:31 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113548id_/http://sportsandtravelnews.com/images/satn-img_18.jpg": {
+    "path": "sportsandtravelnews.com/20110210113548/images/satn-img_18.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5014",
+        "date": "Thu, 10 Feb 2011 11:35:48 GMT",
+        "etag": "\"7f20dff-1396-470411452d2c0\"",
+        "last-modified": "Mon, 03 Aug 2009 18:38:43 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113551id_/http://sportsandtravelnews.com/images/DB_logo.jpg": {
+    "path": "sportsandtravelnews.com/20110210113551/images/DB_logo.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3854",
+        "date": "Thu, 10 Feb 2011 11:35:51 GMT",
+        "etag": "\"7f20e7e-f0e-470410f6f9a40\"",
+        "last-modified": "Mon, 03 Aug 2009 18:37:21 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113619id_/http://sportsandtravelnews.com/images/satn-img_13.jpg": {
+    "path": "sportsandtravelnews.com/20110210113619/images/satn-img_13.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9612",
+        "date": "Thu, 10 Feb 2011 11:36:19 GMT",
+        "etag": "\"7f20dfb-258c-470411321a5c0\"",
+        "last-modified": "Mon, 03 Aug 2009 18:38:23 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113640id_/http://sportsandtravelnews.com/images/tabrightE.gif": {
+    "path": "sportsandtravelnews.com/20110210113640/images/tabrightE.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5183",
+        "date": "Thu, 10 Feb 2011 11:36:40 GMT",
+        "etag": "\"7f20e05-143f-4704115287240\"",
+        "last-modified": "Mon, 03 Aug 2009 18:38:57 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113700id_/http://sportsandtravelnews.com/images/tableftE.gif": {
+    "path": "sportsandtravelnews.com/20110210113700/images/tableftE.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1116",
+        "date": "Thu, 10 Feb 2011 11:37:00 GMT",
+        "etag": "\"7f20e04-45c-4704114faab80\"",
+        "last-modified": "Mon, 03 Aug 2009 18:38:54 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210113720id_/http://sportsandtravelnews.com/images/satn-img-bkgd.jpg": {
+    "path": "sportsandtravelnews.com/20110210113720/images/satn-img-bkgd.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "938",
+        "date": "Thu, 10 Feb 2011 11:37:20 GMT",
+        "etag": "\"7f20e85-3aa-470411035f780\"",
+        "last-modified": "Mon, 03 Aug 2009 18:37:34 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110307081234id_/http://sportsandtravelnews.com/images/DB_logo.jpg": {
+    "path": "sportsandtravelnews.com/20110307081234/images/DB_logo.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3854",
+        "date": "Mon, 07 Mar 2011 08:12:34 GMT",
+        "etag": "\"7f20e7e-f0e-470410f6f9a40\"",
+        "last-modified": "Mon, 03 Aug 2009 18:37:21 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110307081239id_/http://sportsandtravelnews.com/images/tabrightE.gif": {
+    "path": "sportsandtravelnews.com/20110307081239/images/tabrightE.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5183",
+        "date": "Mon, 07 Mar 2011 08:12:40 GMT",
+        "etag": "\"7f20e05-143f-4704115287240\"",
+        "last-modified": "Mon, 03 Aug 2009 18:38:57 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110307081248id_/http://sportsandtravelnews.com/images/tableftE.gif": {
+    "path": "sportsandtravelnews.com/20110307081248/images/tableftE.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1116",
+        "date": "Mon, 07 Mar 2011 08:12:48 GMT",
+        "etag": "\"7f20e04-45c-4704114faab80\"",
+        "last-modified": "Mon, 03 Aug 2009 18:38:54 GMT",
+        "server": "Apache/2.2.14 (Unix) mod_ssl/2.2.14 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  }
+}

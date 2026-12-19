@@ -1,0 +1,41 @@
+/* CSS Document */
+
+body{margin: 0px; padding: 0px; font-family:Verdana, Arial, Helvetica, sans-serif; font-size: 10px; color: #333; }
+#wrap{float: left; margin: 0px; padding: 0px; padding-left: 48px; width: 900px; height: 100% auto; background: #fff url(images/stitches.jpg) repeat-y;}
+ul{margin: 0px; padding: 0px;}
+li{list-style: none; display: block; padding: 5px 0px; margin: 0px;}
+a{font-weight: bold; text-decoration: none; color: #336699;}
+a:hover{color: #990000;}
+
+ul#nav{float: left; margin: 0px; padding: 0px; width: 413px; height: 69px; background: url(images/nav_bk.jpg) top left no-repeat;}
+ul#nav li{float: left; list-style: none; display: inline; padding: 25px 18px 0px 18px; text-align: center;}
+ul#nav li a{font-size: 14px; text-decoration: none; }
+ul#nav li a:active{ color: #333333;}
+
+
+#main{float: left; margin: 0px 0px; padding:0px; width: 413px; height: 582px; background: url(images/red_box.jpg) top left no-repeat; font-size: 10px;}
+iframe#content {margin: 10px 0px 0px 10px; }
+iframe#feeds {margin: 10px 0px 0px 25px; }
+#sideinfo{float: left; margin: 0px 0px; padding:0px; width: 436px; height: 538px; background: url(images/grey_box.jpg) top no-repeat; font-size: 10px; border: none;}
+#ads{float: left; width: 852px; height: 100% auto;}
+h2{font-size: 12px;}
+.col2{float: left; margin: 0px; padding: 0px; width: 436px; height: 100% auto; }
+.col1{float: left;  margin: 0px 0px 0px 0px; padding: 0px;  width: 413px; height: 100% auto; }
+ul#blogs {margin: 10px 0px;}
+ul#blogs li{display: inline; padding: 5px; margin: 0px; text-align: center;}
+ul#blogs li a{color: #990000;}
+#applet{float: left; margin: 0px; width: 800px; height: 100% auto; }
+
+.timeplacement{with: 900px; text-align: right;margin: 5px 48px 2px 0px;}
+.scroll{background: inherit;
+filter: Chroma(Color=#123456); 
+SCROLLBAR-FACE-COLOR: #123456; 
+SCROLLBAR-HIGHLIGHT-COLOR: #123456; 
+SCROLLBAR-SHADOW-COLOR: #123456; 
+SCROLLBAR-3DLIGHT-COLOR: #123456; 
+SCROLLBAR-ARROW-COLOR: #990000; 
+SCROLLBAR-TRACK-COLOR: #123456; 
+SCROLLBAR-DARKSHADOW-COLOR: #123456;
+}
+
+#footer{clear: both; float: left; width: 900px; height: 20px; padding: 5px 0px; text-align: center;}

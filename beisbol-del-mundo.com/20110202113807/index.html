@@ -1,0 +1,93 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<title>B&eacute;isbol del Mundo</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" lang="es">
+<link href="b_styles.css" rel="stylesheet" type="text/css">
+<script language="JavaScript" type="text/JavaScript">
+<!--
+function MM_reloadPage(init) {  //reloads the window if Nav4 resized
+  if (init==true) with (navigator) {if ((appName=="Netscape")&&(parseInt(appVersion)==4)) {
+    document.MM_pgW=innerWidth; document.MM_pgH=innerHeight; onresize=MM_reloadPage; }}
+  else if (innerWidth!=document.MM_pgW || innerHeight!=document.MM_pgH) location.reload();
+}
+MM_reloadPage(true);
+//-->
+
+function darfecha(){
+	var d, dia, numdia, mes, s = "";
+	var semana = new Array("Domingo", "Lunes", "Martes", "Mi&eacute;rcoles", "Jueves", "Viernes", "S&aacute;bado");
+	var meses = new Array("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre");
+	d = new Date();
+   return(semana[d.getDay()] + " " + d.getDate() + " de " + meses[d.getMonth()] + " de " + d.getFullYear());
+}
+
+</script>
+<!--code to link target to 2 iframes-->
+<script language="javascript"> 
+function loadTwo(iframe1URL, iframe2URL) 
+{ 
+parent.content.location.href=iframe1URL 
+parent.feeds.location.href=iframe2URL 
+} 
+</script> 
+
+</head>
+
+<BODY onLoad="func0();">
+<div id="wrap">
+<div class="timeplacement">
+	<script language="Javascript">
+		document.write (darfecha());
+	</script>
+</div><!--end timeplacement-->
+
+	<img src="images/title.jpg" alt="" align="top">
+	<div class="col1">
+		<ul id="nav">
+			<li><a href="noticias.htm" id="active" target="content">Inicio</a></li>
+			<li><a href="enlaces.htm" target="content">Enlaces</a></li>
+			<li><a href="equipos.htm" target="content">Equipos</a></li>
+			<li><a href="javascript:loadTwo('blogs.htm','eldogout.htm')">Blogs</a></li>
+		</ul>
+		<div id="main">
+		<iframe name="content" id="content" allowTransparency src="noticias.htm" width="390" height="550" frameborder="0" 							framespacing="0" marginwidth="0" scrolling=yes></iframe>
+		</div>	
+	</div>
+	
+	<div class="col2">
+				<img src="images/title_btm.jpg" width="436" height="69" border="0" align="top">
+				<img src="images/feed_links.jpg" width="436" height="44" border="0" align="top" usemap="#Map">
+		<map name="Map"><area shape="rect" coords="7,14,158,34" href="yahoo.htm" target="feeds">
+		<area shape="rect" coords="166,6,255,39" href="espn.htm" target="feeds">
+	  <area shape="rect" coords="266,10,431,35" href="mlb_stats.htm" target="feeds">
+	  </map>
+			<div id="sideinfo">
+			<iframe name="feeds" id="feeds" allowTransparency src="yahoo.htm" width="400" height="500" frameborder="0" 
+				framespacing="0" marginwidth="0" scrolling=yes></iframe>
+		</div>
+  </div>
+		
+	<div id="applet"><p><html>
+   <head>
+      <title></title>
+       <script type="text/javascript" src="posiciones.js"> </script>
+       <script type="text/javascript">
+          displayDiv = "guante";
+       </script>
+       <style type="text/css">
+          .ro { background-color: #DDDDDD }
+       </style>
+   </head>
+   <body>
+      <center>
+      <div id="guante"></div>
+      </center>
+   </body>
+</html></p>
+	</div>
+	<div id="footer"><p>&copy; 2007. Todos los derechos reservados.</p></div>
+</div><!--end wrap-->
+</body>
+</html>

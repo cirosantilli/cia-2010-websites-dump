@@ -1,0 +1,52 @@
+@charset "utf-8";
+/* CSS Document */
+
+body  {	font-family: tahoma, sans-serif; font-size: 11px; word-spacing: -0.2pt; line-height: 1.9; background: #666666 url(images/tile.jpg) repeat; margin: 0; padding: 0; color: #000000;}
+#container {width: 900px;  background: #FFFFFF; margin: 0 auto; position: relative; right: 50%; margin-right: -450px; border-right: 2px groove #333;border-left: 2px groove #333;} 
+
+ul{margin: 0px; padding: 0px;}
+li{margin: 0px; padding: 3px 0px; list-style: none; display: block;}
+img{padding: 2px;}
+a{color:#6699CC; text-decoration: none; font-weight: bold;}
+a:hover{color: #666666;}
+a.active, a.focus{color:#CC9900;}
+
+
+h2{color:#669999; font-size: 14px; font-weight: bold;  border-bottom: 1px solid #928aa0; margin: 3px 0px; padding: 2px 5px 0px 5px;}
+h3{color:#666699; font-size: 12px; }
+
+#header {background: #6699CC url(images/title.jpg) left no-repeat; margin: 0; padding: 0 10px; height: 60px;} 
+#header h1{padding: 0px 0px 20px 0; margin: 0px 10px; color:#A2C4A6;}
+#sidebar{float: right; width: 160px; margin-right: 10px; margin-top: 10px;  padding: 15px 0;}
+#sidebar h3, #sidebar p, ul#nav{	margin-left: 10px; margin-right: 10px; }
+ul#nav{border: 1px solid #ccc; padding: 0px; background: #666699 url(images/bkgrnd.jpg) repeat-y;}
+ul#nav li{border-bottom: 1px solid #ccc; padding: 0px 5px;}
+ul#nav li a{font-size: 12px; color: #fff;}
+ul#nav li a:hover{font-size: 12px; color: #333;}
+ul#nav li.selected{background: #6699CC;}
+
+#sidebar ul.linklist {background: #fff; border: none; padding: 0px;}
+/*#sidebar ul.linklist li {border: none; padding: 0px;}
+#sidebar ul.linklist li a {color:#6699CC; font-size: 12px; }
+#sidebar ul.linklist li a:hover{color: #333;}
+*/
+#econnews p{background: #fff;}
+
+#main {float: right; width: 680px; margin: 0 10px; padding: 0px; height: 100% auto; } 
+
+#footer { padding: 0 10px; background:#6699CC; font-weight: normal;} 
+#footer p {	text-align: center; font-size: 11px; margin: 0;	padding: 5px 0; }
+#applet{float: left; width: 900px; background: #fff; margin: 0 auto; text-align: center;}
+#news1 li, #news2 li{list-style: none; padding: 15px 0px; text-align: center;}
+#ads{margin: 10px 0px; text-align: center;}
+.col1 { float: right; width: 320px; padding: 0px 5px; border-left: 1px solid #eee;}
+.col2 { float: left; width: 320px; padding: 0px 5px;}
+.fltlft { float: right; margin-left: 5px;}
+.fltrt { float: left; margin-right: 5px;}
+.box{padding: 5px;  margin-bottom: 10px;}
+.clearfloat { 	clear:both;    height:0;    font-size: 1px;    line-height: 0px;}
+.linklist li{list-style: none; margin: 0px 8px; padding: 5px 0px;}
+.linklist li a{font-size: 12px; color: #6699CC; font-weight: normal;}
+.linklist li a:hover{color:#996699;}
+.thincol{float: left; width: 120px; padding: 0px 10px;}
+.rss-title{color: #666699; font-size: 14px;}

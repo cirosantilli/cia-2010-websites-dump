@@ -1,0 +1,49 @@
+.scroll {
+	filter:Chroma(Color=#123456);
+	scrollbar-face-color:#123456;
+	scrollbar-shadow-color:#123456;
+	scrollbar-highlight-color:#123456;
+	scrollbar-3dlight-color:#123456;
+	scrollbar-darkshadow-color:#123456;
+	scrollbar-track-color:#123456;
+	scrollbar-arrow-color:#000000;}
+
+ul {margin:0; padding:0; display:block;border:0;}
+li {margin:0; padding:0; list-style:none; border:0;}
+
+body {font-family: Arial, Helvetica, sans-serif; font-size: 12px; }
+a {font-family: Arial, Helvetica, sans-serif; font-size: 12px; color: #333;}
+a:visited {color: #6C3806;}
+a:hover {color: #7F4B19;}
+a:active {color: #6C3806;}
+
+#wrap {width:920px; height:1150px;}
+#banner {width:920px; height:100px; float:left; margin:0; padding:0; display:inline;}
+#xml_bg {width:920px; height:35px; float:left; margin:0; padding:0; background-image:url(images/index_08.jpg); background-repeat:no-repeat;}
+ul#simple-menu{list-style-type:none; width:760px; float:right; height:27px; margin:0; padding:5px 0 0 0; border-bottom:#000 solid 2px;}
+ul#simple-menu li{float:left; margin:0 0 0 4px; height:27px;}
+ul#simple-menu li a{display: block; float:left; color:#000; line-height:27px; text-decoration:none; padding:0 12px 0 13px; height:27px; font-family: Arial, Helvetica, sans-serif; font-size:14px; font-weight:bold;}
+ul#simple-menu li a:hover{color:#C90;}
+
+#content {width:920px; height:700px; float:left; margin:0; padding:0;}
+#column1 {width:148px; height:700px; float:left; margin:0; padding:0;}
+#col1_imgs {width:148px; height:393px; float:left; margin:0; padding:0; display:block;}
+#ads {width:148px; height:252px; float:left; margin:0; padding:50px 0 0 0; text-align:center;}
+
+#column2 {width:547px; height:700px; float:left; margin:0; padding:0;}
+#vertical_line {width:2px; height:690px; float:left; margin:10px 0 0 0; padding:0; border-left:#000 solid 2px;}
+#text {width:540px; height:700px; float:left; margin:0; padding:0;}
+#news {width:535px; height:695px; float:left; margin:0; padding:3px; overflow:auto; visibility:visible;}
+
+#column3 {width:225px; height:700px; float:right; margin:0; padding:0;}	  
+#menu7 {width: 200px; border-style: dashed none dashed none; border-color:#C90; border-width: 1px; margin:10px 0 0 0; float:right;}
+#menu7 li a {height: 32px; voice-family: "\"}\""; voice-family: inherit; height: 22px; text-decoration: none; border-bottom:dashed #C90 1px; font-size:11pt;}
+#menu7 li a:link, #menu7 li a:visited {color: #1D537F; display: block; padding: 10px 5px 0 0; width:195px;}
+#menu7 li a:hover {color: #000;	padding: 10px 5px 0 0; width:195px;}
+#menu7 li a:active {color: #666; padding: 10px 5px 0 0; width:195px;}
+
+
+#bottom_line {width:772px; border-bottom:#000 solid 2px; float:right;}
+#btm_ads {width:920px; height:75px; float:left; margin:10px 0 20px 0; padding:0;}
+
+.login {width:920px; height:auto; float:left; text-align:center; color:#000; margin:0; padding:0; font-size:14px;} 

@@ -1,0 +1,71 @@
+@charset "utf-8";
+/*Negus Nek News CSS Document */
+
+body { margin-top: 0px; margin-left: 0px; }
+
+<!--------top btn------------->
+#tabs6 { float:left; width:100%; background:#efefef; font-size:93%; line-height:normal; border-bottom:1px solid #666; }
+#tabs6 ul { margin:0; padding:25px 10px 0 48px; list-style:none; } 
+#tabs6 li { display:inline; margin:0; padding:0; }
+#tabs6 a { float:left; background:url("images/tableft6.gif") no-repeat left top; margin:0; padding:0 0 0 4px; text-decoration:none; }
+#tabs6 a span { float:left; display:block; background:url("images/tabright6.gif") no-repeat right top; padding:5px 15px 4px 6px; color:#FFF; } /* Commented Backslash Hack hides rule from IE5-Mac \*/
+#tabs6 a span {float:none;} /* End IE5-Mac hack */
+#tabs6 a:hover span { color:#FFF; }
+#tabs6 a:hover { background-position:0% -42px; }
+#tabs6 a:hover span { background-position:100% -42px; }
+
+#wrap { float: left; width: 980px; height: 950px; }
+#header { float: left; width: 980px; height: 203px; }
+#infobox { float: left; width: 980px; height: 906px; }
+#footer { float: left; width: 980px; height: 41px; }
+
+#bodywrap { float: left; width: 980px; height: 706px; }
+#btnbox { float: left; width: 980px; height: 54px; }
+#btnimg01 { float: left; width: 263px; height: 54px; }
+#btnimg02 { float: left; width: 612px; height: 54px; background: url(images/negus_img_12.jpg) no-repeat; }
+#btnimg03 { float: left; width: 105px; height: 54px; }
+#side { float: left; width: 344px; height: 852px; background: url(images/negus_img_19.jpg) no-repeat bottom; }
+	#news { float: left; width: 344px; height: 800px; background: url(images/negus_img_news_14.jpg) no-repeat top; }
+	.newsbox { position: absolute; width: 200px; height: 500px; top: 280px; left: 80px; }
+	#business { float: left; width: 344px; height: 800px; background: url(images/negus_img_business_14.jpg) no-repeat top; }
+	.businessbox { position: absolute; width: 200px; height: 500px; top: 290px; left: 140px; }
+	#sports { float: left; width: 344px; height: 800px; background: url(images/negus_img_sports_14.jpg) no-repeat top; }
+	.sportsbox { position: absolute; width: 200px; height: 500px; top: 327px; left: 15px; }
+	#food { float: left; width: 344px; height: 800px; background: url(images/negus_img_food_14.jpg) no-repeat top; }
+	.foodbox { position: absolute; width: 200px; height: 500px; top: 270px; left: 12px; }
+	#tech { float: left; width: 344px; height: 800px; background: url(images/negus_img_technology_14.jpg) no-repeat top; }
+	.techbox { position: absolute; width: 200px; height: 500px; top: 268px; left: 90px; }
+#middle { float: left; width: 453px; height: 852px; }
+#side02 { float: left; width: 183px; height: 800px; background: url(images/negus_img_16.jpg) no-repeat top; }
+#side03 { float: left; width: 183px; height: 852px; background: url(images/negus_img_20.jpg) no-repeat bottom; }
+.appbox { position: absolute; width: 557px; height: 100% auto; top: 1115px; left: 310px; padding: 10px;  }
+
+<!--------side btn------------->
+.wireframemenu{ width: 170px;}
+* html .wireframemenu{ /*IE only rule. Original menu width minus all left/right paddings */ width: 164px;}
+.wireframemenu ul{ padding: 0; margin: 0; list-style-type: none; }
+.wireframemenu a{ font: bold 13px Verdana; padding: 4px 3px; display: block; width: 100%; /*Define width for IE6's sake*/ color: #595959; text-decoration: none; }
+.wireframemenu a:visited{ color: #595959; }
+html>body .wireframemenu a{ /*Non IE rule*/ width: auto; }
+.wireframemenu a:hover{ color: black; }
+
+/*------------feed and links-------------*/
+.main5header { position:absolute; width: 240px; height: 15px; padding: 10px 0px 5px 5px; font-family: Verdana, Arial, Helvetica, sans-serif; font-size: 14px; font-weight: bold; color: #595959; top: 0px; left: 16px; }
+.main5 { position:absolute; width: 423px; height: 810px; z-index:2; overflow: auto; visibility: visible; top: 35px; left: 15px; padding: 10px 10px 0px 10px; border-top: 1px solid #C0C0C0; }
+*html .main5 { position:absolute; width: 443px; height: 810px; z-index:2; overflow: auto; visibility: visible; top: 35px; left: 15px; padding: 10px 10px 10px 10px; border-top: 1px solid #C0C0C0; }
+
+.main5 a:link {  text-decoration: none; color: #e00102;}
+.main5 a:visited { text-decoration: none; color: #e00102; }
+.main5 a:hover  { text-decoration: none; color: #0919d8; }
+.main5 a:active { text-decoration: none; color: #e00102; }
+.main5 ul { list-style-type: none; margin-left: 0px; }
+
+.scroll {
+filter: Chroma(Color=#123456);
+scrollbar-face-color:#123456;
+scrollbar-shadow-color:#123456;
+scrollbar-highlight-color:#123456;
+scrollbar-3dlight-color: #123456;
+scrollbar-darkshadow-color:#123456;
+scrollbar-track-color: #123456;
+scrollbar-arrow-color: #000000; } 

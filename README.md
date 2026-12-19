@@ -31,4 +31,4 @@ cd cia-2010-websites-dump
 wayback-machine-replay-server . ../cia-2010-websites-dump-external
 ```
 
-When file or directory names are too long for regular filesystems, the downloader hashes parts of the URL path to make it fit. It tries to hash just the query string first, as that is the most common "too long thing" by far. `meta.json` of each host diretory stores metadata about downloaded files, including URL overrides required for this to work, including other required metadata.
+When file or directory names are too long for regular filesystems, the downloader hashes parts of the URL path to make it fit. It tries to hash just the query string first, as that is the most common "too long thing" by far. `meta.json` of each host directory stores metadata about downloaded files, including URL overrides required for this to work, including other required metadata.
