@@ -13,6 +13,51 @@
     },
     "path": "globalsentinelsite.com/20110201094751/index.html"
   },
+  "https://web.archive.org/web/20110201094751id_/http://globalsentinelsite.com/bts.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201094751id_/http://globalsentinelsite.com/business.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201094751id_/http://globalsentinelsite.com/crime.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201094751id_/http://globalsentinelsite.com/health.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201094751id_/http://globalsentinelsite.com/living.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201094751id_/http://globalsentinelsite.com/money.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201094751id_/http://globalsentinelsite.com/mp.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201094751id_/http://globalsentinelsite.com/mr.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201094751id_/http://globalsentinelsite.com/opinion.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201094751id_/http://globalsentinelsite.com/scitech.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201094751id_/http://globalsentinelsite.com/si.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201094751id_/http://globalsentinelsite.com/space.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201094751id_/http://globalsentinelsite.com/sports.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201094751id_/http://globalsentinelsite.com/travel.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201094751id_/http://globalsentinelsite.com/world.html": {
+    "status": "missing"
+  },
   "https://web.archive.org/web/20110201094807id_/http://globalsentinelsite.com/default.css": {
     "http": {
       "headers": {
@@ -68,6 +113,19 @@
       }
     },
     "path": "globalsentinelsite.com/20110201094822/images/fox.gif"
+  },
+  "https://web.archive.org/web/20110201094826id_/http://globalsentinelsite.com/global.applet.Mynews.class": {
+    "path": "globalsentinelsite.com/20110201094826/global.applet.Mynews.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "343",
+        "date": "Tue, 01 Feb 2011 09:48:26 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20110201094835id_/http://globalsentinelsite.com/images/cnn_logo.gif": {
     "http": {
@@ -152,6 +210,20 @@
       }
     },
     "path": "globalsentinelsite.com/20110201094856/images/scottrade.gif"
+  },
+  "https://web.archive.org/web/20110201094901id_/http://globalsentinelsite.com/favicon.ico": {
+    "path": "globalsentinelsite.com/20110201094901/favicon.ico",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1150",
+        "date": "Tue, 01 Feb 2011 09:49:01 GMT",
+        "etag": "\"c95033e-47e-45f3331e67400\"",
+        "last-modified": "Mon, 29 Dec 2008 17:56:32 GMT",
+        "server": "Apache"
+      }
+    }
   },
   "https://web.archive.org/web/20110201094904id_/http://globalsentinelsite.com/images/bbc.gif": {
     "http": {
@@ -306,5 +378,116 @@
       }
     },
     "path": "globalsentinelsite.com/20110201094949/images/img1.jpg"
+  },
+  "https://web.archive.org/web/20110228235312id_/http://globalsentinelsite.com/": {
+    "path": "globalsentinelsite.com/20110228235312/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12547",
+        "date": "Mon, 28 Feb 2011 23:52:44 GMT",
+        "etag": "\"c950340-3103-47b2f1ad9bfc0\"",
+        "last-modified": "Sun, 20 Dec 2009 20:49:11 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110228235323id_/http://globalsentinelsite.com/images/img_bottomcornerL.gif": {
+    "path": "globalsentinelsite.com/20110228235323/images/img_bottomcornerL.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "745",
+        "date": "Mon, 28 Feb 2011 23:52:54 GMT",
+        "etag": "\"c950378-2e9-45f33367d6140\"",
+        "last-modified": "Mon, 29 Dec 2008 17:57:49 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110228235330id_/http://globalsentinelsite.com/global.applet.Mynews.class": {
+    "path": "globalsentinelsite.com/20110228235330/global.applet.Mynews.class",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "343",
+        "date": "Mon, 28 Feb 2011 23:53:01 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110228235333id_/http://globalsentinelsite.com/images/Yahoo_logo.gif": {
+    "path": "globalsentinelsite.com/20110228235333/images/Yahoo_logo.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1258",
+        "date": "Mon, 28 Feb 2011 23:53:04 GMT",
+        "etag": "\"c95035e-4ea-45f3338d07900\"",
+        "last-modified": "Mon, 29 Dec 2008 17:58:28 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110228235337id_/http://globalsentinelsite.com/images/img_topcornerR.gif": {
+    "path": "globalsentinelsite.com/20110228235337/images/img_topcornerR.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "468",
+        "date": "Mon, 28 Feb 2011 23:53:08 GMT",
+        "etag": "\"c95037c-1d4-45f3336d8eec0\"",
+        "last-modified": "Mon, 29 Dec 2008 17:57:55 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110228235340id_/http://globalsentinelsite.com/images/img_topcornerRSS.gif": {
+    "path": "globalsentinelsite.com/20110228235340/images/img_topcornerRSS.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "572",
+        "date": "Mon, 28 Feb 2011 23:53:11 GMT",
+        "etag": "\"c95037d-23c-45f3336e83100\"",
+        "last-modified": "Mon, 29 Dec 2008 17:57:56 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110228235344id_/http://globalsentinelsite.com/images/img_bottomcornerR.gif": {
+    "path": "globalsentinelsite.com/20110228235344/images/img_bottomcornerR.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "750",
+        "date": "Mon, 28 Feb 2011 23:53:15 GMT",
+        "etag": "\"c950379-2ee-45f33369be5c0\"",
+        "last-modified": "Mon, 29 Dec 2008 17:57:51 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110228235347id_/http://globalsentinelsite.com/images/img_topcornerL.gif": {
+    "path": "globalsentinelsite.com/20110228235347/images/img_topcornerL.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1698",
+        "date": "Mon, 28 Feb 2011 23:53:18 GMT",
+        "etag": "\"c95037b-6a2-45f3336ba6a40\"",
+        "last-modified": "Mon, 29 Dec 2008 17:57:53 GMT",
+        "server": "Apache"
+      }
+    }
   }
 }

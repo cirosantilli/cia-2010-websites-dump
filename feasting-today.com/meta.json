@@ -10,6 +10,17 @@
       }
     }
   },
+  "https://web.archive.org/web/20091209141237id_/http://feasting-today.com/xjodh/firearms.php": {
+    "path": "feasting-today.com/20091209141237/xjodh/firearms.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 09 Dec 2009 14:12:37 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.5"
+      }
+    }
+  },
   "https://web.archive.org/web/20091209141243id_/http://feasting-today.com/xjodh/insignia.php": {
     "path": "feasting-today.com/20091209141243/xjodh/insignia.php",
     "http": {
@@ -142,6 +153,17 @@
       }
     }
   },
+  "https://web.archive.org/web/20091227223712id_/http://feasting-today.com/xjodh/connolly.php": {
+    "path": "feasting-today.com/20091227223712/xjodh/connolly.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 27 Dec 2009 22:37:12 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.5"
+      }
+    }
+  },
   "https://web.archive.org/web/20091231081730id_/http://feasting-today.com/xjodh/ot.php": {
     "path": "feasting-today.com/20091231081730/xjodh/ot.php",
     "http": {
@@ -203,6 +225,34 @@
   "https://web.archive.org/web/20110202183514id_/http://feasting-today.com/xjodh/connolly.php": {
     "status": "missing"
   },
+  "https://web.archive.org/web/20110202183533id_/http://feasting-today.com/images/index_05.jpg": {
+    "path": "feasting-today.com/20110202183533/images/index_05.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7938",
+        "date": "Wed, 02 Feb 2011 18:35:36 GMT",
+        "etag": "\"b74092-1f02-44a73ebf159c0\"",
+        "last-modified": "Wed, 09 Apr 2008 17:20:47 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202183554id_/http://feasting-today.com/images/index_13.jpg": {
+    "path": "feasting-today.com/20110202183554/images/index_13.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4705",
+        "date": "Wed, 02 Feb 2011 18:35:53 GMT",
+        "etag": "\"b7409a-1261-44a7431711940\"",
+        "last-modified": "Wed, 09 Apr 2008 17:40:13 GMT",
+        "server": "Apache"
+      }
+    }
+  },
   "https://web.archive.org/web/20110202183557id_/http://feasting-today.com/favicon.ico": {
     "path": "feasting-today.com/20110202183557/favicon.ico",
     "http": {
@@ -259,6 +309,20 @@
       }
     }
   },
+  "https://web.archive.org/web/20110202183610id_/http://feasting-today.com/images/index_12.jpg": {
+    "path": "feasting-today.com/20110202183610/images/index_12.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3889",
+        "date": "Wed, 02 Feb 2011 18:36:10 GMT",
+        "etag": "\"b74099-f31-44a7431158bc0\"",
+        "last-modified": "Wed, 09 Apr 2008 17:40:07 GMT",
+        "server": "Apache"
+      }
+    }
+  },
   "https://web.archive.org/web/20110202183613id_/http://feasting-today.com/images/index_03.jpg": {
     "path": "feasting-today.com/20110202183613/images/index_03.jpg",
     "http": {
@@ -269,6 +333,48 @@
         "date": "Wed, 02 Feb 2011 18:36:13 GMT",
         "etag": "\"b74090-25ad-44a73eb95cc40\"",
         "last-modified": "Wed, 09 Apr 2008 17:20:41 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202183617id_/http://feasting-today.com/images/index_11.jpg": {
+    "path": "feasting-today.com/20110202183617/images/index_11.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9898",
+        "date": "Wed, 02 Feb 2011 18:36:17 GMT",
+        "etag": "\"b74097-26aa-44a7430aabc00\"",
+        "last-modified": "Wed, 09 Apr 2008 17:40:00 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202183621id_/http://feasting-today.com/images/index_14.jpg": {
+    "path": "feasting-today.com/20110202183621/images/index_14.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "370",
+        "date": "Wed, 02 Feb 2011 18:36:21 GMT",
+        "etag": "\"b7409b-172-44a74318f9dc0\"",
+        "last-modified": "Wed, 09 Apr 2008 17:40:15 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202183624id_/http://feasting-today.com/images/index_15.jpg": {
+    "path": "feasting-today.com/20110202183624/images/index_15.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1394",
+        "date": "Wed, 02 Feb 2011 18:36:24 GMT",
+        "etag": "\"b7409c-572-44a74319ee000\"",
+        "last-modified": "Wed, 09 Apr 2008 17:40:16 GMT",
         "server": "Apache"
       }
     }
@@ -301,6 +407,34 @@
       }
     }
   },
+  "https://web.archive.org/web/20110202183634id_/http://feasting-today.com/images/index_10.jpg": {
+    "path": "feasting-today.com/20110202183634/images/index_10.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6854",
+        "date": "Wed, 02 Feb 2011 18:36:34 GMT",
+        "etag": "\"b74098-1ac6-44a7431711940\"",
+        "last-modified": "Wed, 09 Apr 2008 17:40:13 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202183638id_/http://feasting-today.com/images/forum.jpg": {
+    "path": "feasting-today.com/20110202183638/images/forum.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4405",
+        "date": "Wed, 02 Feb 2011 18:36:38 GMT",
+        "etag": "\"b7407f-1135-44a73e108fe00\"",
+        "last-modified": "Wed, 09 Apr 2008 17:17:44 GMT",
+        "server": "Apache"
+      }
+    }
+  },
   "https://web.archive.org/web/20110202183641id_/http://feasting-today.com/images/spacer.gif": {
     "path": "feasting-today.com/20110202183641/images/spacer.gif",
     "http": {
@@ -311,6 +445,20 @@
         "date": "Wed, 02 Feb 2011 18:36:41 GMT",
         "etag": "\"b740a2-2b-44a7435ac7900\"",
         "last-modified": "Wed, 09 Apr 2008 17:41:24 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202183645id_/http://feasting-today.com/images/index_07.jpg": {
+    "path": "feasting-today.com/20110202183645/images/index_07.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9795",
+        "date": "Wed, 02 Feb 2011 18:36:45 GMT",
+        "etag": "\"b74094-2643-44a73ed31c900\"",
+        "last-modified": "Wed, 09 Apr 2008 17:21:08 GMT",
         "server": "Apache"
       }
     }
@@ -371,6 +519,34 @@
       }
     }
   },
+  "https://web.archive.org/web/20110202183702id_/http://feasting-today.com/images/index_06.jpg": {
+    "path": "feasting-today.com/20110202183702/images/index_06.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8559",
+        "date": "Wed, 02 Feb 2011 18:37:02 GMT",
+        "etag": "\"b74093-216f-44a73ec993280\"",
+        "last-modified": "Wed, 09 Apr 2008 17:20:58 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202183705id_/http://feasting-today.com/images/index_09.jpg": {
+    "path": "feasting-today.com/20110202183705/images/index_09.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4900",
+        "date": "Wed, 02 Feb 2011 18:37:05 GMT",
+        "etag": "\"b74096-1324-44a73ed504d80\"",
+        "last-modified": "Wed, 09 Apr 2008 17:21:10 GMT",
+        "server": "Apache"
+      }
+    }
+  },
   "https://web.archive.org/web/20110202183708id_/http://feasting-today.com/f-london-reviews.htm": {
     "path": "feasting-today.com/20110202183708/f-london-reviews.htm",
     "http": {
@@ -381,6 +557,20 @@
         "date": "Wed, 02 Feb 2011 18:37:08 GMT",
         "etag": "\"b7406f-2ec-494c455090d00\"",
         "last-modified": "Thu, 11 Nov 2010 10:21:08 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202183712id_/http://feasting-today.com/images/index_01.jpg": {
+    "path": "feasting-today.com/20110202183712/images/index_01.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5075",
+        "date": "Wed, 02 Feb 2011 18:37:12 GMT",
+        "etag": "\"b7408e-13d3-44a73eacf6f00\"",
+        "last-modified": "Wed, 09 Apr 2008 17:20:28 GMT",
         "server": "Apache"
       }
     }
@@ -452,6 +642,47 @@
         "etag": "\"b7407a-d00-44a73d55a4500\"",
         "last-modified": "Wed, 09 Apr 2008 17:14:28 GMT",
         "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110202183733id_/http://feasting-today.com/style-feasting.css": {
+    "path": "feasting-today.com/20110202183733/style-feasting.css",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1104",
+        "date": "Wed, 02 Feb 2011 18:37:33 GMT",
+        "etag": "\"b74071-450-44a73bbe6c440\"",
+        "last-modified": "Wed, 09 Apr 2008 17:07:21 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120423014446id_/http://feasting-today.com/robots.txt": {
+    "path": "feasting-today.com/20120423014446/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Mon, 23 Apr 2012 01:44:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130718111616id_/http://feasting-today.com/robots.txt": {
+    "path": "feasting-today.com/20130718111616/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Thu, 18 Jul 2013 11:16:16 GMT",
+        "expires": "Thu, 18 Jul 2013 17:16:16 GMT",
+        "last-modified": "Mon, 04 Feb 2013 21:49:25 GMT",
+        "server": "nginx/1.1.19"
       }
     }
   }

@@ -1,0 +1,528 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Parone News</title>
+<base target="_blank" />
+<style>
+* {
+	background:#none;
+}
+</style>
+<style>
+
+body 	{
+	margin: 0px;
+	padding: 0px;
+	color: #FFFFFF; 
+	background: #000000; 
+	font-size: 11px;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+
+
+}
+
+#container {
+	position: relative;
+	width: 1000px;
+	height: 100% auto;
+	margin: 0px 0px 0px -500px;	
+	left: 50%;
+	background: none;
+	}
+
+ul	{
+	margin: 0px;
+	padding: 0px;
+	list-style: none;
+	}
+
+li	{
+	display: block;
+	margin: 0px;
+	padding: 0px 0px;
+	list-style: none;
+	}
+
+img	{
+	border: none;
+	padding: 0px;
+	margin:0px;
+	}
+
+a	{
+	color: #FFFFFF;
+	text-decoration: underline;
+	}
+
+a:hover	{
+	color: #FFFFAA;
+	}
+
+.center {
+	text-align: center;
+	}
+
+.clear {
+	clear:both;
+	height:0;
+	font-size: 1px;
+	line-height: 0px;
+	} 
+
+
+.scroll{
+	background: #1234;
+      	scrollbar-face-color:#FFFFFF;
+      	scrollbar-shadow-color:#FFFFFF;
+      	scrollbar-highlight-color:#FFFFFF;
+      	scrollbar-3dlight-color:#FFFFFF;
+      	scrollbar-darkshadow-color:#FFFFFF;
+      	scrollbar-track-color:#FFFFFF;
+      	scrollbar-arrow-color:#0000000;
+	}
+
+
+h1	{
+	font-size: 11px;
+	margin: 0px;
+	padding: 0px;
+	color: #000000;
+	font-weight: bold;
+	}
+
+
+h2	{
+	color: #6fbdff;
+	margin: 0px;	
+	padding: 0px;
+	font-size: 11px;
+	font-weight: normal;
+	}
+
+h3	{
+	font-size: 11px;
+	margin: 0px;
+	padding: 0px;
+	color: #000000;
+	font-weight: bold;
+	border-bottom: 1px solid #ffdb33;
+	}
+
+h4	{
+	font-size: 18px;
+	margin: 0px;
+	padding: 0px;
+	color: #000000;
+	font-weight: normal;
+	border-bottom: 1px solid #CCCCCC;
+	}
+
+
+
+
+.bit 	{
+	float: left;
+	width: 227px;
+	color: #FFFFFF;
+	font-size: 10px;
+	padding: 13px 0px 12px 18px;
+	text-align: left;
+	}
+
+.bit a 	{
+	float: left;
+	width: 227px;
+	color: #FFFFFF;
+	font-size: 9px;
+	padding: 1px 0px 0px 0px;
+	text-align: left;
+	}
+
+.bit a:visited {
+	float: left;
+	width: 227px;
+	color: #FFFFFF;
+	font-size: 9px;
+	padding: 1px 0px 0px 0px;
+	text-align: left;
+	}
+
+
+
+
+
+
+.rss-box {
+	text-align:center;
+	}
+
+
+#fitter {
+	background-color:none;
+	color: #FFFFFF;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	padding: 0px 0px 0px 3px;	
+	}
+
+#fitter a {
+	background-color:none;
+	color: #ffffff;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	padding: 10px 0px 0px 0px;	
+	}
+
+.rss-item, .rss-item li a, 
+.rss-items, .rss-items li a{
+	padding: 10px 0px 0px 0px;
+	font-size: 10px;	
+	text-align:left;
+	color: #cccccc;
+	}
+
+.rss-box. .rss-box li, .rss-box li a {
+	padding: 2px 0px 0px 0px;
+	font-size: 6px;	
+	text-align:center;
+	color: #ffffff;
+	}
+
+
+
+#banner	{
+	float: left;
+	width: 1000px;
+	height: 100% auto;
+	margin: 0px;
+	padding: 0px;
+	}
+
+#banner ul {
+	float: left;	
+	width: 100% auto;
+	height: 100% auto;
+	}
+#banner li {
+	display: inline;
+	margin: 0px;
+	padding: 0px;
+	}
+
+
+
+
+
+
+	
+#bigcontainer	{
+	text-align:left;
+	float: left;
+	width: 1000px;	
+	height: 100% auto;
+	min-height: 500px;
+	margin: 0px;	
+	padding: 0px;
+	background: url(parts/body.jpg) repeat-y;
+	}
+
+
+#sidebar{
+	float: left;
+	width: 251px;
+	height: 100% auto;
+	min-height: 500px;
+	margin: 3px 16x 0px 0px;
+	-margin: 0px 0px 0px 0px;
+	padding: 0px;
+	font-size:13px;
+	text-align:left;
+	}
+
+#sidebar h2  {
+	color: #ffd800;
+	font-size:17px;
+	font-weight:bold;	
+	padding: 4px 0px 4px 0px;
+	text-align:left;
+	}
+
+#sidebar a:link, #sidebar a:visited  {
+	font-weight:bold;
+	color: #f6f6f6;
+	font-size:10px;
+	padding: 8px 0px 0px 0px;
+	text-align:left;
+	}
+
+
+#mainnews {
+	float: left;
+	margin: 0px 3px 0px 10px;
+	-margin: 0px 0px 0px 8px;
+	width: 328px;
+	height: 100% auto;
+	padding: 0px;
+	direction:rtl;
+	}
+
+#mainnews h2 {
+	margin-left: 10px;
+	}
+
+#mainnews ul li img {
+	padding-right: 5px;
+	}
+
+
+#rightlinks {
+	float: left;
+	align:left;
+	width: 149px;
+	height: 100% auto;
+	margin: 0px 12px 0px 3px;
+	-margin: 0px 0px 0px 8px;
+	padding: 0px;
+	font-size:10px;
+	color:#FFFFFF;
+	}
+
+#rightlinks h2, #rightlinks li a {
+	padding: 0px;
+	margin:0px;
+	align:left;
+	}
+
+#rightlinks a:link, 
+#rightlinks a, #rightlinks a:visited  {
+	font-weight:bold;
+	color: #ffda00;
+	padding: 0px;
+	margin:0px;
+	align:left;
+	}
+
+
+
+
+
+#rightcol {
+	float: left;
+	width: 244px;
+	height: 100% auto;
+	margin: 0px 0px 0px 0px;
+	-margin: 0px 0px 0px 8px;
+	padding: 0px;
+	font-size:11px;
+	color:#FFFFFF;
+	}
+
+#rightcol p {
+	color:#FFFFFF;
+	}
+
+#rightcol h2 {
+	margin-left: 0px;
+	}
+
+#rightcol ul li img {
+	padding-right: 0px;
+	padding: 0px 0px 0px 8px;
+	}
+
+#rightcol a:link, #rightcol a:visited  {
+	font-weight:bold;
+	color: #cccccc;
+
+}
+
+
+
+
+
+
+#footer {
+	clear: both;
+	width: 1000px;
+	height: 2px;
+	margin: 0px;
+	padding: 00px 0px 0px 0px;
+	font-size: 10px;
+	background: #eada98;
+	}
+
+#footer ul {
+	float: left;
+	width: 100% auto;
+	height: 100% auto;
+	margin: 0px 20px;
+	padding: 15px 0px 0px 0px;
+	}
+
+#footer li{
+	display: inline;
+	padding: 5px;
+	}
+
+#footertext {
+	text-align:center;
+	padding: 10px 10px 50px 10px;
+	color:#FFFFFF;
+	font-size:12px;
+	}
+
+
+
+</style>
+</head>
+<body>
+<div id="container">
+  <div class="bit">
+    <h2>World News Magazine</h2>
+    Subscribe to New Internationalist<br />
+    for Significant World Issues!<br />
+    <a href="http://www.Newint.org" target="_blank">www.Newint.org</a> </div>
+  <div class="bit">
+    <h2>Independent Breaking News</h2>
+    Global TV News and Political Analysis<br />
+    Sign Up/Watch Free Daily Email Reports<br />
+    <a href="http://www.therealnews.com" target="_blank">TheRealNews.com</a> </div>
+  <div class="bit">
+    <h2>World News Headlines</h2>
+    World, Politics, Business &amp; More.<br />
+    Read &amp; Review Stories Today!<br />
+    <a href="http://newstrust.net/" target="_blank">www.NewsTrust.net/world-news</a> </div>
+  <div class="bit">
+    <h2>Daily News Brief</h2>
+    Get CFR's Digest of Global News and
+    Analysis Delivered to Your Inbox!<br />
+    <a href="http://www.CFR.org" target="_blank">www.CFR.org</a> </div>
+  <div id="banner">
+    <ul>
+      <li><a href="_rss2_index.php" target="rss111"  align="left"><img src="parts/nav1.jpg" align="left" /></a></li>
+      <li><a href="_rss2_business.php" target="rss111"  align="left"><img src="parts/nav2.jpg" align="left" /></a></li>
+      <li><a href="_rss2_economy.php" target="rss111"  align="left"><img src="parts/nav3.jpg" align="left" /></a></li>
+      <li><a href="index.php" target="_parent"  align="left"><img src="parts/nav4.jpg" align="left" /></a></li>
+      <li><a href="_rss2_science.php" target="rss111"  align="left"><img src="parts/nav5.jpg" align="left" /></a></li>
+      <li><a href="_rss2_tech.php" target="rss111"  align="left"><img src="parts/nav6.jpg" align="left" /></a></li>
+      <li><a href="_rss2_worldsports.php" target="rss111"  align="left"><img src="parts/nav7.jpg" align="left" /></a></li>
+    </ul>
+    <ul>
+      <li><a href="_rss2_politics.php" target="rss111"  align="left"><img src="parts/mnav1.jpg" align="left" /></a></li>
+      <li><a href="_rss2_finance.php" target="rss111"  align="left"><img src="parts/mnav2.jpg" align="left" /></a></li>
+      <li><a href="_rss2_markets.php" target="rss111"  align="left"><img src="parts/mnav3.jpg" align="left" /></a></li>
+      <li><a href="index.php" target="_parent"  align="left"><img src="parts/mnav4.jpg" align="left" /></a></li>
+      <li><a href="_rss2_travel.php" target="rss111"  align="left"><img src="parts/mnav5.jpg" align="left" /></a></li>
+      <li><a href="_rss2_health.php" target="rss111"  align="left"><img src="parts/mnav6.jpg" align="left" /></a></li>
+      <li><a href="_rss2_entertainment.php" target="rss111"  align="left"><img src="parts/mnav7.jpg" align="left" /></a></li>
+    </ul>
+    <ul>
+      <li><img src="parts/header1.jpg" align="left" /></li>
+      <li><img src="parts/header2.jpg" align="left" /></li>
+      <li><img src="parts/header3.jpg" align="left" /></li>
+    </ul>
+  </div>
+<div id="bigcontainer">
+    <div id="sidebar"> <a href="http://www.marriott.com/courtyard"><img src="about/mk1.jpg" /></a>
+	<br />
+	<a href="https://dprhcp120.doteasy.com/~paronews/issues.php" target="_parent">Login</a><br />
+      <div id="fitter">
+      
+          <div class="rss-box">
+<ul class="rss-items">
+<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2013/06/25/world/asia/chen-guangcheng-praises-democracy-in-taiwan.html?partner=rssnyt&emc=rss"  title="Chen Guangcheng, the legal activist who left China last year..." target="_blank">Chinese Activist, in Taiwan, Praises its Democracy</a> <br />
+Chen Guangcheng, the legal activist who left China last year, began an 18-day visit to Taiwan after leaving New York City amid controversy involving his host there, New York University.
+</li>
+<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2013/06/25/world/edward-snowden-nsa-surveillance-leak.html?partner=rssnyt&emc=rss"  title="Edward J. Snowden, the former national security contractor a..." target="_blank">Plane for Havana Leaves Moscow Without Snowden</a> <br />
+Edward J. Snowden, the former national security contractor accused of espionage, did not leave Moscow as expected on a flight to Havana on Monday, raising questions about alternate travel plans.
+</li>
+<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2013/06/24/world/asia/china-said-to-have-made-call-to-let-leaker-depart.html?partner=rssnyt&emc=rss"  title="Analysts said the Chinese government allowed Edward J. Snowd..." target="_blank">China Said to Have Made Call to Let Leaker Depart</a> <br />
+Analysts said the Chinese government allowed Edward J. Snowden to leave Hong Kong to prevent a long legal battle with the United States and to maintain diplomatic ties.
+</li>
+<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2013/06/23/opinion/global/taliban-peace-talks.html?partner=rssnyt&emc=rss"  title="The perilous road to the Afghanistan peace talks...." target="_blank">Taliban Peace Talks</a> <br />
+The perilous road to the Afghanistan peace talks.
+</li>
+<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2013/06/23/world/following-a-star-kerry-applies-personal-touch.html?partner=rssnyt&emc=rss"  title="While his predecessor, Hillary Rodham Clinton, was a global ..." target="_blank">Following a Star, Kerry Applies Personal Touch</a> <br />
+While his predecessor, Hillary Rodham Clinton, was a global celebrity, Secretary of State John Kerry is striving to carve out a legacy by taking on some of the world’s intractable problems.
+</li>
+<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2013/06/23/us/politics/work-on-task-force-gives-insight-on-un-nominee.html?partner=rssnyt&emc=rss"  title="When Samantha Power traded academia for a human rights post ..." target="_blank">Task Force Gives Insight on U.N. Nominee</a> <br />
+When Samantha Power traded academia for a human rights post in the Obama administration in 2009, the question was how she would translate her moral outrage into policy.
+</li>
+<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2013/06/23/opinion/sunday/america-can-take-a-breather-and-it-should.html?partner=rssnyt&emc=rss"  title="A respite in foreign policy is a rare opportunity. We must s..." target="_blank">America Can Take a Breather. And It Should.</a> <br />
+A respite in foreign policy is a rare opportunity. We must scale back abroad and rebuild at home.
+</li>
+<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2013/06/23/opinion/sunday/friedman-syria-scorecard.html?partner=rssnyt&emc=rss"  title="After two years of civil war in Syria, just what are the opt..." target="_blank">Syria Scorecard</a> <br />
+After two years of civil war in Syria, just what are the options for U.S. involvement? Here are three.
+</li>
+<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2013/06/23/world/middleeast/kerry-in-qatar-warns-taliban-while-also-building-support-on-syria.html?partner=rssnyt&emc=rss"  title="Secretary of State John Kerry warned that the newly opened T..." target="_blank">Kerry, in Qatar, Warns Taliban While Also Building Support on Syria</a> <br />
+Secretary of State John Kerry warned that the newly opened Taliban office “has to be closed” if the insurgents do not respond to demands that they negotiate in good faith.
+</li>
+<li class="rss-item"><a class="rss-item" href="http://www.nytimes.com/2013/06/21/world/middleeast/group-keeps-watch-on-iran-and-possible-sanction-violations.html?partner=rssnyt&emc=rss"  title="United Against Nuclear Iran, a private advocacy group, has p..." target="_blank">Group Keeps Long-Distance Watch on Iran and Possible Sanction Violations</a> <br />
+United Against Nuclear Iran, a private advocacy group, has put a maritime monitoring system into effect, keeping an eye on compliance with sanctions from Manhattan.
+</li>
+</ul></div>
+
+        
+      </div>
+      <br />
+    </div>
+    <div id="mainnews">
+      <iframe id="rss111" name="rss111" src="_rss2_index.php" frameborder="0" width="328" height="1320" style="filter: chroma ( color=FF00FF)" allowtransparency="true" scrolling="Auto" onload="resize_iframe()"></iframe>
+    </div>
+<div id="rightlinks"> <br />
+      <ul>
+        <li><a href="http://www.asiaasset.com/">Asia Asset Management</a><br />
+          Information about various asset management categories, including an ezine.        </li>
+        <li><a href="http://news.bbc.co.uk/2/hi/business/default.stm">BBC Business</a><br />
+          Information on setting up in business, managing money, personal finances and making the right career move.        </li>
+        <li><a href="http://www.bizreport.com">BizReport.com</a><br />
+          News from the world of Internet businesses and e-commerce. Free daily email newsletter available.        </li>
+        <li><a href="http://www.bloomberg.com/">Bloomberg.com</a><br />
+          Breaking financial, business and economic news worldwide from major provider of information services.        </li>
+        <li><a href="http://www.businesswire.com/">Business Wire</a><br />
+          Source of current business and industry news direct from press releases.        </li>
+        <li><a href="http://www.cfo.com/">CFO.com</a><br />
+          Provides resources and articles on financial topics from benchmarking to best practices and ecommerce strategies  for senior financial executives.        </li>
+        <li><a href="http://www.economist.com/">The Economist</a><br />
+          Authoritative weekly newspaper focusing on international politics, economy, and business news and opinion.        </li>
+        <li><a href="http://www.factiva.com">Factiva</a><br />
+          Delivers worldwide business news and information and powerful searching to provide customers with relevant information to inspire their business decisions.        </li>
+        <li><a href="http://news.google.com/?topic=b">Google News: Business</a><br />
+          Aggregated articles and headline news.        </li>
+        <li><a href="http://www.kiplinger.com">Kiplinger</a><br />
+          A center for personal finance advice and information.        </li>
+        <li><a href="http://www.lafferty.com">Lafferty Group</a><br />
+          Providers of high value business intelligence including newsletters, reports, executive education, conferences and online learning, on the financial services, accountancy and consulting sectors.        </li>
+        <li><a href="http://www.marketwatch.com/">MarketWatch.com</a><br />
+          News, market data, portfolios, mutual funds, personal finance, and discussions.        </li>
+        <li><a href="http://www.newsletteraccess.com">The Newsletter Access</a><br />
+          Searchable directory of newsletters for business, investments, health, advertising, and marketing.        </li>
+        <li><a href="http://news.sky.com/skynews/business">Sky News: Business News</a><br />
+          UK and international headline news, feature articles, financial reports, and stock market trackers.        </li>
+        <li><a href="http://www.paper-clip.com">PaperClip Communications Online</a><br />
+          We specialize in serving the informational needs of student development professionals through various print and online products.        </li>
+        <li><a href="http://www.news-track.com/">Newstrack</a><br />
+          A business news audio digest, available in cassette, CD, and RealAudio forms.        </li>
+        <li><a href="http://www.reuters.com/">Reuters Group PLC</a><br />
+          Collects, edits, reports and distributes financial information and news in textual, video and audio form. Offers real-time information, information databases, applications products and information management systems. (Nasdaq: RTRSY).      </li>
+      </ul>
+     
+        <div id="adv1" style="background:#000000;text-align:center;" ></div>
+        <br />
+        <div id="adv2" style="background:#000000; width:110%;margin-left:-20px;text-align:center;" > <a href="http://www.lebua.com/bangkok/" target="_blank"></a> </div>
+   
+</div>
+<div id="rightcol"> <a href="http://www.koreanair.com/"><img src="html/mk3.jpg" /></a><br />
+  <br />
+  <iframe id="rss112" name="rss112" src="_rss2_index_tech.php" frameborder="0" width="240" height="1250" style="filter: chroma ( color=FF00FF)" allowtransparency="true" scrolling="Auto" onload="resize_iframe()"></iframe>
+</div>
+</div>
+<br class="clear" />
+<br class="clear" />
+<div id="footer">
+    <div id="footertext">Copyright. Parone News. All Rights Reserved.</div>
+</div>
+</div>
+</body>
+</html>

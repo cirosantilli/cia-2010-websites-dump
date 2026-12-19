@@ -1,4 +1,494 @@
 {
+  "https://web.archive.org/web/20100516194417id_/http://menewsweather.com/robots.txt": {
+    "path": "menewsweather.com/20100516194417/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "47",
+        "date": "Sun, 16 May 2010 19:44:18 GMT",
+        "etag": "\"1f4222-2f-4aca34a4\"",
+        "last-modified": "Mon, 05 Oct 2009 18:02:12 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194422id_/http://menewsweather.com/": {
+    "path": "menewsweather.com/20100516194422/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9680",
+        "date": "Sun, 16 May 2010 19:44:25 GMT",
+        "etag": "\"1f4223-25d0-4aca51ea\"",
+        "last-modified": "Mon, 05 Oct 2009 20:07:06 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194430id_/http://menewsweather.com/style.css": {
+    "path": "menewsweather.com/20100516194430/style.css",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2578",
+        "date": "Sun, 16 May 2010 19:44:33 GMT",
+        "etag": "\"1f422a-a12-4aca50e1\"",
+        "last-modified": "Mon, 05 Oct 2009 20:02:41 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194438id_/http://menewsweather.com/images/banner_title_04.jpg": {
+    "path": "menewsweather.com/20100516194438/images/banner_title_04.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8249",
+        "date": "Sun, 16 May 2010 19:44:40 GMT",
+        "etag": "\"4bc1b2-2039-4aca5112\"",
+        "last-modified": "Mon, 05 Oct 2009 20:03:30 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194445id_/http://menewsweather.com/images/banner_title_03.jpg": {
+    "path": "menewsweather.com/20100516194445/images/banner_title_03.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9367",
+        "date": "Sun, 16 May 2010 19:44:47 GMT",
+        "etag": "\"4bc1b1-2497-4aca510b\"",
+        "last-modified": "Mon, 05 Oct 2009 20:03:23 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194452id_/http://menewsweather.com/images/banner_title_02.jpg": {
+    "path": "menewsweather.com/20100516194452/images/banner_title_02.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10033",
+        "date": "Sun, 16 May 2010 19:44:56 GMT",
+        "etag": "\"4bc1b0-2731-4aca511a\"",
+        "last-modified": "Mon, 05 Oct 2009 20:03:38 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194502id_/http://menewsweather.com/images/banner_title_01.jpg": {
+    "path": "menewsweather.com/20100516194502/images/banner_title_01.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7328",
+        "date": "Sun, 16 May 2010 19:45:03 GMT",
+        "etag": "\"4bc1af-1ca0-4aca5104\"",
+        "last-modified": "Mon, 05 Oct 2009 20:03:16 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194508id_/http://menewsweather.com/images/banner_img_04.jpg": {
+    "path": "menewsweather.com/20100516194508/images/banner_img_04.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7113",
+        "date": "Sun, 16 May 2010 19:45:10 GMT",
+        "etag": "\"4bc1ad-1bc9-4aca50fd\"",
+        "last-modified": "Mon, 05 Oct 2009 20:03:09 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194515id_/http://menewsweather.com/images/banner_img_03.jpg": {
+    "path": "menewsweather.com/20100516194515/images/banner_img_03.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8956",
+        "date": "Sun, 16 May 2010 19:45:18 GMT",
+        "etag": "\"4bc1ac-22fc-4aca50f9\"",
+        "last-modified": "Mon, 05 Oct 2009 20:03:05 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194523id_/http://menewsweather.com/images/banner_img_02.jpg": {
+    "path": "menewsweather.com/20100516194523/images/banner_img_02.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8797",
+        "date": "Sun, 16 May 2010 19:45:24 GMT",
+        "etag": "\"4bc1a1-225d-4aca50f0\"",
+        "last-modified": "Mon, 05 Oct 2009 20:02:56 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194530id_/http://menewsweather.com/images/banner_img_01.jpg": {
+    "path": "menewsweather.com/20100516194530/images/banner_img_01.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6922",
+        "date": "Sun, 16 May 2010 19:45:31 GMT",
+        "etag": "\"4bc19f-1b0a-4aca50f2\"",
+        "last-modified": "Mon, 05 Oct 2009 20:02:58 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194536id_/http://menewsweather.com/images/r_swish.jpg": {
+    "path": "menewsweather.com/20100516194536/images/r_swish.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2468",
+        "date": "Sun, 16 May 2010 19:45:38 GMT",
+        "etag": "\"4bc1b5-9a4-4aca5117\"",
+        "last-modified": "Mon, 05 Oct 2009 20:03:35 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194543id_/http://menewsweather.com/images/l_swish.jpg": {
+    "path": "menewsweather.com/20100516194543/images/l_swish.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3074",
+        "date": "Sun, 16 May 2010 19:45:45 GMT",
+        "etag": "\"4bc1b3-c02-4aca5113\"",
+        "last-modified": "Mon, 05 Oct 2009 20:03:31 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194550id_/http://menewsweather.com/news.html": {
+    "path": "menewsweather.com/20100516194550/news.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "632",
+        "date": "Sun, 16 May 2010 19:45:53 GMT",
+        "etag": "\"1f4225-278-4aca50df\"",
+        "last-modified": "Mon, 05 Oct 2009 20:02:39 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194558id_/http://menewsweather.com/weather.html": {
+    "path": "menewsweather.com/20100516194558/weather.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "610",
+        "date": "Sun, 16 May 2010 19:46:00 GMT",
+        "etag": "\"1f422d-262-4aca50e4\"",
+        "last-modified": "Mon, 05 Oct 2009 20:02:44 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194605id_/http://menewsweather.com/images/irannewspapers_files/image003.jpg": {
+    "path": "menewsweather.com/20100516194605/images/irannewspapers_files/image003.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9476",
+        "date": "Sun, 16 May 2010 19:46:08 GMT",
+        "etag": "\"6f2167-2504-4aca5129\"",
+        "last-modified": "Mon, 05 Oct 2009 20:03:53 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194613id_/http://menewsweather.com/images/irannewspapers_files/image015.gif": {
+    "path": "menewsweather.com/20100516194613/images/irannewspapers_files/image015.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2167",
+        "date": "Sun, 16 May 2010 19:46:16 GMT",
+        "etag": "\"6f222b-877-4aca513a\"",
+        "last-modified": "Mon, 05 Oct 2009 20:04:10 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194621id_/http://menewsweather.com/images/irannewspapers_files/image026.gif": {
+    "path": "menewsweather.com/20100516194621/images/irannewspapers_files/image026.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1932",
+        "date": "Sun, 16 May 2010 19:46:24 GMT",
+        "etag": "\"6f2236-78c-4aca5158\"",
+        "last-modified": "Mon, 05 Oct 2009 20:04:40 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194629id_/http://menewsweather.com/images/irannewspapers_files/image040.jpg": {
+    "path": "menewsweather.com/20100516194629/images/irannewspapers_files/image040.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1364",
+        "date": "Sun, 16 May 2010 19:46:32 GMT",
+        "etag": "\"6f2244-554-4aca5182\"",
+        "last-modified": "Mon, 05 Oct 2009 20:05:22 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194637id_/http://menewsweather.com/images/irannewspapers_files/image035.gif": {
+    "path": "menewsweather.com/20100516194637/images/irannewspapers_files/image035.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1653",
+        "date": "Sun, 16 May 2010 19:46:38 GMT",
+        "etag": "\"6f223f-675-4aca516a\"",
+        "last-modified": "Mon, 05 Oct 2009 20:04:58 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194643id_/http://menewsweather.com/images/irannewspapers_files/image006.jpg": {
+    "path": "menewsweather.com/20100516194643/images/irannewspapers_files/image006.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1630",
+        "date": "Sun, 16 May 2010 19:46:44 GMT",
+        "etag": "\"6f221e-65e-4aca512c\"",
+        "last-modified": "Mon, 05 Oct 2009 20:03:56 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194649id_/http://menewsweather.com/images/irannewspapers_files/image045.jpg": {
+    "path": "menewsweather.com/20100516194649/images/irannewspapers_files/image045.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1563",
+        "date": "Sun, 16 May 2010 19:46:49 GMT",
+        "etag": "\"6f2249-61b-4aca51af\"",
+        "last-modified": "Mon, 05 Oct 2009 20:06:07 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194715id_/http://menewsweather.com/images/irannewspapers_files/image036.gif": {
+    "path": "menewsweather.com/20100516194715/images/irannewspapers_files/image036.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3603",
+        "date": "Sun, 16 May 2010 19:47:17 GMT",
+        "etag": "\"6f2240-e13-4aca516c\"",
+        "last-modified": "Mon, 05 Oct 2009 20:05:00 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194721id_/http://menewsweather.com/images/irannewspapers_files/image043.gif": {
+    "path": "menewsweather.com/20100516194721/images/irannewspapers_files/image043.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16800",
+        "date": "Sun, 16 May 2010 19:47:23 GMT",
+        "etag": "\"6f2247-41a0-4aca51a7\"",
+        "last-modified": "Mon, 05 Oct 2009 20:05:59 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194728id_/http://menewsweather.com/images/irannewspapers_files/image049.gif": {
+    "path": "menewsweather.com/20100516194728/images/irannewspapers_files/image049.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1273",
+        "date": "Sun, 16 May 2010 19:47:29 GMT",
+        "etag": "\"6f224d-4f9-4aca51bf\"",
+        "last-modified": "Mon, 05 Oct 2009 20:06:23 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194734id_/http://menewsweather.com/images/irannewspapers_files/image033.jpg": {
+    "path": "menewsweather.com/20100516194734/images/irannewspapers_files/image033.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10048",
+        "date": "Sun, 16 May 2010 19:47:35 GMT",
+        "etag": "\"6f223d-2740-4aca5167\"",
+        "last-modified": "Mon, 05 Oct 2009 20:04:55 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194741id_/http://menewsweather.com/images/irannewspapers_files/image024.jpg": {
+    "path": "menewsweather.com/20100516194741/images/irannewspapers_files/image024.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6236",
+        "date": "Sun, 16 May 2010 19:47:41 GMT",
+        "etag": "\"6f2234-185c-4aca5155\"",
+        "last-modified": "Mon, 05 Oct 2009 20:04:37 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194747id_/http://menewsweather.com/images/irannewspapers_files/image012.jpg": {
+    "path": "menewsweather.com/20100516194747/images/irannewspapers_files/image012.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1750",
+        "date": "Sun, 16 May 2010 19:47:47 GMT",
+        "etag": "\"6f2224-6d6-4aca5135\"",
+        "last-modified": "Mon, 05 Oct 2009 20:04:05 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194752id_/http://menewsweather.com/images/irannewspapers_files/image053.gif": {
+    "path": "menewsweather.com/20100516194752/images/irannewspapers_files/image053.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2166",
+        "date": "Sun, 16 May 2010 19:47:53 GMT",
+        "etag": "\"6f2251-876-4aca51d3\"",
+        "last-modified": "Mon, 05 Oct 2009 20:06:43 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194758id_/http://menewsweather.com/images/irannewspapers_files/image048.jpg": {
+    "path": "menewsweather.com/20100516194758/images/irannewspapers_files/image048.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3231",
+        "date": "Sun, 16 May 2010 19:47:59 GMT",
+        "etag": "\"6f224c-c9f-4aca51bd\"",
+        "last-modified": "Mon, 05 Oct 2009 20:06:21 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194805id_/http://menewsweather.com/images/irannewspapers_files/image042.jpg": {
+    "path": "menewsweather.com/20100516194805/images/irannewspapers_files/image042.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9982",
+        "date": "Sun, 16 May 2010 19:48:05 GMT",
+        "etag": "\"6f2246-26fe-4aca518b\"",
+        "last-modified": "Mon, 05 Oct 2009 20:05:31 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194811id_/http://menewsweather.com/images/irannewspapers_files/image032.gif": {
+    "path": "menewsweather.com/20100516194811/images/irannewspapers_files/image032.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2217",
+        "date": "Sun, 16 May 2010 19:48:11 GMT",
+        "etag": "\"6f223c-8a9-4aca5161\"",
+        "last-modified": "Mon, 05 Oct 2009 20:04:49 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194817id_/http://menewsweather.com/images/irannewspapers_files/image023.gif": {
+    "path": "menewsweather.com/20100516194817/images/irannewspapers_files/image023.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1647",
+        "date": "Sun, 16 May 2010 19:48:18 GMT",
+        "etag": "\"6f2233-66f-4aca5153\"",
+        "last-modified": "Mon, 05 Oct 2009 20:04:35 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194822id_/http://menewsweather.com/images/irannewspapers_files/image010.jpg": {
+    "path": "menewsweather.com/20100516194822/images/irannewspapers_files/image010.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1050",
+        "date": "Sun, 16 May 2010 19:48:23 GMT",
+        "etag": "\"6f2222-41a-4aca5133\"",
+        "last-modified": "Mon, 05 Oct 2009 20:04:03 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100516194828id_/http://menewsweather.com/images/irannewspapers_files/image046.jpg": {
+    "path": "menewsweather.com/20100516194828/images/irannewspapers_files/image046.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9346",
+        "date": "Sun, 16 May 2010 19:48:30 GMT",
+        "etag": "\"6f224a-2482-4aca51b6\"",
+        "last-modified": "Mon, 05 Oct 2009 20:06:14 GMT",
+        "server": "Apache"
+      }
+    }
+  },
   "https://web.archive.org/web/20110128205010id_/http://menewsweather.com/": {
     "path": "menewsweather.com/20110128205010/index.html",
     "http": {
@@ -15,6 +505,20 @@
   },
   "https://web.archive.org/web/20110128205010id_/http://menewsweather.com/political.html": {
     "status": "missing"
+  },
+  "https://web.archive.org/web/20110128205014id_/http://menewsweather.com/images/irannewspapers_files/image045.jpg": {
+    "path": "menewsweather.com/20110128205014/images/irannewspapers_files/image045.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1563",
+        "date": "Fri, 28 Jan 2011 20:50:14 GMT",
+        "etag": "\"6f2249-61b-4aca51af\"",
+        "last-modified": "Mon, 05 Oct 2009 20:06:07 GMT",
+        "server": "Apache"
+      }
+    }
   },
   "https://web.archive.org/web/20110128205017id_/http://menewsweather.com/images/banner_title_01.jpg": {
     "path": "menewsweather.com/20110128205017/images/banner_title_01.jpg",
@@ -85,6 +589,22 @@
         "server": "Apache"
       }
     }
+  },
+  "https://web.archive.org/web/20110128205045id_/http://menewsweather.com/favicon.ico": {
+    "path": "menewsweather.com/20110128205045/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1346",
+        "date": "Fri, 28 Jan 2011 20:50:45 GMT",
+        "etag": "\"1f4221-542-4aca34a4\"",
+        "last-modified": "Mon, 05 Oct 2009 18:02:12 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
   },
   "https://web.archive.org/web/20110128205048id_/http://menewsweather.com/images/irannewspapers_files/image048.jpg": {
     "path": "menewsweather.com/20110128205048/images/irannewspapers_files/image048.jpg",
@@ -170,6 +690,20 @@
       }
     }
   },
+  "https://web.archive.org/web/20110128205113id_/http://menewsweather.com/images/irannewspapers_files/image035.gif": {
+    "path": "menewsweather.com/20110128205113/images/irannewspapers_files/image035.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1653",
+        "date": "Fri, 28 Jan 2011 20:51:14 GMT",
+        "etag": "\"6f223f-675-4aca516a\"",
+        "last-modified": "Mon, 05 Oct 2009 20:04:58 GMT",
+        "server": "Apache"
+      }
+    }
+  },
   "https://web.archive.org/web/20110128205117id_/http://menewsweather.com/images/l_swish.jpg": {
     "path": "menewsweather.com/20110128205117/images/l_swish.jpg",
     "http": {
@@ -250,6 +784,20 @@
         "date": "Fri, 28 Jan 2011 20:51:45 GMT",
         "etag": "\"6f2167-2504-4aca5129\"",
         "last-modified": "Mon, 05 Oct 2009 20:03:53 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110128205149id_/http://menewsweather.com/images/irannewspapers_files/image006.jpg": {
+    "path": "menewsweather.com/20110128205149/images/irannewspapers_files/image006.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1630",
+        "date": "Fri, 28 Jan 2011 20:51:49 GMT",
+        "etag": "\"6f221e-65e-4aca512c\"",
+        "last-modified": "Mon, 05 Oct 2009 20:03:56 GMT",
         "server": "Apache"
       }
     }
@@ -447,6 +995,21 @@
         "etag": "\"4bc1ae-1e8f-4aca5100\"",
         "last-modified": "Mon, 05 Oct 2009 20:03:12 GMT",
         "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130718135309id_/http://menewsweather.com/robots.txt": {
+    "path": "menewsweather.com/20130718135309/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Thu, 18 Jul 2013 13:53:09 GMT",
+        "expires": "Thu, 18 Jul 2013 19:53:09 GMT",
+        "last-modified": "Mon, 04 Feb 2013 21:49:25 GMT",
+        "server": "nginx/1.1.19"
       }
     }
   }

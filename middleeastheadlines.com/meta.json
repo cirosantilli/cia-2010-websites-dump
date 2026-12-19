@@ -1,0 +1,820 @@
+{
+  "https://web.archive.org/web/20050608074123id_/http://middleeastheadlines.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20110610165354id_/http://middleeastheadlines.com/robots.txt"
+  },
+  "https://web.archive.org/web/20100517070548id_/http://middleeastheadlines.com/": {
+    "path": "middleeastheadlines.com/20100517070548/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11452",
+        "date": "Mon, 17 May 2010 07:05:51 GMT",
+        "etag": "\"299138-2cbc-4a705a14\"",
+        "last-modified": "Wed, 29 Jul 2009 14:17:56 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070609id_/http://middleeastheadlines.com/images/bus_economy.gif": {
+    "path": "middleeastheadlines.com/20100517070609/images/bus_economy.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1120",
+        "date": "Mon, 17 May 2010 07:06:09 GMT",
+        "etag": "\"29810b-460-455ddc55\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:17 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070622id_/http://middleeastheadlines.com/images/health.gif": {
+    "path": "middleeastheadlines.com/20100517070622/images/health.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "580",
+        "date": "Mon, 17 May 2010 07:06:27 GMT",
+        "etag": "\"298111-244-455ddc6b\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:39 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070632id_/http://middleeastheadlines.com/images/science_tech.gif": {
+    "path": "middleeastheadlines.com/20100517070632/images/science_tech.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1179",
+        "date": "Mon, 17 May 2010 07:06:36 GMT",
+        "etag": "\"298131-49b-455ddc97\"",
+        "last-modified": "Fri, 17 Nov 2006 16:00:23 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070648id_/http://middleeastheadlines.com/images/members.gif": {
+    "path": "middleeastheadlines.com/20100517070648/images/members.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "658",
+        "date": "Mon, 17 May 2010 07:06:50 GMT",
+        "etag": "\"298125-292-455ddc80\"",
+        "last-modified": "Fri, 17 Nov 2006 16:00:00 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070654id_/http://middleeastheadlines.com/images/index_08.gif": {
+    "path": "middleeastheadlines.com/20100517070654/images/index_08.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15296",
+        "date": "Mon, 17 May 2010 07:06:55 GMT",
+        "etag": "\"298113-3bc0-455ddc71\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:45 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070659id_/http://middleeastheadlines.com/images/index_12.gif": {
+    "path": "middleeastheadlines.com/20100517070659/images/index_12.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "689",
+        "date": "Mon, 17 May 2010 07:07:02 GMT",
+        "etag": "\"298116-2b1-455ddc73\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:47 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070708id_/http://middleeastheadlines.com/images/index_13.gif": {
+    "path": "middleeastheadlines.com/20100517070708/images/index_13.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "147",
+        "date": "Mon, 17 May 2010 07:07:08 GMT",
+        "etag": "\"298117-93-455ddc74\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:48 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070713id_/http://middleeastheadlines.com/images/egypt.gif": {
+    "path": "middleeastheadlines.com/20100517070713/images/egypt.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "333",
+        "date": "Mon, 17 May 2010 07:07:14 GMT",
+        "etag": "\"29810d-14d-455ddc57\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:19 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070719id_/http://middleeastheadlines.com/images/index_15.gif": {
+    "path": "middleeastheadlines.com/20100517070719/images/index_15.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1927",
+        "date": "Mon, 17 May 2010 07:07:20 GMT",
+        "etag": "\"298118-787-455ddc75\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:49 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070725id_/http://middleeastheadlines.com/images/iraq.gif": {
+    "path": "middleeastheadlines.com/20100517070725/images/iraq.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "266",
+        "date": "Mon, 17 May 2010 07:07:27 GMT",
+        "etag": "\"29811d-10a-455ddc7a\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:54 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070732id_/http://middleeastheadlines.com/images/iran.gif": {
+    "path": "middleeastheadlines.com/20100517070732/images/iran.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "264",
+        "date": "Mon, 17 May 2010 07:07:33 GMT",
+        "etag": "\"29811b-108-455ddc78\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:52 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070738id_/http://middleeastheadlines.com/images/israel.gif": {
+    "path": "middleeastheadlines.com/20100517070738/images/israel.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "307",
+        "date": "Mon, 17 May 2010 07:07:38 GMT",
+        "etag": "\"29811f-133-455ddc7b\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:55 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070743id_/http://middleeastheadlines.com/images/jordan.gif": {
+    "path": "middleeastheadlines.com/20100517070743/images/jordan.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "330",
+        "date": "Mon, 17 May 2010 07:07:43 GMT",
+        "etag": "\"298121-14a-455ddc7c\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:56 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070747id_/http://middleeastheadlines.com/images/oman.gif": {
+    "path": "middleeastheadlines.com/20100517070747/images/oman.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "314",
+        "date": "Mon, 17 May 2010 07:07:48 GMT",
+        "etag": "\"29812d-13a-455ddc93\"",
+        "last-modified": "Fri, 17 Nov 2006 16:00:19 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070753id_/http://middleeastheadlines.com/images/saudi%20arabia.gif": {
+    "path": "middleeastheadlines.com/20100517070753/images/saudi%20arabia.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "487",
+        "date": "Mon, 17 May 2010 07:07:55 GMT",
+        "etag": "\"29812f-1e7-455ddc95\"",
+        "last-modified": "Fri, 17 Nov 2006 16:00:21 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070759id_/http://middleeastheadlines.com/images/syria.gif": {
+    "path": "middleeastheadlines.com/20100517070759/images/syria.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "319",
+        "date": "Mon, 17 May 2010 07:07:59 GMT",
+        "etag": "\"298133-13f-455ddc98\"",
+        "last-modified": "Fri, 17 Nov 2006 16:00:24 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070804id_/http://middleeastheadlines.com/images/turkey.gif": {
+    "path": "middleeastheadlines.com/20100517070804/images/turkey.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "351",
+        "date": "Mon, 17 May 2010 07:08:04 GMT",
+        "etag": "\"298135-15f-455ddc9b\"",
+        "last-modified": "Fri, 17 Nov 2006 16:00:27 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070809id_/http://middleeastheadlines.com/images/uab.gif": {
+    "path": "middleeastheadlines.com/20100517070809/images/uab.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "287",
+        "date": "Mon, 17 May 2010 07:08:09 GMT",
+        "etag": "\"298137-11f-455ddcbf\"",
+        "last-modified": "Fri, 17 Nov 2006 16:01:03 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070813id_/http://middleeastheadlines.com/images/yemen.gif": {
+    "path": "middleeastheadlines.com/20100517070813/images/yemen.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "333",
+        "date": "Mon, 17 May 2010 07:08:16 GMT",
+        "etag": "\"298139-14d-455ddcc1\"",
+        "last-modified": "Fri, 17 Nov 2006 16:01:05 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070828id_/http://middleeastheadlines.com/images/index_25.gif": {
+    "path": "middleeastheadlines.com/20100517070828/images/index_25.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "752",
+        "date": "Mon, 17 May 2010 07:08:29 GMT",
+        "etag": "\"298119-2f0-455ddc77\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:51 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070833id_/http://middleeastheadlines.com/images/google.jpg": {
+    "path": "middleeastheadlines.com/20100517070833/images/google.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "24529",
+        "date": "Mon, 17 May 2010 07:08:37 GMT",
+        "etag": "\"29810f-5fd1-455ddc5d\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:25 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100517070842id_/http://middleeastheadlines.com/images/ads.gif": {
+    "path": "middleeastheadlines.com/20100517070842/images/ads.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "43905",
+        "date": "Mon, 17 May 2010 07:08:44 GMT",
+        "etag": "\"298108-ab81-455ddc53\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:15 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132556id_/http://middleeastheadlines.com/": {
+    "path": "middleeastheadlines.com/20110201132556/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11452",
+        "date": "Tue, 01 Feb 2011 13:25:56 GMT",
+        "etag": "\"299138-2cbc-4a705a14\"",
+        "last-modified": "Wed, 29 Jul 2009 14:17:56 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132556id_/http://middleeastheadlines.com/arts_entertainment.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201132556id_/http://middleeastheadlines.com/business_economy.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201132556id_/http://middleeastheadlines.com/egypt_rss_news.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201132556id_/http://middleeastheadlines.com/health.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201132556id_/http://middleeastheadlines.com/iran_rss_news.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201132556id_/http://middleeastheadlines.com/iraq_rss_news.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201132556id_/http://middleeastheadlines.com/links.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201132556id_/http://middleeastheadlines.com/saudi_arabia_rss_news.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201132556id_/http://middleeastheadlines.com/science_tech.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201132556id_/http://middleeastheadlines.com/syria_rss_news.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201132556id_/http://middleeastheadlines.com/turkey_rss_news.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201132556id_/http://middleeastheadlines.com/uab_rss_news.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201132556id_/http://middleeastheadlines.com/yemen_rss_news.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110201132559id_/http://middleeastheadlines.com/images/oman.gif": {
+    "path": "middleeastheadlines.com/20110201132559/images/oman.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "314",
+        "date": "Tue, 01 Feb 2011 13:25:59 GMT",
+        "etag": "\"29812d-13a-455ddc93\"",
+        "last-modified": "Fri, 17 Nov 2006 16:00:19 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132608id_/http://middleeastheadlines.com/images/syria.gif": {
+    "path": "middleeastheadlines.com/20110201132608/images/syria.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "319",
+        "date": "Tue, 01 Feb 2011 13:26:08 GMT",
+        "etag": "\"298133-13f-455ddc98\"",
+        "last-modified": "Fri, 17 Nov 2006 16:00:24 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132618id_/http://middleeastheadlines.com/images/jordan.gif": {
+    "path": "middleeastheadlines.com/20110201132618/images/jordan.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "330",
+        "date": "Tue, 01 Feb 2011 13:26:18 GMT",
+        "etag": "\"298121-14a-455ddc7c\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:56 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132621id_/http://middleeastheadlines.com/images/bus_economy.gif": {
+    "path": "middleeastheadlines.com/20110201132621/images/bus_economy.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1120",
+        "date": "Tue, 01 Feb 2011 13:26:21 GMT",
+        "etag": "\"29810b-460-455ddc55\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:17 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132630id_/http://middleeastheadlines.com/images/egypt.gif": {
+    "path": "middleeastheadlines.com/20110201132630/images/egypt.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "333",
+        "date": "Tue, 01 Feb 2011 13:26:30 GMT",
+        "etag": "\"29810d-14d-455ddc57\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:19 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132639id_/http://middleeastheadlines.com/images/health.gif": {
+    "path": "middleeastheadlines.com/20110201132639/images/health.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "580",
+        "date": "Tue, 01 Feb 2011 13:26:39 GMT",
+        "etag": "\"298111-244-455ddc6b\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:39 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132643id_/http://middleeastheadlines.com/images/members.gif": {
+    "path": "middleeastheadlines.com/20110201132643/images/members.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "658",
+        "date": "Tue, 01 Feb 2011 13:26:43 GMT",
+        "etag": "\"298125-292-455ddc80\"",
+        "last-modified": "Fri, 17 Nov 2006 16:00:00 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132647id_/http://middleeastheadlines.com/images/index_15.gif": {
+    "path": "middleeastheadlines.com/20110201132647/images/index_15.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1927",
+        "date": "Tue, 01 Feb 2011 13:26:47 GMT",
+        "etag": "\"298118-787-455ddc75\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:49 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132651id_/http://middleeastheadlines.com/favicon.ico": {
+    "path": "middleeastheadlines.com/20110201132651/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "807",
+        "date": "Tue, 01 Feb 2011 13:26:51 GMT",
+        "etag": "\"1230143-327-4d38e0d9\"",
+        "last-modified": "Fri, 21 Jan 2011 01:26:49 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110201132731id_/http://middleeastheadlines.com/images/index_08.gif": {
+    "path": "middleeastheadlines.com/20110201132731/images/index_08.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15296",
+        "date": "Tue, 01 Feb 2011 13:27:31 GMT",
+        "etag": "\"298113-3bc0-455ddc71\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:45 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132741id_/http://middleeastheadlines.com/images/turkey.gif": {
+    "path": "middleeastheadlines.com/20110201132741/images/turkey.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "351",
+        "date": "Tue, 01 Feb 2011 13:27:41 GMT",
+        "etag": "\"298135-15f-455ddc9b\"",
+        "last-modified": "Fri, 17 Nov 2006 16:00:27 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132751id_/http://middleeastheadlines.com/images/uab.gif": {
+    "path": "middleeastheadlines.com/20110201132751/images/uab.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "287",
+        "date": "Tue, 01 Feb 2011 13:27:51 GMT",
+        "etag": "\"298137-11f-455ddcbf\"",
+        "last-modified": "Fri, 17 Nov 2006 16:01:03 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132754id_/http://middleeastheadlines.com/images/header.gif": {
+    "path": "middleeastheadlines.com/20110201132754/images/header.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "46672",
+        "date": "Tue, 01 Feb 2011 13:27:54 GMT",
+        "etag": "\"298110-b650-455ddc6a\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:38 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132835id_/http://middleeastheadlines.com/images/yemen.gif": {
+    "path": "middleeastheadlines.com/20110201132835/images/yemen.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "333",
+        "date": "Tue, 01 Feb 2011 13:28:35 GMT",
+        "etag": "\"298139-14d-455ddcc1\"",
+        "last-modified": "Fri, 17 Nov 2006 16:01:05 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132847id_/http://middleeastheadlines.com/images/saudi%20arabia.gif": {
+    "path": "middleeastheadlines.com/20110201132847/images/saudi%20arabia.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "487",
+        "date": "Tue, 01 Feb 2011 13:28:47 GMT",
+        "etag": "\"29812f-1e7-455ddc95\"",
+        "last-modified": "Fri, 17 Nov 2006 16:00:21 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132856id_/http://middleeastheadlines.com/images/ads.gif": {
+    "path": "middleeastheadlines.com/20110201132856/images/ads.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "43905",
+        "date": "Tue, 01 Feb 2011 13:28:56 GMT",
+        "etag": "\"298108-ab81-455ddc53\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:15 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132907id_/http://middleeastheadlines.com/images/science_tech.gif": {
+    "path": "middleeastheadlines.com/20110201132907/images/science_tech.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1179",
+        "date": "Tue, 01 Feb 2011 13:29:07 GMT",
+        "etag": "\"298131-49b-455ddc97\"",
+        "last-modified": "Fri, 17 Nov 2006 16:00:23 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132911id_/http://middleeastheadlines.com/images/arts_entertainment.gif": {
+    "path": "middleeastheadlines.com/20110201132911/images/arts_entertainment.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1169",
+        "date": "Tue, 01 Feb 2011 13:29:11 GMT",
+        "etag": "\"298109-491-455ddc46\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:02 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132920id_/http://middleeastheadlines.com/images/israel.gif": {
+    "path": "middleeastheadlines.com/20110201132920/images/israel.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "307",
+        "date": "Tue, 01 Feb 2011 13:29:20 GMT",
+        "etag": "\"29811f-133-455ddc7b\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:55 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132924id_/http://middleeastheadlines.com/images/index_12.gif": {
+    "path": "middleeastheadlines.com/20110201132924/images/index_12.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "689",
+        "date": "Tue, 01 Feb 2011 13:29:24 GMT",
+        "etag": "\"298116-2b1-455ddc73\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:47 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132932id_/http://middleeastheadlines.com/images/iraq.gif": {
+    "path": "middleeastheadlines.com/20110201132932/images/iraq.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "266",
+        "date": "Tue, 01 Feb 2011 13:29:32 GMT",
+        "etag": "\"29811d-10a-455ddc7a\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:54 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132942id_/http://middleeastheadlines.com/images/iran.gif": {
+    "path": "middleeastheadlines.com/20110201132942/images/iran.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "264",
+        "date": "Tue, 01 Feb 2011 13:29:42 GMT",
+        "etag": "\"29811b-108-455ddc78\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:52 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201132951id_/http://middleeastheadlines.com/images/index_25.gif": {
+    "path": "middleeastheadlines.com/20110201132951/images/index_25.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "752",
+        "date": "Tue, 01 Feb 2011 13:29:51 GMT",
+        "etag": "\"298119-2f0-455ddc77\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:51 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201133001id_/http://middleeastheadlines.com/images/google.jpg": {
+    "path": "middleeastheadlines.com/20110201133001/images/google.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "24529",
+        "date": "Tue, 01 Feb 2011 13:30:01 GMT",
+        "etag": "\"29810f-5fd1-455ddc5d\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:25 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201133011id_/http://middleeastheadlines.com/images/links.gif": {
+    "path": "middleeastheadlines.com/20110201133011/images/links.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "529",
+        "date": "Tue, 01 Feb 2011 13:30:11 GMT",
+        "etag": "\"298123-211-455ddc7e\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:58 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201133014id_/http://middleeastheadlines.com/images/index_13.gif": {
+    "path": "middleeastheadlines.com/20110201133014/images/index_13.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "147",
+        "date": "Tue, 01 Feb 2011 13:30:15 GMT",
+        "etag": "\"298117-93-455ddc74\"",
+        "last-modified": "Fri, 17 Nov 2006 15:59:48 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201133023id_/http://middleeastheadlines.com/mideast_rss_news.html": {
+    "path": "middleeastheadlines.com/20110201133023/mideast_rss_news.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1148",
+        "date": "Tue, 01 Feb 2011 13:30:23 GMT",
+        "etag": "\"298141-47c-455dda6b\"",
+        "last-modified": "Fri, 17 Nov 2006 15:51:07 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110201133033id_/http://middleeastheadlines.com/style.css": {
+    "path": "middleeastheadlines.com/20110201133033/style.css",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "595",
+        "date": "Tue, 01 Feb 2011 13:30:33 GMT",
+        "etag": "\"29815e-253-455dda6f\"",
+        "last-modified": "Fri, 17 Nov 2006 15:51:11 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110610165354id_/http://middleeastheadlines.com/robots.txt": {
+    "path": "middleeastheadlines.com/20110610165354/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Fri, 10 Jun 2011 16:53:53 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120508193258id_/http://middleeastheadlines.com/robots.txt": {
+    "path": "middleeastheadlines.com/20120508193258/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "167",
+        "date": "Tue, 08 May 2012 19:32:57 GMT",
+        "etag": "\"df9b2d1f24f7cc1:325\"",
+        "last-modified": "Wed, 29 Feb 2012 20:53:00 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121024104227id_/http://middleeastheadlines.com/robots.txt": {
+    "path": "middleeastheadlines.com/20121024104227/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "167",
+        "date": "Wed, 24 Oct 2012 10:42:27 GMT",
+        "etag": "\"df9b2d1f24f7cc1:7a4\"",
+        "last-modified": "Wed, 29 Feb 2012 20:53:00 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130714233858id_/http://middleeastheadlines.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20130323224011id_/http://www.middleeastheadlines.com/robots.txt"
+  }
+}

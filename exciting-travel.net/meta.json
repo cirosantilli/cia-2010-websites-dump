@@ -1,4 +1,7 @@
 {
+  "https://web.archive.org/web/20100817154548id_/http://exciting-travel.net/tr_guide.html": {
+    "path": "exciting-travel.net/20100817154548/tr_guide.html"
+  },
   "https://web.archive.org/web/20100817154548id_/http://exciting-travel.net:80/tr_guide.html": {
     "path": "exciting-travel.net/20100817154548/tr_guide.html",
     "http": {
@@ -12,6 +15,9 @@
       }
     }
   },
+  "https://web.archive.org/web/20100917135334id_/http://exciting-travel.net/tr_guide.html": {
+    "path": "exciting-travel.net/20100917135334/tr_guide.html"
+  },
   "https://web.archive.org/web/20100917135334id_/http://exciting-travel.net:80/tr_guide.html": {
     "path": "exciting-travel.net/20100917135334/tr_guide.html",
     "http": {
@@ -19,6 +25,19 @@
         "connection": "close",
         "content-length": "21066",
         "date": "Fri, 17 Sep 2010 13:53:33 GMT",
+        "etag": "W/\"21066-1284494383000\"",
+        "last-modified": "Tue, 14 Sep 2010 19:59:43 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101018073522id_/http://exciting-travel.net/tr_guide.html": {
+    "path": "exciting-travel.net/20101018073522/tr_guide.html",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "21066",
+        "date": "Mon, 18 Oct 2010 07:35:20 GMT",
         "etag": "W/\"21066-1284494383000\"",
         "last-modified": "Tue, 14 Sep 2010 19:59:43 GMT",
         "server": "Apache-Coyote/1.1"

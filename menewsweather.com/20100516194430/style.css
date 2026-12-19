@@ -1,0 +1,51 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {margin: 0px; padding: 0px; font-family: Verdana, Arial, Helvetica, sans-serif;  font-size: 16px; font-weight: normal;  }
+#wrap {position: relative; width: 900px; height: 100% auto; margin-right: -450px; right: 50%;}
+
+ul{margin: 0px; padding: 0px;}
+li{list-style: none; padding: 0px 0px; color:#f6c003;}
+li a{color: #0556d0; text-decoration: none; padding: 0px; }
+li a:hover{text-decoration: underline;}
+
+
+#banner_wrap {width: 900px; height:245px; margin: 0px; padding: 0px; float: left;}
+#banner_title{width:372px; height: 245px; margin: 0px; padding: 0px; float: left;}
+#banner_img{width:370px; height: 245px; margin: 0px; padding: 0px; float: right;}
+
+#banner_nav {width: 158px; height: 245px; margin: 0px; background:url('images/banner_nav.jpg') no-repeat; float: left;}
+
+#banner_nav ul {position: absolute; margin: 40px 25px 40px 0px; padding: 0px;}/*box*/
+#banner_nav li {display: block; list-style: none; margin: 0; padding: 0 0 0 0px; font-size: 20px; text-align: left;}/*row and link descript*/
+#banner_nav li a {color: #0556d0; font-weight: bold; margin: 0px; padding:0px;} /*link*/
+#banner_nav a:hover {text-decoration: underline; color: #fff;}
+
+#content_wrap {width: 900px; height: 100% auto; margin: 0px; pading: 0px; float: left; }
+
+#col_1 {width: 530px; height: 100% auto; margin: 0px; pading: 0px; float: left; }
+#col_2 {width: 170px; height: 100% auto; margin: 0px; pading: 0px; float: left;}
+#col_3 {width: 200px; height: 100% auto; margin: 0px; pading: 0px; float: right;}
+
+#ads { width: 900px; height: 100% auto; margin: 0 10px 0 0px; padding: 0px; float: left;}
+
+#footer{clear: both; float: left;width: 900px; height: 15px; background-color: #0556d0; text-align: center; font-size: 11px; color: #fff;}
+
+h4 {font-weight:bold; font-sieze: 18px; color:#0556d0; margin: 0px; padding: 0 0 5px 0px;}
+
+
+.out { display:block;   background:#bbb;   border:1px solid #e8e8e8;   position:relative;  margin:1em 0; }
+.in { background:#fff;   border:1px solid #f6c003;   position:relative;   padding:5px;  font-weight:normal; }
+.ltin { left:-5px; }
+.tpin { top:-5px;  }
+.narrow {width:150; height: 100% auto;} 
+.wide {width:350; height: 100% auto;} 
+
+.scroll {
+	scrollbar-3dlight-color:#fff; /*lite green*/ 
+	scrollbar-arrow-color:#0556d0;  /*white*/
+	scrollbar-base-color:#0556d0; /*dk green*/
+	scrollbar-darkshadow-color:#fff; /*dk green*/
+	scrollbar-face-color:#fff; /*lite green*/ 
+	scrollbar-highlight-color:#fff; /*dk green*/
+	scrollbar-shadow-color:#fff; /*lite green*/ 	}

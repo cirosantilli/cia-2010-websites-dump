@@ -1,4 +1,26 @@
 {
+  "https://web.archive.org/web/20090224185501id_/http://news-source-express.com/": {
+    "path": "news-source-express.com/20090224185501/index.html",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 24 Feb 2009 18:54:57 GMT",
+        "server": "Apache/2.0.54 (Fedora)",
+        "x-powered-by": "PHP/5.0.4"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090418171345id_/http://news-source-express.com/": {
+    "path": "news-source-express.com/20090418171345/index.html",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 18 Apr 2009 17:13:41 GMT",
+        "server": "Apache/2.0.54 (Fedora)",
+        "x-powered-by": "PHP/5.0.4"
+      }
+    }
+  },
   "https://web.archive.org/web/20110208070913id_/http://news-source-express.com/": {
     "path": "news-source-express.com/20110208070913/index.html",
     "http": {
@@ -391,6 +413,20 @@
       }
     }
   },
+  "https://web.archive.org/web/20110208071325id_/http://news-source-express.com/images/logo_reuters.jpg": {
+    "path": "news-source-express.com/20110208071325/images/logo_reuters.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1696",
+        "date": "Tue, 08 Feb 2011 07:13:25 GMT",
+        "etag": "\"6e5050-6a0-bfe28e40\"",
+        "last-modified": "Wed, 21 Jan 2009 17:47:29 GMT",
+        "server": "Apache/2.0.54 (Fedora)"
+      }
+    }
+  },
   "https://web.archive.org/web/20110208071334id_/http://news-source-express.com/images/subbanner_01.jpg": {
     "path": "news-source-express.com/20110208071334/images/subbanner_01.jpg",
     "http": {
@@ -429,6 +465,20 @@
         "date": "Tue, 08 Feb 2011 07:13:47 GMT",
         "etag": "\"6e5040-51c-bec0a380\"",
         "last-modified": "Wed, 21 Jan 2009 17:47:10 GMT",
+        "server": "Apache/2.0.54 (Fedora)"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208071351id_/http://news-source-express.com/images/logo_barrons.jpg": {
+    "path": "news-source-express.com/20110208071351/images/logo_barrons.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1729",
+        "date": "Tue, 08 Feb 2011 07:13:50 GMT",
+        "etag": "\"6e5049-6c1-bf77be80\"",
+        "last-modified": "Wed, 21 Jan 2009 17:47:22 GMT",
         "server": "Apache/2.0.54 (Fedora)"
       }
     }
@@ -488,6 +538,19 @@
         "server": "Apache/2.0.54 (Fedora)"
       }
     }
+  },
+  "https://web.archive.org/web/20110208071459id_/http://news-source-express.com/favicon.ico": {
+    "path": "news-source-express.com/20110208071459/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "298",
+        "date": "Tue, 08 Feb 2011 07:14:58 GMT",
+        "server": "Apache/2.0.54 (Fedora)"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20110208071508id_/http://news-source-express.com/images/biz_btn.jpg": {
     "path": "news-source-express.com/20110208071508/images/biz_btn.jpg",
@@ -556,6 +619,149 @@
         "etag": "\"6e505a-762-c06be280\"",
         "last-modified": "Wed, 21 Jan 2009 17:47:38 GMT",
         "server": "Apache/2.0.54 (Fedora)"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120112105245id_/http://news-source-express.com/robots.txt": {
+    "path": "news-source-express.com/20120112105245/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "333",
+        "date": "Thu, 12 Jan 2012 10:52:45 GMT",
+        "last-modified": "Thu, 17 Nov 2011 14:38:38 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120115084427id_/http://news-source-express.com/robots.txt": {
+    "path": "news-source-express.com/20120115084427/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "333",
+        "date": "Sun, 15 Jan 2012 08:44:27 GMT",
+        "last-modified": "Thu, 17 Nov 2011 14:38:38 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120126060124id_/http://news-source-express.com/robots.txt": {
+    "path": "news-source-express.com/20120126060124/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Thu, 26 Jan 2012 06:01:24 GMT",
+        "last-modified": "Wed, 25 Jan 2012 14:17:41 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120205061013id_/http://news-source-express.com/robots.txt": {
+    "path": "news-source-express.com/20120205061013/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sun, 05 Feb 2012 06:10:13 GMT",
+        "last-modified": "Wed, 25 Jan 2012 14:17:41 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120205120306id_/http://news-source-express.com/robots.txt": {
+    "path": "news-source-express.com/20120205120306/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sun, 05 Feb 2012 12:03:06 GMT",
+        "last-modified": "Wed, 25 Jan 2012 14:17:41 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120205144210id_/http://news-source-express.com/robots.txt": {
+    "path": "news-source-express.com/20120205144210/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sun, 05 Feb 2012 14:42:10 GMT",
+        "last-modified": "Wed, 25 Jan 2012 14:17:41 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120206010828id_/http://news-source-express.com/robots.txt": {
+    "path": "news-source-express.com/20120206010828/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Mon, 06 Feb 2012 01:08:28 GMT",
+        "last-modified": "Wed, 25 Jan 2012 14:17:41 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120210120002id_/http://news-source-express.com/robots.txt": {
+    "path": "news-source-express.com/20120210120002/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Fri, 10 Feb 2012 12:00:02 GMT",
+        "last-modified": "Wed, 25 Jan 2012 14:17:41 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120211103923id_/http://news-source-express.com/robots.txt": {
+    "path": "news-source-express.com/20120211103923/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sat, 11 Feb 2012 10:39:23 GMT",
+        "last-modified": "Wed, 25 Jan 2012 14:17:41 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120212150345id_/http://news-source-express.com/robots.txt": {
+    "path": "news-source-express.com/20120212150345/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Sun, 12 Feb 2012 15:03:45 GMT",
+        "last-modified": "Wed, 25 Jan 2012 14:17:41 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120213210913id_/http://news-source-express.com/robots.txt": {
+    "path": "news-source-express.com/20120213210913/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "377",
+        "date": "Mon, 13 Feb 2012 21:09:13 GMT",
+        "last-modified": "Wed, 25 Jan 2012 14:17:41 GMT",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "vary": "Accept-Encoding,User-Agent"
       }
     }
   }

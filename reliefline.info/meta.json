@@ -1,4 +1,8 @@
 {
+  "https://web.archive.org/web/20051101162323id_/http://reliefline.info/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20110522035441id_/http://www.reliefline.info/robots.txt"
+  },
   "https://web.archive.org/web/20090301234704id_/http://reliefline.info/": {
     "path": "reliefline.info/20090301234704/index.html",
     "http": {
@@ -11,5 +15,41 @@
         "server": "Apache-Coyote/1.1"
       }
     }
+  },
+  "https://web.archive.org/web/20110522035442id_/http://reliefline.info/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Sun, 22 May 2011 03:54:41 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "path": "reliefline.info/20110522035442/robots.txt",
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20110923081440id_/http://reliefline.info/robots.txt": {
+    "path": "reliefline.info/20110923081440/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Fri, 23 Sep 2011 08:14:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20120118081541id_/http://reliefline.info/robots.txt": {
+    "path": "reliefline.info/20120118081541/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 18 Jan 2012 08:15:40 GMT",
+        "server": "Apache-Coyote/1.1"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
   }
 }

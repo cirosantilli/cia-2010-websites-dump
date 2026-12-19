@@ -1,0 +1,91 @@
+{
+  "https://web.archive.org/web/20110610165354id_/http://www.middleeastheadlines.com/robots.txt": {
+    "path": "www.middleeastheadlines.com/20110610165354/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Fri, 10 Jun 2011 16:53:53 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120508193257id_/http://www.middleeastheadlines.com/robots.txt": {
+    "path": "www.middleeastheadlines.com/20120508193257/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "167",
+        "date": "Tue, 08 May 2012 19:32:57 GMT",
+        "etag": "\"df9b2d1f24f7cc1:30d\"",
+        "last-modified": "Wed, 29 Feb 2012 20:53:00 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20121024104227id_/http://www.middleeastheadlines.com/robots.txt": {
+    "path": "www.middleeastheadlines.com/20121024104227/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "167",
+        "date": "Wed, 24 Oct 2012 10:42:27 GMT",
+        "etag": "\"df9b2d1f24f7cc1:7a4\"",
+        "last-modified": "Wed, 29 Feb 2012 20:53:00 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130107094719id_/http://www.middleeastheadlines.com/robots.txt": {
+    "path": "www.middleeastheadlines.com/20130107094719/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "167",
+        "date": "Mon, 07 Jan 2013 09:47:19 GMT",
+        "etag": "\"df9b2d1f24f7cc1:904\"",
+        "last-modified": "Wed, 29 Feb 2012 20:53:00 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130309160407id_/http://www.middleeastheadlines.com/robots.txt": {
+    "path": "www.middleeastheadlines.com/20130309160407/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-length": "168",
+        "date": "Sat, 09 Mar 2013 16:04:06 GMT",
+        "etag": "\"b87cca56beedcc1:0\"",
+        "last-modified": "Fri, 17 Feb 2012 21:51:44 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130323224011id_/http://www.middleeastheadlines.com/robots.txt": {
+    "path": "www.middleeastheadlines.com/20130323224011/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-length": "168",
+        "date": "Sat, 23 Mar 2013 22:40:10 GMT",
+        "etag": "\"b87cca56beedcc1:0\"",
+        "last-modified": "Fri, 17 Feb 2012 21:51:44 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  }
+}

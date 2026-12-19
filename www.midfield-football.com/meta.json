@@ -1,0 +1,42 @@
+{
+  "https://web.archive.org/web/20110613221551id_/http://www.midfield-football.com/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20110916191644id_/http://midfield-football.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110616111130id_/http://www.midfield-football.com/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20110916191644id_/http://midfield-football.com/robots.txt"
+  },
+  "https://web.archive.org/web/20110916191645id_/http://www.midfield-football.com/robots.txt": {
+    "path": "www.midfield-football.com/20110916191645/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Fri, 16 Sep 2011 19:16:45 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111218225405id_/http://www.midfield-football.com/robots.txt": {
+    "path": "www.midfield-football.com/20111218225405/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Sun, 18 Dec 2011 22:54:05 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    },
+    "content_type": "text/html"
+  }
+}

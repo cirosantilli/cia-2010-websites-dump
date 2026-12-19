@@ -1,0 +1,66 @@
+@charset "utf-8";
+/* CSS Document */
+
+.scroll {
+	filter:Chroma(Color=#123456);
+	scrollbar-face-color:#ffffff;
+	scrollbar-shadow-color:#ffffff;
+	scrollbar-highlight-color:#ffffff;
+	scrollbar-3dlight-color:#ffffff;
+	scrollbar-darkshadow-color:#ffffff;
+	scrollbar-track-color:#ffffff;
+	scrollbar-arrow-color:#333300;}
+
+ul {margin:0; padding:0; display:block; border:0;}
+li {margin:0; padding:0; list-style:none; border:0;}
+
+h1 {font-size: 13px; color: #033696; padding:8px 0 0 5px; margin:0;}
+body,td,th {font-family: Verdana, Geneva, sans-serif;font-size: 12px; color: #000;}
+a {font-family: Verdana, Geneva, sans-serif; font-size: 12px; color: #003366;}
+a:visited {color: #3770da;}
+a:hover {color: #91a9be;}
+a:active {color: #3770da;}
+
+#wrap {width:900px; height:auto;}
+#banner {width:900px; height:149px; float:left; position: relative; margin:0; padding:0; display:inline;}
+#menu_bg {width:900px; height:51px; float:left; margin:0; padding:0; background-image:url(images/index_11.jpg); background-repeat:no-repeat;}
+.bluetabs{width:730px; height:auto; float:left; margin:0; padding:20px 0 0 170px;}
+.bluetabs ul{padding:0; margin: 0; font-family:Verdana, Geneva, sans-serif; font-weight:bold; font-size:12px; list-style-type: none;}
+.bluetabs li{display: inline; margin: 0;}
+.bluetabs li a{text-decoration: none; padding:0 17px 0 17px; margin:0; color: #ffffff;}
+.bluetabs li a:visited{color: #fff;}
+.bluetabs li a:hover{text-decoration: none; color: #000000; background-color:#e1d38c;}
+.bluetabs li a:active{color:#999;}
+
+/* ######### Style for Drop Down Menu ######### */
+.dropmenudiv_b{position:absolute;top: 0; font-family:Verdana, Geneva, sans-serif; font-size:10px; line-height:14px; z-index:100;background-color:#FFF; width: 155px; visibility: hidden;}
+.dropmenudiv_b a{width: auto; display: block; text-indent: 5px; padding: 2px 0; text-decoration: none; color: black;}
+* html .dropmenudiv_b a{width: 100%;}
+.dropmenudiv_b a:hover{background-color: #e1d38c;}
+
+#content {width:900px; height:auto; float:left; margin:0; padding:0;}
+#column1 {width:244px; height:auto; float:left; margin:0; padding:0;}
+#image1 {width:244px; height:47px; float:left; margin:0; padding:0;}
+#feed {width:244px; height:auto; float:left; margin:0; padding:0; background-image:url(images/index_15.jpg); background-repeat:repeat;}
+#menu7 {width: 230px; height:auto;}
+#menu7 li a {height: 26px; voice-family: "\"}\""; voice-family: inherit; height: 16px; text-decoration: none; border-bottom:#91a9be dashed 1px; font-size:14px;}	
+#menu7 li a:link, #menu7 li a:visited {color: #000; display: block; padding: 5px 0 0 10px;}
+#menu7 li a:hover {color: #e1d38c; padding: 5px 0 0 10px;}
+#menu7 li a:active {color: #999; padding: 5px 0 0 10px;}
+#rss {width:244px; height:450px; float:left; margin:0; padding:0;}
+#feeds2 {width:234px; height:422px; float:left; margin:0; padding:8px 3px 0 3px; overflow:auto; visibility:visible;}
+
+#column2 {width:476px; height:auto; float:left; margin:0; padding:0;}
+#countries {width:465px; height:680px; float:left; margin:0; padding:3px 5px 0 3px; overflow:auto; visibility:visible;}
+
+#column3 {width:180px; height:auto; float:right; margin:0; padding:0;}
+#image2 {width:180px; height:47px; float:right; margin:0; padding:0; background-image:url(images/index_14.jpg); background-repeat:no-repeat;}
+/*date*/	
+#tdate {font-family: Verdana, Geneva, sans-serif; font-size:12px; color: #FFFFFF; padding:10px 0px 2px 0px; width:180px; height:40px; margin:0;}
+
+#ads {width:180px; height:auto; float:right; margin:0; padding:5px 0 0 0; background-image:url(images/index_16.jpg); background-repeat:no-repeat;}
+
+#login_wrap {width:850px; height:600px; margin:0; padding:10px 20px 0 20px; float:left;}
+
+
+/*.copyright {font-size:10px; color: #990000; margin-top:0px;} Size of the copyright text. */

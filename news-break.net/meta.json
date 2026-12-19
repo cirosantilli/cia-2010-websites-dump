@@ -1,0 +1,658 @@
+{
+  "https://web.archive.org/web/20101229185215id_/http://news-break.net/robots.txt": {
+    "path": "news-break.net/20101229185215/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 29 Dec 2010 18:52:16 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20101229185221id_/http://news-break.net/": {
+    "path": "news-break.net/20101229185221/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "12131",
+        "date": "Wed, 29 Dec 2010 18:52:21 GMT",
+        "etag": "\"65c004-2f63-4b50b43e\"",
+        "last-modified": "Fri, 15 Jan 2010 18:30:22 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185221id_/http://news-break.net/business.htm": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20101229185221id_/http://news-break.net/index.htm": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20101229185221id_/http://news-break.net/leisure.htm": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20101229185221id_/http://news-break.net/sports.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20101229185221id_/http://news-break.net/technology.htm": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20101229185226id_/http://news-break.net/images/spacer.gif": {
+    "path": "news-break.net/20101229185226/images/spacer.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "43",
+        "date": "Wed, 29 Dec 2010 18:52:26 GMT",
+        "etag": "\"ac073-2b-462f5b2d\"",
+        "last-modified": "Wed, 25 Apr 2007 13:44:13 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185231id_/http://news-break.net/images/textbox_left.jpg": {
+    "path": "news-break.net/20101229185231/images/textbox_left.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "352",
+        "date": "Wed, 29 Dec 2010 18:52:31 GMT",
+        "etag": "\"ac07b-160-462f5b44\"",
+        "last-modified": "Wed, 25 Apr 2007 13:44:36 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185234id_/http://news-break.net/images/breaking-news.jpg": {
+    "path": "news-break.net/20101229185234/images/breaking-news.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6351",
+        "date": "Wed, 29 Dec 2010 18:52:34 GMT",
+        "etag": "\"ac02f-18cf-462f5a32\"",
+        "last-modified": "Wed, 25 Apr 2007 13:40:02 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185237id_/http://news-break.net/images/home_over.jpg": {
+    "path": "news-break.net/20101229185237/images/home_over.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1694",
+        "date": "Wed, 29 Dec 2010 18:52:38 GMT",
+        "etag": "\"ac04e-69e-462f5a97\"",
+        "last-modified": "Wed, 25 Apr 2007 13:41:43 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185244id_/http://news-break.net/images/sidebar_left_index.jpg": {
+    "path": "news-break.net/20101229185244/images/sidebar_left_index.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4311",
+        "date": "Wed, 29 Dec 2010 18:52:44 GMT",
+        "etag": "\"ac062-10d7-462f5af1\"",
+        "last-modified": "Wed, 25 Apr 2007 13:43:13 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185301id_/http://news-break.net/images/right_edge.jpg": {
+    "path": "news-break.net/20101229185301/images/right_edge.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3088",
+        "date": "Wed, 29 Dec 2010 18:53:01 GMT",
+        "etag": "\"ac05e-c10-462f5adc\"",
+        "last-modified": "Wed, 25 Apr 2007 13:42:52 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185307id_/http://news-break.net/images/logobox_top.jpg": {
+    "path": "news-break.net/20101229185307/images/logobox_top.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2361",
+        "date": "Wed, 29 Dec 2010 18:53:07 GMT",
+        "etag": "\"ac057-939-462f5ab6\"",
+        "last-modified": "Wed, 25 Apr 2007 13:42:14 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185311id_/http://news-break.net/images/news.jpg": {
+    "path": "news-break.net/20101229185311/images/news.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11368",
+        "date": "Wed, 29 Dec 2010 18:53:11 GMT",
+        "etag": "\"ac059-2c68-462f5ac2\"",
+        "last-modified": "Wed, 25 Apr 2007 13:42:26 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185314id_/http://news-break.net/images/sidebar_index.jpg": {
+    "path": "news-break.net/20101229185314/images/sidebar_index.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9124",
+        "date": "Wed, 29 Dec 2010 18:53:14 GMT",
+        "etag": "\"ac060-23a4-462f5ae8\"",
+        "last-modified": "Wed, 25 Apr 2007 13:43:04 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185320id_/http://news-break.net/images/tv_index.jpg": {
+    "path": "news-break.net/20101229185320/images/tv_index.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "13226",
+        "date": "Wed, 29 Dec 2010 18:53:20 GMT",
+        "etag": "\"ac084-33aa-462f5b61\"",
+        "last-modified": "Wed, 25 Apr 2007 13:45:05 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185336id_/http://news-break.net/images/headline_index.gif": {
+    "path": "news-break.net/20101229185336/images/headline_index.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2132",
+        "date": "Wed, 29 Dec 2010 18:53:36 GMT",
+        "etag": "\"ac048-854-462f5a82\"",
+        "last-modified": "Wed, 25 Apr 2007 13:41:22 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185341id_/http://news-break.net/images/sidebar_top_sports.jpg": {
+    "path": "news-break.net/20101229185341/images/sidebar_top_sports.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4502",
+        "date": "Wed, 29 Dec 2010 18:53:41 GMT",
+        "etag": "\"ac071-1196-462f5b2a\"",
+        "last-modified": "Wed, 25 Apr 2007 13:44:10 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185345id_/http://news-break.net/images/business_btn.jpg": {
+    "path": "news-break.net/20101229185345/images/business_btn.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1520",
+        "date": "Wed, 29 Dec 2010 18:53:45 GMT",
+        "etag": "\"ac031-5f0-462f5a38\"",
+        "last-modified": "Wed, 25 Apr 2007 13:40:08 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185348id_/http://news-break.net/images/textbox.jpg": {
+    "path": "news-break.net/20101229185348/images/textbox.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5204",
+        "date": "Wed, 29 Dec 2010 18:53:48 GMT",
+        "etag": "\"ac07a-1454-462f5b43\"",
+        "last-modified": "Wed, 25 Apr 2007 13:44:35 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185353id_/http://news-break.net/images/logobox_left_side.jpg": {
+    "path": "news-break.net/20101229185353/images/logobox_left_side.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "548",
+        "date": "Wed, 29 Dec 2010 18:53:53 GMT",
+        "etag": "\"ac054-224-462f5aac\"",
+        "last-modified": "Wed, 25 Apr 2007 13:42:04 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185401id_/http://news-break.net/images/left_edge.jpg": {
+    "path": "news-break.net/20101229185401/images/left_edge.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3058",
+        "date": "Wed, 29 Dec 2010 18:54:01 GMT",
+        "etag": "\"ac04f-bf2-462f5a9b\"",
+        "last-modified": "Wed, 25 Apr 2007 13:41:47 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185408id_/http://news-break.net/images/textbox_top.jpg": {
+    "path": "news-break.net/20101229185408/images/textbox_top.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "527",
+        "date": "Wed, 29 Dec 2010 18:54:08 GMT",
+        "etag": "\"ac082-20f-462f5b57\"",
+        "last-modified": "Wed, 25 Apr 2007 13:44:55 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185411id_/http://news-break.net/images/cover_us_news.jpg": {
+    "path": "news-break.net/20101229185411/images/cover_us_news.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2975",
+        "date": "Wed, 29 Dec 2010 18:54:12 GMT",
+        "etag": "\"ac046-b9f-462f5a79\"",
+        "last-modified": "Wed, 25 Apr 2007 13:41:13 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185415id_/http://news-break.net/images/sidebar_right_index.jpg": {
+    "path": "news-break.net/20101229185415/images/sidebar_right_index.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4143",
+        "date": "Wed, 29 Dec 2010 18:54:15 GMT",
+        "etag": "\"ac068-102f-462f5b07\"",
+        "last-modified": "Wed, 25 Apr 2007 13:43:35 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185422id_/http://news-break.net/news.css": {
+    "path": "news-break.net/20101229185422/news.css",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1014",
+        "date": "Wed, 29 Dec 2010 18:54:22 GMT",
+        "etag": "\"65c009-3f6-462f5b9e\"",
+        "last-modified": "Wed, 25 Apr 2007 13:46:06 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185439id_/http://news-break.net/images/newspaper.jpg": {
+    "path": "news-break.net/20101229185439/images/newspaper.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11581",
+        "date": "Wed, 29 Dec 2010 18:54:39 GMT",
+        "etag": "\"ac05b-2d3d-462f5acd\"",
+        "last-modified": "Wed, 25 Apr 2007 13:42:37 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185444id_/http://news-break.net/images/textbox_logo_index.jpg": {
+    "path": "news-break.net/20101229185444/images/textbox_logo_index.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5110",
+        "date": "Wed, 29 Dec 2010 18:54:44 GMT",
+        "etag": "\"ac07e-13f6-462f5b4e\"",
+        "last-modified": "Wed, 25 Apr 2007 13:44:46 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185448id_/http://news-break.net/images/quote.jpg": {
+    "path": "news-break.net/20101229185448/images/quote.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14461",
+        "date": "Wed, 29 Dec 2010 18:54:48 GMT",
+        "etag": "\"ac05d-387d-462f5ad4\"",
+        "last-modified": "Wed, 25 Apr 2007 13:42:44 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185451id_/http://news-break.net/images/bottom_index.jpg": {
+    "path": "news-break.net/20101229185451/images/bottom_index.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2282",
+        "date": "Wed, 29 Dec 2010 18:54:52 GMT",
+        "etag": "\"ac02c-8ea-462f5a2b\"",
+        "last-modified": "Wed, 25 Apr 2007 13:39:55 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185455id_/http://news-break.net/images/leisure_btn.jpg": {
+    "path": "news-break.net/20101229185455/images/leisure_btn.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1393",
+        "date": "Wed, 29 Dec 2010 18:54:55 GMT",
+        "etag": "\"ac051-571-462f5aa3\"",
+        "last-modified": "Wed, 25 Apr 2007 13:41:55 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185500id_/http://news-break.net/images/news_break.jpg": {
+    "path": "news-break.net/20101229185500/images/news_break.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7812",
+        "date": "Wed, 29 Dec 2010 18:55:00 GMT",
+        "etag": "\"ac05a-1e84-462f5ac8\"",
+        "last-modified": "Wed, 25 Apr 2007 13:42:32 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185505id_/http://news-break.net/images/sports_btn.jpg": {
+    "path": "news-break.net/20101229185505/images/sports_btn.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1406",
+        "date": "Wed, 29 Dec 2010 18:55:05 GMT",
+        "etag": "\"ac075-57e-462f5b36\"",
+        "last-modified": "Wed, 25 Apr 2007 13:44:22 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185509id_/http://news-break.net/images/logobox_text.jpg": {
+    "path": "news-break.net/20101229185509/images/logobox_text.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8903",
+        "date": "Wed, 29 Dec 2010 18:55:10 GMT",
+        "etag": "\"ac056-22c7-462f5ab1\"",
+        "last-modified": "Wed, 25 Apr 2007 13:42:09 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185513id_/http://news-break.net/images/logobox_bottom.jpg": {
+    "path": "news-break.net/20101229185513/images/logobox_bottom.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2072",
+        "date": "Wed, 29 Dec 2010 18:55:13 GMT",
+        "etag": "\"ac053-818-462f5aa8\"",
+        "last-modified": "Wed, 25 Apr 2007 13:42:00 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185517id_/http://news-break.net/images/technology_btn.jpg": {
+    "path": "news-break.net/20101229185517/images/technology_btn.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1659",
+        "date": "Wed, 29 Dec 2010 18:55:17 GMT",
+        "etag": "\"ac078-67b-462f5b3d\"",
+        "last-modified": "Wed, 25 Apr 2007 13:44:29 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185521id_/http://news-break.net/images/cover_atlantic.jpg": {
+    "path": "news-break.net/20101229185521/images/cover_atlantic.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3110",
+        "date": "Wed, 29 Dec 2010 18:55:22 GMT",
+        "etag": "\"ac034-c26-462f5a3e\"",
+        "last-modified": "Wed, 25 Apr 2007 13:40:14 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185541id_/http://news-break.net/images/cover_newsweek.jpg": {
+    "path": "news-break.net/20101229185541/images/cover_newsweek.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3711",
+        "date": "Wed, 29 Dec 2010 18:55:44 GMT",
+        "etag": "\"ac03d-e7f-462f5a56\"",
+        "last-modified": "Wed, 25 Apr 2007 13:40:38 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185601id_/http://news-break.net/images/logobox_right_side.jpg": {
+    "path": "news-break.net/20101229185601/images/logobox_right_side.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "473",
+        "date": "Wed, 29 Dec 2010 18:56:01 GMT",
+        "etag": "\"ac055-1d9-462f5aae\"",
+        "last-modified": "Wed, 25 Apr 2007 13:42:06 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185606id_/http://news-break.net/images/orange_box.jpg": {
+    "path": "news-break.net/20101229185606/images/orange_box.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2243",
+        "date": "Wed, 29 Dec 2010 18:56:06 GMT",
+        "etag": "\"ac05c-8c3-462f5acf\"",
+        "last-modified": "Wed, 25 Apr 2007 13:42:39 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185610id_/http://news-break.net/images/man_watching.jpg": {
+    "path": "news-break.net/20101229185610/images/man_watching.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10719",
+        "date": "Wed, 29 Dec 2010 18:56:10 GMT",
+        "etag": "\"ac058-29df-462f5abb\"",
+        "last-modified": "Wed, 25 Apr 2007 13:42:19 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185613id_/http://news-break.net/images/cover_time.jpg": {
+    "path": "news-break.net/20101229185613/images/cover_time.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3479",
+        "date": "Wed, 29 Dec 2010 18:56:14 GMT",
+        "etag": "\"ac045-d97-462f5a74\"",
+        "last-modified": "Wed, 25 Apr 2007 13:41:08 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185617id_/http://news-break.net/images/textbox_right.jpg": {
+    "path": "news-break.net/20101229185617/images/textbox_right.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "380",
+        "date": "Wed, 29 Dec 2010 18:56:17 GMT",
+        "etag": "\"ac081-17c-462f5b55\"",
+        "last-modified": "Wed, 25 Apr 2007 13:44:53 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101229185620id_/http://news-break.net/favicon.ico": {
+    "path": "news-break.net/20101229185620/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 29 Dec 2010 18:56:20 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20101229185624id_/http://news-break.net/images/background.jpg": {
+    "path": "news-break.net/20101229185624/images/background.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "308",
+        "date": "Wed, 29 Dec 2010 18:56:24 GMT",
+        "etag": "\"ac029-134-462f5a25\"",
+        "last-modified": "Wed, 25 Apr 2007 13:39:49 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110926081614id_/http://news-break.net/robots.txt": {
+    "path": "news-break.net/20110926081614/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 26 Sep 2011 08:16:14 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623",
+        "transfer-encoding": "chunked",
+        "x-pad": "avoid browser bug"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120201053910id_/http://news-break.net/robots.txt": {
+    "path": "news-break.net/20120201053910/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 01 Feb 2012 05:39:09 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623",
+        "transfer-encoding": "chunked",
+        "x-pad": "avoid browser bug"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120912201654id_/http://news-break.net/robots.txt": {
+    "path": "news-break.net/20120912201654/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 12 Sep 2012 20:16:54 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623",
+        "transfer-encoding": "chunked",
+        "x-pad": "avoid browser bug"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121023154606id_/http://news-break.net/robots.txt": {
+    "path": "news-break.net/20121023154606/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 23 Oct 2012 15:46:06 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623",
+        "transfer-encoding": "chunked",
+        "x-pad": "avoid browser bug"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130718172821id_/http://news-break.net/robots.txt": {
+    "path": "news-break.net/20130718172821/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Thu, 18 Jul 2013 17:28:21 GMT",
+        "expires": "Thu, 18 Jul 2013 23:28:21 GMT",
+        "last-modified": "Wed, 13 Feb 2013 16:33:31 GMT",
+        "server": "nginx/1.1.19"
+      }
+    }
+  }
+}

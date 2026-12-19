@@ -1,0 +1,93 @@
+{
+  "https://web.archive.org/web/20120425121056id_/http://www.gulfarabnews.com/robots.txt": {
+    "path": "www.gulfarabnews.com/20120425121056/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 25 Apr 2012 12:10:56 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20121219205257id_/http://www.gulfarabnews.com/robots.txt": {
+    "path": "www.gulfarabnews.com/20121219205257/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "985",
+        "date": "Wed, 19 Dec 2012 20:52:57 GMT",
+        "server": "Apache",
+        "vary": "Accept-Encoding,User-Agent"
+      }
+    },
+    "content_type": "text/html;charset=utf-8"
+  },
+  "https://web.archive.org/web/20130422021109id_/http://www.gulfarabnews.com/robots.txt": {
+    "path": "www.gulfarabnews.com/20130422021109/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Mon, 22 Apr 2013 02:11:09 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130516131254id_/http://www.gulfarabnews.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Thu, 16 May 2013 13:12:54 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.gulfarabnews.com/20130516131254/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130617191654id_/http://www.gulfarabnews.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Mon, 17 Jun 2013 19:16:54 GMT",
+        "server": "Apache"
+      }
+    },
+    "path": "www.gulfarabnews.com/20130617191654/robots.txt",
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130721221627id_/http://www.gulfarabnews.com/robots.txt": {
+    "path": "www.gulfarabnews.com/20130721221627/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Sun, 21 Jul 2013 22:16:27 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20130724133304id_/http://www.gulfarabnews.com/robots.txt": {
+    "path": "www.gulfarabnews.com/20130724133304/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Wed, 24 Jul 2013 13:33:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

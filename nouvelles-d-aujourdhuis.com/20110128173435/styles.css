@@ -1,0 +1,147 @@
+/* CSS Document */
+
+body {   font-family: Verdana, Arial, Helvetica, sans-serif;
+color: #7a181a;}
+
+h1 {font-size: 14px;
+	font-weight: bold;
+	color: #8a9638;
+	border-bottom:double;
+	padding: 0px;
+	margin: 0px 0 2px 0;}
+
+h2 {font-size: 12px;
+	font-weight: bold;
+	color: #8a9638;
+	padding: 0px;
+	margin: 5px 0 2px 0;}
+
+
+ul	
+{	margin: 0;    /*whole box info*/
+	padding: 0;}
+
+li
+{	list-style: none;
+	margin: 0px;
+	padding: 0 0 3px 0;
+	color:#8a9638;  /*controls descriptor text for links*/
+	font-size: 12px;  /*controls descriptor text for links*/
+	text-decoration: none;/*item info*/} 
+
+
+li a 
+{	font-size: 12px;  /*link on item info*/
+	color: #7a181a; /*red*/
+	padding: 0 0 1px 0;
+	text-decoration: none;
+	}
+	
+li a:hover {text-decoration: underline;}
+
+
+#wrap 
+{	position: relative;
+	margin: 0px; 
+	padding: 0px;
+	height: 100%;
+	width: 737px;}
+
+#top_image
+{	float: left;
+	height: 200px;
+	width: 780px;
+	padding: 0px;
+	background:url('images/top_image.jpg') no-repeat;}
+	
+
+/*right NAGIVATION*/
+#navcontainer    /**Keep container- stops the flickering**/
+{	float: right;
+	width: 140px;}
+
+#navlist /**Set as ul=' '**/
+{	padding: 0px;
+	margin-left: 0;
+	width: 140px;
+	color: #be2f27;}
+
+#navlist li
+{	list-style: none;
+	margin: 0px;
+	padding:0px;
+	border-left: 0px #004080 solid;
+	border-bottom: 1px #7a181a solid; /*dk red*/
+	text-align: left;}
+
+#navlist li a
+{	display: block;
+	padding: 0.7em 0.5em 0.7em 0.9em;
+	text-decoration: none;}
+
+
+
+#navlist li a:hover
+{	font-weight:none;
+	text-align: right;
+	color: #FFFFFF;
+	background: #7a181a; /*dk red*/
+	border-right: 8px #8a9638 solid;  /*lime green*/}
+	
+	
+.selected 
+{	color: #fff;
+	background: #7a181a; /*dk red*/
+	border-right: 8px #8a9638 solid;  /*lime green*/}
+	
+	
+/******************/
+
+#left_box
+{	float: left;
+	height: 100%;
+	margin: 0px;
+	padding: 5px;}
+	
+#center_box
+{	float: left;
+	height: 100%;
+	margin: 0 0 0 9px;
+	padding: 5px;}
+	
+#login_info
+{	float: left;
+	width: 400px;
+	height: 50px;}
+
+	
+#login
+{	float: left;
+	width: 600px;
+	height: 350px;
+}
+	
+
+	
+
+
+	
+/******************/
+
+.box_2 {width: 200px;}
+.box_25 {width: 250px;}
+.box_3 {width: 325px;}
+.box_4 {width: 400px;}
+
+.box_border {border-right: 1px dotted #7a181a;}
+
+	
+#footer 
+{	clear: both;
+	width: 750px;
+	height: 20px;
+	text-align: center;
+	color:#8a9638;
+	font-size: 10px;}
+
+

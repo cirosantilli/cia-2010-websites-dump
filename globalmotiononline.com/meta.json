@@ -1,4 +1,452 @@
 {
+  "https://web.archive.org/web/20090831110259id_/http://globalmotiononline.com/tcfyx/jzhhq/luster.htm": {
+    "path": "globalmotiononline.com/20090831110259/tcfyx/jzhhq/luster.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15394",
+        "date": "Mon, 31 Aug 2009 11:00:59 GMT",
+        "etag": "\"180859a-3c22-4a06ca9d\"",
+        "last-modified": "Sun, 10 May 2009 12:37:49 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20090901122615id_/http://globalmotiononline.com/tcfyx/jzhhq/luster.htm": {
+    "path": "globalmotiononline.com/20090901122615/tcfyx/jzhhq/luster.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15394",
+        "date": "Tue, 01 Sep 2009 12:24:08 GMT",
+        "etag": "\"180859a-3c22-4a06ca9d\"",
+        "last-modified": "Sun, 10 May 2009 12:37:49 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100114193806id_/http://globalmotiononline.com/tcfyx/jzhhq/equip.htm": {
+    "path": "globalmotiononline.com/20100114193806/tcfyx/jzhhq/equip.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15682",
+        "date": "Thu, 14 Jan 2010 19:38:05 GMT",
+        "etag": "\"180831b-3d42-4a06a06e\"",
+        "last-modified": "Sun, 10 May 2009 09:37:50 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100114193911id_/http://globalmotiononline.com/tcfyx/jzhhq/scandals.htm": {
+    "path": "globalmotiononline.com/20100114193911/tcfyx/jzhhq/scandals.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16795",
+        "date": "Thu, 14 Jan 2010 19:39:11 GMT",
+        "etag": "\"1808342-419b-4a06ae7d\"",
+        "last-modified": "Sun, 10 May 2009 10:37:49 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100114203801id_/http://globalmotiononline.com/tcfyx/jzhhq/thunderbird.htm": {
+    "path": "globalmotiononline.com/20100114203801/tcfyx/jzhhq/thunderbird.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "17973",
+        "date": "Thu, 14 Jan 2010 20:38:01 GMT",
+        "etag": "\"1808341-4635-4a06c046\"",
+        "last-modified": "Sun, 10 May 2009 11:53:42 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100115114050id_/http://globalmotiononline.com/tcfyx/jzhhq/layla.htm": {
+    "path": "globalmotiononline.com/20100115114050/tcfyx/jzhhq/layla.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14577",
+        "date": "Fri, 15 Jan 2010 11:40:50 GMT",
+        "etag": "\"1808325-38f1-4a06a425\"",
+        "last-modified": "Sun, 10 May 2009 09:53:41 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100115120808id_/http://globalmotiononline.com/tcfyx/jzhhq/pilgrims.htm": {
+    "path": "globalmotiononline.com/20100115120808/tcfyx/jzhhq/pilgrims.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "17307",
+        "date": "Fri, 15 Jan 2010 12:08:08 GMT",
+        "etag": "\"1808307-439b-4a069967\"",
+        "last-modified": "Sun, 10 May 2009 09:07:51 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100115130758id_/http://globalmotiononline.com/tcfyx/jzhhq/honeymoon.htm": {
+    "path": "globalmotiononline.com/20100115130758/tcfyx/jzhhq/honeymoon.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "17630",
+        "date": "Fri, 15 Jan 2010 13:07:58 GMT",
+        "etag": "\"1808313-44de-4a069d1e\"",
+        "last-modified": "Sun, 10 May 2009 09:23:42 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100116042126id_/http://globalmotiononline.com/tcfyx/jzhhq/torrey.htm": {
+    "path": "globalmotiononline.com/20100116042126/tcfyx/jzhhq/torrey.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15870",
+        "date": "Sat, 16 Jan 2010 04:21:26 GMT",
+        "etag": "\"18082e1-3dfe-4a068b5e\"",
+        "last-modified": "Sun, 10 May 2009 08:07:58 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100116053005id_/http://globalmotiononline.com/tcfyx/jzhhq/miracles.htm": {
+    "path": "globalmotiononline.com/20100116053005/tcfyx/jzhhq/miracles.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "17191",
+        "date": "Sat, 16 Jan 2010 05:30:04 GMT",
+        "etag": "\"1808373-4327-4a06c044\"",
+        "last-modified": "Sun, 10 May 2009 11:53:40 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100116180241id_/http://globalmotiononline.com/tcfyx/jzhhq/bikes.htm": {
+    "path": "globalmotiononline.com/20100116180241/tcfyx/jzhhq/bikes.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "15376",
+        "date": "Sat, 16 Jan 2010 18:02:40 GMT",
+        "etag": "\"1808305-3c10-4a069965\"",
+        "last-modified": "Sun, 10 May 2009 09:07:49 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100116224136id_/http://globalmotiononline.com/tcfyx/jzhhq/ridgewood.htm": {
+    "path": "globalmotiononline.com/20100116224136/tcfyx/jzhhq/ridgewood.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "17351",
+        "date": "Sat, 16 Jan 2010 22:41:36 GMT",
+        "etag": "\"180835c-43c7-4a06b93b\"",
+        "last-modified": "Sun, 10 May 2009 11:23:39 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100117023008id_/http://globalmotiononline.com/tcfyx/jzhhq/rosedale.htm": {
+    "path": "globalmotiononline.com/20100117023008/tcfyx/jzhhq/rosedale.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16617",
+        "date": "Sun, 17 Jan 2010 02:30:08 GMT",
+        "etag": "\"180831c-40e9-4a06a06f\"",
+        "last-modified": "Sun, 10 May 2009 09:37:51 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100117023016id_/http://globalmotiononline.com/tcfyx/jzhhq/episode.htm": {
+    "path": "globalmotiononline.com/20100117023016/tcfyx/jzhhq/episode.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "17554",
+        "date": "Sun, 17 Jan 2010 02:30:16 GMT",
+        "etag": "\"1808301-4492-4a069618\"",
+        "last-modified": "Sun, 10 May 2009 08:53:44 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100117032823id_/http://globalmotiononline.com/tcfyx/jzhhq/honeymoon.htm": {
+    "path": "globalmotiononline.com/20100117032823/tcfyx/jzhhq/honeymoon.htm",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "17630",
+        "date": "Sun, 17 Jan 2010 03:28:22 GMT",
+        "etag": "\"1808313-44de-4a069d1e\"",
+        "last-modified": "Sun, 10 May 2009 09:23:42 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100212213302id_/http://globalmotiononline.com/links_nutrition.html": {
+    "path": "globalmotiononline.com/20100212213302/links_nutrition.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8292",
+        "date": "Fri, 12 Feb 2010 21:33:01 GMT",
+        "etag": "\"155c14a-2064-4adf0015\"",
+        "last-modified": "Wed, 21 Oct 2009 12:35:33 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100212213306id_/http://globalmotiononline.com/": {
+    "path": "globalmotiononline.com/20100212213306/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8019",
+        "date": "Fri, 12 Feb 2010 21:33:06 GMT",
+        "etag": "\"155c146-1f53-4adf0417\"",
+        "last-modified": "Wed, 21 Oct 2009 12:52:39 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100315201201id_/http://globalmotiononline.com/links_nutrition.html": {
+    "path": "globalmotiononline.com/20100315201201/links_nutrition.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8292",
+        "date": "Mon, 15 Mar 2010 20:12:01 GMT",
+        "etag": "\"155c14a-2064-4adf0015\"",
+        "last-modified": "Wed, 21 Oct 2009 12:35:33 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100315205035id_/http://globalmotiononline.com/": {
+    "path": "globalmotiononline.com/20100315205035/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8038",
+        "date": "Mon, 15 Mar 2010 20:50:35 GMT",
+        "etag": "\"155c295-1f66-4b854da0\"",
+        "last-modified": "Wed, 24 Feb 2010 16:02:40 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100415195345id_/http://globalmotiononline.com/": {
+    "path": "globalmotiononline.com/20100415195345/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8038",
+        "date": "Thu, 15 Apr 2010 19:53:45 GMT",
+        "etag": "\"155c295-1f66-4b854da0\"",
+        "last-modified": "Wed, 24 Feb 2010 16:02:40 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100415220316id_/http://globalmotiononline.com/links_nutrition.html": {
+    "path": "globalmotiononline.com/20100415220316/links_nutrition.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8292",
+        "date": "Thu, 15 Apr 2010 22:03:16 GMT",
+        "etag": "\"155c14a-2064-4adf0015\"",
+        "last-modified": "Wed, 21 Oct 2009 12:35:33 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100519083842id_/http://globalmotiononline.com/links_nutrition.html": {
+    "path": "globalmotiononline.com/20100519083842/links_nutrition.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8292",
+        "date": "Wed, 19 May 2010 08:38:42 GMT",
+        "etag": "\"155c14a-2064-4adf0015\"",
+        "last-modified": "Wed, 21 Oct 2009 12:35:33 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100521164048id_/http://globalmotiononline.com/": {
+    "path": "globalmotiononline.com/20100521164048/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8038",
+        "date": "Fri, 21 May 2010 16:40:48 GMT",
+        "etag": "\"155c295-1f66-4b854da0\"",
+        "last-modified": "Wed, 24 Feb 2010 16:02:40 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100523061651id_/http://globalmotiononline.com/links_training.html": {
+    "path": "globalmotiononline.com/20100523061651/links_training.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14844",
+        "date": "Sun, 23 May 2010 06:16:51 GMT",
+        "etag": "\"155c29b-39fc-4b824634\"",
+        "last-modified": "Mon, 22 Feb 2010 08:54:12 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100619010112id_/http://globalmotiononline.com/links_nutrition.html": {
+    "path": "globalmotiononline.com/20100619010112/links_nutrition.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8292",
+        "date": "Sat, 19 Jun 2010 01:01:11 GMT",
+        "etag": "\"155c14a-2064-4adf0015\"",
+        "last-modified": "Wed, 21 Oct 2009 12:35:33 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100622052702id_/http://globalmotiononline.com/": {
+    "path": "globalmotiononline.com/20100622052702/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8038",
+        "date": "Tue, 22 Jun 2010 05:27:02 GMT",
+        "etag": "\"155c295-1f66-4b854da0\"",
+        "last-modified": "Wed, 24 Feb 2010 16:02:40 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100623091432id_/http://globalmotiononline.com/links_training.html": {
+    "path": "globalmotiononline.com/20100623091432/links_training.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14844",
+        "date": "Wed, 23 Jun 2010 09:14:31 GMT",
+        "etag": "\"155c29b-39fc-4b824634\"",
+        "last-modified": "Mon, 22 Feb 2010 08:54:12 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100720115703id_/http://globalmotiononline.com/links_nutrition.html": {
+    "path": "globalmotiononline.com/20100720115703/links_nutrition.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8292",
+        "date": "Tue, 20 Jul 2010 11:57:02 GMT",
+        "etag": "\"155c14a-2064-4adf0015\"",
+        "last-modified": "Wed, 21 Oct 2009 12:35:33 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100723015647id_/http://globalmotiononline.com/": {
+    "path": "globalmotiononline.com/20100723015647/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8038",
+        "date": "Fri, 23 Jul 2010 01:56:46 GMT",
+        "etag": "\"155c295-1f66-4b854da0\"",
+        "last-modified": "Wed, 24 Feb 2010 16:02:40 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100724065847id_/http://globalmotiononline.com/links_training.html": {
+    "path": "globalmotiononline.com/20100724065847/links_training.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14844",
+        "date": "Sat, 24 Jul 2010 06:58:47 GMT",
+        "etag": "\"155c29b-39fc-4b824634\"",
+        "last-modified": "Mon, 22 Feb 2010 08:54:12 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100821190856id_/http://globalmotiononline.com/links_nutrition.html": {
+    "path": "globalmotiononline.com/20100821190856/links_nutrition.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8292",
+        "date": "Sat, 21 Aug 2010 19:08:56 GMT",
+        "etag": "\"155c14a-2064-4adf0015\"",
+        "last-modified": "Wed, 21 Oct 2009 12:35:33 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20100823120427id_/http://globalmotiononline.com/": {
+    "path": "globalmotiononline.com/20100823120427/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8038",
+        "date": "Mon, 23 Aug 2010 12:04:27 GMT",
+        "etag": "\"155c295-1f66-4b854da0\"",
+        "last-modified": "Wed, 24 Feb 2010 16:02:40 GMT",
+        "server": "Apache"
+      }
+    }
+  },
   "https://web.archive.org/web/20100824120159id_/http://globalmotiononline.com/links_training.html": {
     "path": "globalmotiononline.com/20100824120159/links_training.html",
     "http": {
@@ -9,6 +457,20 @@
         "date": "Tue, 24 Aug 2010 12:01:59 GMT",
         "etag": "\"155c29b-39fc-4b824634\"",
         "last-modified": "Mon, 22 Feb 2010 08:54:12 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101124002101id_/http://globalmotiononline.com/": {
+    "path": "globalmotiononline.com/20101124002101/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8077",
+        "date": "Wed, 24 Nov 2010 00:21:01 GMT",
+        "etag": "\"155c146-1f8d-4ca5143a\"",
+        "last-modified": "Thu, 30 Sep 2010 22:50:34 GMT",
         "server": "Apache"
       }
     }
@@ -27,6 +489,148 @@
       }
     }
   },
+  "https://web.archive.org/web/20110129013525id_/http://globalmotiononline.com/favicon.ico": {
+    "path": "globalmotiononline.com/20110129013525/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "807",
+        "date": "Sat, 29 Jan 2011 01:35:25 GMT",
+        "etag": "\"b30158-327-4ce40d42\"",
+        "last-modified": "Wed, 17 Nov 2010 17:13:38 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110129013529id_/http://globalmotiononline.com/images/banner_top4.jpg": {
+    "path": "globalmotiononline.com/20110129013529/images/banner_top4.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9515",
+        "date": "Sat, 29 Jan 2011 01:35:29 GMT",
+        "etag": "\"155c159-252b-4adf00d5\"",
+        "last-modified": "Wed, 21 Oct 2009 12:38:45 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013533id_/http://globalmotiononline.com/images/banner_bottom2.jpg": {
+    "path": "globalmotiononline.com/20110129013533/images/banner_bottom2.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9761",
+        "date": "Sat, 29 Jan 2011 01:35:33 GMT",
+        "etag": "\"155c151-2621-4adf0049\"",
+        "last-modified": "Wed, 21 Oct 2009 12:36:25 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013549id_/http://globalmotiononline.com/images/banner_bottom3.jpg": {
+    "path": "globalmotiononline.com/20110129013549/images/banner_bottom3.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9401",
+        "date": "Sat, 29 Jan 2011 01:35:49 GMT",
+        "etag": "\"155c152-24b9-4adf0051\"",
+        "last-modified": "Wed, 21 Oct 2009 12:36:33 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013553id_/http://globalmotiononline.com/images/swimming.jpg": {
+    "path": "globalmotiononline.com/20110129013553/images/swimming.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3198",
+        "date": "Sat, 29 Jan 2011 01:35:53 GMT",
+        "etag": "\"155d4ec-c7e-4adf0156\"",
+        "last-modified": "Wed, 21 Oct 2009 12:40:54 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013556id_/http://globalmotiononline.com/images/cover_triathlete.jpg": {
+    "path": "globalmotiononline.com/20110129013556/images/cover_triathlete.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4811",
+        "date": "Sat, 29 Jan 2011 01:35:56 GMT",
+        "etag": "\"155c530-12cb-4adf00ac\"",
+        "last-modified": "Wed, 21 Oct 2009 12:38:04 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013600id_/http://globalmotiononline.com/images/cover_bicycling.jpg": {
+    "path": "globalmotiononline.com/20110129013600/images/cover_bicycling.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5077",
+        "date": "Sat, 29 Jan 2011 01:36:00 GMT",
+        "etag": "\"155c52a-13d5-4adf0095\"",
+        "last-modified": "Wed, 21 Oct 2009 12:37:41 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013603id_/http://globalmotiononline.com/images/banner_bottom4.jpg": {
+    "path": "globalmotiononline.com/20110129013603/images/banner_bottom4.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7668",
+        "date": "Sat, 29 Jan 2011 01:36:03 GMT",
+        "etag": "\"155c154-1df4-4adf0057\"",
+        "last-modified": "Wed, 21 Oct 2009 12:36:39 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013607id_/http://globalmotiononline.com/images/cycling.jpg": {
+    "path": "globalmotiononline.com/20110129013607/images/cycling.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4553",
+        "date": "Sat, 29 Jan 2011 01:36:07 GMT",
+        "etag": "\"155c532-11c9-4adf00b1\"",
+        "last-modified": "Wed, 21 Oct 2009 12:38:09 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013610id_/http://globalmotiononline.com/tri.css": {
+    "path": "globalmotiononline.com/20110129013610/tri.css",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6667",
+        "date": "Sat, 29 Jan 2011 01:36:10 GMT",
+        "etag": "\"155c14e-1a0b-4adf001e\"",
+        "last-modified": "Wed, 21 Oct 2009 12:35:42 GMT",
+        "server": "Apache"
+      }
+    }
+  },
   "https://web.archive.org/web/20110129013617id_/http://globalmotiononline.com/links_home.html": {
     "path": "globalmotiononline.com/20110129013617/links_home.html",
     "http": {
@@ -40,5 +644,714 @@
         "server": "Apache"
       }
     }
+  },
+  "https://web.archive.org/web/20110129013625id_/http://globalmotiononline.com/images/rss.gif": {
+    "path": "globalmotiononline.com/20110129013625/images/rss.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "97",
+        "date": "Sat, 29 Jan 2011 01:36:25 GMT",
+        "etag": "\"155d4e8-61-4adf014a\"",
+        "last-modified": "Wed, 21 Oct 2009 12:40:42 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013630id_/http://globalmotiononline.com/images/picture_bottom.jpg": {
+    "path": "globalmotiononline.com/20110129013630/images/picture_bottom.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "529",
+        "date": "Sat, 29 Jan 2011 01:36:30 GMT",
+        "etag": "\"155d4e7-211-4adf0149\"",
+        "last-modified": "Wed, 21 Oct 2009 12:40:41 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013633id_/http://globalmotiononline.com/images/home2.jpg": {
+    "path": "globalmotiononline.com/20110129013633/images/home2.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7682",
+        "date": "Sat, 29 Jan 2011 01:36:48 GMT",
+        "etag": "\"155c54e-1e02-4adf00cd\"",
+        "last-modified": "Wed, 21 Oct 2009 12:38:37 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013720id_/http://globalmotiononline.com/images/cover_swimming.jpg": {
+    "path": "globalmotiononline.com/20110129013720/images/cover_swimming.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4133",
+        "date": "Sat, 29 Jan 2011 01:37:20 GMT",
+        "etag": "\"155c52f-1025-4adf00a9\"",
+        "last-modified": "Wed, 21 Oct 2009 12:38:01 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013724id_/http://globalmotiononline.com/images/banner_bottom1.jpg": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110129013729id_/http://globalmotiononline.com/images/home1.jpg": {
+    "path": "globalmotiononline.com/20110129013729/images/home1.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7952",
+        "date": "Sat, 29 Jan 2011 01:37:29 GMT",
+        "etag": "\"155c535-1f10-4adf00c5\"",
+        "last-modified": "Wed, 21 Oct 2009 12:38:29 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013743id_/http://globalmotiononline.com/images/cover_cyclesport.jpg": {
+    "path": "globalmotiononline.com/20110129013743/images/cover_cyclesport.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6587",
+        "date": "Sat, 29 Jan 2011 01:37:43 GMT",
+        "etag": "\"155c52b-19bb-4adf009c\"",
+        "last-modified": "Wed, 21 Oct 2009 12:37:48 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013747id_/http://globalmotiononline.com/images/banner_top5.jpg": {
+    "path": "globalmotiononline.com/20110129013747/images/banner_top5.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8061",
+        "date": "Sat, 29 Jan 2011 01:37:47 GMT",
+        "etag": "\"155c15a-1f7d-4adf0088\"",
+        "last-modified": "Wed, 21 Oct 2009 12:37:28 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013750id_/http://globalmotiononline.com/images/banner_top1.jpg": {
+    "path": "globalmotiononline.com/20110129013750/images/banner_top1.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8059",
+        "date": "Sat, 29 Jan 2011 01:37:50 GMT",
+        "etag": "\"155c156-1f7b-4adf0069\"",
+        "last-modified": "Wed, 21 Oct 2009 12:36:57 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013754id_/http://globalmotiononline.com/images/banner_top2.jpg": {
+    "path": "globalmotiononline.com/20110129013754/images/banner_top2.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10740",
+        "date": "Sat, 29 Jan 2011 01:37:54 GMT",
+        "etag": "\"155c157-29f4-4adf0071\"",
+        "last-modified": "Wed, 21 Oct 2009 12:37:05 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013757id_/http://globalmotiononline.com/images/logo.gif": {
+    "path": "globalmotiononline.com/20110129013757/images/logo.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5596",
+        "date": "Sat, 29 Jan 2011 01:37:57 GMT",
+        "etag": "\"155c554-15dc-4adf00d0\"",
+        "last-modified": "Wed, 21 Oct 2009 12:38:40 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013801id_/http://globalmotiononline.com/images/cover_running_fitness.jpg": {
+    "path": "globalmotiononline.com/20110129013801/images/cover_running_fitness.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5140",
+        "date": "Sat, 29 Jan 2011 01:38:01 GMT",
+        "etag": "\"155c52e-1414-4adf00a7\"",
+        "last-modified": "Wed, 21 Oct 2009 12:37:59 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013804id_/http://globalmotiononline.com/images/cover_runners_world.jpg": {
+    "path": "globalmotiononline.com/20110129013804/images/cover_runners_world.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4993",
+        "date": "Sat, 29 Jan 2011 01:38:04 GMT",
+        "etag": "\"155c52c-1381-4adf00a2\"",
+        "last-modified": "Wed, 21 Oct 2009 12:37:54 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013808id_/http://globalmotiononline.com/images/cover_running.jpg": {
+    "path": "globalmotiononline.com/20110129013808/images/cover_running.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4299",
+        "date": "Sat, 29 Jan 2011 01:38:08 GMT",
+        "etag": "\"155c52d-10cb-4adf00a5\"",
+        "last-modified": "Wed, 21 Oct 2009 12:37:57 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013812id_/http://globalmotiononline.com/images/banner_bottom5.jpg": {
+    "path": "globalmotiononline.com/20110129013812/images/banner_bottom5.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7286",
+        "date": "Sat, 29 Jan 2011 01:38:12 GMT",
+        "etag": "\"155c155-1c76-4adf007d\"",
+        "last-modified": "Wed, 21 Oct 2009 12:37:17 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013817id_/http://globalmotiononline.com/images/banner_top3.jpg": {
+    "path": "globalmotiononline.com/20110129013817/images/banner_top3.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10778",
+        "date": "Sat, 29 Jan 2011 01:38:18 GMT",
+        "etag": "\"155c158-2a1a-4adf007b\"",
+        "last-modified": "Wed, 21 Oct 2009 12:37:15 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013823id_/http://globalmotiononline.com/images/cover_triathlon.jpg": {
+    "path": "globalmotiononline.com/20110129013823/images/cover_triathlon.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5494",
+        "date": "Sat, 29 Jan 2011 01:38:23 GMT",
+        "etag": "\"155c531-1576-4adf00ae\"",
+        "last-modified": "Wed, 21 Oct 2009 12:38:06 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013828id_/http://globalmotiononline.com/images/running.jpg": {
+    "path": "globalmotiononline.com/20110129013828/images/running.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3955",
+        "date": "Sat, 29 Jan 2011 01:38:28 GMT",
+        "etag": "\"155d4e9-f73-4adf0151\"",
+        "last-modified": "Wed, 21 Oct 2009 12:40:49 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013831id_/http://globalmotiononline.com/images/bkgnd_red.jpg": {
+    "path": "globalmotiononline.com/20110129013831/images/bkgnd_red.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1519",
+        "date": "Sat, 29 Jan 2011 01:38:31 GMT",
+        "etag": "\"155c171-5ef-4adf008d\"",
+        "last-modified": "Wed, 21 Oct 2009 12:37:33 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013835id_/http://globalmotiononline.com/images/bullet_gold.gif": {
+    "path": "globalmotiononline.com/20110129013835/images/bullet_gold.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "49",
+        "date": "Sat, 29 Jan 2011 01:38:35 GMT",
+        "etag": "\"155c173-31-4adf008f\"",
+        "last-modified": "Wed, 21 Oct 2009 12:37:35 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013851id_/http://globalmotiononline.com/images/bullet_red.gif": {
+    "path": "globalmotiononline.com/20110129013851/images/bullet_red.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "49",
+        "date": "Sat, 29 Jan 2011 01:38:51 GMT",
+        "etag": "\"155c529-31-4adf0092\"",
+        "last-modified": "Wed, 21 Oct 2009 12:37:38 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013854id_/http://globalmotiononline.com/images/bkgnd_blue.jpg": {
+    "path": "globalmotiononline.com/20110129013854/images/bkgnd_blue.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1768",
+        "date": "Sat, 29 Jan 2011 01:38:54 GMT",
+        "etag": "\"155c15c-6e8-4adf008a\"",
+        "last-modified": "Wed, 21 Oct 2009 12:37:30 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013857id_/http://globalmotiononline.com/images/bullet_green.gif": {
+    "path": "globalmotiononline.com/20110129013857/images/bullet_green.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "49",
+        "date": "Sat, 29 Jan 2011 01:38:57 GMT",
+        "etag": "\"155c528-31-4adf0090\"",
+        "last-modified": "Wed, 21 Oct 2009 12:37:36 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013901id_/http://globalmotiononline.com/images/bullet_blue.gif": {
+    "path": "globalmotiononline.com/20110129013901/images/bullet_blue.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "49",
+        "date": "Sat, 29 Jan 2011 01:39:01 GMT",
+        "etag": "\"155c172-31-4adf008e\"",
+        "last-modified": "Wed, 21 Oct 2009 12:37:34 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013904id_/http://globalmotiononline.com/images/bkgnd_green.jpg": {
+    "path": "globalmotiononline.com/20110129013904/images/bkgnd_green.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1989",
+        "date": "Sat, 29 Jan 2011 01:39:04 GMT",
+        "etag": "\"155c15d-7c5-4adf008c\"",
+        "last-modified": "Wed, 21 Oct 2009 12:37:32 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013907id_/http://globalmotiononline.com/images/logo_xtri.gif": {
+    "path": "globalmotiononline.com/20110129013907/images/logo_xtri.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1258",
+        "date": "Sat, 29 Jan 2011 01:39:07 GMT",
+        "etag": "\"155d4e4-4ea-4adf0141\"",
+        "last-modified": "Wed, 21 Oct 2009 12:40:33 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013911id_/http://globalmotiononline.com/images/logo_ironman_switzerland.gif": {
+    "path": "globalmotiononline.com/20110129013911/images/logo_ironman_switzerland.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1556",
+        "date": "Sat, 29 Jan 2011 01:39:11 GMT",
+        "etag": "\"155d4b8-614-4adf0107\"",
+        "last-modified": "Wed, 21 Oct 2009 12:39:35 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013914id_/http://globalmotiononline.com/images/logo_new_england.jpg": {
+    "path": "globalmotiononline.com/20110129013914/images/logo_new_england.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6501",
+        "date": "Sat, 29 Jan 2011 01:39:14 GMT",
+        "etag": "\"155d4c2-1965-4adf011d\"",
+        "last-modified": "Wed, 21 Oct 2009 12:39:57 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013918id_/http://globalmotiononline.com/images/triathlon1.jpg": {
+    "path": "globalmotiononline.com/20110129013918/images/triathlon1.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "13053",
+        "date": "Sat, 29 Jan 2011 01:39:18 GMT",
+        "etag": "\"155d4f3-32fd-4adf017a\"",
+        "last-modified": "Wed, 21 Oct 2009 12:41:30 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013922id_/http://globalmotiononline.com/images/logo_capital_texas.jpg": {
+    "path": "globalmotiononline.com/20110129013922/images/logo_capital_texas.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3256",
+        "date": "Sat, 29 Jan 2011 01:39:22 GMT",
+        "etag": "\"155d4a7-cb8-4adf00dd\"",
+        "last-modified": "Wed, 21 Oct 2009 12:38:53 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013939id_/http://globalmotiononline.com/images/logo_triathlete_store.gif": {
+    "path": "globalmotiononline.com/20110129013939/images/logo_triathlete_store.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1013",
+        "date": "Sat, 29 Jan 2011 01:39:39 GMT",
+        "etag": "\"155d4db-3f5-4adf0139\"",
+        "last-modified": "Wed, 21 Oct 2009 12:40:25 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013943id_/http://globalmotiononline.com/images/triathlon2.jpg": {
+    "path": "globalmotiononline.com/20110129013943/images/triathlon2.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7129",
+        "date": "Sat, 29 Jan 2011 01:39:43 GMT",
+        "etag": "\"155d4f4-1bd9-4adf0172\"",
+        "last-modified": "Wed, 21 Oct 2009 12:41:22 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013947id_/http://globalmotiononline.com/images/logo_loaring.gif": {
+    "path": "globalmotiononline.com/20110129013947/images/logo_loaring.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2817",
+        "date": "Sat, 29 Jan 2011 01:39:47 GMT",
+        "etag": "\"155d4bd-b01-4adf010d\"",
+        "last-modified": "Wed, 21 Oct 2009 12:39:41 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013951id_/http://globalmotiononline.com/images/logo_one_tri.gif": {
+    "path": "globalmotiononline.com/20110129013951/images/logo_one_tri.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2858",
+        "date": "Sat, 29 Jan 2011 01:39:51 GMT",
+        "etag": "\"155d4c4-b2a-4adf0119\"",
+        "last-modified": "Wed, 21 Oct 2009 12:39:53 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013955id_/http://globalmotiononline.com/images/logo_ironman_brazil.jpg": {
+    "path": "globalmotiononline.com/20110129013955/images/logo_ironman_brazil.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4930",
+        "date": "Sat, 29 Jan 2011 01:39:55 GMT",
+        "etag": "\"155d4b7-1342-4adf0107\"",
+        "last-modified": "Wed, 21 Oct 2009 12:39:35 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013959id_/http://globalmotiononline.com/images/logo_tri_village.gif": {
+    "path": "globalmotiononline.com/20110129013959/images/logo_tri_village.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "918",
+        "date": "Sat, 29 Jan 2011 01:39:59 GMT",
+        "etag": "\"155d4da-396-4adf0138\"",
+        "last-modified": "Wed, 21 Oct 2009 12:40:24 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129014003id_/http://globalmotiononline.com/images/logo_enduro.gif": {
+    "path": "globalmotiononline.com/20110129014003/images/logo_enduro.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1662",
+        "date": "Sat, 29 Jan 2011 01:40:03 GMT",
+        "etag": "\"155d4ad-67e-4adf00ea\"",
+        "last-modified": "Wed, 21 Oct 2009 12:39:06 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110703171904id_/http://globalmotiononline.com/tcfyx/jzhhq/bikes.htm": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 03 Jul 2011 17:19:04 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "path": "globalmotiononline.com/20110703171904/tcfyx/jzhhq/bikes.htm",
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110703171909id_/http://globalmotiononline.com/tcfyx/jzhhq/episode.htm": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 03 Jul 2011 17:19:09 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "path": "globalmotiononline.com/20110703171909/tcfyx/jzhhq/episode.htm",
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110703171914id_/http://globalmotiononline.com/tcfyx/jzhhq/equip.htm": {
+    "path": "globalmotiononline.com/20110703171914/tcfyx/jzhhq/equip.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 03 Jul 2011 17:19:14 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110703171920id_/http://globalmotiononline.com/tcfyx/jzhhq/honeymoon.htm": {
+    "path": "globalmotiononline.com/20110703171920/tcfyx/jzhhq/honeymoon.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 03 Jul 2011 17:19:20 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110703171925id_/http://globalmotiononline.com/tcfyx/jzhhq/layla.htm": {
+    "path": "globalmotiononline.com/20110703171925/tcfyx/jzhhq/layla.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 03 Jul 2011 17:19:25 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110703171931id_/http://globalmotiononline.com/tcfyx/jzhhq/miracles.htm": {
+    "path": "globalmotiononline.com/20110703171931/tcfyx/jzhhq/miracles.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 03 Jul 2011 17:19:31 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110703171936id_/http://globalmotiononline.com/tcfyx/jzhhq/pilgrims.htm": {
+    "path": "globalmotiononline.com/20110703171936/tcfyx/jzhhq/pilgrims.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 03 Jul 2011 17:19:36 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110703171942id_/http://globalmotiononline.com/tcfyx/jzhhq/ridgewood.htm": {
+    "path": "globalmotiononline.com/20110703171942/tcfyx/jzhhq/ridgewood.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 03 Jul 2011 17:19:42 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110703171947id_/http://globalmotiononline.com/tcfyx/jzhhq/rosedale.htm": {
+    "path": "globalmotiononline.com/20110703171947/tcfyx/jzhhq/rosedale.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 03 Jul 2011 17:19:47 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110703171951id_/http://globalmotiononline.com/tcfyx/jzhhq/scandals.htm": {
+    "path": "globalmotiononline.com/20110703171951/tcfyx/jzhhq/scandals.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 03 Jul 2011 17:19:51 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110703171957id_/http://globalmotiononline.com/tcfyx/jzhhq/thunderbird.htm": {
+    "path": "globalmotiononline.com/20110703171957/tcfyx/jzhhq/thunderbird.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 03 Jul 2011 17:19:56 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110703172002id_/http://globalmotiononline.com/tcfyx/jzhhq/torrey.htm": {
+    "path": "globalmotiononline.com/20110703172002/tcfyx/jzhhq/torrey.htm",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 03 Jul 2011 17:20:02 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20110913211825id_/http://globalmotiononline.com/robots.txt": {
+    "path": "globalmotiononline.com/20110913211825/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Tue, 13 Sep 2011 21:18:25 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111212214142id_/http://globalmotiononline.com/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20110913211825id_/http://www.globalmotiononline.com/robots.txt"
+  },
+  "https://web.archive.org/web/20120707064626id_/http://globalmotiononline.com/robots.txt": {
+    "path": "globalmotiononline.com/20120707064626/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Sat, 07 Jul 2012 06:46:26 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120708033249id_/http://globalmotiononline.com/robots.txt": {
+    "path": "globalmotiononline.com/20120708033249/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Sun, 08 Jul 2012 03:32:49 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "content_type": "text/html"
   }
 }

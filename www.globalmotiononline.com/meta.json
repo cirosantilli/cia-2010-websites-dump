@@ -1,0 +1,48 @@
+{
+  "https://web.archive.org/web/20110913211825id_/http://www.globalmotiononline.com/robots.txt": {
+    "path": "www.globalmotiononline.com/20110913211825/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Tue, 13 Sep 2011 21:18:25 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20111212214143id_/http://www.globalmotiononline.com/robots.txt": {
+    "http": {
+      "status": 404
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20110913211825id_/http://www.globalmotiononline.com/robots.txt"
+  },
+  "https://web.archive.org/web/20120707064626id_/http://www.globalmotiononline.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Sat, 07 Jul 2012 06:46:26 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "path": "www.globalmotiononline.com/20120707064626/robots.txt",
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20120708033249id_/http://www.globalmotiononline.com/robots.txt": {
+    "http": {
+      "status": 404,
+      "headers": {
+        "date": "Sun, 08 Jul 2012 03:32:49 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/4.4.9"
+      }
+    },
+    "path": "www.globalmotiononline.com/20120708033249/robots.txt",
+    "content_type": "text/html"
+  }
+}

@@ -1,4 +1,18 @@
 {
+  "https://web.archive.org/web/20131014144558id_/https://headlines.mid-east-news.com/robots.txt": {
+    "path": "headlines.mid-east-news.com/20131014144558/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "31",
+        "date": "Mon, 14 Oct 2013 14:45:59 GMT",
+        "etag": "\"31000c0-1f-4d136729a5a00\"",
+        "last-modified": "Wed, 19 Dec 2012 15:41:28 GMT",
+        "server": "Apache"
+      }
+    }
+  },
   "https://web.archive.org/web/20131014144619id_/https://headlines.mid-east-news.com/story.php": {
     "path": "headlines.mid-east-news.com/20131014144619/story.php",
     "http": {

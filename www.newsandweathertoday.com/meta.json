@@ -1,4 +1,204 @@
 {
+  "https://web.archive.org/web/20030415003601id_/http://www.newsandweathertoday.com/": {
+    "path": "www.newsandweathertoday.com/20030415003601/index.html",
+    "http": {
+      "headers": {
+        "cache-control": "private",
+        "connection": "Keep-Alive",
+        "content-length": "547",
+        "date": "Tue, 15 Apr 2003 00:36:01 GMT",
+        "server": "Microsoft-IIS/5.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20030415003601id_/http://www.newsandweathertoday.com/robots.txt": {
+    "path": "www.newsandweathertoday.com/20030415003601/robots.txt",
+    "http": {
+      "headers": {
+        "cache-control": "private",
+        "connection": "Keep-Alive",
+        "content-length": "628",
+        "date": "Tue, 15 Apr 2003 00:35:32 GMT",
+        "server": "Microsoft-IIS/5.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20030623061709id_/http://www.newsandweathertoday.com/": {
+    "path": "www.newsandweathertoday.com/20030623061709/index.html",
+    "http": {
+      "headers": {
+        "cache-control": "private",
+        "connection": "close",
+        "content-length": "622",
+        "date": "Mon, 23 Jun 2003 06:13:39 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-aspnet-version": "1.1.4322",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20030623061709id_/http://www.newsandweathertoday.com/robots.txt": {
+    "path": "www.newsandweathertoday.com/20030623061709/robots.txt",
+    "http": {
+      "headers": {
+        "cache-control": "private",
+        "connection": "close",
+        "content-length": "644",
+        "date": "Mon, 23 Jun 2003 06:14:50 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-aspnet-version": "1.1.4322",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20030803022156id_/http://www.newsandweathertoday.com/": {
+    "path": "www.newsandweathertoday.com/20030803022156/index.html",
+    "http": {
+      "headers": {
+        "cache-control": "private",
+        "connection": "close",
+        "content-length": "626",
+        "date": "Sun, 03 Aug 2003 02:18:28 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-aspnet-version": "1.1.4322",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20030803022156id_/http://www.newsandweathertoday.com/robots.txt": {
+    "path": "www.newsandweathertoday.com/20030803022156/robots.txt",
+    "http": {
+      "headers": {
+        "cache-control": "private",
+        "connection": "close",
+        "content-length": "651",
+        "date": "Sun, 03 Aug 2003 02:22:04 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-aspnet-version": "1.1.4322",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20040102041418id_/http://www.newsandweathertoday.com/": {
+    "path": "www.newsandweathertoday.com/20040102041418/index.html",
+    "http": {
+      "headers": {
+        "cache-control": "public, max-age=60",
+        "connection": "close",
+        "content-length": "629",
+        "date": "Fri, 02 Jan 2004 04:17:09 GMT",
+        "expires": "Fri, 02 Jan 2004 04:18:09 GMT",
+        "last-modified": "Fri, 02 Jan 2004 04:17:09 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "vary": "*",
+        "x-aspnet-version": "1.1.4322"
+      }
+    }
+  },
+  "https://web.archive.org/web/20040102041418id_/http://www.newsandweathertoday.com/robots.txt": {
+    "path": "www.newsandweathertoday.com/20040102041418/robots.txt",
+    "http": {
+      "headers": {
+        "cache-control": "public, max-age=60",
+        "connection": "close",
+        "content-length": "650",
+        "date": "Fri, 02 Jan 2004 04:18:01 GMT",
+        "expires": "Fri, 02 Jan 2004 04:19:01 GMT",
+        "last-modified": "Fri, 02 Jan 2004 04:18:01 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "vary": "*",
+        "x-aspnet-version": "1.1.4322",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20040204201339id_/http://www.newsandweathertoday.com/": {
+    "path": "www.newsandweathertoday.com/20040204201339/index.html",
+    "http": {
+      "headers": {
+        "cache-control": "public, max-age=60",
+        "connection": "close",
+        "content-length": "629",
+        "date": "Wed, 04 Feb 2004 20:12:32 GMT",
+        "expires": "Wed, 04 Feb 2004 20:13:32 GMT",
+        "last-modified": "Wed, 04 Feb 2004 20:12:32 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "vary": "*",
+        "x-aspnet-version": "1.1.4322"
+      }
+    }
+  },
+  "https://web.archive.org/web/20040204201339id_/http://www.newsandweathertoday.com/robots.txt": {
+    "path": "www.newsandweathertoday.com/20040204201339/robots.txt",
+    "http": {
+      "headers": {
+        "cache-control": "public, max-age=60",
+        "connection": "close",
+        "content-length": "650",
+        "date": "Wed, 04 Feb 2004 20:12:32 GMT",
+        "expires": "Wed, 04 Feb 2004 20:13:32 GMT",
+        "last-modified": "Wed, 04 Feb 2004 20:12:32 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "vary": "*",
+        "x-aspnet-version": "1.1.4322"
+      }
+    }
+  },
+  "https://web.archive.org/web/20040506055719id_/http://www.newsandweathertoday.com/": {
+    "path": "www.newsandweathertoday.com/20040506055719/index.html",
+    "http": {
+      "headers": {
+        "cache-control": "private",
+        "date": "Thu, 06 May 2004 05:56:37 GMT",
+        "server": "Microsoft-IIS/5.0",
+        "x-aspnet-version": "1.1.4322",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20040506055719id_/http://www.newsandweathertoday.com/robots.txt": {
+    "path": "www.newsandweathertoday.com/20040506055719/robots.txt",
+    "http": {
+      "headers": {
+        "cache-control": "private",
+        "connection": "close",
+        "date": "Thu, 06 May 2004 05:57:19 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-aspnet-version": "1.1.4322",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20040610212046id_/http://www.newsandweathertoday.com/robots.txt": {
+    "path": "www.newsandweathertoday.com/20040610212046/robots.txt",
+    "http": {
+      "headers": {
+        "cache-control": "private",
+        "connection": "close",
+        "date": "Thu, 10 Jun 2004 21:23:44 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-aspnet-version": "1.1.4322",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20040610212047id_/http://www.newsandweathertoday.com/": {
+    "path": "www.newsandweathertoday.com/20040610212047/index.html",
+    "http": {
+      "headers": {
+        "cache-control": "private",
+        "connection": "close",
+        "date": "Thu, 10 Jun 2004 21:23:01 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-aspnet-version": "1.1.4322",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20041108143700id_/http://www.newsandweathertoday.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040925233220id_/http://newsandweathertoday.com/robots.txt"
+  },
   "https://web.archive.org/web/20110208063146id_/http://www.newsandweathertoday.com//newsfeeds/feeds.php?src=http%3A%2F%2Frss.cnn.com%2Frss%2Fcnn_world.rss&chan=y&targ=y&html=y": {
     "status": "missing"
   },
@@ -24,6 +224,19 @@
         "date": "Tue, 08 Feb 2011 19:33:19 GMT",
         "server": "Apache",
         "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110910092833id_/http://www.newsandweathertoday.com/robots.txt": {
+    "path": "www.newsandweathertoday.com/20110910092833/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "47",
+        "date": "Sat, 10 Sep 2011 09:28:33 GMT",
+        "etag": "\"f8270-2f-4ba93078\"",
+        "last-modified": "Tue, 23 Mar 2010 21:19:52 GMT",
+        "server": "Apache"
       }
     }
   }

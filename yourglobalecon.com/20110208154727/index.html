@@ -1,0 +1,159 @@
+<HTML>
+<HEAD>
+<TITLE>index</TITLE>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=iso-8859-1">
+<script language="JavaScript" type="text/JavaScript">
+<!--
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+//-->
+</script>
+</HEAD>
+<BODY BGCOLOR=#666666 onLoad="MM_preloadImages('images/corpnews_btn_rollover.jpg','images/global_btn_rollover.jpg','images/market_btn_rollover.jpg','images/related_btn_rollover.jpg','images/tools_btn_rollover.jpg','images/login_btn_rollover.jpg')">
+<!-- ImageReady Slices (idea.psd) -->
+<table width=800 border=0 cellpadding=0 cellspacing=0>
+  <tr>
+    <td colspan=3 valign="top" background="images/index_top.jpg"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td><div align="center"><br>
+                  <script>
+var MAX_ENGINES = 30;
+var SNARK_STRING = "hunting+the+snark";
+
+function MakeArray(n) {
+   for (var i = 1; i <= n; i++) {
+     this[i] = 0;
+   }
+   this.maxlen = n;
+   this.len = 0;
+   return this;
+}
+
+var engs = new MakeArray(MAX_ENGINES);
+
+function find_substring(needle, haystack) {
+   var i, needlen = needle.length, haylen = haystack.length;
+   for (i=0; i<=haylen-needlen; i++) {
+      if (needle == haystack.substring(i,i+needlen))
+        return i;
+   }
+   return false;
+}
+
+function Engine(name, opts, home, search) {
+  var snark = find_substring(SNARK_STRING, search);
+  this.name = name;
+  this.opts = opts;
+  this.home = home;
+  this.pre_snark = search.substring(0,snark);
+  this.post_snark= search.substring(snark+SNARK_STRING.length, search.length);
+}
+
+function Add(name, opts, home, search) {
+  engs.len++;
+  if (engs.len <= engs.maxlen) {
+    engs[engs.len] = new Engine(name, opts, home, search)
+  }
+  else {
+    alert("Better increase MAX_ENGINES: " + engs.len + ">" + engs.maxlen)
+  }
+}
+
+
+Add("Yahoo!", "",
+   "http://www.yahoo.com",
+   "http://search.yahoo.com/bin/search?p=hunting+the+snark");
+
+Add("Yahoo! Quotes", "SELECTED",
+   "http://www.yahoo.com/",
+   "http://quote.yahoo.com/q?s=hunting+the+snark&d=t");
+
+Add("HotBot","",
+   "http://www.hotbot.com",
+   "http://www.hotbot.com/search.html?MT=hunting+the+snark&DC=25");
+
+
+function HandleForm(form) {
+  form.submit();  
+  var i, oldq=form.searchq.value, newq="";
+  for (i=0; i<oldq.length; i++) {  // compress [ ]+ into \+
+    var thischar = oldq.charAt(i);
+    if (thischar != ' ')
+      newq += thischar;
+    else if (lastchar != ' ')
+      newq += '+';
+    lastchar = thischar;
+  }
+  var eng = engs[1+form.service.selectedIndex];
+  location.href = newq ? eng.pre_snark + newq + eng.post_snark : eng.home;
+}
+
+function DisplayForm() {
+  document.writeln('<CENTER><FORM OnSubmit="HandleForm(this); return false">');
+  document.writeln('<b>Search for</b> <INPUT size=40 name="searchq">');
+  document.writeln('<b>@</b> <SELECT name="service">');
+  for (i=1; i <= engs.len; i++) {
+    document.writeln("<OPTION " + engs[i].opts + "> " + engs[i].name);
+  }
+  document.writeln('</SELECT>');
+  document.writeln('<p><input type=submit value="Search">');
+  document.writeln('<input type=reset value="Reset">');
+  document.writeln('</FORM> </CENTER><p>');
+}
+
+DisplayForm();
+
+    </script>
+          </div></td>
+        </tr>
+    </table></td>
+  </tr>
+  <tr>
+    <td colspan=3 valign="top"><img src="images/index_header.jpg" width=800 height=131></td>
+  </tr>
+  <tr>
+    <td colspan=3 valign="top"><img src="images/index_message.jpg" width=800 height=178></td>
+  </tr>
+  <tr valign="top">
+    <td rowspan=3><img src="images/index_image.jpg" width=424 height=110></td>
+    <td><a href="corporate.html" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image11','','images/corpnews_btn_rollover.jpg',1)"><img src="images/corpnews_btn.jpg" name="Image11" width="170" height="36" border="0"></a></td>
+    <td><a href="related%20links.htm" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image14','','images/related_btn_rollover.jpg',1)"><img src="images/related_btn.jpg" name="Image14" width="206" height="36" border="0"></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="global.htm" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image12','','images/global_btn_rollover.jpg',1)"><img src="images/global_btn.jpg" name="Image12" width="170" height="37" border="0"></a></td>
+    <td valign="top"><a href="tools.htm" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image15','','images/tools_btn_rollover.jpg',1)"><img src="images/tools_btn.jpg" name="Image15" width="206" height="37" border="0"></a></td>
+  </tr>
+  <tr>
+    <td valign="top"><a href="market.htm" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image13','','images/market_btn_rollover.jpg',1)"><img src="images/market_btn.jpg" name="Image13" width="170" height="37" border="0"></a></td>
+    <td valign="top"><a href="https://sslserver.com/yourglobalecon.com/cgi-bin/hedge.cgi" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image16','','images/login_btn_rollover.jpg',1)"><img src="images/login_btn.jpg" name="Image16" width="206" height="37" border="0"></a></td>
+  </tr>
+  <tr>
+    <td colspan=3 valign="top"><img src="images/index_bottom.jpg" width=800 height=100 border="0" usemap="#Map"></td>
+  </tr>
+</table>
+<!-- End ImageReady Slices -->
+<map name="Map">
+  <area shape="rect" coords="508,60,772,78" href="about.htm" alt="About i.Finance">
+</map>
+</BODY>
+</HTML>

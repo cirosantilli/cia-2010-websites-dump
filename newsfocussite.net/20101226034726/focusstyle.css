@@ -1,0 +1,91 @@
+/* CSS Document */
+
+body {
+	font-family:  Trebuchet MS, Arial, Helvetica, sans-serif; font-size: 11px; color:#06C; margin: 0px; padding: 0px; background-color:#999; 	}
+	
+h1 {font-size: 11px; font-weight: normal; text-transform: uppercase; letter-spacing:.1em; margin: 0px; padding: 3px 5px; color:#fff; background-color:#CCC; width: auto;}
+h2 {font-size: 11px; font-weight: bold; color:#FFF; background-color:#036;}
+h3 {font-size: 10px; font-weight: normal; text-transform: uppercase; letter-spacing:.1em; margin: 0px; padding: 3px 5px; color:#069;}
+h4 {font-size: 10px; font-weight: normal; text-transform: uppercase; letter-spacing:.1em; margin: 0px; padding: 3px 5px; color:#fff; background-color:#036; width: auto;}
+
+#headings {font-size: 11px; font-weight: normal; text-transform: uppercase; letter-spacing:.1em; padding: 3px 5px; margin-bottom:5px; color:#fff; background-color:#CCC; width: auto;}
+ 
+a:link {  text-decoration:none; font-weight:normal; color:#666; }
+a:visited {	text-decoration:none; font-weight:normal; color:#666; }
+a:hover { text-decoration:underline; font-weight:normal; color:#09F;}
+a:active { text-decoration: none; font-weight:normal; color:#333;}
+
+ul {margin:0; padding:0; display:block; border:0;}
+li {margin:0; padding:3px 0px; list-style:none; border:0;} /*Always put at the begining of the css to eliminate the bullets.*/
+
+img{border: 0px; padding: 0px;}
+
+.scroll {
+	filter:Chroma(Color=#123456);
+	scrollbar-face-color:#123456;
+	scrollbar-shadow-color:#123456;
+	scrollbar-highlight-color:#123456;
+	scrollbar-3dlight-color:#123456;
+	scrollbar-darkshadow-color:#123456;
+	scrollbar-track-color:#123456;
+	scrollbar-arrow-color:#000;
+	}
+	
+#wrap {position:relative; width:960px; height:1010px; left:50%; margin:0px 0px 0px -480px; background-color:#FFFFFF;    }
+
+#topbanner {float: left; width:960px; height:180px; margin:0px; padding:0px; border:0px; background-image:url(images/index_01.jpg); background-position:left; background-repeat:no-repeat;  }
+	  
+#search {float:left; width:250px; height:30px; margin: 60px 0px 5px 100px; padding: 0px; border: 0px;  }
+input { padding:2px; margin-right: 10px; border:1px solid #36C; font:10 Verdana, sans-serif; color:#000; }
+input.button { font: bold 11px Arial, Sans-serif; height: 22px; width:80px; margin: 0; padding: 2px 4px; color: #FFF; background:#3366cc; border:1px solid #36C; }
+	  
+#navigation { float: left; width:960px; height:33px; padding:0px; margin:0px; background-image:url(images/index_03.jpg); background-repeat:no-repeat;}
+
+ul#nav { margin:0px; padding-top:15px; text-align:right; }
+ul#nav li {display:inline; text-align:left;}
+ul#nav li a{color:#fff; font-size: 12px; text-decoration:none; padding:0px 15px; }
+ul#nav a:visited {color:#fff; }
+ul#nav a:hover{color:#06C; text-decoration:none; }
+  
+#maincontent{ float:left; width:960px; height:770px; margin:0px; padding:0px; border:0px; background-color:#fff;   }		 
+
+#info{float:left; width:530px; height:740px; margin:0px; padding:0px; border:0px; background-color:#fff;  }
+
+#column1 { float:left; display: inline; width:200px; height: 725px; padding: 0px; margin-right: 3px; margin-right: 0px; text-align:center; 	}
+	
+#feature { float:left; display: inline; width:430px; height: 140px; padding: 5px; margin-bottom: 20px; border: 1px solid #999; 	background-color:#fff; 	}
+	
+#feature_header {font-size: 12px; padding-right:6px; font-weight: bold; color:#FFF; background-color:#52070b;}
+
+#column2 { float:left; display: inline; width:245px; height: 715px; padding: 0px; margin: 15px 5px 10px 10px; -margin: 15px 5px 10px 5px; border: 1px solid #999; 	 }
+#column2_news { float:left; display: inline; width:239px; height: 680px; padding: 3px; margin: 0px; overflow:auto; 	 }
+
+#column2_news img{padding-right: 5px;}
+	 
+#column3 { float:left; display: inline; width:250px; height: 715px; padding: 0px; margin: 15px 0px 0px 10px; -margin: 15px 0px 10px 5px; 	 }
+	 
+#column3_news { float:left; display: inline; width:250px; height: 133px; padding: 0px; margin-bottom: 10px; border: 1px solid #999;  }
+#column3_feed{ 	float:left; display: inline; width:245px; height: 100px; padding: 2px; margin: 0px; overflow:auto;  }
+	 
+#column3_full { float:left; display: inline; width:250px; height: 551px; padding: 0px; margin: 15px 0px 0px 10px; -margin: 15px 0px 10px 5px; border: 1px solid #999;  }	 
+	 
+#column3_full_links { float:left; display: inline; width:245px; height: 514px; padding: 3px; margin: 0px; overflow:auto;  }
+	 
+#column3_full_links li a{color:#7db74f;}
+
+#column3_full_top { float:left; display: inline; width:244px; height: 130px; padding: 3px; color:#09F; margin: 15px 0px 10px 10px; -margin: 15px 0px 0px 5px; border: 1px solid #999; background-color:#036;  }
+#column3_full_top li a {color:#FFF;}
+#column3_full_top li a:visited {color:#FFF;}
+
+	
+#sidebar{float:right; display: inline; width:206px; height:725px; padding: 15px 5px 10px 10px; margin: 0px; background-image:url(images/sidebar_bkgd.jpg);
+	background-repeat:repeat-x;   }
+	  
+#sidebar_feature{float:right; display: inline; width:130px; height:100% auto;  padding: 5px; margin: 0px; background-color:#d5d3c3;   } 
+#sidebar_feature li a {color:#fff;}
+
+#login{ float:left; display: inline; width:600px; height: 740px; padding: 0px; margin: 15px 0px 10px 10px; -margin: 15px 0px 0px 5px; background-color:#fff;}
+
+#footer {float:left; width: 940px; height:30px; padding: 8px 10px 7px 10px; margin: 0px; text-align:center; color: #ccc; background-color:#003; }
+	   
+

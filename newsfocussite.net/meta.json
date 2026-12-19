@@ -1,4 +1,253 @@
 {
+  "https://web.archive.org/web/20050609011905id_/http://newsfocussite.net/robots.txt": {
+    "path": "newsfocussite.net/20050609011905/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "client-date": "Thu, 09 Jun 2005 08:19:05 GMT",
+        "client-peer": "72.9.250.194:80",
+        "connection": "close",
+        "date": "Thu, 09 Jun 2005 08:19:03 GMT",
+        "server": "Apache",
+        "title": "404 Not Found"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20101226034629id_/http://newsfocussite.net/robots.txt": {
+    "path": "newsfocussite.net/20101226034629/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Sun, 26 Dec 2010 03:42:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20101226034645id_/http://newsfocussite.net/": {
+    "path": "newsfocussite.net/20101226034645/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6652",
+        "date": "Sun, 26 Dec 2010 03:43:14 GMT",
+        "last-modified": "Wed, 03 Nov 2010 13:07:46 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101226034652id_/http://newsfocussite.net/favicon.ico": {
+    "path": "newsfocussite.net/20101226034652/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "328",
+        "date": "Sun, 26 Dec 2010 03:43:21 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20101226034656id_/http://newsfocussite.net/images/logo_atimes.jpg": {
+    "path": "newsfocussite.net/20101226034656/images/logo_atimes.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1855",
+        "date": "Sun, 26 Dec 2010 03:43:24 GMT",
+        "last-modified": "Wed, 03 Nov 2010 12:39:45 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101226034659id_/http://newsfocussite.net/images/logo_cnn.jpg": {
+    "path": "newsfocussite.net/20101226034659/images/logo_cnn.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2681",
+        "date": "Sun, 26 Dec 2010 03:43:27 GMT",
+        "last-modified": "Wed, 03 Nov 2010 12:39:45 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101226034705id_/http://newsfocussite.net/images/logo_reuters.jpg": {
+    "path": "newsfocussite.net/20101226034705/images/logo_reuters.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1827",
+        "date": "Sun, 26 Dec 2010 03:43:33 GMT",
+        "last-modified": "Wed, 03 Nov 2010 12:39:46 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101226034721id_/http://newsfocussite.net/images/ad_audiobook.jpg": {
+    "path": "newsfocussite.net/20101226034721/images/ad_audiobook.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14370",
+        "date": "Sun, 26 Dec 2010 03:43:49 GMT",
+        "last-modified": "Wed, 03 Nov 2010 12:39:40 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101226034726id_/http://newsfocussite.net/focusstyle.css": {
+    "path": "newsfocussite.net/20101226034726/focusstyle.css",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5563",
+        "date": "Sun, 26 Dec 2010 03:43:54 GMT",
+        "last-modified": "Wed, 03 Nov 2010 12:40:13 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101226034729id_/http://newsfocussite.net/images/logo_guardian.jpg": {
+    "path": "newsfocussite.net/20101226034729/images/logo_guardian.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2546",
+        "date": "Sun, 26 Dec 2010 03:43:58 GMT",
+        "last-modified": "Wed, 03 Nov 2010 12:39:46 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101226034733id_/http://newsfocussite.net/images/logo_bbc.jpg": {
+    "path": "newsfocussite.net/20101226034733/images/logo_bbc.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2284",
+        "date": "Sun, 26 Dec 2010 03:44:01 GMT",
+        "last-modified": "Wed, 03 Nov 2010 12:39:45 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101226034742id_/http://newsfocussite.net/home.html": {
+    "path": "newsfocussite.net/20101226034742/home.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3597",
+        "date": "Sun, 26 Dec 2010 03:44:10 GMT",
+        "last-modified": "Wed, 03 Nov 2010 12:40:13 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101226034752id_/http://newsfocussite.net/images/logo_newser.jpg": {
+    "path": "newsfocussite.net/20101226034752/images/logo_newser.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5020",
+        "date": "Sun, 26 Dec 2010 03:44:21 GMT",
+        "last-modified": "Wed, 03 Nov 2010 12:39:46 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101226034756id_/http://newsfocussite.net/images/logo_lemonde.jpg": {
+    "path": "newsfocussite.net/20101226034756/images/logo_lemonde.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3246",
+        "date": "Sun, 26 Dec 2010 03:44:24 GMT",
+        "last-modified": "Wed, 03 Nov 2010 12:53:15 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101226034803id_/http://newsfocussite.net/images/index_04.jpg": {
+    "path": "newsfocussite.net/20101226034803/images/index_04.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5308",
+        "date": "Sun, 26 Dec 2010 03:44:31 GMT",
+        "last-modified": "Wed, 03 Nov 2010 12:39:44 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101226034821id_/http://newsfocussite.net/images/index_01.jpg": {
+    "path": "newsfocussite.net/20101226034821/images/index_01.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "26940",
+        "date": "Sun, 26 Dec 2010 03:44:49 GMT",
+        "last-modified": "Wed, 03 Nov 2010 12:39:43 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101226034827id_/http://newsfocussite.net/images/index_03.jpg": {
+    "path": "newsfocussite.net/20101226034827/images/index_03.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6548",
+        "date": "Sun, 26 Dec 2010 03:44:55 GMT",
+        "last-modified": "Wed, 03 Nov 2010 12:39:44 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101226034831id_/http://newsfocussite.net/images/sidebar_bkgd.jpg": {
+    "path": "newsfocussite.net/20101226034831/images/sidebar_bkgd.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "402",
+        "date": "Sun, 26 Dec 2010 03:44:59 GMT",
+        "last-modified": "Wed, 03 Nov 2010 12:39:47 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110109075025id_/http://newsfocussite.net/robots.txt": {
+    "path": "newsfocussite.net/20110109075025/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "327",
+        "date": "Sun, 09 Jan 2011 07:49:54 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110109075032id_/http://newsfocussite.net/": {
     "path": "newsfocussite.net/20110109075032/index.html",
     "http": {
@@ -32,6 +281,19 @@
   },
   "https://web.archive.org/web/20110109075032id_/http://newsfocussite.net/world.html": {
     "status": "missing"
+  },
+  "https://web.archive.org/web/20110109075038id_/http://newsfocussite.net/favicon.ico": {
+    "path": "newsfocussite.net/20110109075038/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "328",
+        "date": "Sun, 09 Jan 2011 07:50:08 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   },
   "https://web.archive.org/web/20110109075043id_/http://newsfocussite.net/focusstyle.css": {
     "path": "newsfocussite.net/20110109075043/focusstyle.css",
@@ -85,6 +347,32 @@
       }
     }
   },
+  "https://web.archive.org/web/20110109075118id_/http://newsfocussite.net/images/logo_atimes.jpg": {
+    "path": "newsfocussite.net/20110109075118/images/logo_atimes.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1855",
+        "date": "Sun, 09 Jan 2011 07:50:47 GMT",
+        "last-modified": "Wed, 03 Nov 2010 12:39:45 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110109075123id_/http://newsfocussite.net/images/logo_lemonde.jpg": {
+    "path": "newsfocussite.net/20110109075123/images/logo_lemonde.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3246",
+        "date": "Sun, 09 Jan 2011 07:50:52 GMT",
+        "last-modified": "Wed, 03 Nov 2010 12:53:15 GMT",
+        "server": "Apache"
+      }
+    }
+  },
   "https://web.archive.org/web/20110109075126id_/http://newsfocussite.net/images/index_04.jpg": {
     "path": "newsfocussite.net/20110109075126/images/index_04.jpg",
     "http": {
@@ -107,6 +395,19 @@
         "content-length": "3597",
         "date": "Sun, 09 Jan 2011 07:50:58 GMT",
         "last-modified": "Wed, 03 Nov 2010 12:40:13 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110109075133id_/http://newsfocussite.net/images/logo_newser.jpg": {
+    "path": "newsfocussite.net/20110109075133/images/logo_newser.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5020",
+        "date": "Sun, 09 Jan 2011 07:51:02 GMT",
+        "last-modified": "Wed, 03 Nov 2010 12:39:46 GMT",
         "server": "Apache"
       }
     }
@@ -175,5 +476,17 @@
         "server": "Apache"
       }
     }
+  },
+  "https://web.archive.org/web/20110926081819id_/http://newsfocussite.net/robots.txt": {
+    "path": "newsfocussite.net/20110926081819/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "content-length": "327",
+        "date": "Mon, 26 Sep 2011 08:17:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   }
 }

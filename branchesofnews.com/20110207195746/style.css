@@ -1,0 +1,67 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {margin: 0px; padding: 0px; font-family: Georgia, "Times New Roman", Times, serif; font-size: 11px;}
+#wrap {position: relative; width: 1020px; height: 100% auto; margin-left: -510px; left: 50%;}
+#contentwrap {width: 1020px; height: auto; margin: 0; padding: 0; background: url(images/back.gif) repeat; float: left;}
+#left {width: 390px; height: 100% auto; margin: 0; padding: 0; float: left;}
+#right {width: 630px; height: 100% auto; margin: 0; padding: 0; float: left;}
+#righttop {width:630px; height: 192px; margin: 0; padding: 0; float: left;}
+#main {width: 960px; height: 100% auto; margin: 0 40px; padding: 0; float: left;}
+
+#forumnews {margin: 20px; padding: 0px; font-family: Georgia, "Times New Roman", Times, serif; text-align: center; font-size: 11px;}
+
+#textwrap {width: 630px; height: 100% auto; margin: 0; padding: 0; background: #eef6e6; overlow: auto;}
+#navigation {width: 630px; height: 40px; margin: 0; padding: 0; background:url(images/navbar.gif) no-repeat; float: left;}
+
+ul{list-style: none; margin: 0px; padding: 0px;}
+li {display: block; color: #a5bb8f; margin: 0px; padding: 0 0 5px 5px; font-size: 11px;}  
+li a{color: #0b522d; text-decoration: none; margin: 0px; padding: 0px; }
+a:hover {text-decoration: underline;}
+
+h2 { font-size: 14px;  margin: 0 0 10px 0; text-align: center; color: #0b522d; background: #eef6e6; text-transform: uppercase; font-weight: normal;}
+h3 {font-size: 16px; margin: 0px; padding: 0px; color: #0b522d; font-weight: normal;font-family: Georgia, "Times New Roman", Times, serif;}
+img {border: none;}
+
+#feed {width: 630px; height: 100% auto; margin: 0; padding: 0; float: left;}
+#navlist{list-style-type: none; margin: 15px 0 0 12px;	}
+#navlist ul{padding: 10px 0px; margin: 0; }
+#navlist li{ line-height: 1.5em; margin: 0 .5em 0 -.8em; padding: 0 .5em 0 .8em; float: left; }
+#navlist a {color: #fff; font-size: 12px;text-decoration: none; }
+#navlist a:hover{text-decoration: none; color:#317084;}
+#navlist a.active {color: #0bd22d;}
+
+
+/**main margin**/.mml {margin: 10px 10px 10px 25px;} .mmr {margin: 10px 25px 10px 10px;}
+
+.m2 {margin: 10px 10px 10px 20px;}
+.m3 {margin: 10px 10px 10px 100px;}
+.brdr {border: 1px solid #eef6e6;}
+.box{padding: 5px; margin-bottom: 10px; border: 1px solid #ccc;}
+
+.floatl {float: left;}
+.floatr {float: right;}
+
+.m {margin: 10px;}
+.ml {margin: 0 0 0 10px;}
+.mr {margin: 0 10px 0 0;}
+.mlr {margin: 0 10px;}
+.mtb {margin: 10px 0;}
+
+/**16 Column**/
+.box2_1 {width: 40px; padding: 0; _display: inline;}
+.box2_2 {width:100px; padding: 0; _display: inline;}
+.box2_3 {width:160px; padding: 0; _display: inline;}
+.box2_4 {width:220px; padding: 0; _display: inline;}
+.box2_5 {width:280px; padding: 0; _display: inline;}
+.box2_6 {width:340px; padding: 0; _display: inline;}
+.box2_7 {width:400px; padding: 0; _display: inline;}
+.box2_8 {width:460px; padding: 0; _display: inline;}
+.box2_9 {width:520px; padding: 0; _display: inline;}
+.box2_10 {width:580px; padding: 0; _display: inline;}
+.box2_11 {width:640px; padding: 0; _display: inline;}
+.box2_12 {width:700px; padding: 0; _display: inline;}
+.box2_13 {width:760px; padding: 0; _display: inline;}
+.box2_14 {width:820px; padding: 0; _display: inline;}
+.box2_15 {width:880px; padding: 0; _display: inline;}
+.box2_16 {width:940px; padding: 0; _display: inline;}

@@ -1,0 +1,718 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<title>World News Source</title><!--World News Source-->
+<style type="text/css">
+#navcont {
+	margin-left: 11px;
+}
+	
+
+
+#nav {
+	background: url('images/nav/nav_bg.png') repeat-x;
+	width: 822px;
+	height: 42px;
+	margin-top: 24px;
+	list-style: none;
+	float: left;
+	}
+
+#nav li {
+	float: left;
+	}
+	
+#nav li.first a {
+	text-decoration:none;
+	color: #999999;
+	background-color: transparent;
+	font-size: 14px;
+}
+	
+#nav a:link, #nav a:visited {
+	float: left;
+	line-height: 42px;
+	height: 42px;
+	display: block;
+	padding: 0 22px 0 22px;
+	color: #fff;
+	text-decoration: none;
+	background: url('images/nav/nav_bg.gif') repeat-x;
+	}
+
+#nav a:hover, #nav a:active {
+	text-decoration: underline;
+	background: #000 url('images/nav/nav_hover.png') repeat-x;
+	}
+
+
+body {
+	background:url(images/BG.gif);
+	margin: 0; padding: 0;
+	font-size: small;
+	color: #383838;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	}
+
+* html body {
+	font-size: x-small; /* for IE5/Win */
+	f\ont-size: small; /* for other IE versions */
+	}
+ 
+img {
+	border-style: none;
+}
+
+* {
+	margin: 0; padding: 0;
+	}
+ 
+a:link, a:visited {
+	color: #383838;
+	text-decoration: underline;
+	}
+	
+a:hover, a:active {
+	color: #900;
+	text-decoration: underline;
+	}
+ 
+/* Date */
+#container #datebox {
+	width:140px;
+	height:21px;
+	position:absolute;
+	top:8px;
+	left:442px;
+	background: none;
+	margin:0;
+	color: #000;
+	font-weight: normal;
+	font-size:9px;
+}
+
+/* container */ 
+#container {
+	background-color: #fff;
+	width: 845px;
+	margin: 0 auto;
+	overflow: hidden;
+	}
+
+/* Header */
+#container h1 {
+	background:url(images/title.gif) no-repeat 0 0;
+	width: 390px;
+	height: 58px;
+	margin: 28px 0 0 18px;
+	float: left;
+	font-family :Ligurino, Verdana, "Arial Rounded MT Bold", Arial, Georgia, "Times New Roman", Times, serif;
+	font-size:10px;
+	}
+
+/* Sub Header */
+#container  h5 {
+	width: 100px;
+	margin: 48px 0 0 38px;
+	float: left;
+	text-align:center;
+	}
+
+#buttons {
+	margin: 42px 27px 0;
+	float: right;
+	}
+	
+#buttons img {
+	padding-left: 20px;
+	}
+	
+.titleblock {
+	width:115px;
+	height:18px;
+	background-color: #393939;
+	padding-left:20px;
+	color:#FFF;
+}
+
+/* Info */
+#info {
+	background: url(images/info_bg.gif) no-repeat;
+	width: 828px;
+	height: 175px;
+	margin: 0 auto;
+	float: left;
+/*	clear: both;*/
+	}
+	
+#info h2 {
+	font: 100 140% Arial, Helvetica, sans-serif;
+	letter-spacing: 1.5px;
+	color: #464646;
+	padding: 22px 0 0 25px;
+	}
+	
+#info p {
+	width: 220px;
+	color: #898888;
+	padding: 5px 0 0 25px;
+	}
+	
+/* news */
+#news {
+	background: url(images/news_bg.gif) repeat;
+	width: 823px;
+	margin: 0 auto;
+	clear: both;
+	}
+	
+#news ul, #news li, #news p {
+	list-style:none;
+	margin: 0;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	padding-left: 30px;
+	padding-right: 30px;
+}
+#news a {
+	font-size:12px;
+	color:#666600;
+	text-decoration: none;
+	margin: 0;
+	padding: 0;
+	line-height: 18px;
+}
+#news a:hover {
+	text-decoration:underline;
+	line-height: 18px;
+}
+	
+#info #worldnewsnow {
+	float: left;
+	width: auto;
+	border: 1px solid #58A1D4;
+	margin: 10px 10px 0 20px;
+	}
+	
+#info #worldnewsnow h2 a {
+	color:#900;
+	font-family: Verdana, Geneva, sans-serif;
+	font-weight: bold;
+	}
+	
+#info #worldnewsnow p {
+	padding:10px;
+	}
+	
+#newslinks01,
+#newslinks02,
+#newslinks03 {
+	float:left;
+	width: 110px;
+	padding: 10px 0 10px 40px;
+	border: 1px solid #58A1D4;
+	margin: 22px 10px 0 10px;
+	}
+	
+/*#newslinks02 {
+	float: left;
+	width: 100px;
+	padding: 10px 15px 10px 40px;
+	border: 1px solid #58A1D4;
+	margin: 22px 10px 0 15px;
+	}*/
+	
+#newslinks02 {
+	float: left;
+	width: 155px;
+	padding: 10px 15px 10px 40px;
+	border: 1px solid #58A1D4;
+	margin: 22px 10px 0 15px;
+	}
+	
+.linkscolumn {
+	padding-right:20px;
+	padding-top:10px;
+}
+	
+#info ul {
+	list-style-image: url(images/bullet.gif);
+	}
+
+#info li {
+	line-height: 22px;
+	}
+	
+#info a:link, #info a:visited {
+	color: #585858;
+	text-decoration: none;
+	}
+	
+#info a:hover, #info a:active {
+	color: #D71921;
+	background-color: #FFFFFF;
+	text-decoration: underline;
+	}
+	
+	
+	
+/* Main Content Area */
+#content_main {
+	width: 520px;
+	padding: 0 0 0 15px;
+	margin: 20px 0;
+	float: left;
+	text-align: justify;
+	margin-left: 15px;
+	}
+	
+#content_main p {
+	line-height: 23px;
+	display: block;
+	text-align: left;
+	padding-bottom: 10px;
+	}	
+	
+	
+/* Subpages Content Area */
+#content_sub {
+	width: 780px;
+	padding: 0 0 0 15px;
+	margin: 20px 0;
+	float: left;
+	text-align: justify;
+	margin-left: 15px;
+}
+	
+#nav_main {
+	font-size:9px;
+	float: right;
+	width: 250px;
+	background: url(images/r_bg.gif) repeat-y;
+	height: auto;
+	padding: 0 0px 0 25px;
+	margin: 32px 0;
+	}
+	
+#nav_main ul {
+	list-style: none;
+	line-height: 16px;
+	}
+	
+#nav_main li {
+	padding-bottom:10px;
+	}
+	
+#nav_main a:link, #nav_main a:visited {
+	color: #900;
+	text-decoration: none;
+	}
+	
+#nav_main  a:hover, #info a:active {
+	color: #900;
+	text-decoration: underline;
+	}
+	
+#card {
+	float: left;
+	}
+	
+.ads img {
+	width:auto;
+	border: thin solid #CCC;
+	display:block;
+	margin: 0 auto;  /*to center image*/
+	text-align:center;
+	margin-top:5px;
+	margin-bottom:10px;
+	padding:3px;
+}
+	
+h3 {
+	font-size: 180%;
+	font-weight: 100;
+	}
+	
+h4 {
+	color: #bbbbbb;
+	font-size:14px;
+	font-weight: 100;
+	padding-bottom: 8px;
+	}
+	
+hr { 
+	border: 0;
+	color: #d7d5cb;
+	background: #d7d5cb;
+	height: 1px;
+	margin: 15px 0 20px 0;
+}	
+	
+/* Footer */
+#footer {
+	text-align:center; 
+	width: 822px;
+	color: #ccc;
+	font-size: 85%;
+	margin: 20px auto;
+	padding-bottom: 20px;
+	}	
+		
+#copyright {
+	float: left;
+	}
+	
+#nav_footer {
+	float: right;
+	list-style: none;
+	}
+	
+#nav_footer li {
+	float: left;
+	}
+	
+/* Special Formatting */
+
+code {
+  margin: 5px 0;
+  padding: 10px;
+  text-align: left;
+  display: block;
+  overflow: auto;  
+  font: 500 1em/1.5em 'Lucida Console', 'courier new', monospace;
+  /* white-space: pre; */
+  background: #FAFAFA;
+  border: 1px solid #f2f2f2;  
+  border-left: 3px solid #666666;
+}
+
+blockquote {
+	margin: 15px;
+	padding: 0 0 0 20px;  	
+  	background-color: #FAFAFA; 
+	background-position: 8px 10px;
+	border: 1px solid #f2f2f2; 
+	border-left: 3px solid #666666;  
+	font: bold 1.2em/1.5em "Trebuchet MS", Tahoma, sans-serif; 
+	color: #666666;	
+}
+
+blockquote p, blockquote ul, blockquote ol {
+	line-height: normal;
+	font-style: italic;
+}
+
+.float-left  { float: left; padding-right: 5px; }
+.float-right { float: right; padding-left: 5px; }
+.align-left  { text-align: left; }
+.align-right {	text-align: right; }
+
+/* Table Styling */
+
+table {
+	border-collapse: collapse;
+	margin: 10px 15px;	
+}
+
+th strong {
+	color: #fff;
+}
+
+th {
+	background: #717170;
+	background-image:url(images/nav/nav_bg.png); background-repeat:repeat-x;
+	height: 35px;
+	padding-left: 11px;
+	padding-right: 11px;
+	color: #fff;
+	text-align: left;
+	border-left: 1px solid #999999;
+	border-bottom: solid 2px #FFF;
+}
+
+tr {
+	height: 30px;
+}
+
+td {
+	padding-left: 11px;
+	padding-right: 11px;
+	/* border-left: 1px solid #FFE1C3; */
+	border-left: 1px solid #FFF;
+	border-bottom: solid 1px #ffffff;
+}
+
+td.first,th.first {
+	border-left: 0px;
+}
+
+tr.row-a {
+	background: #F8F8F8;
+}
+
+tr.row-b {
+	background: #EFEFEF;
+}
+
+/* form styling */
+
+form {
+	margin:10px 15px; padding: 5px;
+	border: 1px solid #EEEEEE; 
+	background-color: #FAFAFA; 
+}
+
+label {
+	display:block;
+	font-weight:bold;
+	margin:5px 0;
+}
+
+input {
+	width: 275px;
+	padding: 2px;
+	border:1px solid #eee;
+	font: normal 1em "Trebuchet MS", Tahoma, sans-serif;
+	color:#777;
+}
+
+textarea {
+	width:375px;
+	padding:2px;
+	font: normal 1em "Trebuchet MS", Tahoma, sans-serif;
+	border:1px solid #eee;
+	height:100px;
+	display:block;
+	color:#777;
+}
+
+input.button { 
+	margin: 0; 
+	font: bold 1em Arial, Sans-serif; 
+	background: #FFF url(gradientbg.jpg) repeat-x; 
+	padding: 2px 3px; 
+	color: #333;	
+	border: 1px solid #DADADA;	
+}
+
+.cleaner {
+clear: both;
+height: 0;
+font-size: 0;
+visibility: hidden;
+}
+
+/* RSS FEED FORMAT */
+
+.rssNewsFeed a:link, 
+.rssNewsFeed a:visited {
+	margin: 0;
+	text-decoration: underline;
+	color: #004C87;
+	line-height: 14px;
+	font-weight: normal;
+	font-family: Verdana, Geneva, sans-serif;
+	font-size:0.9em;
+}
+
+.rssNewsFeed a:hover, 
+.rssNewsFeed a:active {
+	margin: 0;
+	font-weight: normal;
+	text-decoration: underline;
+	color: #2B81B5;
+}
+
+.rssNewsFeed ul {
+	margin-top: 16px;
+	margin-left: 5px;
+}
+
+.rssNewsFeed li {
+	margin-top: 12px;
+	list-style-position: inside;
+	list-style-type: circle;
+
+}
+</style>
+</head>
+
+<body>
+<div id="container">
+  <h1>&nbsp;</h1>
+  <!--World News Source -->
+  <h5>Top picks of global news</h5>
+  <!-- Top picks of news -->
+  <!-- Date -->
+  <div id="datebox">
+    <script>
+            var mydate=new Date()
+            var year=mydate.getYear()
+            if (year < 1000)
+            year+=1900
+            var day=mydate.getDay()
+            var month=mydate.getMonth()
+            var daym=mydate.getDate()
+            if (daym<10)
+            daym="0"+daym
+            var dayarray=new Array("Sun","Mon","Tues","Wed","Thu","Fri","Sat")
+            var montharray=new Array("January","February","March","April","May","June","July","August","September","October","November","December")
+            document.write(dayarray[day]+", "+montharray[month]+" "+daym+", "+year+"")
+            </script>
+  </div>
+  <div id="buttons"> <a href="index.php" title="Home"><img src="images/home.jpg" alt="Home" width="26" height="18" /></a><a href="http://news.yahoo.com/page/rss" title="RSS"><img src="images/rss.gif" alt="RSS" width="20" /></a>
+    <!--Home Page-->
+    <!--RSS Feeds Site-->
+    <a href="mornings.php" title="Login"><img src="images/secure.jpg" alt="login" width="20" /></a>
+  </div>
+  <div id="navcont">
+    <ul id="nav">
+      <li><a href="headlineNews.php" title="HEADLINES">HEADLINES</a></li>
+      <li><a href="theWorld.php" title="WORLD">WORLD</a></li>
+      <li><a href="economy.php" title="ECONOMY">ECONOMY</a></li>
+      <li><a href="politics.php" title="POLITICS">POLITICS</a></li>
+      <li><a href="itSciences.php" title="TECHNOLOGY">TECHNOLOGY</a></li>
+      <li><a href="sports.php" title="SPORTS">SPORTS</a></li>
+      <li><a href="entertainment.php" title="ENTERTAINMENT">ENTERTAINMENT</a></li>
+      <li></li>
+    </ul>
+  </div>
+  <div class="cleaner">&nbsp;</div>
+  <div id="info">
+    <div id="worldnewsnow">
+      <h2><a href="theWorld.php">The World Now</a></h2>
+      <p>Inspiring stories. Diverse news &amp; views. The latest breaking news and information on the latest top stories, weather, business, entertainment, politics, and more. Browse 1or search news.</p>
+    </div>
+    <ul id="newslinks01">
+      <li><a href="africa.php" title="Africa">Africa</a></li>
+      <li><a href="asia.php" title="Asia">Asia</a></li>
+      <li><a href="india.php" title="India">India</a></li>
+      <li><a href="japan.php" title="Japan">Japan</a></li>
+      <li><a href="europe.php" title="Europe">Europe</a></li>
+    </ul>
+    <ul id="newslinks03">
+      <li><a href="russia.php" title="Russia">Russia</a></li>
+      <li><a href="china.php" title="China">China</a></li>
+      <li><a href="nkorea.php" title="North Korea">North Korea</a></li>
+      <li><a href="mexico.php" title="Mexico">Mexico</a></li>
+      <li><a href="oceania.php" title="Oceania">Oceania</a></li>
+    </ul>
+    <ul id="newslinks03">
+      <li><a href="science.php" title="Science">Science</a></li>
+      <li><a href="health.php" title="Health">Health</a></li>
+      <li><a href="travel.php" title="Travel">Travel</a></li>
+      <li><a href="opinion.php" title="Opinion">Opinion</a></li>
+      <li><a href="video.php" title="Video">Video</a></li>
+    </ul>
+  </div>
+  <div class="cleaner">&nbsp;</div>
+  <div id="content_main">
+    <!--Headline News-->
+    <div class="titleblock">
+      <h4>Headline News</h4>
+    </div>
+    <div class="rssNewsFeed">
+      <div>
+<ul>
+<li>LA Clippers finalize Doc Rivers' move from Boston<br />
+LOS ANGELES (AP) — After weeks of negotiations and intrigue, Doc Rivers has officially left the Boston Celtics for the Los Angeles Clippers.
+<li>A-Rod tweets he's been cleared to play in games<br />
+NEW YORK (AP) — Injured New York Yankees third baseman Alex Rodriguez has tweeted that his hip surgeon has cleared him to play in rehabilitation games.
+<li>Taliban attack shows militant spirit unbroken<br />
+KABUL, Afghanistan (AP) — A Taliban attack at the gates of the Afghan presidential palace cast a cold light Tuesday on the course of a war that Washington remains committed to ending.
+<li>Insight: Britain's bankers look forward to Carney era<br />
+By William Schomberg and Louise Egan LONDON/OTTAWA (Reuters) - To many in the City of London financial centre, incoming Bank of England governor Mark Carney looks and sounds like one of them. His instincts for finance were shaped at the outset by 13 years working for Goldman Sachs - a contrast with his predecessor Mervyn King, an academic economist. King, like many in the country, has barely disguised his disdain for bankers. Britain&#039;s banks helped bring the $2.5 trillion economy to its knees by racking up risky bets that forced the government to bail them out when the financial crisis ...
+</ul></div>
+
+    </div>
+    <hr />
+    <!--Sports RSS Feed-->
+    <div class="titleblock">
+      <h4>Sports News</h4>
+    </div>
+    <div class="rssNewsFeed">
+      <div>
+<ul>
+<li>Flowers, vegetables could affect Snowden's fate<br />
+QUITO, Ecuador (AP) — With Edward Snowden stuck in Moscow and Washington pushing hard for his return, many Ecuadoreans began realizing Tuesday that this small country&#039;s deep economic ties with the U.S. could make it the one with the most to lose in the high-stakes international showdown over the National Security Agency leaker.
+<li>Republicans blast Obama over Snowden as case turns partisan<br />
+By Patricia Zengerle and Rachelle Younglai WASHINGTON (Reuters) - U.S. Republican lawmakers criticized the Obama administration's handling of the Edward Snowden case on Tuesday, calling President Barack Obama weak for failing to persuade Russia and China to return the fugitive intelligence contractor to the United States. Snowden's weekend departure from Hong Kong to Moscow angered and frustrated members of Congress, especially after Russian President Vladimir Putin confirmed on Tuesday that Snowden was at a Moscow airport. He ruled out handing him over, dismissing U.S. ...
+<li>US tones down demands that Russia expel NSA leaker<br />
+WASHINGTON (AP) — Rebuffed by Russia&#039;s president, the Obama administration toned down demands Tuesday that fugitive National Security Agency leaker Edward Snowden be expelled from a Moscow airport in a sign that the U.S. believes he is not worth scuttling diplomatic relations between the former Cold War enemies.
+<li>Putin rules out handing Snowden over to United States<br />
+By Alexei Anishchuk and Thomas Grove MOSCOW/NAANTALI, Finland (Reuters) - President Vladimir Putin confirmed on Tuesday a former U.S. spy agency contractor sought by the United States was in the transit area of a Moscow airport but ruled out handing him to Washington, dismissing U.S. criticisms as &quot;ravings and rubbish&quot;. In his first public comments since Edward Snowden flew in on Sunday, Putin appeared to make light of the diplomatic uproar over the fugitive, whose flight from U.S. authorities is becoming a growing embarrassment for President Barack Obama. ...
+</ul></div>
+
+    </div>
+    <hr />
+    <!--Cuture RSS Feed-->
+    <div class="titleblock">
+      <h4>Business News</h4>
+    </div>
+    <div class="rssNewsFeed">
+      <div>
+<ul>
+<li>Haunting photos, unexpected support<br />
+Day two of George Zimmerman&#039;s murder trial brought forth powerful pieces.
+<li>Harry Reid calls House Republicans ‘crazies’<br />
+&quot;Wacko birds&quot; are so last season. Speaking to reporters on Capitol Hill on Tuesday, a frustrated Senate Majority Leader Harry Reid referred to some House Republicans as &quot;crazies&quot; when asked about the federal immigration bill&#039;s chances of passing the Republican-majority House. “The speaker has said, within a period of a little over 24 hours, we’re [...]
+</ul></div>
+
+    </div>
+    <hr />
+    <div class="ads"> <a href="http://www.wn.com/" target="_blank"><img src="images/worldnews.gif" alt="advertisement" width="440" height="84" /></a></div>
+  </div>
+  <!--Right column-->
+  <div id="nav_main">
+    <div class="titleblock">
+      <h4>Organizations</h4>
+    </div>
+    <div class="linkscolumn">
+      <ul>
+        <li><a href="http://abcnews.go.com/" target="_blank">ABC</a> - Top headlines,
+          top stories, global news articles.</li>
+        <li><a href="http://english.aljazeera.net/" target="_blank">Al Jazeera </a> -
+          English, the largest and most controversial arabic news site.</li>
+        <li><a href="http://www.theaustralian.news.com.au/" target="_blank">The
+          Australian</a> - News from Australian, national and international news,
+          in depth business sections.</li>
+        <li><a href="http://ap.org/" target="_blank">Associated Press</a> - Featuring
+          products and services offered by the Associated Press (AP).</li>
+        <li><a href="http://news.bbc.co.uk/" target="_blank">BBC</a> - trusted
+          World and UK news as well as local and regional.</li>
+        <li><a href="http://www.cbsnews.com/" target="_blank">CBS</a> - Breaking
+          world news and commentary featuring the latest Int'l news.</li>
+        <li><a href="http://news.xinhuanet.com/english/" target="_blank">China
+          View</a> - China and the world financial markets.</li>
+        <li><a href="http://www.cnn.com/" target="_blank">CNN</a> - latest breaking
+          news and information on the latest top stories</li>
+        <li><a href="http://www.msnbc.msn.com/" target="_blank">MSNNBC</a> - Latest
+          current news, breaking world news and video.</li>
+        <li><a href="http://www.neurope.eu/" target="_blank">New Europe</a> - The
+          latest European and international news with european commission news.</li>
+        <li><a href="http://english.pravda.ru/" target="_blank">Pravda</a> - Russian
+          news and analysis in english.</li>
+        <li><a href="http://www.reuters.com/" target="_blank">Reuters</a> - The
+          world's largest international multimedia news agency.</li>
+        <li><a href="http://www.worldpress.org/" target="_blank">Worldpress</a> -
+          Your guide to the international press.</li>
+      </ul>
+    </div>
+    <!-- advertisments-->
+    <div class="ads"> <a href="http://www.foxnews.com/" target="_blank"><img src="images/foxnews.gif" width="76" height="72" alt="Fox News" /></a><br />
+      <a href="http://www.eonline.com/"></a><a href="http://www.eonline.com/"><img src="images/eonline.gif" alt="E! Online" width="125" height="76" /></a></div>
+  </div>
+</div>
+<div id="footer">
+  <!--copyright-->
+  <script type="text/javascript">
+     document.write('Copyright &copy; ' + (new Date()).getFullYear());
+  </script>
+  <strong>World News Source.</strong>  All rights reserved</div>
+<!-- end copyright-->
+</div>
+</div>
+
+</body>
+</html>

@@ -1,4 +1,37 @@
 {
+  "https://web.archive.org/web/20080403223259id_/http://javanews.info/robots.txt": {
+    "path": "javanews.info/20080403223259/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Thu, 03 Apr 2008 22:32:59 GMT",
+        "client-peer": "74.55.100.8:80",
+        "client-response-num": "1",
+        "connection": "close",
+        "content-length": "183",
+        "date": "Thu, 03 Apr 2008 22:32:58 GMT",
+        "etag": "\"3b0169-b7-44827f63d9cc0\"",
+        "last-modified": "Tue, 11 Mar 2008 11:52:59 GMT",
+        "server": "Apache/2.0.52 (Red Hat)"
+      }
+    }
+  },
+  "https://web.archive.org/web/20080507161618id_/http://javanews.info/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080404212045id_/http://www.javanews.info/robots.txt"
+  },
+  "https://web.archive.org/web/20080510054931id_/http://javanews.info/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080404212045id_/http://www.javanews.info/robots.txt"
+  },
+  "https://web.archive.org/web/20080514042805id_/http://javanews.info/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080404212045id_/http://www.javanews.info/robots.txt"
+  },
+  "https://web.archive.org/web/20080516161334id_/http://javanews.info/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20080404212045id_/http://www.javanews.info/robots.txt"
+  },
   "https://web.archive.org/web/20130524084250id_/http://javanews.info/": {
     "path": "javanews.info/20130524084250/index.html",
     "http": {
@@ -12,6 +45,72 @@
   },
   "https://web.archive.org/web/20130524084250id_/http://javanews.info/login.php": {
     "status": "missing"
+  },
+  "https://web.archive.org/web/20130608111546id_/http://javanews.info/robots.txt": {
+    "path": "javanews.info/20130608111546/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "124",
+        "date": "Sat, 08 Jun 2013 11:15:47 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130608111549id_/http://javanews.info/": {
+    "path": "javanews.info/20130608111549/index.html",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "23856",
+        "date": "Sat, 08 Jun 2013 11:15:50 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130623171053id_/http://javanews.info/robots.txt": {
+    "path": "javanews.info/20130623171053/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "124",
+        "date": "Sun, 23 Jun 2013 17:11:01 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130731082106id_/http://javanews.info/robots.txt": {
+    "path": "javanews.info/20130731082106/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "124",
+        "date": "Wed, 31 Jul 2013 08:21:33 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130930114741id_/http://javanews.info/robots.txt": {
+    "path": "javanews.info/20130930114741/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "124",
+        "date": "Mon, 30 Sep 2013 11:47:42 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
   },
   "https://web.archive.org/web/20130930114745id_/http://javanews.info/sports.php": {
     "path": "javanews.info/20130930114745/sports.php",
@@ -77,6 +176,9 @@
         "server": "Apache"
       }
     }
+  },
+  "https://web.archive.org/web/20130930124654id_/http://javanews.info/logo_5.gif": {
+    "status": "failed"
   },
   "https://web.archive.org/web/20130930124803id_/http://javanews.info/logo_11.gif": {
     "path": "javanews.info/20130930124803/logo_11.gif",
@@ -244,6 +346,19 @@
       }
     }
   },
+  "https://web.archive.org/web/20130930151459id_/http://javanews.info/logo_6.gif": {
+    "path": "javanews.info/20130930151459/logo_6.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6074",
+        "date": "Mon, 30 Sep 2013 15:15:04 GMT",
+        "last-modified": "Wed, 15 Jun 2011 16:42:42 GMT",
+        "server": "Apache"
+      }
+    }
+  },
   "https://web.archive.org/web/20130930152350id_/http://javanews.info/logo_8.gif": {
     "path": "javanews.info/20130930152350/logo_8.gif",
     "http": {
@@ -284,6 +399,22 @@
     },
     "content_type": "text/html"
   },
+  "https://web.archive.org/web/20131224003839id_/http://javanews.info/robots.txt": {
+    "path": "javanews.info/20131224003839/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "no-cache",
+        "content-length": "168",
+        "date": "Tue, 24 Dec 2013 00:38:38 GMT",
+        "etag": "\"b87cca56beedcc1:0\"",
+        "last-modified": "Fri, 17 Feb 2012 21:51:44 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
   "https://web.archive.org/web/20131224003842id_/http://javanews.info/main_03.jpg": {
     "path": "javanews.info/20131224003842/main_03.jpg",
     "http": {
@@ -300,6 +431,13 @@
       }
     }
   },
+  "https://web.archive.org/web/20131224005116id_/http://javanews.info/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20131224005303id_/http://javanews.info/robots.txt"
+  },
   "https://web.archive.org/web/20131224005119id_/http://javanews.info/bkg.jpg": {
     "path": "javanews.info/20131224005119/bkg.jpg",
     "http": {
@@ -312,6 +450,22 @@
         "pragma": "no-cache",
         "server": "Microsoft-IIS/7.5",
         "x-aspnet-version": "4.0.30319",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131224005303id_/http://javanews.info/robots.txt": {
+    "path": "javanews.info/20131224005303/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "no-cache",
+        "content-length": "168",
+        "date": "Tue, 24 Dec 2013 00:53:04 GMT",
+        "etag": "\"b87cca56beedcc1:0\"",
+        "last-modified": "Fri, 17 Feb 2012 21:51:44 GMT",
+        "server": "Microsoft-IIS/7.5",
         "x-powered-by": "ASP.NET"
       }
     }
@@ -331,6 +485,13 @@
         "x-powered-by": "ASP.NET"
       }
     }
+  },
+  "https://web.archive.org/web/20131224005359id_/http://javanews.info/robots.txt": {
+    "http": {
+      "status": 302
+    },
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20131224005303id_/http://javanews.info/robots.txt"
   },
   "https://web.archive.org/web/20131224005402id_/http://javanews.info/main_02.jpg": {
     "path": "javanews.info/20131224005402/main_02.jpg",

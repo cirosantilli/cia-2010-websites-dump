@@ -1,0 +1,172 @@
+<HTML>
+ <HEAD>
+  <TITLE>i.Finance International: Search</TITLE>
+
+<script language="JavaScript">
+
+if (document.images) {
+ img0_on =new Image(); img0_on.src ="images/main_1.gif"; 
+ img0_off=new Image(); img0_off.src="images/main_0.gif"; 
+
+ img1_on =new Image(); img1_on.src ="images/business_1.gif"; 
+ img1_off=new Image(); img1_off.src="images/business_0.gif"; 
+
+ img2_on =new Image(); img2_on.src ="images/markets_1.gif"; 
+ img2_off=new Image(); img2_off.src="images/markets_0.gif"; 
+
+ img3_on =new Image(); img3_on.src ="images/news_1.gif"; 
+ img3_off=new Image(); img3_off.src="images/news_0.gif"; 
+}
+
+function movr(k) {
+ if (document.images) 
+  eval('document.img'+k+'.src=img'+k+'_on.src');
+}
+
+function mout(k) {
+ if (document.images) 
+  eval('document.img'+k+'.src=img'+k+'_off.src');
+}
+
+function handleOver() {
+ if (document.images) 
+  document.imgName.src=img_on.src;
+}
+
+function handleOut() {
+ if (document.images) 
+  document.imgName.src=img_off.src;
+}
+
+</script>
+
+ </HEAD>
+<BODY>
+
+<center>
+<img src="images/search.gif"><br>
+  <a href="index.html" onMouseOver="movr(0);return true;"  
+onMouseOut="mout(0);return true;" onClick="return true;"> <img name=img0 border=0 alt="Main Page" src="images/main_0.gif" width="73" height="21"></a> 
+  <a href="business.htm" onMouseOver="movr(1);return true;" 
+onMouseOut="mout(1);return true;" onClick="return true;"> <img name=img1 border=0 alt="International Business" src="images/business_0.gif"></a> 
+  <a href="markets.htm" onMouseOver="movr(2);return true;" 
+onMouseOut="mout(2);return true;" onClick="return true;"> <img name=img2 border=0 alt="International Markets" src="images/markets_0.gif"></a> 
+  <a href="news.htm" onMouseOver="movr(3);return true;" 
+onMouseOut="mout(3);return true;" onClick="return true;"> <img name=img3 border=0 alt="International News" src="images/news_0.gif"></a> 
+  <img name=img4 border=0  alt="Search" src="images/search_1.gif"> 
+  <p>
+
+<SCRIPT>
+var MAX_ENGINES = 30;
+var SNARK_STRING = "hunting+the+snark";
+
+function MakeArray(n) {
+   for (var i = 1; i <= n; i++) {
+     this[i] = 0;
+   }
+   this.maxlen = n;
+   this.len = 0;
+   return this;
+}
+
+var engs = new MakeArray(MAX_ENGINES);
+
+function find_substring(needle, haystack) {
+   var i, needlen = needle.length, haylen = haystack.length;
+   for (i=0; i<=haylen-needlen; i++) {
+      if (needle == haystack.substring(i,i+needlen))
+        return i;
+   }
+   return false;
+}
+
+function Engine(name, opts, home, search) {
+  var snark = find_substring(SNARK_STRING, search);
+  this.name = name;
+  this.opts = opts;
+  this.home = home;
+  this.pre_snark = search.substring(0,snark);
+  this.post_snark= search.substring(snark+SNARK_STRING.length, search.length);
+}
+
+function Add(name, opts, home, search) {
+  engs.len++;
+  if (engs.len <= engs.maxlen) {
+    engs[engs.len] = new Engine(name, opts, home, search)
+  }
+  else {
+    alert("Better increase MAX_ENGINES: " + engs.len + ">" + engs.maxlen)
+  }
+}
+
+
+Add("Yahoo!", "",
+   "http://www.yahoo.com",
+   "http://search.yahoo.com/bin/search?p=hunting+the+snark");
+
+Add("Yahoo! Quotes", "SELECTED",
+   "http://www.yahoo.com/",
+   "http://quote.yahoo.com/q?s=hunting+the+snark&d=t");
+
+Add("Excite", "",
+   "http://www.excite.com/",
+   "http://www.excite.com/search.gw?searchType=Concept&search=hunting+the+snark&category=default" );
+
+Add("AltaVista", "",
+   "http://altavista.digital.com/",
+   "http://altavista.digital.com/cgi-bin/query?pg=q&what=web&fmt=d&q=hunting+the+snark");
+
+Add("HotBot","",
+   "http://www.hotbot.com",
+   "http://www.hotbot.com/search.html?MT=hunting+the+snark&DC=25");
+
+Add("Lycos", "",
+   "http://www.lycos.com/",
+   "http://www.lycos.com/cgi-bin/pursuit?query=hunting+the+snark&backlink=639");
+
+Add("Infoseek", "",
+   "http://www.infoseek.com/Home?pg=Home.html&sv=A2",
+   "http://www.infoseek.com/Titles?qt=hunting+the+snark&col=WW&sv=A2");
+
+Add("Magellan","",
+   "http://www.mckinley.com/",
+   "http://www.mckinley.com/extsearch.cgi?query=hunting+the+snark");
+
+Add("CNN.com","",
+   "http://www.cnn.com/",
+   "http://search.cnn.com/query.html?sites=CNN&qc=&col=cnni&qm=0&st=1&nh=10&lk=1&rf=1&look=&key=&venue=all&keyword=&qp=&comefrom=izcb-search&isp=zcb&search=0&qt=hunting+the+snark");
+
+
+function HandleForm(form) {
+  form.submit();  
+  var i, oldq=form.searchq.value, newq="";
+  for (i=0; i<oldq.length; i++) {  // compress [ ]+ into \+
+    var thischar = oldq.charAt(i);
+    if (thischar != ' ')
+      newq += thischar;
+    else if (lastchar != ' ')
+      newq += '+';
+    lastchar = thischar;
+  }
+  var eng = engs[1+form.service.selectedIndex];
+  location.href = newq ? eng.pre_snark + newq + eng.post_snark : eng.home;
+}
+
+function DisplayForm() {
+  document.writeln('<CENTER><FORM OnSubmit="HandleForm(this); return false">');
+  document.writeln('<b>Search for</b> <INPUT size=40 name="searchq">');
+  document.writeln('<b>@</b> <SELECT name="service">');
+  for (i=1; i <= engs.len; i++) {
+    document.writeln("<OPTION " + engs[i].opts + "> " + engs[i].name);
+  }
+  document.writeln('</SELECT>');
+  document.writeln('<p><input type=submit value="Search">');
+  document.writeln('<input type=reset value="Reset">');
+  document.writeln('</FORM> </CENTER><p>');
+}
+
+DisplayForm();
+
+</SCRIPT>
+
+</center></BODY></HTML>

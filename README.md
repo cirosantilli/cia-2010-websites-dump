@@ -12,6 +12,12 @@ cd cia-2010-websites-dump
 ./download.sh
 ```
 
+The `shared_ssl` list in [download.sh](download.sh) requests each known shared SSL page with `--add-url`. The downloader looks up the exact HTTPS URL, including its query string, and saves captures under the hosting provider's hostname. Each page has its own checkpoint, so adding a second account on the same server works even when its directory already exists. Run `./download.sh --plan` to see the selected URLs. To download just one site and its separately hosted members page, select both hosts.
+
+```
+./download.sh --domain cricket-enthusiast.com --domain xcricket-enthusiast.merchantquest.net
+```
+
 Inside [download.sh](download.sh):
 * `--tor 100` is optional and makes the downloads through 100 Tor exit nodes, which greatly speeds up the
 * `--download-external-assets ../cia-2010-websites-dump-external` is optional. It parses downloaded files like HTML and then also downloads external resources used by the websites from the Wayback machine. One notable thing that this downloads are feed2js news feeds which many of the websites used and displayed prominently, and would look a bit broken without. We don't expect much insight to come from this, but it makes local reconstructions much nicer, just like the Wayback Machine is able to do itself. We maintain a download at: https://github.com/cirosantilli/cia-2010-websites-dump-external

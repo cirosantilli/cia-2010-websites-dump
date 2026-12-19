@@ -1,0 +1,49 @@
+/* CSS Document */
+
+body {
+	background-image: url(images/background.jpg);
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+}
+
+
+.linkscrollone {
+	position:absolute;
+	filter: Chroma(Color=#123456);
+	width:415px;
+	height:430px;
+	z-index:1;
+	overflow: auto;
+	scrollbar-base-color:#123456;
+	scrollbar-track-color: #123456;
+	scrollbar-arrow-color: #ff7e00;
+	scrollbar-darkshadow-color: #123456;
+	scrollbar-highlight-color: #6d6d6d;
+	scrollbar-3dlight-color: #123456;
+	scrollbar-shadow-color: #6d6d6d;
+} 
+
+
+body,td,th {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #000000;
+}
+
+a:link {  text-decoration: none; color: #2a7d05; }
+a:visited {	text-decoration: none; color: #2a7d05; }
+a:hover { text-decoration: underline; color: #2a7d05; }
+a:active { text-decoration: none; color: #2a7d05; }
+
+a {
+	font-weight: bold;
+}
+	
+
+a.white:link { color: #ffffff; }
+a.white:visited { color: #ffffff; }
+a.white:hover { color: #ffffff; }
+a.white:active { color: #ffffff; }
+

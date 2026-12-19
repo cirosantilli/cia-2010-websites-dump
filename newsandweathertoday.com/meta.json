@@ -1,4 +1,111 @@
 {
+  "https://web.archive.org/web/20040412074413id_/http://newsandweathertoday.com/robots.txt": {
+    "path": "newsandweathertoday.com/20040412074413/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 12 Apr 2004 07:43:39 GMT",
+        "server": "Apache/1.3.29 (Unix) PHP/4.3.4 mod_ssl/2.8.16 OpenSSL/0.9.7c"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20040412074414id_/http://newsandweathertoday.com/": {
+    "path": "newsandweathertoday.com/20040412074414/index.html",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 12 Apr 2004 07:43:40 GMT",
+        "server": "Apache/1.3.29 (Unix) PHP/4.3.4 mod_ssl/2.8.16 OpenSSL/0.9.7c",
+        "x-powered-by": "PHP/4.3.4"
+      }
+    }
+  },
+  "https://web.archive.org/web/20040604104520id_/http://newsandweathertoday.com/robots.txt": {
+    "path": "newsandweathertoday.com/20040604104520/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 04 Jun 2004 10:32:44 GMT",
+        "server": "Apache/1.3.29 (Unix) PHP/4.3.4"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20040604104521id_/http://newsandweathertoday.com/": {
+    "path": "newsandweathertoday.com/20040604104521/index.html",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Fri, 04 Jun 2004 10:32:44 GMT",
+        "server": "Apache/1.3.29 (Unix) PHP/4.3.4",
+        "x-powered-by": "PHP/4.3.4"
+      }
+    }
+  },
+  "https://web.archive.org/web/20040829233653id_/http://newsandweathertoday.com/robots.txt": {
+    "path": "newsandweathertoday.com/20040829233653/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "0",
+        "date": "Sun, 29 Aug 2004 23:37:00 GMT",
+        "etag": "\"02443135885c41:49d\"",
+        "last-modified": "Wed, 18 Aug 2004 19:18:00 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20040829233704id_/http://newsandweathertoday.com/": {
+    "path": "newsandweathertoday.com/20040829233704/index.html",
+    "http": {
+      "headers": {
+        "cache-control": "private",
+        "connection": "close",
+        "content-length": "1018",
+        "date": "Sun, 29 Aug 2004 23:37:11 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "set-cookie": "ASPSESSIONIDSQARQDQR=DKFGEKNAEBADDHAGOLEMFDKJ; path=/"
+      }
+    }
+  },
+  "https://web.archive.org/web/20040925233220id_/http://newsandweathertoday.com/robots.txt": {
+    "path": "newsandweathertoday.com/20040925233220/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "0",
+        "date": "Sat, 25 Sep 2004 23:32:27 GMT",
+        "etag": "\"02443135885c41:539\"",
+        "last-modified": "Wed, 18 Aug 2004 19:18:00 GMT",
+        "server": "Microsoft-IIS/6.0"
+      }
+    }
+  },
+  "https://web.archive.org/web/20040925233221id_/http://newsandweathertoday.com/": {
+    "path": "newsandweathertoday.com/20040925233221/index.html",
+    "http": {
+      "headers": {
+        "cache-control": "private",
+        "connection": "close",
+        "date": "Sat, 25 Sep 2004 23:32:27 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "set-cookie": "ASPSESSIONIDCSACSSSB=ANCHADHCDBLKIBDCFGJMKPNK; path=/"
+      }
+    }
+  },
+  "https://web.archive.org/web/20041006155820id_/http://newsandweathertoday.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040925233220id_/http://newsandweathertoday.com/robots.txt"
+  },
+  "https://web.archive.org/web/20050607232602id_/http://newsandweathertoday.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20040925233220id_/http://newsandweathertoday.com/robots.txt"
+  },
   "https://web.archive.org/web/20110208063146id_/http://newsandweathertoday.com/": {
     "path": "newsandweathertoday.com/20110208063146/index.html",
     "http": {
@@ -104,6 +211,22 @@
       }
     }
   },
+  "https://web.archive.org/web/20110208063319id_/http://newsandweathertoday.com/favicon.ico": {
+    "path": "newsandweathertoday.com/20110208063319/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1346",
+        "date": "Tue, 08 Feb 2011 06:33:19 GMT",
+        "etag": "\"f826f-542-4ba93078\"",
+        "last-modified": "Tue, 23 Mar 2010 21:19:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
   "https://web.archive.org/web/20110208063323id_/http://newsandweathertoday.com/images/rss_red.jpg": {
     "path": "newsandweathertoday.com/20110208063323/images/rss_red.jpg",
     "http": {
@@ -114,6 +237,34 @@
         "date": "Tue, 08 Feb 2011 06:33:24 GMT",
         "etag": "\"5a1bde-3090-4bacb948\"",
         "last-modified": "Fri, 26 Mar 2010 13:40:24 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208063333id_/http://newsandweathertoday.com/style.css": {
+    "path": "newsandweathertoday.com/20110208063333/style.css",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5493",
+        "date": "Tue, 08 Feb 2011 06:33:33 GMT",
+        "etag": "\"5a1bca-1575-4bacb894\"",
+        "last-modified": "Fri, 26 Mar 2010 13:37:24 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208063345id_/http://newsandweathertoday.com/images/index_02.jpg": {
+    "path": "newsandweathertoday.com/20110208063345/images/index_02.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "16554",
+        "date": "Tue, 08 Feb 2011 06:33:45 GMT",
+        "etag": "\"5a1bcc-40aa-4bacb8c2\"",
+        "last-modified": "Fri, 26 Mar 2010 13:38:10 GMT",
         "server": "Apache"
       }
     }
@@ -142,6 +293,20 @@
         "date": "Tue, 08 Feb 2011 06:33:55 GMT",
         "etag": "\"5a1bd0-3009-4bacb8cf\"",
         "last-modified": "Fri, 26 Mar 2010 13:38:23 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208063441id_/http://newsandweathertoday.com/images/index_01.jpg": {
+    "path": "newsandweathertoday.com/20110208063441/images/index_01.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10686",
+        "date": "Tue, 08 Feb 2011 06:34:41 GMT",
+        "etag": "\"5a1bcb-29be-4bacb8b2\"",
+        "last-modified": "Fri, 26 Mar 2010 13:37:54 GMT",
         "server": "Apache"
       }
     }
@@ -216,6 +381,76 @@
       }
     }
   },
+  "https://web.archive.org/web/20110208063512id_/http://newsandweathertoday.com/images/newspaperindex-logo.gif": {
+    "path": "newsandweathertoday.com/20110208063512/images/newspaperindex-logo.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5465",
+        "date": "Tue, 08 Feb 2011 06:35:12 GMT",
+        "etag": "\"5a1bdc-1559-4bacb905\"",
+        "last-modified": "Fri, 26 Mar 2010 13:39:17 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208063521id_/http://newsandweathertoday.com/images/index_11.jpg": {
+    "path": "newsandweathertoday.com/20110208063521/images/index_11.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2060",
+        "date": "Tue, 08 Feb 2011 06:35:22 GMT",
+        "etag": "\"5a1bd5-80c-4bacb8f6\"",
+        "last-modified": "Fri, 26 Mar 2010 13:39:02 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208063525id_/http://newsandweathertoday.com/images/index_10.jpg": {
+    "path": "newsandweathertoday.com/20110208063525/images/index_10.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2665",
+        "date": "Tue, 08 Feb 2011 06:35:25 GMT",
+        "etag": "\"5a1bd4-a69-4bacb8e1\"",
+        "last-modified": "Fri, 26 Mar 2010 13:38:41 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208063538id_/http://newsandweathertoday.com/images/index_13.jpg": {
+    "path": "newsandweathertoday.com/20110208063538/images/index_13.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2365",
+        "date": "Tue, 08 Feb 2011 06:35:38 GMT",
+        "etag": "\"5a1bd7-93d-4bacb8f9\"",
+        "last-modified": "Fri, 26 Mar 2010 13:39:05 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208063541id_/http://newsandweathertoday.com/images/index_03.jpg": {
+    "path": "newsandweathertoday.com/20110208063541/images/index_03.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6705",
+        "date": "Tue, 08 Feb 2011 06:35:41 GMT",
+        "etag": "\"5a1bcd-1a31-4bacb8c5\"",
+        "last-modified": "Fri, 26 Mar 2010 13:38:13 GMT",
+        "server": "Apache"
+      }
+    }
+  },
   "https://web.archive.org/web/20110208063544id_/http://newsandweathertoday.com/images/index_14.jpg": {
     "path": "newsandweathertoday.com/20110208063544/images/index_14.jpg",
     "http": {
@@ -226,6 +461,20 @@
         "date": "Tue, 08 Feb 2011 06:35:44 GMT",
         "etag": "\"5a1bd8-e6b-4bacb8fa\"",
         "last-modified": "Fri, 26 Mar 2010 13:39:06 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208063553id_/http://newsandweathertoday.com/images/index_12.jpg": {
+    "path": "newsandweathertoday.com/20110208063553/images/index_12.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2773",
+        "date": "Tue, 08 Feb 2011 06:35:53 GMT",
+        "etag": "\"5a1bd6-ad5-4bacb8f8\"",
+        "last-modified": "Fri, 26 Mar 2010 13:39:04 GMT",
         "server": "Apache"
       }
     }
@@ -244,6 +493,20 @@
       }
     }
   },
+  "https://web.archive.org/web/20110208063613id_/http://newsandweathertoday.com/images/index_09.jpg": {
+    "path": "newsandweathertoday.com/20110208063613/images/index_09.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2843",
+        "date": "Tue, 08 Feb 2011 06:36:13 GMT",
+        "etag": "\"5a1bd3-b1b-4bacb8e0\"",
+        "last-modified": "Fri, 26 Mar 2010 13:38:40 GMT",
+        "server": "Apache"
+      }
+    }
+  },
   "https://web.archive.org/web/20110208063616id_/http://newsandweathertoday.com/images/menu_wrap.jpg": {
     "path": "newsandweathertoday.com/20110208063616/images/menu_wrap.jpg",
     "http": {
@@ -254,6 +517,19 @@
         "date": "Tue, 08 Feb 2011 06:36:16 GMT",
         "etag": "\"5a1bda-d05-4bacb8fc\"",
         "last-modified": "Fri, 26 Mar 2010 13:39:08 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110910092833id_/http://newsandweathertoday.com/robots.txt": {
+    "path": "newsandweathertoday.com/20110910092833/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "47",
+        "date": "Sat, 10 Sep 2011 09:28:33 GMT",
+        "etag": "\"f8270-2f-4ba93078\"",
+        "last-modified": "Tue, 23 Mar 2010 21:19:52 GMT",
         "server": "Apache"
       }
     }

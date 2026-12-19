@@ -1,0 +1,160 @@
+{
+  "https://web.archive.org/web/20111002162505id_/http://www.cricket-enthusiast.com/": {
+    "path": "www.cricket-enthusiast.com/20111002162505/index.html",
+    "http": {
+      "status": 403,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 02 Oct 2011 16:25:05 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20111102072902id_/http://www.cricket-enthusiast.com/": {
+    "path": "www.cricket-enthusiast.com/20111102072902/index.html",
+    "http": {
+      "status": 403,
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 02 Nov 2011 07:29:02 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20111203180624id_/http://www.cricket-enthusiast.com/": {
+    "path": "www.cricket-enthusiast.com/20111203180624/index.html",
+    "http": {
+      "status": 403,
+      "headers": {
+        "connection": "close",
+        "date": "Sat, 03 Dec 2011 18:06:24 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120103055830id_/http://www.cricket-enthusiast.com/": {
+    "path": "www.cricket-enthusiast.com/20120103055830/index.html",
+    "http": {
+      "status": 403,
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 03 Jan 2012 05:58:30 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120207090454id_/http://www.cricket-enthusiast.com/": {
+    "path": "www.cricket-enthusiast.com/20120207090454/index.html",
+    "http": {
+      "status": 403,
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 07 Feb 2012 09:04:54 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120419163638id_/http://www.cricket-enthusiast.com/robots.txt": {
+    "path": "www.cricket-enthusiast.com/20120419163638/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "32",
+        "date": "Thu, 19 Apr 2012 16:36:38 GMT",
+        "etag": "\"3d8127-20-49faf4d0\"",
+        "last-modified": "Fri, 01 May 2009 13:10:40 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120427130121id_/http://www.cricket-enthusiast.com/robots.txt": {
+    "path": "www.cricket-enthusiast.com/20120427130121/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "32",
+        "date": "Fri, 27 Apr 2012 13:01:21 GMT",
+        "etag": "\"3d8127-20-49faf4d0\"",
+        "last-modified": "Fri, 01 May 2009 13:10:40 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20120429113959id_/http://www.cricket-enthusiast.com/": {
+    "path": "www.cricket-enthusiast.com/20120429113959/index.html",
+    "http": {
+      "status": 403,
+      "headers": {
+        "connection": "close",
+        "date": "Sun, 29 Apr 2012 11:39:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120621170613id_/http://www.cricket-enthusiast.com/robots.txt": {
+    "path": "www.cricket-enthusiast.com/20120621170613/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "32",
+        "date": "Thu, 21 Jun 2012 17:06:13 GMT",
+        "etag": "\"3d8127-20-49faf4d0\"",
+        "last-modified": "Fri, 01 May 2009 13:10:40 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130218220037id_/http://www.cricket-enthusiast.com/robots.txt": {
+    "path": "www.cricket-enthusiast.com/20130218220037/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "32",
+        "date": "Mon, 18 Feb 2013 22:00:37 GMT",
+        "etag": "\"3d80b1-20-50cb60af\"",
+        "last-modified": "Fri, 14 Dec 2012 17:23:59 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130423030424id_/http://www.cricket-enthusiast.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20130510184742id_/http://www.cricket-enthusiast.com/robots.txt"
+  },
+  "https://web.archive.org/web/20130510184742id_/http://www.cricket-enthusiast.com/robots.txt": {
+    "path": "www.cricket-enthusiast.com/20130510184742/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "32",
+        "date": "Fri, 10 May 2013 18:47:42 GMT",
+        "etag": "\"3d80b1-20-50cb60af\"",
+        "last-modified": "Fri, 14 Dec 2012 17:23:59 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130905040639id_/http://www.cricket-enthusiast.com/robots.txt": {
+    "path": "www.cricket-enthusiast.com/20130905040639/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "age": "0",
+        "cache-control": "no-cache",
+        "connection": "keep-alive",
+        "content-length": "168",
+        "date": "Thu, 05 Sep 2013 04:06:38 GMT",
+        "etag": "\"b87cca56beedcc1:0\"",
+        "last-modified": "Fri, 17 Feb 2012 21:51:44 GMT",
+        "server": "Microsoft-IIS/7.5",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  }
+}

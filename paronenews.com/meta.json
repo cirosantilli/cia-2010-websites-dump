@@ -34,6 +34,33 @@
   "https://web.archive.org/web/20110204130020id_/http://paronenews.com/_rss2_travel.html": {
     "status": "missing"
   },
+  "https://web.archive.org/web/20110204130024id_/http://paronenews.com/favicon.ico": {
+    "path": "paronenews.com/20110204130024/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "328",
+        "date": "Fri, 04 Feb 2011 13:00:24 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20110204130027id_/http://paronenews.com/images/nav5.jpg": {
+    "path": "paronenews.com/20110204130027/images/nav5.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2738",
+        "date": "Fri, 04 Feb 2011 13:00:28 GMT",
+        "etag": "\"36a0107-ab2-48e35e52a2d00\"",
+        "last-modified": "Thu, 19 Aug 2010 23:53:56 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
   "https://web.archive.org/web/20110204130031id_/http://paronenews.com/images/header1.jpg": {
     "path": "paronenews.com/20110204130031/images/header1.jpg",
     "http": {
@@ -90,6 +117,20 @@
       }
     }
   },
+  "https://web.archive.org/web/20110204130044id_/http://paronenews.com/images/nav2.jpg": {
+    "path": "paronenews.com/20110204130044/images/nav2.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2751",
+        "date": "Fri, 04 Feb 2011 13:00:44 GMT",
+        "etag": "\"36a0103-abf-48e35e4825440\"",
+        "last-modified": "Thu, 19 Aug 2010 23:53:45 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
   "https://web.archive.org/web/20110204130048id_/http://paronenews.com/images/mnav5.jpg": {
     "path": "paronenews.com/20110204130048/images/mnav5.jpg",
     "http": {
@@ -100,6 +141,20 @@
         "date": "Fri, 04 Feb 2011 13:00:48 GMT",
         "etag": "\"36a00fd-96e-48e35e3f90000\"",
         "last-modified": "Thu, 19 Aug 2010 23:53:36 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110204130059id_/http://paronenews.com/images/nav3.jpg": {
+    "path": "paronenews.com/20110204130059/images/nav3.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2816",
+        "date": "Fri, 04 Feb 2011 13:00:59 GMT",
+        "etag": "\"36a0104-b00-48e35e4a0d8c0\"",
+        "last-modified": "Thu, 19 Aug 2010 23:53:47 GMT",
         "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
       }
     }
@@ -216,6 +271,20 @@
       }
     }
   },
+  "https://web.archive.org/web/20110204130203id_/http://paronenews.com/images/nav4.jpg": {
+    "path": "paronenews.com/20110204130203/images/nav4.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6727",
+        "date": "Fri, 04 Feb 2011 13:02:09 GMT",
+        "etag": "\"36a0105-1a47-48e35e50ba880\"",
+        "last-modified": "Thu, 19 Aug 2010 23:53:54 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
   "https://web.archive.org/web/20110204130251id_/http://paronenews.com/images/nav6.jpg": {
     "path": "paronenews.com/20110204130251/images/nav6.jpg",
     "http": {
@@ -313,5 +382,633 @@
         "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
       }
     }
+  },
+  "https://web.archive.org/web/20120514001616id_/http://paronenews.com/robots.txt": {
+    "path": "paronenews.com/20120514001616/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "124",
+        "date": "Mon, 14 May 2012 00:16:16 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20121216162435id_/http://paronenews.com/robots.txt": {
+    "path": "paronenews.com/20121216162435/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "124",
+        "date": "Sun, 16 Dec 2012 16:24:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130624145448id_/http://paronenews.com/robots.txt": {
+    "path": "paronenews.com/20130624145448/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "124",
+        "date": "Mon, 24 Jun 2013 14:54:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130624145451id_/http://paronenews.com/": {
+    "path": "paronenews.com/20130624145451/index.html",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "18155",
+        "date": "Mon, 24 Jun 2013 14:54:51 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131206145042id_/http://paronenews.com/robots.txt": {
+    "path": "paronenews.com/20131206145042/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "36",
+        "date": "Fri, 06 Dec 2013 14:50:43 GMT",
+        "last-modified": "Tue, 26 Nov 2013 22:42:39 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131206145046id_/http://paronenews.com/parts/mnav3.jpg": {
+    "path": "paronenews.com/20131206145046/parts/mnav3.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "332",
+        "date": "Fri, 06 Dec 2013 14:50:46 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206145049id_/http://paronenews.com/parts/nav3.jpg": {
+    "path": "paronenews.com/20131206145049/parts/nav3.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "331",
+        "date": "Fri, 06 Dec 2013 14:50:50 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206145128id_/http://paronenews.com/robots.txt": {
+    "path": "paronenews.com/20131206145128/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "36",
+        "date": "Fri, 06 Dec 2013 14:51:28 GMT",
+        "last-modified": "Tue, 26 Nov 2013 22:42:39 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131206145131id_/http://paronenews.com/parts/header3.jpg": {
+    "path": "paronenews.com/20131206145131/parts/header3.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "334",
+        "date": "Fri, 06 Dec 2013 14:51:32 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206145134id_/http://paronenews.com/robots.txt": {
+    "path": "paronenews.com/20131206145134/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "36",
+        "date": "Fri, 06 Dec 2013 14:51:35 GMT",
+        "last-modified": "Tue, 26 Nov 2013 22:42:39 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131206145138id_/http://paronenews.com/parts/nav4.jpg": {
+    "path": "paronenews.com/20131206145138/parts/nav4.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "331",
+        "date": "Fri, 06 Dec 2013 14:51:38 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206145138id_/http://paronenews.com/robots.txt": {
+    "path": "paronenews.com/20131206145138/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "36",
+        "date": "Fri, 06 Dec 2013 14:51:38 GMT",
+        "last-modified": "Tue, 26 Nov 2013 22:42:39 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131206145141id_/http://paronenews.com/favicon.ico": {
+    "path": "paronenews.com/20131206145141/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "328",
+        "date": "Fri, 06 Dec 2013 14:51:41 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206145148id_/http://paronenews.com/parts/mnav4.jpg": {
+    "path": "paronenews.com/20131206145148/parts/mnav4.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "332",
+        "date": "Fri, 06 Dec 2013 14:51:48 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206145156id_/http://paronenews.com/robots.txt": {
+    "path": "paronenews.com/20131206145156/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "36",
+        "date": "Fri, 06 Dec 2013 14:51:56 GMT",
+        "last-modified": "Tue, 26 Nov 2013 22:42:39 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131206145233id_/http://paronenews.com/about/mk1.jpg": {
+    "path": "paronenews.com/20131206145233/about/mk1.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "330",
+        "date": "Fri, 06 Dec 2013 14:52:34 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206145445id_/http://paronenews.com/robots.txt": {
+    "path": "paronenews.com/20131206145445/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "36",
+        "date": "Fri, 06 Dec 2013 14:54:46 GMT",
+        "last-modified": "Tue, 26 Nov 2013 22:42:39 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131206145456id_/http://paronenews.com/robots.txt": {
+    "status": "missing-other-timestamp",
+    "redirect": "https://web.archive.org/web/20131206145445id_/http://paronenews.com/robots.txt"
+  },
+  "https://web.archive.org/web/20131206145500id_/http://paronenews.com/parts/mnav2.jpg": {
+    "path": "paronenews.com/20131206145500/parts/mnav2.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "332",
+        "date": "Fri, 06 Dec 2013 14:55:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206145503id_/http://paronenews.com/_rss2_economy.php": {
+    "path": "paronenews.com/20131206145503/_rss2_economy.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "334",
+        "date": "Fri, 06 Dec 2013 14:55:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206145525id_/http://paronenews.com/parts/nav2.jpg": {
+    "path": "paronenews.com/20131206145525/parts/nav2.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "331",
+        "date": "Fri, 06 Dec 2013 14:55:25 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206145527id_/http://paronenews.com/parts/mnav5.jpg": {
+    "path": "paronenews.com/20131206145527/parts/mnav5.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "332",
+        "date": "Fri, 06 Dec 2013 14:55:27 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206145538id_/http://paronenews.com/parts/nav5.jpg": {
+    "path": "paronenews.com/20131206145538/parts/nav5.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "331",
+        "date": "Fri, 06 Dec 2013 14:55:38 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206145540id_/http://paronenews.com/parts/header2.jpg": {
+    "path": "paronenews.com/20131206145540/parts/header2.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "334",
+        "date": "Fri, 06 Dec 2013 14:55:40 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206145729id_/http://paronenews.com/_rss2_tech.php": {
+    "path": "paronenews.com/20131206145729/_rss2_tech.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "331",
+        "date": "Fri, 06 Dec 2013 14:57:29 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206145813id_/http://paronenews.com/_rss2_finance.php": {
+    "path": "paronenews.com/20131206145813/_rss2_finance.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "334",
+        "date": "Fri, 06 Dec 2013 14:58:13 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206145840id_/http://paronenews.com/_rss2_index_tech.php": {
+    "path": "paronenews.com/20131206145840/_rss2_index_tech.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "337",
+        "date": "Fri, 06 Dec 2013 14:58:40 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206145957id_/http://paronenews.com/_rss2_science.php": {
+    "path": "paronenews.com/20131206145957/_rss2_science.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "334",
+        "date": "Fri, 06 Dec 2013 14:59:57 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206150112id_/http://paronenews.com/robots.txt": {
+    "path": "paronenews.com/20131206150112/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "36",
+        "date": "Fri, 06 Dec 2013 15:01:12 GMT",
+        "last-modified": "Tue, 26 Nov 2013 22:42:39 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131206150115id_/http://paronenews.com/_rss2_index.php": {
+    "path": "paronenews.com/20131206150115/_rss2_index.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "332",
+        "date": "Fri, 06 Dec 2013 15:01:15 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206150156id_/http://paronenews.com/index.php": {
+    "path": "paronenews.com/20131206150156/index.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "0",
+        "date": "Fri, 06 Dec 2013 15:01:56 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131206150316id_/http://paronenews.com/parts/body.jpg": {
+    "path": "paronenews.com/20131206150316/parts/body.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "331",
+        "date": "Fri, 06 Dec 2013 15:03:16 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206150320id_/http://paronenews.com/_rss2_health.php": {
+    "path": "paronenews.com/20131206150320/_rss2_health.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "333",
+        "date": "Fri, 06 Dec 2013 15:03:20 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206150422id_/http://paronenews.com/_rss2_travel.php": {
+    "path": "paronenews.com/20131206150422/_rss2_travel.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "333",
+        "date": "Fri, 06 Dec 2013 15:04:22 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206150454id_/http://paronenews.com/parts/nav6.jpg": {
+    "path": "paronenews.com/20131206150454/parts/nav6.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "331",
+        "date": "Fri, 06 Dec 2013 15:04:54 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206150459id_/http://paronenews.com/parts/mnav6.jpg": {
+    "path": "paronenews.com/20131206150459/parts/mnav6.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "332",
+        "date": "Fri, 06 Dec 2013 15:04:59 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206150503id_/http://paronenews.com/_rss2_markets.php": {
+    "path": "paronenews.com/20131206150503/_rss2_markets.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "334",
+        "date": "Fri, 06 Dec 2013 15:05:03 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206150509id_/http://paronenews.com/robots.txt": {
+    "path": "paronenews.com/20131206150509/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "36",
+        "date": "Fri, 06 Dec 2013 15:05:09 GMT",
+        "last-modified": "Tue, 26 Nov 2013 22:42:39 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131206150513id_/http://paronenews.com/parts/header1.jpg": {
+    "path": "paronenews.com/20131206150513/parts/header1.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "334",
+        "date": "Fri, 06 Dec 2013 15:05:13 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206150515id_/http://paronenews.com/robots.txt": {
+    "path": "paronenews.com/20131206150515/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "36",
+        "date": "Fri, 06 Dec 2013 15:05:15 GMT",
+        "last-modified": "Tue, 26 Nov 2013 22:42:39 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131206150519id_/http://paronenews.com/_rss2_entertainment.php": {
+    "path": "paronenews.com/20131206150519/_rss2_entertainment.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "340",
+        "date": "Fri, 06 Dec 2013 15:05:19 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206150556id_/http://paronenews.com/parts/mnav1.jpg": {
+    "path": "paronenews.com/20131206150556/parts/mnav1.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "332",
+        "date": "Fri, 06 Dec 2013 15:05:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206150600id_/http://paronenews.com/parts/nav1.jpg": {
+    "path": "paronenews.com/20131206150600/parts/nav1.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "331",
+        "date": "Fri, 06 Dec 2013 15:06:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206150611id_/http://paronenews.com/_rss2_politics.php": {
+    "path": "paronenews.com/20131206150611/_rss2_politics.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "335",
+        "date": "Fri, 06 Dec 2013 15:06:11 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206150618id_/http://paronenews.com/_rss2_business.php": {
+    "path": "paronenews.com/20131206150618/_rss2_business.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "335",
+        "date": "Fri, 06 Dec 2013 15:06:18 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206150952id_/http://paronenews.com/parts/mnav7.jpg": {
+    "path": "paronenews.com/20131206150952/parts/mnav7.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "332",
+        "date": "Fri, 06 Dec 2013 15:09:52 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206150956id_/http://paronenews.com/html/mk3.jpg": {
+    "path": "paronenews.com/20131206150956/html/mk3.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "329",
+        "date": "Fri, 06 Dec 2013 15:09:56 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206151000id_/http://paronenews.com/parts/nav7.jpg": {
+    "path": "paronenews.com/20131206151000/parts/nav7.jpg",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "331",
+        "date": "Fri, 06 Dec 2013 15:10:00 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20131206151224id_/http://paronenews.com/_rss2_worldsports.php": {
+    "path": "paronenews.com/20131206151224/_rss2_worldsports.php",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "content-length": "338",
+        "date": "Fri, 06 Dec 2013 15:12:24 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
   }
 }

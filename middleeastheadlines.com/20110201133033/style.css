@@ -1,0 +1,30 @@
+/* CSS Document */
+
+BODY{ 
+	scrollbar-face-color: #5b5512; 
+	scrollbar-shadow-color: #ffffff; 
+	scrollbar-highlight-color: #ffffff; 
+	scrollbar-3dlight-color: #d8d892; 
+	scrollbar-darkshadow-color: #ffffff; 
+	scrollbar-track-color: #ffffff; 
+	scrollbar-arrow-color: #000000
+}
+body,td,th {
+	font-family: Georgia, Times New Roman, Times, serif;
+	font-size: 12pt;
+	color: #000000;
+}
+a {
+	font-family: Georgia, Times New Roman, Times, serif;
+	font-size: 12pt;
+	color: #0000CC;
+}
+a:visited {
+	color: #003300;
+}
+a:hover {
+	color: #5b5512;
+}
+a:active {
+	color: #0000CC;
+}

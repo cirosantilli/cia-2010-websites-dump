@@ -1,0 +1,27 @@
+{
+  "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhost.hostassured.com%2Fal-arabnews.net%2Fcgi-bin%2Ftoday.cgi&matchType=exact&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhost.hostassured.com%2Fgadget-world.info%2Fcgi-bin%2Fhouse.cgi&matchType=exact&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhost.hostassured.com%2Fglobalnetnews%2Fmembers.html&matchType=exact&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fhost.hostassured.com%2Fyttnews%2Fcgi-bin%2Ftoday.cgi&matchType=exact&output=json&fl=timestamp%2Coriginal%2Cstatuscode&from=20030101000000&to=20131231235959&limit=1000&showResumeKey=true": {
+    "empty": true
+  },
+  "https://web.archive.org/web/20130706112619id_/https://host.hostassured.com/live-healthy-now/chat.html": {
+    "path": "host.hostassured.com/20130706112619/live-healthy-now/chat.html",
+    "http": {
+      "status": 403,
+      "headers": {
+        "connection": "close",
+        "content-length": "347",
+        "date": "Sat, 06 Jul 2013 11:26:18 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

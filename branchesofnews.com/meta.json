@@ -11,6 +11,454 @@
       }
     }
   },
+  "https://web.archive.org/web/20110207195722id_/http://branchesofnews.com/images/icon1.jpg": {
+    "path": "branchesofnews.com/20110207195722/images/icon1.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1496",
+        "date": "Mon, 07 Feb 2011 19:57:22 GMT",
+        "etag": "\"c0107de-5d8-48fe8fa197680\"",
+        "last-modified": "Fri, 10 Sep 2010 14:58:18 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195727id_/http://branchesofnews.com/images/ads/euobserver.gif": {
+    "path": "branchesofnews.com/20110207195727/images/ads/euobserver.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1321",
+        "date": "Mon, 07 Feb 2011 19:57:27 GMT",
+        "etag": "\"c01801d-529-48fe909a801c0\"",
+        "last-modified": "Fri, 10 Sep 2010 15:02:39 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195738id_/http://branchesofnews.com/images/ads/cnnmoney.gif": {
+    "path": "branchesofnews.com/20110207195738/images/ads/cnnmoney.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2433",
+        "date": "Mon, 07 Feb 2011 19:57:38 GMT",
+        "etag": "\"c018013-981-48fe907b07780\"",
+        "last-modified": "Fri, 10 Sep 2010 15:02:06 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195742id_/http://branchesofnews.com/images/icon3.jpg": {
+    "path": "branchesofnews.com/20110207195742/images/icon3.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1352",
+        "date": "Mon, 07 Feb 2011 19:57:42 GMT",
+        "etag": "\"c0107e0-548-48fe8fa473d40\"",
+        "last-modified": "Fri, 10 Sep 2010 14:58:21 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195746id_/http://branchesofnews.com/style.css": {
+    "path": "branchesofnews.com/20110207195746/style.css",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3395",
+        "date": "Mon, 07 Feb 2011 19:57:46 GMT",
+        "etag": "\"bf48225-d43-48fea25509580\"",
+        "last-modified": "Fri, 10 Sep 2010 16:21:58 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195755id_/http://branchesofnews.com/images/ads/logo_travelocity.jpg": {
+    "path": "branchesofnews.com/20110207195755/images/ads/logo_travelocity.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2081",
+        "date": "Mon, 07 Feb 2011 19:57:55 GMT",
+        "etag": "\"c018064-821-48fe9136e72c0\"",
+        "last-modified": "Fri, 10 Sep 2010 15:05:23 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195758id_/http://branchesofnews.com/images/ads/cnn_intl.gif": {
+    "path": "branchesofnews.com/20110207195758/images/ads/cnn_intl.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2232",
+        "date": "Mon, 07 Feb 2011 19:57:58 GMT",
+        "etag": "\"c018011-8b8-48fe907642c40\"",
+        "last-modified": "Fri, 10 Sep 2010 15:02:01 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195806id_/http://branchesofnews.com/images/ads/wn_logo.gif": {
+    "path": "branchesofnews.com/20110207195806/images/ads/wn_logo.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3133",
+        "date": "Mon, 07 Feb 2011 19:58:06 GMT",
+        "etag": "\"c0180a2-c3d-48fe918cbbd40\"",
+        "last-modified": "Fri, 10 Sep 2010 15:06:53 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195817id_/http://branchesofnews.com/images/rightimg.gif": {
+    "path": "branchesofnews.com/20110207195817/images/rightimg.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "22161",
+        "date": "Mon, 07 Feb 2011 19:58:17 GMT",
+        "etag": "\"c0107e7-5691-48fe8fe91df40\"",
+        "last-modified": "Fri, 10 Sep 2010 14:59:33 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195821id_/http://branchesofnews.com/images/leftimg.gif": {
+    "path": "branchesofnews.com/20110207195821/images/leftimg.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "40319",
+        "date": "Mon, 07 Feb 2011 19:58:21 GMT",
+        "etag": "\"c0107e5-9d7f-48fe8fcf5e280\"",
+        "last-modified": "Fri, 10 Sep 2010 14:59:06 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195831id_/http://branchesofnews.com/images/ads/logo_msnbc.jpg": {
+    "path": "branchesofnews.com/20110207195831/images/ads/logo_msnbc.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1843",
+        "date": "Mon, 07 Feb 2011 19:58:32 GMT",
+        "etag": "\"c018059-733-48fe9123d45c0\"",
+        "last-modified": "Fri, 10 Sep 2010 15:05:03 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195844id_/http://branchesofnews.com/images/icon5.jpg": {
+    "path": "branchesofnews.com/20110207195844/images/icon5.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1387",
+        "date": "Mon, 07 Feb 2011 19:58:44 GMT",
+        "etag": "\"c0107e2-56b-48fe8fa750400\"",
+        "last-modified": "Fri, 10 Sep 2010 14:58:24 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195853id_/http://branchesofnews.com/images/ads/bbc.gif": {
+    "path": "branchesofnews.com/20110207195853/images/ads/bbc.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "785",
+        "date": "Mon, 07 Feb 2011 19:58:53 GMT",
+        "etag": "\"c01800b-311-48fe906cb95c0\"",
+        "last-modified": "Fri, 10 Sep 2010 15:01:51 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195858id_/http://branchesofnews.com/images/ads/logo_reuters.jpg": {
+    "path": "branchesofnews.com/20110207195858/images/ads/logo_reuters.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3509",
+        "date": "Mon, 07 Feb 2011 19:58:58 GMT",
+        "etag": "\"c018060-db5-48fe91303a300\"",
+        "last-modified": "Fri, 10 Sep 2010 15:05:16 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195907id_/http://branchesofnews.com/images/ads/reuters120.gif": {
+    "path": "branchesofnews.com/20110207195907/images/ads/reuters120.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2553",
+        "date": "Mon, 07 Feb 2011 19:59:07 GMT",
+        "etag": "\"c018072-9f9-48fe91565fd00\"",
+        "last-modified": "Fri, 10 Sep 2010 15:05:56 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195910id_/http://branchesofnews.com/favicon.ico": {
+    "path": "branchesofnews.com/20110207195910/favicon.ico",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "207",
+        "date": "Mon, 07 Feb 2011 19:59:10 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1",
+    "location": "http://www.doteasy.com/"
+  },
+  "https://web.archive.org/web/20110207195914id_/http://branchesofnews.com/images/ads/ajilogo.jpg": {
+    "path": "branchesofnews.com/20110207195914/images/ads/ajilogo.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1869",
+        "date": "Mon, 07 Feb 2011 19:59:14 GMT",
+        "etag": "\"c018009-74d-48fe9069dcf00\"",
+        "last-modified": "Fri, 10 Sep 2010 15:01:48 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195922id_/http://branchesofnews.com/images/ads/logo_newser.jpg": {
+    "path": "branchesofnews.com/20110207195922/images/ads/logo_newser.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1738",
+        "date": "Mon, 07 Feb 2011 19:59:22 GMT",
+        "etag": "\"c01805b-6ca-48fe9126b0c80\"",
+        "last-modified": "Fri, 10 Sep 2010 15:05:06 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195927id_/http://branchesofnews.com/images/ads/pcworld.gif": {
+    "path": "branchesofnews.com/20110207195927/images/ads/pcworld.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2413",
+        "date": "Mon, 07 Feb 2011 19:59:27 GMT",
+        "etag": "\"c01806f-96d-48fe914aee200\"",
+        "last-modified": "Fri, 10 Sep 2010 15:05:44 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195938id_/http://branchesofnews.com/images/ads/bbc_sport.gif": {
+    "path": "branchesofnews.com/20110207195938/images/ads/bbc_sport.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "466",
+        "date": "Mon, 07 Feb 2011 19:59:38 GMT",
+        "etag": "\"c01800c-1d2-48fe906dad800\"",
+        "last-modified": "Fri, 10 Sep 2010 15:01:52 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195949id_/http://branchesofnews.com/images/ads/tech_logo.gif": {
+    "path": "branchesofnews.com/20110207195949/images/ads/tech_logo.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1598",
+        "date": "Mon, 07 Feb 2011 19:59:49 GMT",
+        "etag": "\"c018078-63e-48fe9162c5a40\"",
+        "last-modified": "Fri, 10 Sep 2010 15:06:09 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207195954id_/http://branchesofnews.com/images/icon4.jpg": {
+    "path": "branchesofnews.com/20110207195954/images/icon4.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1385",
+        "date": "Mon, 07 Feb 2011 19:59:54 GMT",
+        "etag": "\"c0107e1-569-48fe8fa567f80\"",
+        "last-modified": "Fri, 10 Sep 2010 14:58:22 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200000id_/http://branchesofnews.com/images/ads/newstrust.gif": {
+    "path": "branchesofnews.com/20110207200000/images/ads/newstrust.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2057",
+        "date": "Mon, 07 Feb 2011 20:00:00 GMT",
+        "etag": "\"c01806c-809-48fe9146296c0\"",
+        "last-modified": "Fri, 10 Sep 2010 15:05:39 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200015id_/http://branchesofnews.com/images/ads/logo_asiatimes.jpg": {
+    "path": "branchesofnews.com/20110207200015/images/ads/logo_asiatimes.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1615",
+        "date": "Mon, 07 Feb 2011 20:00:15 GMT",
+        "etag": "\"c01803e-64f-48fe90ef60a00\"",
+        "last-modified": "Fri, 10 Sep 2010 15:04:08 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200018id_/http://branchesofnews.com/images/ads/feer_logo.jpg": {
+    "path": "branchesofnews.com/20110207200018/images/ads/feer_logo.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "5474",
+        "date": "Mon, 07 Feb 2011 20:00:18 GMT",
+        "etag": "\"c01801e-1562-48fe909d5c880\"",
+        "last-modified": "Fri, 10 Sep 2010 15:02:42 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200028id_/http://branchesofnews.com/images/ads/logo_guardian.jpg": {
+    "path": "branchesofnews.com/20110207200028/images/ads/logo_guardian.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1486",
+        "date": "Mon, 07 Feb 2011 20:00:29 GMT",
+        "etag": "\"c018048-5ce-48fe91008b280\"",
+        "last-modified": "Fri, 10 Sep 2010 15:04:26 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200032id_/http://branchesofnews.com/images/ads/yahoo_news.gif": {
+    "path": "branchesofnews.com/20110207200032/images/ads/yahoo_news.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3834",
+        "date": "Mon, 07 Feb 2011 20:00:32 GMT",
+        "etag": "\"c0180a3-efa-48fe918ea41c0\"",
+        "last-modified": "Fri, 10 Sep 2010 15:06:55 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200041id_/http://branchesofnews.com/images/ads/google_news.gif": {
+    "path": "branchesofnews.com/20110207200041/images/ads/google_news.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3611",
+        "date": "Mon, 07 Feb 2011 20:00:41 GMT",
+        "etag": "\"c01801f-e1b-48fe909f44d00\"",
+        "last-modified": "Fri, 10 Sep 2010 15:02:44 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200044id_/http://branchesofnews.com/images/ads/dw_logo.gif": {
+    "path": "branchesofnews.com/20110207200044/images/ads/dw_logo.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1718",
+        "date": "Mon, 07 Feb 2011 20:00:44 GMT",
+        "etag": "\"c01801a-6b6-48fe9094c7440\"",
+        "last-modified": "Fri, 10 Sep 2010 15:02:33 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200048id_/http://branchesofnews.com/images/ads/logo_advisor.jpg": {
+    "path": "branchesofnews.com/20110207200048/images/ads/logo_advisor.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2098",
+        "date": "Mon, 07 Feb 2011 20:00:48 GMT",
+        "etag": "\"c01803b-832-48fe90e9a7c80\"",
+        "last-modified": "Fri, 10 Sep 2010 15:04:02 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200057id_/http://branchesofnews.com/newscontrol.css": {
+    "path": "branchesofnews.com/20110207200057/newscontrol.css",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3014",
+        "date": "Mon, 07 Feb 2011 20:00:57 GMT",
+        "etag": "\"bf48243-bc6-48fe7f7981840\"",
+        "last-modified": "Fri, 10 Sep 2010 13:46:01 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200101id_/http://branchesofnews.com/images/ads/sky_news.gif": {
+    "path": "branchesofnews.com/20110207200101/images/ads/sky_news.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1769",
+        "date": "Mon, 07 Feb 2011 20:01:01 GMT",
+        "etag": "\"c018077-6e9-48fe9160dd5c0\"",
+        "last-modified": "Fri, 10 Sep 2010 15:06:07 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
   "https://web.archive.org/web/20110207200110id_/http://branchesofnews.com/news.php": {
     "path": "branchesofnews.com/20110207200110/news.php",
     "http": {
@@ -20,6 +468,259 @@
         "date": "Mon, 07 Feb 2011 20:01:10 GMT",
         "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8",
         "x-powered-by": "PHP/5.2.13"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200113id_/http://branchesofnews.com/images/ads/logo_espn.jpg": {
+    "path": "branchesofnews.com/20110207200113/images/ads/logo_espn.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2259",
+        "date": "Mon, 07 Feb 2011 20:01:14 GMT",
+        "etag": "\"c018046-8d3-48fe90fcba980\"",
+        "last-modified": "Fri, 10 Sep 2010 15:04:22 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200122id_/http://branchesofnews.com/images/ads/espn.gif": {
+    "path": "branchesofnews.com/20110207200122/images/ads/espn.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "487",
+        "date": "Mon, 07 Feb 2011 20:01:23 GMT",
+        "etag": "\"c01801c-1e7-48fe909897d40\"",
+        "last-modified": "Fri, 10 Sep 2010 15:02:37 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200133id_/http://branchesofnews.com/images/ads/logo_time.jpg": {
+    "path": "branchesofnews.com/20110207200133/images/ads/logo_time.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2633",
+        "date": "Mon, 07 Feb 2011 20:01:33 GMT",
+        "etag": "\"c018063-a49-48fe9134fee40\"",
+        "last-modified": "Fri, 10 Sep 2010 15:05:21 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200136id_/http://branchesofnews.com/images/ads/cnet.gif": {
+    "path": "branchesofnews.com/20110207200136/images/ads/cnet.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2551",
+        "date": "Mon, 07 Feb 2011 20:01:36 GMT",
+        "etag": "\"c018010-9f7-48fe90754ea00\"",
+        "last-modified": "Fri, 10 Sep 2010 15:02:00 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200139id_/http://branchesofnews.com/images/ads/times_india.gif": {
+    "path": "branchesofnews.com/20110207200139/images/ads/times_india.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1982",
+        "date": "Mon, 07 Feb 2011 20:01:39 GMT",
+        "etag": "\"c0180a0-7be-48fe91823e480\"",
+        "last-modified": "Fri, 10 Sep 2010 15:06:42 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200148id_/http://branchesofnews.com/images/icon2.jpg": {
+    "path": "branchesofnews.com/20110207200148/images/icon2.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1455",
+        "date": "Mon, 07 Feb 2011 20:01:48 GMT",
+        "etag": "\"c0107df-5af-48fe8fa37fb00\"",
+        "last-modified": "Fri, 10 Sep 2010 14:58:20 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200151id_/http://branchesofnews.com/images/ads/logo_barrons.jpg": {
+    "path": "branchesofnews.com/20110207200151/images/ads/logo_barrons.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1729",
+        "date": "Mon, 07 Feb 2011 20:01:51 GMT",
+        "etag": "\"c018040-6c1-48fe90f331300\"",
+        "last-modified": "Fri, 10 Sep 2010 15:04:12 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200154id_/http://branchesofnews.com/images/icon6.jpg": {
+    "path": "branchesofnews.com/20110207200154/images/icon6.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1449",
+        "date": "Mon, 07 Feb 2011 20:01:55 GMT",
+        "etag": "\"c0107e3-5a9-48fe8fa844640\"",
+        "last-modified": "Fri, 10 Sep 2010 14:58:25 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200204id_/http://branchesofnews.com/images/ads/hindustantimes.gif": {
+    "path": "branchesofnews.com/20110207200204/images/ads/hindustantimes.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1657",
+        "date": "Mon, 07 Feb 2011 20:02:04 GMT",
+        "etag": "\"c018021-679-48fe90a315600\"",
+        "last-modified": "Fri, 10 Sep 2010 15:02:48 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200208id_/http://branchesofnews.com/images/back.gif": {
+    "path": "branchesofnews.com/20110207200208/images/back.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "1502",
+        "date": "Mon, 07 Feb 2011 20:02:09 GMT",
+        "etag": "\"c0107dc-5de-48fe8f821ec40\"",
+        "last-modified": "Fri, 10 Sep 2010 14:57:45 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200212id_/http://branchesofnews.com/images/navbar.gif": {
+    "path": "branchesofnews.com/20110207200212/images/navbar.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "3457",
+        "date": "Mon, 07 Feb 2011 20:02:12 GMT",
+        "etag": "\"c0107e6-d81-48fe8fd23a940\"",
+        "last-modified": "Fri, 10 Sep 2010 14:59:09 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207200250id_/http://branchesofnews.com/arrow_close.gif": {
+    "path": "branchesofnews.com/20110207200250/arrow_close.gif",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "207",
+        "date": "Mon, 07 Feb 2011 20:02:50 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1",
+    "location": "http://www.doteasy.com/"
+  },
+  "https://web.archive.org/web/20110207200254id_/http://branchesofnews.com/arrow_open.gif": {
+    "path": "branchesofnews.com/20110207200254/arrow_open.gif",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "207",
+        "date": "Mon, 07 Feb 2011 20:02:54 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1",
+    "location": "http://www.doteasy.com/"
+  },
+  "https://web.archive.org/web/20110207200304id_/http://branchesofnews.com/garrow.gif": {
+    "path": "branchesofnews.com/20110207200304/garrow.gif",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "207",
+        "date": "Mon, 07 Feb 2011 20:03:04 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1",
+    "location": "http://www.doteasy.com/"
+  },
+  "https://web.archive.org/web/20120303220114id_/http://branchesofnews.com/robots.txt": {
+    "path": "branchesofnews.com/20120303220114/robots.txt",
+    "http": {
+      "status": 302,
+      "headers": {
+        "connection": "close",
+        "content-length": "233",
+        "date": "Sat, 03 Mar 2012 22:01:14 GMT",
+        "server": "Apache/2.2.15 (Unix) mod_ssl/2.2.15 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1",
+    "location": "http://templates.doteasy.com/ErrorPages/error404/"
+  },
+  "https://web.archive.org/web/20121222225404id_/http://branchesofnews.com/robots.txt": {
+    "path": "branchesofnews.com/20121222225404/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "124",
+        "date": "Sat, 22 Dec 2012 22:54:04 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20130714171245id_/http://branchesofnews.com/robots.txt": {
+    "path": "branchesofnews.com/20130714171245/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Sun, 14 Jul 2013 17:12:45 GMT",
+        "expires": "Sun, 14 Jul 2013 23:12:45 GMT",
+        "last-modified": "Thu, 21 Mar 2013 19:16:02 GMT",
+        "server": "nginx/1.1.19"
+      }
+    }
+  },
+  "https://web.archive.org/web/20130819072936id_/http://branchesofnews.com/robots.txt": {
+    "path": "branchesofnews.com/20130819072936/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "cache-control": "max-age=21600",
+        "connection": "keep-alive",
+        "content-length": "771",
+        "date": "Mon, 19 Aug 2013 07:29:36 GMT",
+        "expires": "Mon, 19 Aug 2013 13:29:36 GMT",
+        "last-modified": "Thu, 21 Mar 2013 19:16:02 GMT",
+        "server": "nginx/1.1.19"
       }
     }
   }

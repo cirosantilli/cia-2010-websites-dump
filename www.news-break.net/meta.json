@@ -1,0 +1,44 @@
+{
+  "https://web.archive.org/web/20110926081614id_/http://www.news-break.net/robots.txt": {
+    "path": "www.news-break.net/20110926081614/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 26 Sep 2011 08:16:14 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623",
+        "transfer-encoding": "chunked",
+        "x-pad": "avoid browser bug"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20120912201654id_/http://www.news-break.net/robots.txt": {
+    "path": "www.news-break.net/20120912201654/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Wed, 12 Sep 2012 20:16:54 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623",
+        "transfer-encoding": "chunked",
+        "x-pad": "avoid browser bug"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
+  "https://web.archive.org/web/20121023154601id_/http://www.news-break.net/robots.txt": {
+    "path": "www.news-break.net/20121023154601/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 23 Oct 2012 15:46:01 GMT",
+        "server": "Apache/1.3.33 (Unix) JRun/4.0 Resin/2.1.11 mod_ssl/2.8.22 OpenSSL/0.9.7e FrontPage/5.0.2.2623",
+        "transfer-encoding": "chunked",
+        "x-pad": "avoid browser bug"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  }
+}

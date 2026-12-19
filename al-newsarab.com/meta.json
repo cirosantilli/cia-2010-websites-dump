@@ -67,6 +67,18 @@
       }
     }
   },
+  "https://web.archive.org/web/20110207155240id_/http://al-newsarab.com/favicon.ico": {
+    "path": "al-newsarab.com/20110207155240/favicon.ico",
+    "http": {
+      "status": 404,
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 07 Feb 2011 15:52:40 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html; charset=iso-8859-1"
+  },
   "https://web.archive.org/web/20110207155244id_/http://al-newsarab.com/images/HeaderTOP_02.jpg": {
     "path": "al-newsarab.com/20110207155244/images/HeaderTOP_02.jpg",
     "http": {

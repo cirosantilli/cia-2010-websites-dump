@@ -1,0 +1,98 @@
+<HTML>
+<HEAD>
+<script language="JavaScript">
+
+if (document.images) {
+ img0_on =new Image(); img0_on.src ="images/main_1.gif"; 
+ img0_off=new Image(); img0_off.src="images/main_0.gif"; 
+
+ img1_on =new Image(); img1_on.src ="images/business_1.gif"; 
+ img1_off=new Image(); img1_off.src="images/business_0.gif"; 
+
+ img3_on =new Image(); img3_on.src ="images/news_1.gif"; 
+ img3_off=new Image(); img3_off.src="images/news_0.gif"; 
+
+ img4_on =new Image(); img4_on.src ="images/search_1.gif"; 
+ img4_off=new Image(); img4_off.src="images/search_0.gif"; 
+}
+
+function movr(k) {
+ if (document.images) 
+  eval('document.img'+k+'.src=img'+k+'_on.src');
+}
+
+function mout(k) {
+ if (document.images) 
+  eval('document.img'+k+'.src=img'+k+'_off.src');
+}
+
+function handleOver() {
+ if (document.images) 
+  document.imgName.src=img_on.src;
+}
+
+function handleOut() {
+ if (document.images) 
+  document.imgName.src=img_off.src;
+}
+
+</script>
+</HEAD> 
+
+<BODY>
+<CENTER>
+<img src="images/markets.gif"><br>
+  <a href="index.html" onMouseOver="movr(0);return true;"  
+onMouseOut="mout(0);return true;" onClick="return true;"> <img name=img0 border=0 alt="Main Page" src="images/main_0.gif" width="73" height="21"></a> 
+  <a href="business.htm" onMouseOver="movr(1);return true;" 
+onMouseOut="mout(1);return true;" onClick="return true;"> <img name=img1 border=0 alt="International Business" src="images/business_0.gif"></a> 
+  <img name=img2 border=0 alt="International Markets" src="images/markets_1.gif"> 
+  <a href="news.htm" onMouseOver="movr(3);return true;" 
+onMouseOut="mout(3);return true;" onClick="return true;"> <img name=img3 border=0 alt="International News" src="images/news_0.gif"></a> 
+  <a href="search.htm" onMouseOver="movr(4);return true;" 
+onMouseOut="mout(4);return true;" onClick="return true;"> <img name=img4 border=0  alt="Search" src="images/search_0.gif"></a> 
+  <p>
+<TABLE WIDTH="640" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+  <TR>
+    <TD>
+    <CENTER>
+    <B>Nikkei 225</B>  (<I><A HREF="http://quote.yahoo.com/q?s=^N225&d=t">^N225</A></I> - Japan) - Nihon Keizai Shimbun Inc<BR>
+    <img src="http://chart.yahoo.com/c/1y/_/_n225.gif">
+
+    <P>
+
+    <B>SSE COMPOSITE</B> (<I><A HREF="http://quote.yahoo.com/q?s=^SSEC&d=t">^SSEC</A></I> - China) - Shanghai Securities Exchange<BR>
+    <img src="http://chart.yahoo.com/c/1y/_/_ssec.gif">
+
+    <P>
+
+    <B>DAX</B> (<I><A HREF="http://quote.yahoo.com/q?s=^GDAXI&d=t">^GDAXI</A></I> - Germany) - Deutsche Borse AG<BR>
+    <img src="http://chart.yahoo.com/c/1y/_/_gdaxi.gif">
+
+    <P>
+
+    <B>Hang Seng</B> (<I><A HREF="http://quote.yahoo.com/q?s=^HSI&d=t">^HSI</A></I> - Hong Kong) - HSI Services Ltd<BR>
+    <img src="http://chart.yahoo.com/c/1y/_/_hsi.gif">
+
+    <P>
+
+    <B>Dow Jones Industrial</B>  (<I><A HREF="http://quote.yahoo.com/q?s=^DJI&d=1d">^DJI</A></I> - United States) - Dow Jones Industrial<BR>
+    <img src="http://chart.yahoo.com/c/1y/_/_dji.gif">
+
+    <P>
+
+    <B>CAC 40</B> (<I><A HREF="http://quote.yahoo.com/q?s=^FTSE&d=t">^FCHI</A></I> - France) - Societe des Bourses Francaises<BR>
+    <img src="http://chart.yahoo.com/c/1y/_/_fchi.gif">
+
+    <P>
+
+    <B>All Ordinaires</B> (<I><A HREF="http://quote.yahoo.com/q?s=^AORD&d=t">^AORD</A></I> - Australia) - Standard & Poor's Corp<BR>
+    <img src="http://chart.yahoo.com/c/1y/_/_aord.gif">
+
+    </CENTER>
+    </TD>
+  </TR>
+</TABLE>
+</CENTER>
+</BODY>
+</HTML>

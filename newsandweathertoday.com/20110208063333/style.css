@@ -1,0 +1,75 @@
+@charset "utf-8";
+/* CSS Document */
+
+.scroll {
+	filter:Chroma(Color=#ffffff);
+	scrollbar-face-color:#ffffff;
+	scrollbar-shadow-color:#ffffff;
+	scrollbar-highlight-color:#ffffff;
+	scrollbar-3dlight-color:#ffffff;
+	scrollbar-darkshadow-color:#ffffff;
+	scrollbar-track-color:#ffffff;
+	scrollbar-arrow-color:#000000;}
+
+ul {margin:0; padding:0; display:block; border:0; list-style:none;}
+li {margin:0; padding:0; list-style:none; border:0;}
+body {font-family: Arial, Helvetica, sans-serif; font-size: 11px; color: #000;}
+a {font-family: Arial, Helvetica, sans-serif; font-size: 11px; color: #009;}
+a:link {color:#009;}
+a:visited {color: #03C;}
+a:active {color: #03C;}
+a:hover {color:#6694a3;}
+h2 {font-family: Arial, Helvetica, sans-serif; font-size: 13px; color: #000; margin:0; padding:11px 0 0 0; text-align:center;}
+
+#wrap {width:925px; height:1200px;}
+#main_title {width:925px; height:141px; position: relative; margin:0; padding:0; display:inline;}
+#globe {width:127px; height:141px; float:left; margin:0; padding:0; display:inline;}
+#title {width:491px; height:141px; float:left; margin:0; padding:0;}
+#google {width:307px; height:141px; float:right; margin:0; padding:0; background-image:url(images/index_03.jpg); background-repeat:no-repeat; text-align:center;}
+
+#text {width:925px; height:1100px; float:left; margin:0; padding:0;}
+#column1 {width:617px; height:779px; float:left; margin:0; padding:0;}
+#menu_wrap {width:617px; height:203px; margin:0; padding:0; overflow: hidden; *zoom: 1; background-image:url(images/menu_wrap.jpg); background-repeat:no-repeat;}
+#menu3_wrap {width:215px; float:left; margin:0; padding:0;}
+#menu3 {width: 215px; margin: 0; padding: 0 0 0 6px;}
+#menu3 li a {display:inline-block; padding: 6px 0px 6px 20px; *padding: 6px 0px 6px 16px; text-decoration: none; width:90%;} 		
+#menu3 li a:link, #menu3 li a:visited {color: #000; background:url(images/menu3.gif); background-repeat:no-repeat;}
+#menu3 li a:hover, #menu3 li a:active {color: #fff; background:url(images/menu3.gif) 0 -32px; background-repeat:no-repeat;}
+
+#rss {width:390px; height:203px; float:right; margin:0; padding:5px 0 0 5px;}
+#rss_img {width:390px; float:left; margin:0; padding: 5px 0 0 10px;}
+#rss_col1 { float:left; margin:0; padding:0;}
+#rss3 {width:175px; margin:0;  padding:2px 0 0 5px;}
+#rss3 li a {text-decoration: none; height:18px; padding:0; margin:0; list-style-type: none;}	
+#rss3 li a:link, #rss3 li a:visited {color: #000;}
+#rss3 li a:hover, #rss li a:active {color: #6694a3;}
+#rss_col2 {width:170px; float:right; margin:0 10px 0 0; padding:0;}
+
+#info {width:617px; height:900px; float:left; margin:0; padding:0;}
+#news_wrap {width:258px; height:900px; float:left; margin:0; padding:0;}
+#breaking_news_header {width:258px; height:30px; float:left; margin:0; padding:0; background-image:url(images/index_11.jpg); background-repeat:no-repeat;}
+#breaking_news {width:252px; height:880px; float:left; margin:0; padding:3px 3px 3px 7px; overflow:auto; visibility:visible; background-image: url(images/index_13.jpg); background-repeat:repeat;}
+#news {width:359px; height:910px; float:left; margin:0; padding:0;}
+#news_header {width:359px; height:30px; float:left; margin:0; padding:0; background-image:url(images/index_12.jpg); background-repeat:no-repeat;}
+#news_rss {width:340px; height:875px; float:left; margin:0; padding:3px 0 0 5px; background-image:url(images/index_14.jpg); background-repeat:repeat; overflow:auto; visibility:visible;}
+
+#column2 {width:308px; height:879px; float:right; margin:0; padding:0;}
+#col2_imgs {width:308px; height:160px; float:right; margin:0; padding:0; display:block;}
+#header_bar3 {width:308px; height:30px; position:relative; float:right; margin:0; padding:0; background-image:url(images/index_09.jpg); background-repeat:no-repeat;}
+ul#simple-menu {list-style-type:none; width:308px; position:relative; height:30px; margin:0; padding:0 0 0 5px;}
+ul#simple-menu li {display:block; float:left; margin:0; height:30px;}
+ul#simple-menu li a {display:block; float:left; color:#fff; line-height:30px; text-decoration:none; padding:0 5px 0 6px; height:30px;}
+ul#simple-menu li a:link, ul#simple-menu li a:visited {color:#000; font-family:Arial, Helvetica, sans-serif; font-size:11px; font-weight:bold;}
+ul#simple-menu li a:hover {color:#6694a3;}
+
+#weather_links {width:305px; height:30px; float:left; margin:0; padding:5px 0 0 5px;}
+#weather_wrap {width:308px; height:915px; float:right; margin:0; padding:0; background-image:url(images/index_10.jpg); background-repeat:repeat;}
+#weather {width:300px; height:915px; float:left; margin:0; padding:3px; overflow:auto; visibility:visible;}
+#ads {width:925px; height:100px; float:left; margin:0; padding:20px 0 0 0;}
+.login {font-size:12px; width:800px; height:800px; color: #000; margin:0; padding:10px 0 0 0; text-align:center;}
+.copyright {font-size:11px; color: #000; margin:0; padding:20px 0 0 0; text-align:center;} 
+
+/*#menu3 {width: 215px; margin:0; padding:0 0 0 6px; } background-image:url(images/menu3.gif) 0 -32px; background-repeat:no-repeat;
+#menu3 li a {display:inline-block; padding: 6px 0px 6px 20px; *padding: 6px 0px 6px 16px;  text-decoration: none;  width: 90%;}	
+#menu3 li a:link, #menu3 li a:visited {color: #000; background: url(images/menu3.gif); background-repeat:no-repeat;}
+#menu3 li a:hover, #menu3 li a:active {color: #fff; background: url(images/menu3.gif) 0 -32px; background-repeat:no-repeat;}*/

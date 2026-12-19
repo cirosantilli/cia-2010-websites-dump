@@ -1,0 +1,29 @@
+{
+  "https://web.archive.org/web/20120514001623id_/http://www.paronenews.com/robots.txt": {
+    "path": "www.paronenews.com/20120514001623/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "124",
+        "date": "Mon, 14 May 2012 00:16:23 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    },
+    "content_type": "text/html"
+  },
+  "https://web.archive.org/web/20121216162435id_/http://www.paronenews.com/robots.txt": {
+    "path": "www.paronenews.com/20121216162435/robots.txt",
+    "http": {
+      "status": 404,
+      "headers": {
+        "accept-ranges": "bytes",
+        "content-length": "124",
+        "date": "Sun, 16 Dec 2012 16:24:35 GMT",
+        "server": "Apache"
+      }
+    },
+    "content_type": "text/html"
+  }
+}

@@ -68,6 +68,10 @@
       "to": "2013-12-29",
       "toNotes": "2013-12-30. The capture of index.html serves GoDaddy landing page HTML."
     },
+    "e-global-opportunities.org": {
+      "to": "2011-12-27",
+      "toNotes": "2011-12-28. The 404 for distressed.htm loads a registrar parking frame from cdn.dsultra.com. Both February 2012 robots.txt captures return the same frame."
+    },
     "energywrap.net": {
       "to": "2011-12-02",
       "toNotes": "2011-12-03. A WordPress shop for Energy Wrap products and chakras replaced the coal, oil and renewable-energy news site."
@@ -141,6 +145,10 @@
     "legendaryearth.com": {
       "from": "2004-09-26",
       "fromNotes": "2004-09-25. The earlier homepage promotes the Lejendary Earth role-playing game."
+    },
+    "live-healthy-now.com": {
+      "from": "2004-09-27",
+      "fromNotes": "The 2002 English weight-loss site was unrelated. The 2004-09-26 homepage said Coming Soon! The Farsi site's registration image has a Last-Modified date of 2007-12-10."
     },
     "material-science.org": {
       "to": "2013-12-25",
