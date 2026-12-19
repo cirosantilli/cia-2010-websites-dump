@@ -1,0 +1,207 @@
+/* CSS Document */
+
+body {
+	font-family:  Trebuchet MS, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #ccffff;
+	margin: 0px;
+	padding: 0px;
+	background-color:#2b3648;
+	}
+	
+h1 {font-size: 10px; font-weight: normal; letter-spacing:.3em; font-variant:small-caps; margin: 0px 0px -5px 0px; color:#ffcc99;  }
+h2 {font-size: 10px; font-weight: bold; letter-spacing:.3em; padding: 0px; margin: 0px;  color:#FFF;}
+h3 {font-size: 12px; font-weight: normal; font-variant:small-caps; letter-spacing:.3em; padding: 0px 5px; color:#330000;}  
+
+
+a:link {  text-decoration:none; font-weight:normal; color:#ccffff; }
+a:visited {	text-decoration:none; font-weight:normal; color:#ccffff; }
+a:hover { text-decoration:underline; font-weight:normal; color:#fff;}
+a:active { text-decoration: none; font-weight:normal; color:#ccc;}
+
+ul#orgn a:link{text-decoration:none; font-family:Times New Roman, Times, serif; font-size:12px; font-weight:normal; color:#ffcc99; }
+ul#orgn a:visited {text-decoration:none; font-family:Times New Roman, Times, serif; font-size:12px; font-weight:normal; color:#ffcc99; }
+ul#orgn a:hover {text-decoration:underline; font-family:Times New Roman, Times, serif; font-size:12px; font-weight:normal; color:#ccffff;}
+ul#orgn a:active {text-decoration: none; font-family:Times New Roman, Times, serif; font-size:12px; font-weight:normal; color:#ffcc99;}
+
+.scroll {
+	filter:Chroma(Color=#123456);
+	scrollbar-face-color:#123456;
+	scrollbar-shadow-color:#123456;
+	scrollbar-highlight-color:#123456;
+	scrollbar-3dlight-color:#123456;
+	scrollbar-darkshadow-color:#123456;
+	scrollbar-track-color:#123456; 
+	scrollbar-arrow-color: #999;
+		}
+
+
+ul {margin:0; padding:0; display:block; border:0;}
+li {margin:0; padding:5px 0px; list-style:none; border:0;} /*Always put at the begining of the css to eliminate the bullets.*/
+
+/* wrap defines the size of the website.  The left margin is half the size of the website (ie: 800px)*/
+#wrap {position:relative;
+     width:820px; 
+	 height:830px; 
+	 left:50%; 
+	 margin:0px 0px 0px -410px;
+     }
+
+#topbanner {float: left;
+     width:820px; 
+	 height:101px; 
+	 margin:0px; 
+	 padding:0px; 
+	 border:0px;
+	  }
+
+#subbanner 	{float: left; 
+	width:820px; 
+	height:28px; 
+	margin:0px; 
+	padding:0px; 
+	border:0px; 
+	}
+	 
+#subbanner2 {float: left; 
+	width:654px; 
+	height:69px; 
+	margin:0px; 
+	padding:0px; 
+	border:0px; 
+	} 
+		
+#nav_1{  width: 424px; height:28px; margin: 0px; padding: 0px; border:0px; display:inline;}
+#nav_2{ float: left; width: 166px; height:98px; margin: 0px; padding: 0px; border:0px; display:block; }
+	  
+#sidebar{float:left;
+	width:166px;
+	height:603px; 
+	padding: 0px 0px 0px 0px;
+	margin: 0px 0px 0px 0px;
+	background: url(images/sidebar_bkgd.jpg) no-repeat;
+	  }   
+#sidebar_links{float:left;
+	width:110px;
+	height:500px; 
+	padding: 0px 0px 0px 0px;
+	margin: 60px 0px 0px 15px;
+	  } 
+	    
+#content {
+	  float: left;
+      width:654px;
+	  height:632px;
+	  margin:0px; 
+	  padding:0px; 
+	  border:0px;
+	  }		 
+
+#column_middle {
+	float:left;
+	width:362px;
+	height: 632px;
+	padding: 0px 0px 0px 0px;
+	margin: 0px 0px 0px 0px;
+	}
+	
+#feature {float: left; 
+	width:362px; 
+	height:262px; 
+	margin:0px; 
+	padding:0px; 
+	border:0px; 
+	background-image:url(images/link_block.jpg);
+	}
+	
+#ataglance {float: left; 
+	width:300px; 
+	height:220px; 
+	margin:10px; 
+	padding:6px; 
+	color:#ff6600;
+	border:0px; 
+	font-family:Times New Roman, Times, serif;
+	font-size:14px;
+	}	
+
+/* Defines the size of the iframe*/
+#headers {float:left;
+	width:362px;
+	height:15px;
+	padding: 0px;
+	margin: 0px;
+	border:0px;
+	background-color:#2f2d23;
+	} 
+	
+#info1 {
+	float:left;
+	width:362px;
+	height:370px;
+	padding: 3px 0px 0px 0px;
+	margin: 0px;
+	border:0px;
+	background: url(images/bkgd2.jpg);
+	} 
+	
+
+/* Defines the size of the two columns in iframe1*/	
+
+#column1 {
+	float:left;
+	width:180px;
+	height: 340px;
+	padding: 0px;
+	margin: 5px 2px 0px 0px;
+	overflow: auto;
+	}
+	
+	
+#column2 {
+	float:left;
+	width:180px;
+	height: 340px;
+	padding: 0px;
+	margin: 5px 0px 0px 0px;
+	overflow: auto;
+	 }	
+	 
+#column_right {
+	float:right;
+	width:292px;
+	height: 632px;
+	padding: 0px;
+	margin: 0px;
+	border:0px;
+	}
+
+/* Defines the size of the iframe2*/
+#info2 {
+	width:292px;
+	height:632px;
+	padding: 0px;
+	margin: 0px;
+	border:0px;
+	background: url(images/bkgd.jpg);
+	} 
+	
+/* Defines the size of the column in iframe2*/	
+
+#news {
+	float:left;
+	width:240px;
+	height: 600px;
+	padding: 0px 0px 0px 0px;
+	margin: 25px 0px 0px 25px;
+	overflow: auto;
+	}
+	
+#login {
+	float:left;
+	width:654px;
+	height: 632px;
+	padding: 0px 0px 0px 0px;
+	margin: 0px;
+	background-image:url(images/bkgd.jpg);
+	}

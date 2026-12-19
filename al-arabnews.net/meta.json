@@ -1,0 +1,84 @@
+{
+  "https://web.archive.org/web/20101228234102id_/http://al-arabnews.net/": {
+    "path": "al-arabnews.net/20101228234102/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "19871",
+        "date": "Tue, 28 Dec 2010 23:41:02 GMT",
+        "etag": "\"2e3407-4d9f-4c9cfa68\"",
+        "last-modified": "Fri, 24 Sep 2010 19:22:16 GMT",
+        "server": "Apache/1.3.35 (Unix) Sun-ONE-ASP/4.0.0 PHP/4.4.4 FrontPage/5.0.2.2635 Rewrit/1.1a"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101228234102id_/http://al-arabnews.net/al_opin.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20101228234102id_/http://al-arabnews.net/al_spor.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20101228234102id_/http://al-arabnews.net/al_tech.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20101228234102id_/http://al-arabnews.net/index.htm": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20101228234107id_/http://al-arabnews.net/images/heading1.jpg": {
+    "path": "al-arabnews.net/20101228234107/images/heading1.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "31737",
+        "date": "Tue, 28 Dec 2010 23:41:07 GMT",
+        "etag": "\"33a02f-7bf9-47cc514c\"",
+        "last-modified": "Mon, 03 Mar 2008 19:28:12 GMT",
+        "server": "Apache/1.3.35 (Unix) Sun-ONE-ASP/4.0.0 PHP/4.4.4 FrontPage/5.0.2.2635 Rewrit/1.1a"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101228234111id_/http://al-arabnews.net/images/ad13.jpg": {
+    "path": "al-arabnews.net/20101228234111/images/ad13.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "4773",
+        "date": "Tue, 28 Dec 2010 23:41:11 GMT",
+        "etag": "\"33a032-12a5-47828c5f\"",
+        "last-modified": "Mon, 07 Jan 2008 20:32:31 GMT",
+        "server": "Apache/1.3.35 (Unix) Sun-ONE-ASP/4.0.0 PHP/4.4.4 FrontPage/5.0.2.2635 Rewrit/1.1a"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101228234118id_/http://al-arabnews.net/images/ad11.gif": {
+    "path": "al-arabnews.net/20101228234118/images/ad11.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "18611",
+        "date": "Tue, 28 Dec 2010 23:41:18 GMT",
+        "etag": "\"33a030-48b3-47828c1f\"",
+        "last-modified": "Mon, 07 Jan 2008 20:31:27 GMT",
+        "server": "Apache/1.3.35 (Unix) Sun-ONE-ASP/4.0.0 PHP/4.4.4 FrontPage/5.0.2.2635 Rewrit/1.1a"
+      }
+    }
+  },
+  "https://web.archive.org/web/20101228234122id_/http://al-arabnews.net/images/ad12.gif": {
+    "path": "al-arabnews.net/20101228234122/images/ad12.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "84201",
+        "date": "Tue, 28 Dec 2010 23:41:22 GMT",
+        "etag": "\"33a031-148e9-47828c5c\"",
+        "last-modified": "Mon, 07 Jan 2008 20:32:28 GMT",
+        "server": "Apache/1.3.35 (Unix) Sun-ONE-ASP/4.0.0 PHP/4.4.4 FrontPage/5.0.2.2635 Rewrit/1.1a"
+      }
+    }
+  }
+}

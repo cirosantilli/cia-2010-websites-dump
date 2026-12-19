@@ -1,0 +1,98 @@
+
+body{margin: 0; padding: 0; color: #333; font-family: Arial, Helvetica, sans-serif; font-size: 14px; background-color:#333;}
+
+img{border: none; margin: 0; padding: 0;}
+
+.right_image{float: right; padding: 2px 0 2px 2px;}
+
+p{margin:0; padding:0;}
+
+ul{margin:0; padding:2px 0 0 4px; display: block; border:0;}
+
+li{margin:0; padding:4px 1px; list-style:none; border:0;}
+
+h1{font-size:26px; color:#F60; padding:0 30px 0 0; font-weight:bold;}
+
+h2{font-size:20px; color:#030ba9; margin:0; padding:3px; text-decoration:none;}
+
+h3{font-size:14px; color:#000; margin:0; padding:3px; font-weight:bold; text-decoration:none;}
+
+a:link{text-decoration:none; color: #9e2e1c;}
+
+a:visited{text-decoration:none; color:#9e2e1c;}
+
+a:hover{text-decoration:underline;}
+
+a:active{text-decoration: none; color:#9e2e1c;}
+
+#lowerlinks a:link{text-decoration:none; color: #000;}
+
+#lowerlinks a:visited{text-decoration:none; color:#000;}
+
+#lowerlinks a:hover{color:#8f5e3d; text-decoration:none;}
+
+#lowerlinks a:active{text-decoration: none; color:#000;}
+
+#wrappage{width: 1080px; height: 100% auto; position:relative; right: 50%; margin-right: -540px;}
+
+#wrap_title{width:1080px; height:80px; margin:0; padding:0;}
+
+#wrap_search{width:323px; height:53px; margin:0; z-index:1; position:absolute; top:23px; left:465px;}
+
+input{padding:2px; border:1px solid #666; font: normal 1em Verdana, sans-serif; color:#000;}
+
+input.button{font: bold 12px Arial, Sans-serif; height: 24px; margin: 0; padding: 2px 3px; color: #000; background: #dcdcdc; border: 1px solid #000;}
+
+#google_ad{width:225px; position:absolute; z-index:1; visibility: visible; top:137px; left:555px; color:#333; height: 214px;}
+
+#wrap_nav{width:1080px; height:53px; margin:0; padding:0; background-image:url('main_02.jpg'); background-repeat:no-repeat;}
+
+#navigation{width: 675px; z-index: 1; position:absolute; top:103px; left:235px; height: 30px; text-align:center;}
+
+#navigation{font-family: Arial, Helvetica, sans-serif; font-size: 18;}
+
+#navigation ul{list-style: none; margin: 0; padding: 0; padding-top: 4px;}
+
+#navigation li{display: inline;}
+
+#navigation a:link, #navigation a:visited{padding: 3px 10px 2px 10px; color: #FFF; background-color: #8f410d; text-decoration: none; border: 1px solid #711515;}
+
+#navigation a:hover{color: #FFF; background-color: #711515;}
+
+#wrap_topbanner{width:1080px; height:221px; margin:0; background-image: url('main_03.jpg'); background-repeat:no-repeat; clear:both; padding:0;}
+
+#maincontent{width:1080px; height:1120px; margin:0; padding:0; background-image: url('bkg.jpg'); background-repeat: repeat; overflow:hidden; *zoom:1;
+clear:both;}
+
+#left_logos{width:140px; height:auto; margin:0 20px 0 0; padding:0; float:left;}
+
+#middle_news{width:636px; height: auto; margin:0; padding:0; float:left;}
+
+#main_links{width:290px; height:auto; float:left; padding:0; margin-left:5px;}
+
+#links{width:300px; height:auto; float:left; margin-left:15px; padding:0;}
+
+#right_sidebar{width:185px; height:auto; float:left; margin:10px 30px 0 30px;}
+
+#lower_content{width:1080px; height:282px; margin:0; padding:0; background-image:url('lower_bkg.jpg'); background-repeat:no-repeat;}
+
+#lower_left_logos{width:138px; height:auto; margin:15px 0 0 10px; float:left;}
+
+#events{width:170px; height:auto; padding:0; margin:15px 10px 15px 30px; float:left; text-decoration:underline;}
+
+#business{width:170px; height:auto; margin:15px 0 0 20px; padding:0; float:left; text-decoration:underline;}
+
+#science{width:166px; height:auto; padding:0; margin:15px 0 0 40px; float:left; text-decoration:underline;}
+
+#organizations{width:185px; height:auto; padding:0; margin:15px 0 0 40px; float:left; text-decoration:underline;}
+
+#wrap_logintitle{width:1080px; height:102px; margin:0;}
+
+#wrap_loginbanner{width:1080px; height:226px; margin:0;}
+
+#wrap_login{width:1080px; height:auto; margin:0; padding:0; background-image: url('box_03.jpg'); background-repeat:no-repeat; overflow:hidden; *zoom:1;
+clear:both;}
+
+#wrap_iframe{text-align: center; margin-top: 40px;}
+
+#footer{width:1080px; height:50px; font-weight:bold; color:#FFF; margin: 0; padding:10px 10px 0 0px;  font-size: 11px; background-image: url('main_06.jpg'); background-repeat:no-repeat; float:left;}

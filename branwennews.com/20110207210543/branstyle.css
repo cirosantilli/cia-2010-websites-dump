@@ -1,0 +1,175 @@
+/* CSS Document */
+
+body {
+	font-family:  Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color:#666;
+	margin: 0px;
+	padding: 0px;
+	background-color:#ccc;
+}
+
+h1 {font-size: 11px; font-weight: bold;  color:#c30;  }
+h2 {font-size: 12px;  text-transform: uppercase; color:#666;}
+h3 {font-size: 12px;  text-transform: uppercase; color:#fff;}
+
+a:link {  text-decoration:none; font-weight:normal; color:#C30; }
+a:visited {text-decoration:none; font-weight:normal; color:#C30; }
+a:hover { text-decoration:underline; font-weight:normal; color:#3399cc;}
+a:active { text-decoration: none; font-weight:normal; color:#C30;}
+
+ul#blue a:link { text-decoration:none; font-weight:normal; color:#3399cc; }
+ul#blue a:visited { text-decoration:none; font-weight:normal; color:#3399cc; }
+ul#blue a:hover { text-decoration:underline; font-weight:normal; color:#33cccc;}
+ul#blue a:active { text-decoration: none; font-weight:normal; color:#999;}
+
+ul {margin:0; padding:0; display:block; border:0;}
+li {margin:0; padding:5px 0px; list-style:none; border:0;} 
+
+img{border: 0px;}
+
+#wrap {position:relative;
+     width:920px; 
+	 height: 100% auto; 
+	 left:50%; 
+	 margin:0px 0px 0px -460px;
+	 background-image:url(images/bkgd.jpg);
+     }
+
+#topbanner {float: left;
+     width:920px; 
+	 height:133px; 
+	 margin:0px; 
+	 padding:0px; 
+	  }
+#subbanner	{float: left;
+     width:920px; 
+	 height:38px; 
+	 margin:0px; 
+	 padding:0px; 
+	  } 
+
+#navigation1{float: left; width: 368px; height: 38px; margin: 0px; padding: 0px; background-image:url(images/nav1_bkgd.jpg);}
+
+#navigation2{float: right; width: 352px; height: 38px; margin: 0px; padding: 0px; background-image:url(images/nav2_bkgd.jpg);}
+
+
+.box{
+	padding: 0px;
+	border:1px solid #C30;
+	}
+
+/* maincontent defines the size of the main content below the banner*/
+#maincontent {clear: both;
+	float: left;
+      width:920px;
+	  height:100% auto;
+	  margin:0px; 
+	  padding:0px; 
+	  background-image:url(images/bkgd.jpg);}
+
+
+#column1 {
+	float:left;
+	width:368px;
+	height: auto; 
+	padding: 0px;
+	margin: 0px;
+	}
+
+#column_news {
+	float:left;
+	width:345px;
+	height: auto; 
+	padding: 0px;
+	margin: 10px 10px 10px 10px;
+	}	
+	
+#column_news2 {
+	float:left;
+	width:345px;
+	height: auto; 
+	padding: 0px;
+	margin: 0px 10px 0px 10px;
+	}
+	
+#column2 {
+	float:left;
+	width:175px;
+	height: 100% auto; 
+	padding: 0px;
+	margin: 0px 0px 0px 10px;
+	border:none;
+	color:#FFFFFF;
+	 }
+
+#column3 {
+	float:right;
+	width:352px;
+	height: 100% auto; 
+	padding: 0px 0px 0px 0px;
+	margin: 0px;
+	border:none;
+	 }
+	 
+#column3_top {
+	float:right;
+	width:352px;
+	height: 364px; 
+	padding: 0px;
+	margin: 0px;
+	border:none;
+	background-image:url(images/feature_bkgd.jpg); 
+	background-position:top;
+	background-repeat:no-repeat;
+	 }
+#column3_top_blank {
+	float:right;
+	width:352px;
+	height: 100% auto; 
+	padding: 0px;
+	margin: 0px;
+	 }
+	 
+#column3a {
+	float:left;
+	width:120px;
+	height: 100% auto; 
+	padding: 0px;
+	margin: 40px 0px 0px 40px;
+	border:none;
+	 }		
+
+#column3a a:link, a:visited { color: #666; text-decoration: none; }
+#column3a a:hover, a:active { color: #3399cc; text-decoration: underline; } 
+
+
+#column3b {
+	float:right;
+	width:140px;
+	height: 100% auto; 
+	padding: 0px;
+	margin: 40px 10px 0px 5px;
+	border:none;
+	 }	
+	 
+#column3_bottom{
+	float:right;
+	width:332px;
+	height: 100% auto; 
+	padding: 0px;
+	margin: 6px 10px 10px 10px;
+	 }
+	 
+#column3_bottom img {padding:0px 5px;}
+
+#column_login {
+	float:left;
+	width:920px;
+	height: 700px;
+	padding: 20px 0px 0px 0px;
+	margin: 0px 0px 0px 0px;
+	background-color:#FFFFFF;
+	text-align:center;
+	}
+	

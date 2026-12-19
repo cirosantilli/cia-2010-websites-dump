@@ -1,0 +1,112 @@
+{
+  "https://web.archive.org/web/20110207155226id_/http://al-newsarab.com/": {
+    "path": "al-newsarab.com/20110207155226/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "6167",
+        "date": "Mon, 07 Feb 2011 15:52:26 GMT",
+        "etag": "\"2c230e-1817-4a806bf5\"",
+        "last-modified": "Mon, 10 Aug 2009 18:50:29 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207155226id_/http://al-newsarab.com/aln_bus.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110207155226id_/http://al-newsarab.com/aln_spo.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110207155226id_/http://al-newsarab.com/aln_wor.html": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110207155226id_/http://al-newsarab.com/index.htm": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110207155230id_/http://al-newsarab.com/style.css": {
+    "path": "al-newsarab.com/20110207155230/style.css",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "2521",
+        "date": "Mon, 07 Feb 2011 15:52:30 GMT",
+        "etag": "\"2c230f-9d9-4a806bf7\"",
+        "last-modified": "Mon, 10 Aug 2009 18:50:31 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207155233id_/http://al-newsarab.com/images/HeaderTOP_01.jpg": {
+    "path": "al-newsarab.com/20110207155233/images/HeaderTOP_01.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "11950",
+        "date": "Mon, 07 Feb 2011 15:52:33 GMT",
+        "etag": "\"42e8b4-2eae-4a806c16\"",
+        "last-modified": "Mon, 10 Aug 2009 18:51:02 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207155237id_/http://al-newsarab.com/images/HeaderTOP_04.jpg": {
+    "path": "al-newsarab.com/20110207155237/images/HeaderTOP_04.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "7761",
+        "date": "Mon, 07 Feb 2011 15:52:37 GMT",
+        "etag": "\"42e8b7-1e51-4a806c2c\"",
+        "last-modified": "Mon, 10 Aug 2009 18:51:24 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207155244id_/http://al-newsarab.com/images/HeaderTOP_02.jpg": {
+    "path": "al-newsarab.com/20110207155244/images/HeaderTOP_02.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8882",
+        "date": "Mon, 07 Feb 2011 15:52:44 GMT",
+        "etag": "\"42e8b5-22b2-4a806c1f\"",
+        "last-modified": "Mon, 10 Aug 2009 18:51:11 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207155247id_/http://al-newsarab.com/images/ads-1.gif": {
+    "path": "al-newsarab.com/20110207155247/images/ads-1.gif",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "10304",
+        "date": "Mon, 07 Feb 2011 15:52:47 GMT",
+        "etag": "\"42e8b3-2840-4a806c06\"",
+        "last-modified": "Mon, 10 Aug 2009 18:50:46 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110207155250id_/http://al-newsarab.com/images/HeaderTOP_03.jpg": {
+    "path": "al-newsarab.com/20110207155250/images/HeaderTOP_03.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "9670",
+        "date": "Mon, 07 Feb 2011 15:52:51 GMT",
+        "etag": "\"42e8b6-25c6-4a806c4d\"",
+        "last-modified": "Mon, 10 Aug 2009 18:51:57 GMT",
+        "server": "Apache"
+      }
+    }
+  }
+}

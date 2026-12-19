@@ -1,0 +1,57 @@
+{
+  "https://web.archive.org/web/20130515052438id_/http://mid-east-news.com/": {
+    "path": "mid-east-news.com/20130515052438/index.html",
+    "http": {
+      "headers": {
+        "date": "Wed, 15 May 2013 05:24:38 GMT",
+        "server": "Apache",
+        "transfer-encoding": "chunked",
+        "x-powered-by": "PHP/5.3.18"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131014091302id_/http://mid-east-news.com/business.php": {
+    "path": "mid-east-news.com/20131014091302/business.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 14 Oct 2013 09:13:02 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.3.18"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131014092602id_/http://mid-east-news.com/newspapers.php": {
+    "path": "mid-east-news.com/20131014092602/newspapers.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 14 Oct 2013 09:26:02 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.3.18"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131014122658id_/http://mid-east-news.com/news.php": {
+    "path": "mid-east-news.com/20131014122658/news.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 14 Oct 2013 12:26:58 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.3.18"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131014150217id_/http://mid-east-news.com/worldnews.php": {
+    "path": "mid-east-news.com/20131014150217/worldnews.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Mon, 14 Oct 2013 15:02:18 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.3.18"
+      }
+    }
+  }
+}

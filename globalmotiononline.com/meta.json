@@ -1,0 +1,44 @@
+{
+  "https://web.archive.org/web/20100824120159id_/http://globalmotiononline.com/links_training.html": {
+    "path": "globalmotiononline.com/20100824120159/links_training.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "14844",
+        "date": "Tue, 24 Aug 2010 12:01:59 GMT",
+        "etag": "\"155c29b-39fc-4b824634\"",
+        "last-modified": "Mon, 22 Feb 2010 08:54:12 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013522id_/http://globalmotiononline.com/": {
+    "path": "globalmotiononline.com/20110129013522/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8077",
+        "date": "Sat, 29 Jan 2011 01:35:22 GMT",
+        "etag": "\"155c146-1f8d-4ca5143a\"",
+        "last-modified": "Thu, 30 Sep 2010 22:50:34 GMT",
+        "server": "Apache"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110129013617id_/http://globalmotiononline.com/links_home.html": {
+    "path": "globalmotiononline.com/20110129013617/links_home.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8587",
+        "date": "Sat, 29 Jan 2011 01:36:17 GMT",
+        "etag": "\"228803d-218b-4ca51482\"",
+        "last-modified": "Thu, 30 Sep 2010 22:51:46 GMT",
+        "server": "Apache"
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {margin:0 auto; padding:0;}
+.hbk {background:url(images/ggf-img-bkgd.jpg) repeat-x;}
+p {font: 11px Arial, Helvetica, sans-serif; color:#000000;}
+b {font: bold 10px Verdana, Arial, Helvetica, sans-serif; color:#000; line-height:25px; padding: 0;}
+a{ text-decoration: none; color: #009fd7; font: 12px Verdana, Arial, Helvetica, sans-serif; }
+a:hover{ text-decoration: none; color: #c0c0c0; }
+ul {font: 12px Verdana, Arial, Helvetica, sans-serif; list-style: none; padding: 0; margin: 10px; line-height:14px; }
+hr { color: #e9e9e9; }
+
+
+#wrap {width:975px; height:auto;margin:0 auto; overflow:auto; }
+#hder {width:975px; height:auto; }
+#inbx {width:975px; height:auto; min-height:1500px; background: url(images/ggf-img_02.jpg) no-repeat; }
+#ftr {width:975px; height:auto;margin:0 auto; overflow:auto; border-top: dotted 1px #00719f; padding-top: 10px; font: 11px Arial, Helvetica, sans-serif; color:#000000;  }
+#ftr img {margin:2px 0 10px 0;}
+
+#inlogbx {width:875px; height:875px; margin:10px 0 0 50px; }
+
+.gridpos {float:left;}
+#grid_4 {width:205px; height:auto; min-height:2067px; border-right: dotted 1px #CCC; overflow:auto; }
+#grid_4 img {margin:2px 0 2px 0;}
+#grid_5 {width:348px; height:auto; min-height:1500px; }
+#grid_6 {width:170px; height:auto; min-height:2067px; border-left: dotted 1px #CCC; }
+#grid_7 {width:249px; height:auto; min-height:1500px;  border-left: dotted 1px #CCC;}
+
+.wireframemenu{ background-color: white; border-bottom-width: 0; width: 170px; }
+* html .wireframemenu{ /*IE only rule. Original menu width minus all left/right paddings */ width: 164px;}
+.wireframemenu ul{ padding: 0; margin: 0; list-style-type: none; }
+.wireframemenu a{ font: bold 13px Verdana; padding: 4px 3px; display: block; width: 100%; /*Define width for IE6's sake*/ color: #595959; text-decoration: none; border-bottom: 1px dotted #C0C0C0; }
+.wireframemenu a:visited{ color: #595959; }
+html>body .wireframemenu a{ /*Non IE rule*/ width: auto; }
+.wireframemenu a:hover{ background-color: #bed886; color: black; }
+
+#info-feeds {width:330px; height:auto; overflow:auto; margin: 5px 0 0 5px;}
+
+h4 {font: bold 13px Verdana, Arial, Helvetica, sans-serif; color:#fff; line-height:15px; margin: 0; padding: 5px 5px 5px 10px; height:auto; width:auto; /*background-color:#3b433a;border-bottom: double 3px #2f422d;*/ }
+.head01 {width:220px; background-color:#00aeef;border-bottom: double 5px #fff;}
+.head02 {width:145px; background-color:#00aeef;border-bottom: double 5px #fff;}
+.head03 {width:330px; background-color:#00aeef;border-bottom: double 5px #fff;}
+.headpos {margin: 75px 0 0 5px;}
+.headpos2 {margin: 5px 0 0 5px;}
+
+.linkscroll {
+	filter: Chroma(Color=#123456); 
+	overflow: auto; 
+	scrollbar-face-color:#123456; 
+	scrollbar-shadow-color: #123456; 
+	scrollbar-highlight-color: #123456; 
+	scrollbar-3dlight-color: #123456; 
+	scrollbar-darkshadow-color: #123456; 
+	scrollbar-track-color: #123456; 
+	scrollbar-arrow-color: #000000; }

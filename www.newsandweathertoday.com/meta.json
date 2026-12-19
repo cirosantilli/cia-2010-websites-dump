@@ -1,0 +1,30 @@
+{
+  "https://web.archive.org/web/20110208063146id_/http://www.newsandweathertoday.com//newsfeeds/feeds.php?src=http%3A%2F%2Frss.cnn.com%2Frss%2Fcnn_world.rss&chan=y&targ=y&html=y": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110208063146id_/http://www.newsandweathertoday.com//newsfeeds/feeds.php?src=http%3A%2F%2Fwww.topix.net%2Frss%2Fnews%2Fweather&chan=y&targ=y&html=y": {
+    "status": "missing"
+  },
+  "https://web.archive.org/web/20110208193238id_/http://www.newsandweathertoday.com//newsfeeds/feeds.php?src=http%3A%2F%2Fwww.topix.net%2Frss%2Fnews%2Fweather&chan=y&targ=y&html=a": {
+    "path": "www.newsandweathertoday.com/20110208193238/newsfeeds/feeds.php?src=http%3A%2F%2Fwww.topix.net%2Frss%2Fnews%2Fweather&chan=y&targ=y&html=a",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 19:32:39 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110208193319id_/http://www.newsandweathertoday.com//newsfeeds/feeds.php?src=http%3A%2F%2Frss.cnn.com%2Frss%2Fcnn_world.rss&chan=y&targ=y&html=a": {
+    "path": "www.newsandweathertoday.com/20110208193319/newsfeeds/feeds.php?src=http%3A%2F%2Frss.cnn.com%2Frss%2Fcnn_world.rss&chan=y&targ=y&html=a",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "date": "Tue, 08 Feb 2011 19:33:19 GMT",
+        "server": "Apache",
+        "x-powered-by": "PHP/5.2.17"
+      }
+    }
+  }
+}

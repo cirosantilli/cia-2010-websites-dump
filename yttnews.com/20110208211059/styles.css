@@ -1,0 +1,67 @@
+/* CSS Document */
+body{font-family: Verdana, Arial, Helvetica, sans-serif; margin: 0px; padding: 0px; font-size: 11px; color: #333; background-color: #fff;}
+
+h1{font-size: 20px; font-weight: bold; font-family: "Trebuchet MS", Arial; padding: 3px 10px 2px 5px; margin: 0px 10px 0px 10px; color: #3399FF; text-transform: uppercase; text-decoration: none; text-align: right;}
+h2{font-size: 12px; font-weight: bold; padding: 3px 0px; margin: 0px; border-bottom: 1px solid #333; color: #333;}
+h3{font-size: 11px; font-weight: bold; padding: 3px 0px 2px 0px; margin: 0px 0px; background-color: #369; color: #fff; text-decoration: none; text-align: center; }
+h4{font-size: 10px; font-weight: bold; padding: 0px 0px 2px 0px; margin: 0px; background-color: #fff; color:#CC3300; text-decoration: none;}
+
+ul{list-style: none; margin: 0px; padding: 3px;}
+li{margin: 0px; padding: 3px 0px;}
+
+#sportlinks li img {text-align: center;}
+img {border: none;}
+
+a{color: #3366CC; text-decoration: none; font-weight: bold;}
+a:hover{color: #3366CC; text-decoration: underline; font-weight: bold;}
+a.visited, a.link{color: #666; text-decoration: none; font-weight: bold;}
+
+#wrap{position: relative; left: 50%; padding: 0px; width: 900px; height: 100% auto; background: url(images/wrapbk.jpg) repeat-y;  margin: 0px 0px 0px -450px;}
+#header{float: left; margin: 0px; padding: 0px; width: 732px; height: 202px;}
+#loginheader{float: left; margin: 0px; padding: 0px; width: 900px; height: 127px;}
+
+#navigation{width: 140px; height: 100% auto; padding: 0px; margin: 0px 0px 0px 10px; border: 1px solid #000; background: #fff;}
+#contentwrap{float: left; margin: 0px; padding: 0px; background: #fff url(images/wrapbk.jpg) top repeat-y; width: 900px; height: 100% auto;}
+#sidebar{float: left; width: 150px; height: 100% auto; margin: 0px 10px 0px 0px; padding: 0px;  }
+#main{float: right; margin: 0px 0px 0px 10px; padding: 0px 5px; width: 720px; height: 100% auto;}
+
+#footer{clear:both; float: left; margin: 0px; padding: 10px 0 5px 0 ; color: #666; width: 900px; 
+height: 100% auto; text-align: center; background: #fff url(images/wrapbk.jpg) repeat-y;}
+
+#navigation ul{text-align: right; margin: 0px 10px 0px 3px; }
+#navigation ul li{padding: 1px 2px; display: block; }
+#navigation li a{padding: 3px; font-size: 12px; color: #CC3300; text-decoration: none; display: block;}
+#navigation li a:hover{background: #f93; color: #333; }
+#navigation li a:active, #navigation li a:focus{background: #CC3300; color: #fff;}
+
+#dateformat{float: left; margin: 0px; padding: 0px; width: 732px; height: 90px; background: url(images/datearea.jpg) top no-repeat;  text-align: left;}
+#dateformat p{font-family: "Trebuchet MS", Arial; margin: 10px 0px 0px 10px; padding: 0px; color:#FFF; font-size: 12px;}
+#msnsearch{text-align: center;}
+
+.col1{float: left; width: 732px; margin: 0px; padding: 0px;}
+.col2{float: right; width: 168px; margin: 0px; padding: 0px;}
+.mainmid{float: left; width: 330px; margin: 0px 5px 0px 0px; padding: 0px;}
+.mainright{float: right; width: 330px; margin: 0px; padding: 0px;}
+
+.mainall{float: left; width: 680px; margin: 0px; padding: 0px;}
+
+.box {background: #fff; border: 1px solid #333;  margin: 0px 10px 10px 10px; padding: 10px; }
+.gray {border-top: 1px solid #ccc; border-right: thin solid #666; border-bottom: thin solid #333; border-left: 1px solid #ccc;}
+.blue {border: 1px solid #0066cc;}
+.clearfloat { clear:both; height:0; font-size: 1px; line-height: 0px;}
+
+.sidebox{width: 140px; height: 100% auto; padding: 0px; margin: 30px 0px 0px 10px; border: 1px solid #000; background: #fff; padding: 0px 0px 10px 0px;}
+
+#login p{ text-align: center;}
+
+.scroll{scrollbar-face-color:white;
+scrollbar-highlight-color:white;
+scrollbar-3dlight-color:white;
+scrollbar-darkshadow-color:white;
+scrollbar-shadow-color:white;
+scrollbar-arrow-color:blue;
+scrollbar-track-color:white;
+}
+.orange{color: #FF9900;}
+.white{color: #fff;}
+
