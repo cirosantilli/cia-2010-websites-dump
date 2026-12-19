@@ -1,0 +1,88 @@
+{
+  "https://web.archive.org/web/20110210043739id_/http://world-news-source.com/": {
+    "path": "world-news-source.com/20110210043739/index.html",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8505",
+        "date": "Thu, 10 Feb 2011 04:37:39 GMT",
+        "etag": "\"29a0029-2139-483ac75188f40\"",
+        "last-modified": "Wed, 07 Apr 2010 21:43:49 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210043757id_/http://world-news-source.com/style.css": {
+    "path": "world-news-source.com/20110210043757/style.css",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "8027",
+        "date": "Thu, 10 Feb 2011 04:37:58 GMT",
+        "etag": "\"29b0084-1f5b-4815066a07080\"",
+        "last-modified": "Mon, 08 Mar 2010 21:03:46 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210043822id_/http://world-news-source.com/images/secure.jpg": {
+    "path": "world-news-source.com/20110210043822/images/secure.jpg",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "673",
+        "date": "Thu, 10 Feb 2011 04:38:22 GMT",
+        "etag": "\"2d28049-2a1-481506766cdc0\"",
+        "last-modified": "Mon, 08 Mar 2010 21:03:59 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20110210043928id_/http://world-news-source.com/nav.css": {
+    "path": "world-news-source.com/20110210043928/nav.css",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "connection": "close",
+        "content-length": "746",
+        "date": "Thu, 10 Feb 2011 04:39:28 GMT",
+        "etag": "\"29b007b-2ea-4815066265e80\"",
+        "last-modified": "Mon, 08 Mar 2010 21:03:38 GMT",
+        "server": "Apache/2.2.16 (Unix) mod_ssl/2.2.16 OpenSSL/0.9.8e-fips-rhel5 DAV/2 mod_auth_passthrough/2.1 mod_bwlimited/1.4 FrontPage/5.0.2.2635 mod_perl/2.0.4 Perl/v5.8.8"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131207231401id_/http://world-news-source.com/mornings.php": {
+    "path": "world-news-source.com/20131207231401/mornings.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "272",
+        "date": "Sat, 07 Dec 2013 23:14:01 GMT",
+        "keep-alive": "timeout=5, max=113",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "set-cookie": "vsid=911vr1340036412408478; expires=Thu, 06-Dec-2018 23:14:01 GMT; path=/; domain=world-news-source.com; httponly",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.21"
+      }
+    }
+  },
+  "https://web.archive.org/web/20131207234142id_/http://world-news-source.com/index.php": {
+    "path": "world-news-source.com/20131207234142/index.php",
+    "http": {
+      "headers": {
+        "connection": "close",
+        "content-length": "271",
+        "date": "Sat, 07 Dec 2013 23:41:42 GMT",
+        "keep-alive": "timeout=5, max=110",
+        "server": "Apache/2.2.3 (Red Hat)",
+        "set-cookie": "vsid=902vr1340053030804184; expires=Thu, 06-Dec-2018 23:41:43 GMT; path=/; domain=world-news-source.com; httponly",
+        "vary": "Accept-Encoding,User-Agent",
+        "x-powered-by": "PHP/5.3.21"
+      }
+    }
+  }
+}
