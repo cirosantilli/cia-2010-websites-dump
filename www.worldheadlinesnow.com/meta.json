@@ -1,0 +1,19 @@
+{
+  "https://web.archive.org/web/20070630123624id_/http://www.worldheadlinesnow.com/robots.txt": {
+    "path": "www.worldheadlinesnow.com/20070630123624/robots.txt",
+    "http": {
+      "headers": {
+        "accept-ranges": "bytes",
+        "client-date": "Sat, 30 Jun 2007 12:36:24 GMT",
+        "client-peer": "68.178.232.100:80",
+        "client-response-num": "1",
+        "content-length": "69",
+        "date": "Sat, 30 Jun 2007 12:36:24 GMT",
+        "etag": "\"05714e2a19cc71:316\"",
+        "last-modified": "Tue, 22 May 2007 18:49:10 GMT",
+        "server": "Microsoft-IIS/6.0",
+        "x-powered-by": "ASP.NET"
+      }
+    }
+  }
+}

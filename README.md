@@ -19,7 +19,10 @@ Inside [download.sh](download.sh):
 The downloads can't be viewed nicely directly: viewing them requires a replay server which tries to pick the nearest timed archive of all dependencies of the page, e.g. .css, images, etc. This is exactly what the Wayback Machine does. A replay server compatible with this repo can be found at: https://github.com/cirosantilli/cirosantilli.github.io/blob/dev/bin/wayback-machine-replay-server and used as:
 
 ```
-wayback-machine-replay-server .
+cd ..
+git clone https://github.com/cirosantilli/cirosantilli.github.io
+cd cia-2010-websites-dump
+../cirosantilli.github.io/bin/wayback-machine-replay-server .
 ```
 
 To also view use the external assets to make sites less broken:

@@ -1,0 +1,240 @@
+/* CSS Document */
+
+body {
+	font-family:  Lucida Sans Unicode, Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	color: #000;
+	margin: 0px;
+	padding: 0px;
+	background-color:#666;
+	}
+	
+/* wrap defines the size of the website.  The left margin is half the size of the website */
+#wrap {position:relative;
+     width:900px; 
+	 height:1060px; 
+	 left:50%; 
+	 margin:0px 0px 0px -450px;
+	 background-color:#eee;
+     }
+
+
+h1 {font-size: 11px; font-weight: bold; letter-spacing:.1em; padding:0px; color:#666;}
+h2 {font-size: 11px; font-weight: normal; color:#fff; margin-bottom: -3px; text-transform: uppercase;}
+ 
+a:link {  text-decoration:underline; font-weight:normal; color:#cc6699; }
+a:visited {	text-decoration:underline; font-weight:normal; color:#cc6699; }
+a:hover { text-decoration:none; font-weight:normal; color:#F60;}
+a:active { text-decoration: underline; font-weight:normal; color:#ccc;}
+
+ul#org a:link { text-decoration:none; font-weight:bold; color:#F63; }
+ul#org a:visited { text-decoration:none; font-weight:bold; color:#F63; }
+ul#org a:hover { text-decoration:underline; font-weight:bold; color:#cc6699;}
+ul#org a:active { text-decoration: none; font-weight:bold; color:#999;}
+
+.blu a:link { text-decoration:none; font-weight:normal; margin: 2px 0px; color:#92ddf7; }
+.blu a:visited { text-decoration:none; font-weight:normal; color:#92ddf7; }
+.blu a:hover { text-decoration:underline; font-weight:normal; color:#F60;}
+.blu a:active { text-decoration: none; font-weight:normal; color:#999;}
+
+.scroll {filter:Chroma(Color=#123456);
+	scrollbar-face-color:#123456;
+	scrollbar-shadow-color:#123456;
+	scrollbar-highlight-color:#123456;
+	scrollbar-3dlight-color:#123456;
+	scrollbar-darkshadow-color:#123456;
+	scrollbar-track-color:#123456; 
+	scrollbar-arrow-color:#999;
+	}
+
+ul {margin:0; padding:0; display:block; border:0;}
+li {margin:0; padding:5px 0px; list-style:none; border:0;} /*Always put at the begining of the css to eliminate the bullets.*/
+
+img { border:0px;}
+
+
+
+#banner1 {float: left; width:900px; height:55px; margin:0px; padding:0px; border:0px;  }
+#banner2 {float: left; width:900px; height:169px; margin:0px; padding:0px; border:0px; }	
+#banner3 {float: left; width:900px; height:35px; margin:0px; padding:0px; border:0px; }
+
+#header1{float:left; width:225px; height:100% auto; font-size:10px; font-weight:bold; padding: 0px; margin-top: 2px; letter-spacing:.2em; text-transform: uppercase;
+	background-color:#ee7732; color:#000;}
+	
+#header2{float:left; width:382px; height:100% auto; font-size:10px; font-weight:bold; padding: 0px; margin-top: 2px; letter-spacing:.2em; text-transform: uppercase;
+	background-color:#ee7732; color:#000;}
+
+#navigation{ float:right; 
+	width: 900px; 
+	height:55px; 
+	margin: 0px; 
+	padding: 0px; 
+	border:0px; 
+	background-image:url(images/index_01.jpg);
+	}
+
+ul#nav{margin: 12px 10px 0px 0px; text-align: center; }
+ul#nav li{display:inline;}
+ul#nav li a{padding: 10px; font-size: 11px; text-decoration:none; font-weight:normal; letter-spacing:.1em; color:#fff;}
+ul#nav li a:hover {color:#603;}
+	  
+
+/* maincontent defines the size of the main content below the banner*/
+#maincontent{
+	  clear:both;
+      width:900px;
+	  height:800px;
+	  margin:0px; 
+	  padding:0px; 
+	  border:0px;
+	  background-color:#FFFFFF;
+	  }		 
+
+/* Defines the size of the iframe*/
+	
+#info{float:right;
+	width:900px;
+	height: 800px; 
+	padding: 0px;
+	margin: 0px;
+	background-color:#fff;
+	}
+
+#content{float: left; width: 900px; height: 800px; margin: 0px; background: #fff;}
+
+	
+/* Defines the size of the columns in iframe*/
+#column1 {
+	float:left;
+	width:503px;
+	height: 690px;
+	padding: 0px;
+	margin: 25px 0px 0px 0px;
+	}
+#column1_extended {
+	float:left;
+	width:480px;
+	height: 325px;
+	padding: 0px;
+	margin:0px 0px 0px 20px;
+	}
+	
+#column1a {
+	float:left;
+	display:inline;
+	width:230px;
+	height: 325px;
+	padding: 0px;
+	margin:0px 20px 0px 20px;
+	}
+#column1a_links {
+	float:left;
+	display:inline;
+	width:225px;
+	height: 300px;
+	padding: 0px;
+	margin:0px;
+	overflow:auto;
+	}	
+#column1b {
+	float:left;
+	display:inline;
+	width:230px;
+	height: 325px;
+	padding: 0px;
+	margin: 0px;
+	}
+	
+#column1b_links{
+	float:left;
+	display:inline;
+	width:230px;
+	height: 300px;
+	padding: 0px;
+	margin: 0px;
+	overflow:auto;
+	}	
+
+#feature1 {
+	float:left;
+	position:relative;
+	width:503px;
+	height: 190px;
+	padding: 0px;
+	margin-top: 0px;
+	background-image:url(images/feature1.jpg);
+	background-repeat:no-repeat;
+	}
+#feature1_links {float:left;
+	width:400px;
+	height: 163px;
+	padding: 0px;
+	margin: 10px 10px 10px 40px;
+	}
+	
+#feature2 {
+	float:left;
+	position:relative;
+	width:503px;
+	height: 180px;
+	padding: 0px;
+	margin: 0px;
+	background-color:#000;
+	}
+
+#feature2_feed {
+	float:left;
+	position:relative;
+	width:480px;
+	height: 100px;
+	padding: 0px;
+	margin-left: 15px;
+	background-color:#000;
+	overflow:auto;
+	}
+	
+#column2 {float:right;
+    display:inline;
+	width:385px;
+	height: 690px;
+	padding: 0px;
+	margin: 0px;
+	 }
+#column2_box {float:right;
+    display:inline;
+	width:375px;
+	height: 195px;
+	padding: 5px;
+	margin-bottom: 0px;
+	border:#000 1px solid;
+        overflow:auto;
+	 }
+#column2_bottom {float:right;
+    display:inline;
+	width:382px;
+	height: 450px;
+	padding: 0px;
+	margin-right: 5px;
+	 }
+#column2_bottom_links {float:right;
+    display:inline;
+	width:382px;
+	height: 440px;
+	padding: 0px;
+	overflow:auto;
+	 }
+	  
+#footer{float:left;
+    width:900px;
+	height:70px;
+	padding:0px 0px; 
+	margin: 0px;
+	color:#fff;
+	background-image:url(images/index_01.jpg);
+	background-repeat:repeat-x;
+	text-align:center;
+	}   
+	 
+ 
+	   
+
